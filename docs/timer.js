@@ -65,7 +65,7 @@
   pill.setAttribute("aria-expanded", "false");
   pill.setAttribute("aria-label", "Timer");
   var icon = el("span", "jt-icon");
-  icon.innerHTML = '<svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><circle cx="12" cy="13" r="7.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 9.5V13l2.5 1.5M9.5 3h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+  icon.innerHTML = '<svg class="jico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><rect x="9.6" y="1.6" width="4.8" height="2.6" rx="1.2"/><circle class="a" cx="12" cy="13.2" r="8.3"/><path d="M12 8.9v4.3l2.9 1.8" fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></svg>';
   var face = el("span", "jt-face", clock(total));
   // idle, the pill says what it is; once it is counting, the clock speaks for itself
   var word = el("span", "jt-word", "Timer");

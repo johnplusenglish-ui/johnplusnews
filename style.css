@@ -1691,4 +1691,59 @@ html.jpn-guest .home-intro { display: block; }
 @media print { .kofi-btn, .ls-support { display: none !important; } }
 
 /* the timer is drawn into its slot by timer.js; the slot keeps the pill's size from the start so the bar never moves */
-.ls-tools #timerslot { min-width: 71px; min-height: 36px; display: inline-flex; justify-content: flex-end; }
+.ls-tools #timerslot { min-width: 89px; min-height: 38px; display: inline-flex; justify-content: flex-end; }
+
+/* ================================================================= the lesson bar, as one toolbar (2026-12-02)
+   Levels on the left; Worksheet, timer and help on the right as three matching buttons. Before this they
+   were three different-looking text links on a row of their own. The back link is small and quiet. */
+.ls-head .back { min-height: 32px; margin: -6px 0 6px; font-family: var(--sf); font-size: 0.875rem; font-weight: 500; color: var(--muted); }
+.ls-head .back:hover { color: var(--accent); }
+.ls-bar { gap: 10px 12px; margin-top: 0; }
+.ls-tools { gap: 8px; }
+.ls-tools .ls-pdf, .ls-tools .tourbtn, .ls-bar .jt-inline:not(.jt-done) .jt-pill {
+  box-sizing: border-box; min-height: 38px; padding: 0 12px; border: 1px solid #cfd4dc; border-radius: var(--r-md); background: #fff;
+  color: var(--ink); font-family: var(--sf); font-size: 0.875rem; font-weight: 600; text-decoration: none; transition: border-color .15s, color .15s; }
+.ls-tools .ls-pdf:hover, .ls-tools .tourbtn:hover, .ls-bar .jt-inline:not(.jt-done) .jt-pill:hover { border-color: var(--accent); color: var(--accent); background: #fff; text-decoration: none; }
+.ls-tools .ls-pdf { order: 1; }
+.ls-tools .ls-pdf svg { color: var(--accent); }
+.ls-tools #timerslot { order: 2; }
+.ls-tools .tourbtn { order: 3; width: 38px; padding: 0; justify-content: center; color: var(--muted); }
+.ls-tools .tourbtn span { display: none; }
+.ls-tools .tourbtn:hover span { text-decoration: none; }
+@media (max-width: 700px) {
+  .ls-tools .ls-pdf, .ls-tools .tourbtn, .ls-bar .jt-inline:not(.jt-done) .jt-pill { min-height: 44px; }
+  .ls-tools .tourbtn { width: 44px; }
+  .ls-tools { justify-content: flex-start; }
+  .ls-tools .ls-pdf:not([hidden]) { margin-right: auto; }
+}
+
+/* the site's own two-tone icons (ICONS in build.py): ink shapes with the blue as the second tone */
+.jico { flex: none; fill: var(--ink); }
+.jico .a { fill: var(--accent); }
+.ls-stage { align-items: center; gap: 9px; }
+.ls-stage .jico { width: 20px; height: 20px; }
+.ls-tools .ls-pdf .jico { width: 18px; height: 18px; }
+
+/* the home page's introduction for visitors: the line, and three real worksheet pages beside it */
+.home-hero { display: none; align-items: center; gap: 24px 40px; margin: 28px 0 -4px; }
+html.jpn-guest .home-hero { display: flex; }
+.home-hero .home-intro { display: block; flex: 1 1 320px; margin: 0; font-size: clamp(1.3rem, 3.2vw, 1.75rem); line-height: 1.3; }
+.home-fan { flex: 0 1 380px; min-width: 0; width: 380px; height: auto; }
+@media (max-width: 700px) { .home-hero { flex-direction: column; align-items: flex-start; gap: 14px; } .home-hero .home-intro { flex: none; } .home-fan { flex: none; width: min(78%, 280px); align-self: center; } }
+
+/* more presence for the icon family (2026-12-02): a designed back button, stage icons in soft tiles,
+   and two-tone timer and help icons to match */
+.ls-head .back { gap: 9px; min-height: 40px; margin: -4px 0 14px; padding: 0 14px 0 7px; border: 1px solid #cfd4dc; border-radius: var(--r-md);
+  background: #fff; color: var(--ink); font-size: 0.9rem; font-weight: 600; transition: border-color .15s, transform .15s; }
+.ls-head .back:hover { border-color: var(--accent); color: var(--ink); }
+.ls-head .back:hover .jico { transform: translateX(-2px); }
+.ls-head .back .jico { transition: transform .15s; }
+.ls-stage { gap: 12px; color: var(--ink); font-size: 0.8rem; }
+.ls-stage .jico { box-sizing: border-box; width: 36px; height: 36px; padding: 7px; border-radius: 10px; background: var(--accent-soft); }
+.ls-sec-read .ls-stage .jico { background: #fff; }
+.tourbtn svg.jico { width: 22px; height: 22px; fill: var(--ink); stroke: none; }
+.tourbtn svg.jico .a { fill: var(--accent); }
+.ls-bar .jt-pill .jt-icon { display: inline-flex; }
+.jt-pill .jico { width: 20px; height: 20px; }
+@media (prefers-reduced-motion: reduce) { .ls-head .back .jico { transition: none; } }
+@media (max-width: 760px) { .ls-tools #timerslot { min-width: 46px; } }

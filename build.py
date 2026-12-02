@@ -949,8 +949,10 @@ def gallery_page(arts, topics=(), topic=None, teens=0):
         banner = '<section class="banner"><div class="wrap"><h1 class="intro">{}</h1></div></section>\n'.format(esc(topic["label"]))
     else:
         # one line for a first-time visitor saying what the site is (CSS shows it to guests only)
-        banner = ('<div class="wrap"><p class="home-intro"><b>Real news, rewritten for English learners.</b> '
-                  'Every story comes at three levels, with a lesson and a worksheet.</p></div>\n')
+        # the picture is three real pages of one of the site's own worksheets (tools note in the README)
+        banner = ('<div class="wrap"><div class="home-hero"><p class="home-intro"><b>Real news, rewritten for English learners.</b> '
+                  'Every story comes at three levels, with a lesson and a worksheet.</p>'
+                  '<img class="home-fan" src="/worksheets-fan.webp" width="900" height="684" alt="Three pages of a johnplusnews worksheet: key words, the article and the exercises." decoding="async"></div></div>\n')
     main = ('{banner}<div class="wrap">{browse}{body}{pager}</div>\n<script>{js}</script>').format(
                 banner=banner, body=body, js=BROWSE_JS, pager=PAGER,
                 browse=browse_html(topics, topic["slug"] if topic else None, total=len(arts),
@@ -1091,9 +1093,40 @@ def about_page():
 # Intermediate headline first and then swapped it, which made the top of every article jump.
 # The tour button is in the page from the start (static/tour.js wires it up), so the bar does not grow
 # a moment after the article appears and push the headline down.
-TOUR_BTN = ('<button type="button" class="tourbtn" aria-label="How it works"><svg viewBox="0 0 24 24" aria-hidden="true">'
-            '<circle cx="12" cy="12" r="9.2"/><path d="M9.6 9.3a2.5 2.5 0 1 1 3.6 2.3c-.8.4-1.2.9-1.2 1.8v.4"/>'
-            '<circle class="d" cx="12" cy="16.9" r=".6"/></svg><span>How it works</span></button>')
+# The site's own icons: solid two-tone shapes, ink plus the blue (class "a"), all drawn on one 24px grid
+# with the same rounded corners. They mark the four lesson stages and the toolbar, so the pages carry a
+# hand-made family in place of thin stock line icons. Keep any new icon in this style.
+def _ico(body, size=22):
+    return '<svg class="jico" viewBox="0 0 24 24" width="{0}" height="{0}" aria-hidden="true" focusable="false">{1}</svg>'.format(size, body)
+
+ICONS = {
+    # a lit bulb: ideas before reading
+    "before": _ico('<path class="a" d="M12 2.5a6.5 6.5 0 0 0-3.8 11.8c.5.4.8 1 .8 1.6V16h6v-.1c0-.6.3-1.2.8-1.6A6.5 6.5 0 0 0 12 2.5z"/>'
+                   '<rect x="9" y="17.4" width="6" height="2" rx="1"/><rect x="10.2" y="20.3" width="3.6" height="1.6" rx=".8"/>'),
+    # an open book: one page ink, one page blue
+    "read": _ico('<path d="M2.5 5.6c2.9-1.2 5.9-1 8.5.6v13.3c-2.6-1.6-5.6-1.8-8.5-.6z"/>'
+                 '<path class="a" d="M21.5 5.6c-2.9-1.2-5.9-1-8.5.6v13.3c2.6-1.6 5.6-1.8 8.5-.6z"/>'),
+    # a ticked box: checking what you understood
+    "after": _ico('<rect class="a" x="3" y="3" width="18" height="18" rx="4.5"/>'
+                  '<path d="M7.6 12.4l3 3 5.8-6.8" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>'),
+    # two speech bubbles: talking in pairs
+    "speak": _ico('<path d="M2.5 5.5A2.5 2.5 0 0 1 5 3h8.5A2.5 2.5 0 0 1 16 5.5v4a2.5 2.5 0 0 1-2.5 2.5H8.2L4.6 14.8V12A2.5 2.5 0 0 1 2.5 9.5z"/>'
+                  '<path class="a" stroke="#fff" stroke-width="1.6" stroke-linejoin="round" d="M9.5 12.6a2.5 2.5 0 0 1 2.5-2.5h7a2.5 2.5 0 0 1 2.5 2.5v3.6a2.5 2.5 0 0 1-2.1 2.5v2.8l-3.6-2.8H12a2.5 2.5 0 0 1-2.5-2.5z"/>'),
+    # back: a blue disc with a white arrow
+    "back": _ico('<circle class="a" cx="12" cy="12" r="10"/>'
+                 '<path d="M12.6 7.6L8.2 12l4.4 4.4M8.6 12h7.6" fill="none" stroke="#fff" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>', 24),
+    # help: a blue disc with a white question mark
+    "help": _ico('<circle class="a" cx="12" cy="12" r="10"/>'
+                 '<path d="M9.4 9.4a2.7 2.7 0 1 1 3.9 2.4c-.9.5-1.3 1-1.3 2v.3" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/>'
+                 '<circle cx="12" cy="17.1" r="1.25" fill="#fff"/>', 22),
+    # a sheet with a folded corner: the printed worksheet
+    "sheet": _ico('<path d="M5.5 4A1.5 1.5 0 0 1 7 2.5h7.2L18.5 7v13A1.5 1.5 0 0 1 17 21.5H7A1.5 1.5 0 0 1 5.5 20z"/>'
+                  '<path class="a" d="M14.2 2.5L18.5 7h-3a1.3 1.3 0 0 1-1.3-1.3z"/>'
+                  '<path d="M8.6 11h6.8M8.6 14.2h6.8M8.6 17.4h4.2" fill="none" stroke="#fff" stroke-width="1.5" stroke-linecap="round"/>', 18),
+}
+
+TOUR_BTN = ('<button type="button" class="tourbtn" aria-label="How it works" title="How it works">'
+            + ICONS["help"] + '<span>How it works</span></button>')
 
 EARLY_LEVEL_JS = (
     '(function(){var k="";try{k=location.hash.slice(1).toLowerCase()||localStorage.getItem("jpn_level")||""}catch(e){}'
@@ -1818,7 +1851,7 @@ def lesson_before(a):
                      "These words are in the article. Choose the letter of the meaning for each one.",
                      '<div class="ls-kw"><ol class="ls-kw-w">{}</ol><ul class="ls-kw-m">{}</ul></div>'.format(left, right) + LS_ACTS)
         return warm + kw
-    return '<section class="ls-sec"><h2 class="ls-stage">Before you read</h2>{}</section>'.format(ls_wrap(a, one))
+    return '<section class="ls-sec"><h2 class="ls-stage">{ico}Before you read</h2>{}</section>'.format(ls_wrap(a, one), ico=ICONS["before"])
 
 
 def lesson_after(a):
@@ -1862,9 +1895,9 @@ def lesson_after(a):
                        "Discuss in pairs or small groups. Give reasons for your answers.",
                        '<ol class="ls-qs">{}</ol>'.format("".join("<li>{}</li>".format(inline(q)) for q in qs)), True) if qs else ""
 
-    out = ('<section class="ls-sec"><h2 class="ls-stage">After you read<button type="button" data-ls-all>Open all</button></h2>'
+    out = ('<section class="ls-sec"><h2 class="ls-stage">' + ICONS["after"] + 'After you read<button type="button" data-ls-all>Open all</button></h2>'
            + ls_wrap(a, tasks) + '</section>')
-    speak = '<h2 class="ls-stage">Speak</h2>' + ls_wrap(a, talk)
+    speak = '<h2 class="ls-stage">' + ICONS["speak"] + 'Speak</h2>' + ls_wrap(a, talk)
     sp = a["lesson"].get("speak")
     act = (a["questions"].get("activity") or "").strip()
     if sp and not sp.get("a") and act:
@@ -1894,7 +1927,7 @@ def lesson_pdf_links(a):
             # The saved file gets a short, readable name: "France Making Less Wine, Intermediate B2.pdf"
             save = "{}, {} {}.pdf".format(a.get("short_title") or a["slug"], v["level"], CEFR.get(k, "").replace("/", "-"))
             out.append('<a class="ls-pdf" data-qlevel="{k}"{hid} href="/{n}?v={h}" download="{s}">{icon}<span>Worksheet PDF</span></a>'.format(
-                k=k, hid="" if i == d else " hidden", n=name, h=hashlib.md5(f.read_bytes()).hexdigest()[:6], s=esc(save), icon=PDF_ICON))
+                k=k, hid="" if i == d else " hidden", n=name, h=hashlib.md5(f.read_bytes()).hexdigest()[:6], s=esc(save), icon=ICONS["sheet"]))
     return "".join(out)
 
 
@@ -1986,7 +2019,7 @@ def article_page(a, newer, older, pool=()):
 {before}
 </header>
 <section class="ls-sec ls-sec-read">
-<h2 class="ls-stage">Read</h2>
+<h2 class="ls-stage">{icoread}Read</h2>
 <h3 class="ls-readhead"><span class="ls-num">3</span>Read the article</h3>
 <p class="ls-how ls-readhow">The paragraphs are numbered. Look out for the key words from task 2.</p>
 {versions}
@@ -2000,12 +2033,12 @@ def article_page(a, newer, older, pool=()):
 </footer>
 {pager}
 </article>""".format(locked="" if a["slug"] in FREE_SLUGS else ' data-locked="1"', tabs=level_tabs(a),
-                     back=('<a class="back" href="/teens/"><span class="back-arrow" aria-hidden="true">&larr;</span> <span class="back-word">Teens</span></a>' if a["teens"] else '<a class="back" href="/"><span class="back-arrow" aria-hidden="true">&larr;</span> <span class="back-word">All articles</span></a>'),
+                     back=('<a class="back" href="/teens/">' + ICONS["back"] + ' <span class="back-word">Teens</span></a>' if a["teens"] else '<a class="back" href="/">' + ICONS["back"] + ' <span class="back-word">All articles</span></a>'),
                      kicker="Teens lesson" if a["teens"] else "News lesson",
                      # one quiet line after the lesson; not on Teens stories, whose readers are under 18
                      support="" if a["teens"] else ('<p class="ls-support">Was this lesson useful? '
                                                     '<a class="kofi-btn" href="{}" target="_blank" rel="noopener">{}<span>Buy John a coffee</span></a></p>'.format(KOFI, CUP_ICON)),
-                     tour=TOUR_BTN,
+                     tour=TOUR_BTN, icoread=ICONS["read"],
                      pdf=lesson_pdf_links(a), timer="" if a["teens"] else '<div class="timerpick" id="timerslot"></div>', studyjs=STUDY_JS, early=EARLY_LEVEL_JS,
                      date=esc(shown_date(a)), title=esc(first["title"]), summary=esc(first["summary"]),
                      img=re.sub(r"<figcaption.*?</figcaption>", "", img), listen=listen_html(a), before=lesson_before(a),
