@@ -7,8 +7,8 @@ tags: Culture, History, Society
 source: City of Oslo, this year's tree and how it was chosen | https://aktuelt.oslo.kommune.no/oslos-christmas-tree-is-coming-to-london-town
 source-date: 20 November 2026
 source-2: Westminster City Council, ceremony and history | https://www.westminster.gov.uk/node/24666
-image: images/why-does-oslo-send-london-a-christmas-tree-every-year-8c76de.jpg
-image-alt: Three workers in orange high-visibility jackets and white helmets, seen from behind, guide a very tall spruce tree hanging from a crane in a paved square.
+image: images/why-does-oslo-send-london-a-christmas-tree-every-year-893c01.jpg
+image-alt: A very tall spruce hangs from a yellow crane above a paved square while five people in orange high-visibility jackets and white helmets watch from behind a barrier, one filming on a phone.
 image-credit-label: AI illustration
 layout: lesson
 ---

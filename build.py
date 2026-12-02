@@ -520,6 +520,7 @@ def parse_article(path):
         "featured": meta.get("featured", "").strip().lower() in ("1", "yes", "true"),
         "category": meta.get("category", ""),
         "short_title": meta.get("short-title", "").strip(),
+        "related": [x.strip() for x in meta.get("related", "").split(",") if x.strip()],   # companion stories, by slug
         "order": order,
         "questions": questions,
         "exercises": load_exercises(slug),
@@ -845,7 +846,13 @@ BROWSE_JS = (
     'pager.querySelector("[data-page-next]").disabled=page>=last}}'
     'write(push)}'
     'function jump(){var h=document.getElementById("latest");if(h)h.scrollIntoView({block:"start"})}'
-    'if(i)i.addEventListener("input",function(){page=1;go(false)});'
+    # topic links carry the search with them, so "sleep" then "Health" shows Health stories about sleep,
+    # the same as choosing Health first and typing "sleep" after
+    'var tlinks=[].slice.call(document.querySelectorAll(".chips a.chip[href]"));'
+    'tlinks.forEach(function(a){a.setAttribute("data-base",a.getAttribute("href"))});'
+    'function carry(){var q=i?i.value.trim():"";tlinks.forEach(function(a){var h=a.getAttribute("data-base");'
+    'a.setAttribute("href",q?h+"?q="+encodeURIComponent(q):h)})}'
+    'if(i)i.addEventListener("input",function(){page=1;go(false);carry()});'
     'btns.forEach(function(x){x.addEventListener("click",function(){cat=x.getAttribute("data-cat");page=1;go(true)})});'
     'function reset(){if(i)i.value="";cat="all";page=1;go(true);if(i)i.focus()}'
     'if(clear)clear.addEventListener("click",reset);'
@@ -863,7 +870,7 @@ BROWSE_JS = (
     'page=Math.max(1,parseInt(u.searchParams.get("page")||"1",10)||1)}'
     'window.addEventListener("popstate",function(){read();go(false)});'
     'window.addEventListener("resize",function(){go(false)});'
-    'read();go(false)})();'
+    'read();go(false);carry()})();'
 )
 
 
@@ -1127,6 +1134,10 @@ ICONS = {
 
 TOUR_BTN = ('<button type="button" class="tourbtn" aria-label="How it works" title="How it works">'
             + ICONS["help"] + '<span>How it works</span></button>')
+
+# Straight to the article for the chosen level, for readers who want the text first and the tasks after.
+JUMP_LINK = ('<a class="ls-jump" href="#reading">' + _ico('<path class="a" d="M12 3a1.5 1.5 0 0 1 1.5 1.5v10.4l3.4-3.4a1.5 1.5 0 1 1 2.1 2.1l-6 6a1.5 1.5 0 0 1-2.1 0l-6-6a1.5 1.5 0 1 1 2.1-2.1l3.5 3.4V4.5A1.5 1.5 0 0 1 12 3z"/>', 18)
+             + '<span>Jump to reading</span></a>')
 
 EARLY_LEVEL_JS = (
     '(function(){var k="";try{k=location.hash.slice(1).toLowerCase()||localStorage.getItem("jpn_level")||""}catch(e){}'
@@ -1736,12 +1747,33 @@ FIRSTRUN_JS = ("(function(){function go(){var g=document.getElementById('firstru
                "if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();})();")
 
 
+# Topics that sit close together, so a games story leads on to a film story before an unrelated one.
+TAG_FAMILIES = [{"games", "film", "tv", "fandom", "music", "creativity", "art"},
+                {"health", "fitness", "psychology"},
+                {"work", "business", "money"},
+                {"travel", "geography", "environment"}]
+
+
 def related(a, pool, want=3):
-    """Stories to read next: the same topic first, then the nearest in time, so the row is never short."""
-    tags = {t["slug"] for t in a["tags"]}
-    same = [x for x in pool if x is not a and x["teens"] == a["teens"] and tags & {t["slug"] for t in x["tags"]}]
-    rest = [x for x in pool if x is not a and x["teens"] == a["teens"] and x not in same]
-    return (same + rest)[:want]
+    """Stories to read next. A companion piece named in the header (`related: slug`, in either direction) comes
+    first; then stories that share the narrowest topics (a topic on 5 stories counts far more than one on 56, so
+    a shared "Society" no longer outranks a shared "Games"); the nearest in time breaks ties and fills a short row."""
+    freq = {}
+    for x in pool:
+        for t in x["tags"]:
+            freq[t["slug"]] = freq.get(t["slug"], 0) + 1
+    mine = {t["slug"] for t in a["tags"]}
+    named = set(a.get("related") or [])
+
+    def score(x):
+        theirs = {t["slug"] for t in x["tags"]}
+        s = sum(1.0 / freq[t] for t in mine & theirs)
+        s += sum(0.4 for fam in TAG_FAMILIES if mine & fam and theirs & fam)      # same family of topics
+        if x["slug"] in named or a["slug"] in (x.get("related") or []):
+            s += 100
+        return s
+    cands = sorted((x for x in pool if x is not a and x["teens"] == a["teens"]), key=lambda x: x["date"], reverse=True)
+    return sorted(cands, key=score, reverse=True)[:want]
 
 
 def next_card(a):
@@ -1804,18 +1836,26 @@ def ls_task(n, title, hint, how, inner, opened=False):
                 chev=CHEVRON_ICON, how='<p class="ls-how">{}</p>'.format(how) if how else "", inner=inner)
 
 
-def ls_select(options, answer, start):
+def ls_label(n, before, after, what="Answer"):
+    """What a screen reader says for one gap: 'Question 3: Residents suffered during the, blank, drought'.
+    A few words either side are enough to tell the questions apart without reading the whole sentence."""
+    b = " ".join(before.split()[-5:])
+    f = " ".join(after.split()[:3])
+    return "{} {}: {}{} blank{}".format(what, n, (b + ",") if b else "", "", (", " + f) if f else "").replace(":  ", ": ")
+
+
+def ls_select(options, answer, start, label="Choose a word"):
     opts = "".join("<option>{}</option>".format(esc(o[:1].upper() + o[1:] if start else o)) for o in options)
-    return ('<select class="ls-g" data-a="{a}" aria-label="Choose a word"><option value=""></option>{o}</select>'
-            ).format(a=esc(answer), o=opts)
+    return ('<select class="ls-g" data-a="{a}" aria-label="{l}"><option value=""></option>{o}</select>'
+            ).format(a=esc(answer), l=esc(label), o=opts)
 
 
 def ls_gap_rows(items, bank):
     rows = []
-    for it in items:
+    for n, it in enumerate(items, 1):
         before, after = it["s"].split("____", 1)
         start = before == "" or re.search(r"[.?!]\s$", before) is not None
-        rows.append("<li>{}{}{}</li>".format(esc(before), ls_select(bank, it["a"], start), esc(after)))
+        rows.append("<li>{}{}{}</li>".format(esc(before), ls_select(bank, it["a"], start, ls_label(n, before, after, "Question")), esc(after)))
     return ('<p class="ls-bank">{}</p><ol class="ls-rows">{}</ol>'.format(
         "".join("<span>{}</span>".format(esc(w)) for w in bank), "".join(rows)))
 
@@ -1859,11 +1899,11 @@ def lesson_before(a):
 def lesson_after(a):
     def tasks(level, d):
         tfn = "".join(
-            '<li><div class="ls-st"><span>{s}</span><span class="ls-tfn" data-a="{a}" role="group" aria-label="True, false or not given">{b}</span></div>{w}</li>'.format(
-                s=esc(t["s"]), a=esc(t["a"]),
+            '<li><div class="ls-st"><span>{s}</span><span class="ls-tfn" data-a="{a}" role="group" aria-label="{l}">{b}</span></div>{w}</li>'.format(
+                s=esc(t["s"]), a=esc(t["a"]), l=esc("Statement {}, {}: true, false or not given".format(n, " ".join(t["s"].split()[:9]).rstrip(".,;:"))),
                 b="".join('<button type="button" aria-pressed="false" data-v="{}">{}</button>'.format(v, "NG" if v == "N" else v) for v in "TFN"),
                 w='<p class="ls-why" hidden>{}</p>'.format(esc(t["why"])) if t.get("why") else "")
-            for t in d["tfn"])
+            for n, t in enumerate(d["tfn"], 1))
         t4 = ls_task(4, "True, false or not given", "{} statements".format(len(d["tfn"])),
                      "Choose <b>T</b> (true), <b>F</b> (false) or <b>NG</b> (the article does not say).",
                      '<ol class="ls-rows">{}</ol>'.format(tfn) + LS_ACTS)
@@ -1875,11 +1915,11 @@ def lesson_after(a):
         gr = d["grammar"]
         verb = gr["kind"] == "verb"
         rows = []
-        for it in gr["items"]:
+        for n, it in enumerate(gr["items"], 1):
             before, after = it["s"].split("____", 1)
             rows.append('<li>{}<input class="ls-g" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" '
-                        'data-a="{}" aria-label="Your answer">{} <span class="ls-cue">({})</span></li>'.format(
-                            esc(before), esc(it["a"]), esc(after), esc(it["cue"].upper())))
+                        'data-a="{}" aria-label="{}">{} <span class="ls-cue">({})</span></li>'.format(
+                            esc(before), esc(it["a"]), esc(ls_label(n, before, after, "Question") + ", using " + it["cue"].upper()), esc(after), esc(it["cue"].upper())))
         t6 = ls_task(6, "Verb forms" if verb else "Word forms", "{} gaps".format(len(gr["items"])),
                      "Write the correct form of the verb in brackets." if verb else
                      "Use the word in brackets to make a word that fits the gap.",
@@ -2010,7 +2050,7 @@ def article_page(a, newer, older, pool=()):
         main = """<article class="wrap ls"{locked}>
 <header class="article-head ls-head">
 {back}
-<div class="ls-bar">{tabs}<span class="ls-tools">{tour}{pdf}{timer}</span></div>
+<div class="ls-bar">{tabs}<span class="ls-tools">{tour}{jump}{pdf}{timer}</span></div>
 <script>{studyjs}</script>
 <p class="ls-kicker">{kicker}<span>{date}</span></p>
 <h1>{title}</h1>
@@ -2020,7 +2060,7 @@ def article_page(a, newer, older, pool=()):
 {listen}
 {before}
 </header>
-<div class="ls-paper"><section class="ls-sec ls-sec-read">
+<div class="ls-paper" id="reading"><section class="ls-sec ls-sec-read">
 <h2 class="ls-stage">{icoread}Read</h2>
 <h3 class="ls-readhead"><span class="ls-num">3</span>Read the article</h3>
 <p class="ls-how ls-readhow">The paragraphs are numbered. Look out for the key words from task 2.</p>
@@ -2040,7 +2080,7 @@ def article_page(a, newer, older, pool=()):
                      # one quiet line after the lesson; not on Teens stories, whose readers are under 18
                      support="" if a["teens"] else ('<p class="ls-support">Was this lesson useful? '
                                                     '<a class="kofi-btn" href="{}" target="_blank" rel="noopener">{}<span>Buy John a coffee</span></a></p>'.format(KOFI, CUP_ICON)),
-                     tour=TOUR_BTN, icoread=ICONS["read"],
+                     tour=TOUR_BTN, jump=JUMP_LINK, icoread=ICONS["read"],
                      pdf=lesson_pdf_links(a), timer="" if a["teens"] else '<div class="timerpick" id="timerslot"></div>', studyjs=STUDY_JS, early=EARLY_LEVEL_JS,
                      date=esc(shown_date(a)), title=esc(first["title"]), summary=esc(first["summary"]),
                      img=re.sub(r"<figcaption.*?</figcaption>", "", img), listen=listen_html(a), before=lesson_before(a),
