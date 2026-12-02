@@ -1770,3 +1770,27 @@ html.jpn-guest .home-hero { display: flex; }
   box-shadow: 0 0 0 1px rgb(40 36 28 / 9%), 0 1px 1px rgb(40 36 28 / 14%), 0 12px 24px rgb(40 36 28 / 12%); }
 @media (max-width: 560px) { .ls .hero .hero-img { border-width: 6px; } }
 @media print { .ls .hero .hero-img { box-shadow: none; border: 0; } }
+
+/* Key words: a box for one letter beside each word (no dropdown), and meanings you can click to fill it */
+.ls-kw-w .ls-kwi { flex: none; margin-left: auto; box-sizing: border-box; width: 46px; height: 38px; padding: 0; border: 1.5px solid var(--ink); border-radius: 6px;
+  background: #fff; font: inherit; font-family: var(--sf); font-size: 1.05rem; font-weight: 700; text-align: center; text-transform: uppercase; color: var(--ink); caret-color: var(--accent); cursor: pointer; }
+.ls-kw-w li.ls-on .ls-kwi, .ls-kw-w .ls-kwi:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-color: var(--accent); }
+.ls-kw-w li.ls-on b { color: var(--accent); }
+/* the tick or cross has its own reserved place, so the column of boxes never shifts */
+.ls-kw-w li { position: relative; padding-right: 26px; }
+.ls-kw-w .ls-mark { position: absolute; right: 2px; top: 50%; margin: -8px 0 0; }
+.ls-kw-m li { margin: 0 -8px; padding: 6px 8px; border-radius: 8px; cursor: pointer; transition: background-color .15s, opacity .15s; }
+.ls-kw-m li:hover { background: var(--accent-soft); }
+.ls-kw-m li.ls-used { opacity: .45; }
+@media (pointer: coarse), (max-width: 700px) { .ls-kw-w .ls-kwi { width: 52px; height: 44px; } .ls-kw-m li { padding: 9px 8px; } }
+
+/* which word is being answered: shown where the meanings stack under the boxes, and it stays in view */
+.ls-kw-now { display: none; }
+@media (max-width: 760px) {
+  .ls-kw-now:not([hidden]) { display: block; position: sticky; top: 8px; z-index: 2; margin: 0 -8px; padding: 9px 12px; border-radius: 8px;
+    background: var(--accent); color: #fff; font-family: var(--sf); font-size: 0.9rem; box-shadow: 0 6px 16px rgb(17 19 24 / 16%); }
+  .ls-kw-now b { font-weight: 700; }
+}
+
+/* phones: a narrower typing box in Verb forms and Word forms, so it stays on the line with the words around it */
+@media (max-width: 560px) { input.ls-g { width: 132px; min-width: 0; } select.ls-g { min-width: 104px; } }

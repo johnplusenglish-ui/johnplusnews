@@ -81,7 +81,9 @@
     body.querySelector(".ls-score").textContent = "Answers shown";
     body.querySelector(".ls-score").classList.remove("ls-good");
     body.querySelector("[data-ls-show]").hidden = true;
+    refreshKw(body);
   }
+  function refreshKw(body) { each(body.querySelectorAll(".ls-kw"), function (kw) { try { kw.dispatchEvent(new Event("ls-refresh")); } catch (e) {} }); }
 
   function reset(body) {
     each(body.querySelectorAll("select,input"), function (f) {
@@ -93,23 +95,70 @@
     each(body.querySelectorAll(".ls-why"), function (w) { w.hidden = true; });
     unmark(body);
     var sh = body.querySelector("[data-ls-show]"); if (sh) sh.hidden = true;
+    refreshKw(body);
     body.querySelector(".ls-score").textContent = "";
     var d = body.parentNode.querySelector(".ls-done");
     if (d) d.textContent = "";
   }
 
+  /* Key words: one box per word takes one letter. Type it, or pick a box and click (or tap) a meaning.
+     On touch screens the boxes are read-only so no keyboard covers the list: tap a word, then its meaning. */
+  var touch = !!(window.matchMedia && window.matchMedia("(pointer: coarse)").matches);
   each(root.querySelectorAll(".ls-kw"), function (kw) {
-    var mean = {};
-    each(kw.querySelectorAll(".ls-kw-m li"), function (li) {
-      var b = li.querySelector("b"), s = li.querySelector("span");
-      if (b && s) mean[b.textContent.trim()] = s.textContent.trim();
+    var boxes = [].slice.call(kw.querySelectorAll(".ls-kwi")), active = null;
+    /* on a phone the meanings sit under the boxes, so a line that stays in view says which word is being answered */
+    var list = kw.querySelector(".ls-kw-m"), now = document.createElement("p");
+    now.className = "ls-kw-now"; now.setAttribute("aria-live", "polite"); now.hidden = true;
+    list.parentNode.insertBefore(now, list);
+    function say() {
+      if (!active) { now.hidden = true; return; }
+      now.textContent = "Meaning of: ";
+      var b = document.createElement("b"); b.textContent = active.parentNode.querySelector("b").textContent; now.appendChild(b);
+      now.hidden = false;
+    }
+    function used() {
+      var have = boxes.map(function (b) { return b.value; });
+      each(kw.querySelectorAll(".ls-kw-m li"), function (li) { li.classList.toggle("ls-used", have.indexOf(li.getAttribute("data-l")) > -1); });
+    }
+    function pick(b) {
+      active = b;
+      boxes.forEach(function (x) { x.parentNode.classList.toggle("ls-on", x === b); });
+      say();
+    }
+    function nextEmpty(from) {
+      var at = boxes.indexOf(from);
+      for (var k = 1; k <= boxes.length; k++) { var b = boxes[(at + k) % boxes.length]; if (!b.value) return b; }
+      return null;
+    }
+    function put(b, letter) {
+      b.value = letter;
+      b.classList.remove("ls-ok", "ls-no"); b.removeAttribute("aria-invalid");
+      var m = b.nextElementSibling; if (m && m.classList.contains("ls-mark")) m.parentNode.removeChild(m);
+      used();
+      var n = letter ? nextEmpty(b) : null;
+      if (n) { pick(n); if (!touch) n.focus(); }
+      else if (letter && !nextEmpty(b)) { pick(null); }          // every box is filled
+    }
+    boxes.forEach(function (b) {
+      if (touch) b.readOnly = true;
+      b.addEventListener("focus", function () { pick(b); if (!touch) b.select(); });
+      b.addEventListener("click", function () { pick(b); });
+      b.addEventListener("input", function () {
+        var v = b.value.toUpperCase().replace(/[^A-Z]/g, "");
+        if (v > b.getAttribute("data-max")) v = "";          // only the letters on the list
+        put(b, v);
+      });
+      b.addEventListener("keydown", function (e) {
+        if (e.key === "Backspace" && !b.value) { var at = boxes.indexOf(b); if (at > 0) { boxes[at - 1].focus(); } }
+      });
     });
-    each(kw.querySelectorAll(".ls-kw-w select"), function (sel) {
-      function long() { each(sel.options, function (o) { if (o.value) o.textContent = o.value + "   " + (mean[o.value] || ""); }); }
-      function short() { each(sel.options, function (o) { if (o.value) o.textContent = o.value; }); }
-      sel.addEventListener("pointerdown", long); sel.addEventListener("keydown", long);
-      sel.addEventListener("change", short); sel.addEventListener("blur", short);
+    kw.querySelector(".ls-kw-m").addEventListener("click", function (e) {
+      var li = e.target.closest("li[data-l]"); if (!li) return;
+      var b = active || nextEmpty(boxes[boxes.length - 1]) || boxes[0];
+      put(b, li.getAttribute("data-l"));
     });
+    kw.addEventListener("ls-refresh", function () { used(); if (touch) pick(nextEmpty(boxes[boxes.length - 1])); });
+    if (touch) pick(boxes[0]);
   });
 
   root.addEventListener("click", function (e) {

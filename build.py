@@ -1843,12 +1843,14 @@ def lesson_before(a):
         warm = ls_task(1, "Warm up", "{} questions".format(len(qs)), "Talk about these questions with a partner.",
                        '<ol class="ls-qs">{}</ol>'.format("".join("<li>{}</li>".format(inline(q)) for q in qs)), True) if qs else ""
         left = "".join(
-            '<li><b>{t}</b><select data-a="{a}" aria-label="Meaning of {t}"><option value=""></option>{o}</select></li>'.format(
-                t=esc(w["t"]), a=letter_of[i], o="".join('<option value="{0}">{0}</option>'.format(c) for c in letters))
+            # a box for one letter, as on the printed sheet: type it, or pick the box and then click a meaning
+            '<li><b>{t}</b><input class="ls-kwi" type="text" maxlength="1" data-a="{a}" data-max="{m}" aria-label="Letter of the meaning of {t}" '
+            'autocomplete="off" autocapitalize="characters" autocorrect="off" spellcheck="false"></li>'.format(
+                t=esc(w["t"]), a=letter_of[i], m=letters[-1])
             for i, w in enumerate(words))
-        right = "".join("<li><b>{}</b><span>{}</span></li>".format(letters[pos], esc(words[i]["d"])) for pos, i in enumerate(order))
+        right = "".join('<li data-l="{0}"><b>{0}</b><span>{1}</span></li>'.format(letters[pos], esc(words[i]["d"])) for pos, i in enumerate(order))
         kw = ls_task(2, "Key words", "{} words".format(len(words)),
-                     "These words are in the article. Choose the letter of the meaning for each one.",
+                     "These words are in the article. Write the letter of each meaning in its box: type it, or choose a box and then click the meaning.",
                      '<div class="ls-kw"><ol class="ls-kw-w">{}</ol><ul class="ls-kw-m">{}</ul></div>'.format(left, right) + LS_ACTS)
         return warm + kw
     return '<section class="ls-sec"><h2 class="ls-stage">{ico}Before you read</h2>{}</section>'.format(ls_wrap(a, one), ico=ICONS["before"])
