@@ -1,0 +1,489 @@
+{
+  "slug": "jensen-huang-was-out-of-nvidia-for-11-days-why-did-he-come-back",
+  "levels": {
+    "core": {
+      "gap": {
+        "items": [
+          {
+            "s": "We found a ____ office while the roof was being fixed.",
+            "a": "temporary"
+          },
+          {
+            "s": "The school puts ____ on how long pupils can use the computers.",
+            "a": "limits"
+          },
+          {
+            "s": "The company's ____ meets on the first Monday of each month.",
+            "a": "board"
+          },
+          {
+            "s": "Let's discuss your results in ____.",
+            "a": "private"
+          },
+          {
+            "s": "A good salesperson has many ____ in the industry.",
+            "a": "contacts"
+          }
+        ],
+        "extra": [
+          "experience",
+          "decision"
+        ]
+      },
+      "match": [],
+      "grammar": {
+        "kind": "verb",
+        "items": [
+          {
+            "s": "Huang ____ the job on 12 November.",
+            "cue": "leave",
+            "a": "left"
+          },
+          {
+            "s": "Kress ____ over for a short time.",
+            "cue": "take",
+            "a": "took"
+          },
+          {
+            "s": "The directors ____ on his return.",
+            "cue": "vote",
+            "a": "voted"
+          },
+          {
+            "s": "The lawmakers ____ him about the chips.",
+            "cue": "ask",
+            "a": "asked"
+          },
+          {
+            "s": "Nvidia ____ computer chips.",
+            "cue": "make",
+            "a": "makes"
+          }
+        ]
+      },
+      "tfn": [
+        {
+          "s": "Kress took the job permanently.",
+          "a": "F",
+          "why": "Paragraph 3 says her role was temporary."
+        },
+        {
+          "s": "The lawmakers questioned Huang in public.",
+          "a": "F",
+          "why": "Paragraph 4 says the discussion was private."
+        },
+        {
+          "s": "Huang returned before lawmakers questioned him.",
+          "a": "T",
+          "why": "Paragraphs 3 and 4 give the dates in that order."
+        },
+        {
+          "s": "Huang plans to stay as chief executive for another ten years.",
+          "a": "N",
+          "why": "Not stated. The text says nothing about how long he will stay."
+        },
+        {
+          "s": "Huang helped start Nvidia.",
+          "a": "T",
+          "why": "Paragraph 2 calls him a co-founder."
+        }
+      ],
+      "pre": [
+        {
+          "t": "co-founder",
+          "d": "someone who helped start a company"
+        },
+        {
+          "t": "chip",
+          "d": "a small part that helps a computer process information"
+        },
+        {
+          "t": "lawmakers",
+          "d": "people whose job is to make laws"
+        },
+        {
+          "t": "confidential",
+          "d": "secret, and not for everyone to know"
+        },
+        {
+          "t": "powerful",
+          "d": "very strong, or able to do a lot"
+        },
+        {
+          "t": "rely",
+          "d": "to depend on someone or something"
+        },
+        {
+          "t": "advanced",
+          "d": "very modern, or at a high level"
+        },
+        {
+          "t": "artificial intelligence",
+          "d": "computer systems that can do things people usually do, such as answer questions"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Learn a preposition together with the word before it, as one chunk.",
+        "items": [
+          {
+            "s": "Huang was ____ charge of the company.",
+            "a": "in"
+          },
+          {
+            "s": "Kress took ____ for a short time.",
+            "a": "over"
+          },
+          {
+            "s": "He went straight back ____ work.",
+            "a": "to"
+          },
+          {
+            "s": "How much a company earns depends ____ its chips.",
+            "a": "on"
+          },
+          {
+            "s": "They asked him ____ the chips.",
+            "a": "about"
+          }
+        ],
+        "extra": [
+          "at",
+          "by"
+        ]
+      },
+      "writing": "Write 70 to 90 words about a team that needs a new leader. Say who should take over and why."
+    },
+    "intermediate": {
+      "gap": {
+        "items": [
+          {
+            "s": "The museum named an ____ director while it looked for a replacement.",
+            "a": "interim"
+          },
+          {
+            "s": "The company faced close ____ after its prices rose.",
+            "a": "scrutiny"
+          },
+          {
+            "s": "The committee voted ____ to reopen the hall.",
+            "a": "unanimously"
+          },
+          {
+            "s": "The retiring chair wrote a plan for ____, so that the next leader could be chosen quickly.",
+            "a": "succession"
+          },
+          {
+            "s": "Some questions were still ____ after the meeting ended.",
+            "a": "unresolved"
+          }
+        ],
+        "extra": [
+          "budget",
+          "supplier"
+        ]
+      },
+      "match": [],
+      "grammar": {
+        "kind": "verb",
+        "items": [
+          {
+            "s": "Kress ____ the company for 11 days by the time Huang returned.",
+            "cue": "lead",
+            "a": "had led"
+          },
+          {
+            "s": "Huang ____ by lawmakers on 1 December.",
+            "cue": "question",
+            "a": "was questioned"
+          },
+          {
+            "s": "The board said it ____ input from US officials before it voted.",
+            "cue": "receive",
+            "a": "had received"
+          },
+          {
+            "s": "Huang said he did not believe he ____ confidential information to anyone.",
+            "cue": "give",
+            "a": "had given"
+          },
+          {
+            "s": "A chip ordered in one place may ____ somewhere else.",
+            "cue": "end up",
+            "a": "end up"
+          }
+        ]
+      },
+      "tfn": [
+        {
+          "s": "Nvidia named a permanent replacement as soon as Huang resigned.",
+          "a": "F",
+          "why": "Paragraph 3 says Kress was interim and a permanent replacement would be a separate decision."
+        },
+        {
+          "s": "Reuters reported that President Trump publicly supported Huang.",
+          "a": "T",
+          "why": "Paragraph 3 says so."
+        },
+        {
+          "s": "The board said it had heard from US government officials before it brought Huang back.",
+          "a": "T",
+          "why": "Paragraph 3 gives the board's statement."
+        },
+        {
+          "s": "All the lawmakers said Huang's answers had settled their concerns.",
+          "a": "F",
+          "why": "Paragraph 4 says some lawmakers thought important questions were unresolved."
+        },
+        {
+          "s": "Thousands of Nvidia chips reached China last year.",
+          "a": "N",
+          "why": "Not stated. The text gives no number of chips."
+        }
+      ],
+      "pre": [
+        {
+          "t": "co-founder",
+          "d": "someone who started a company with others"
+        },
+        {
+          "t": "resigned",
+          "d": "left a job by choice, and told the employer"
+        },
+        {
+          "t": "reinstated",
+          "d": "given back a job or position"
+        },
+        {
+          "t": "export controls",
+          "d": "rules about what can be sold to other countries"
+        },
+        {
+          "t": "identity",
+          "d": "who someone is"
+        },
+        {
+          "t": "espionage",
+          "d": "spying, especially for another country"
+        },
+        {
+          "t": "publicly",
+          "d": "in a way that everyone can see or hear"
+        },
+        {
+          "t": "permanent",
+          "d": "lasting for a long time, not temporary"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Some words always come with one preposition. Look carefully at the word before the gap.",
+        "items": [
+          {
+            "s": "Investors were ____ favour of his return.",
+            "a": "in"
+          },
+          {
+            "s": "Huang appeared ____ members of Congress.",
+            "a": "before"
+          },
+          {
+            "s": "Export controls limit which chips can be sold ____ China.",
+            "a": "to"
+          },
+          {
+            "s": "How much of a company's influence depends ____ the person at the top?",
+            "a": "on"
+          },
+          {
+            "s": "The woman was suspected ____ espionage.",
+            "a": "of"
+          }
+        ],
+        "extra": [
+          "at",
+          "with"
+        ]
+      },
+      "writing": "Write a 110 to 140 word memo advising the board how to plan for its next change of leadership. Include two specific steps."
+    },
+    "advanced": {
+      "gap": {
+        "items": [
+          {
+            "s": "The sudden departure of the finance director left an awkward ____ that the board had to fill within weeks.",
+            "a": "vacancy"
+          },
+          {
+            "s": "Investigators suspect the ____ of medicines to unlicensed sellers, rather than their sale to hospitals.",
+            "a": "diversion"
+          },
+          {
+            "s": "The deal will not survive close ____ of its accounts.",
+            "a": "scrutiny"
+          },
+          {
+            "s": "Before drafting the policy, the manager asked every department for ____.",
+            "a": "input"
+          },
+          {
+            "s": "The new chair's ____ is to expand slowly rather than borrow heavily.",
+            "a": "strategy"
+          },
+          {
+            "s": "The retiring chief executive refused to name a ____ before the board had finished its search.",
+            "a": "successor"
+          }
+        ],
+        "extra": [
+          "forecast",
+          "dividend"
+        ]
+      },
+      "match": [],
+      "grammar": {
+        "kind": "word",
+        "items": [
+          {
+            "s": "The ____ of the former chair was welcomed by long-serving staff.",
+            "cue": "REINSTATE",
+            "a": "reinstatement"
+          },
+          {
+            "s": "Investors have demanded fuller ____ of the company's overseas sales.",
+            "cue": "DISCLOSE",
+            "a": "disclosure"
+          },
+          {
+            "s": "Critics doubt that a board under such pressure can show real ____.",
+            "cue": "INDEPENDENT",
+            "a": "independence"
+          },
+          {
+            "s": "Boards face growing demands for greater ____ to shareholders.",
+            "cue": "ACCOUNTABLE",
+            "a": "accountability"
+          },
+          {
+            "s": "The firm faces fresh ____ requirements next year.",
+            "cue": "REGULATE",
+            "a": "regulatory"
+          }
+        ]
+      },
+      "tfn": [
+        {
+          "s": "The board's statement suggests it wanted to reassure observers about national security.",
+          "a": "T",
+          "why": "The board expressed confidence that Huang's return posed no national security risk."
+        },
+        {
+          "s": "The text implies that the board decided without any outside influence.",
+          "a": "F",
+          "why": "It mentions input from senior levels of the US government and Trump publicly pressing for his return."
+        },
+        {
+          "s": "The text states that Nvidia has broken export rules.",
+          "a": "F",
+          "why": "It says scrutiny can arise even when a company says it has followed the rules."
+        },
+        {
+          "s": "Huang resigned on 12 November because of a disagreement with the board.",
+          "a": "N",
+          "why": "The text describes the resignation and the return but gives no reason for leaving."
+        },
+        {
+          "s": "The writer suggests that appointing an interim leader does not settle the question of long-term succession.",
+          "a": "T",
+          "why": "The last paragraph says an interim appointment covers only the immediate vacancy."
+        }
+      ],
+      "pre": [
+        {
+          "t": "helm",
+          "d": "the position of being in charge, for example of a company"
+        },
+        {
+          "t": "interim",
+          "d": "serving for a short time until a permanent appointment is made"
+        },
+        {
+          "t": "unanimous",
+          "d": "agreed by everyone"
+        },
+        {
+          "t": "dissatisfied",
+          "d": "not happy with how something has turned out"
+        },
+        {
+          "t": "credible",
+          "d": "believable, or likely to work"
+        },
+        {
+          "t": "restricts",
+          "d": "limits what is allowed"
+        },
+        {
+          "t": "distribution",
+          "d": "the process of supplying goods to customers or shops"
+        },
+        {
+          "t": "confidence",
+          "d": "a strong belief that someone or something is reliable"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "At C1, many adjectives and phrases are fixed with one preposition. Learn the whole chunk, not the word alone.",
+        "items": [
+          {
+            "s": "A board with no real authority is tantamount ____ no board at all.",
+            "a": "to"
+          },
+          {
+            "s": "The negotiations were fraught ____ difficulty from the start.",
+            "a": "with"
+          },
+          {
+            "s": "Her promotion is contingent ____ the regulator's approval.",
+            "a": "on"
+          },
+          {
+            "s": "Directors insisted they had acted ____ no pressure from the government.",
+            "a": "under"
+          },
+          {
+            "s": "The decision was taken in defiance ____ the market's advice.",
+            "a": "of"
+          }
+        ],
+        "extra": [
+          "at",
+          "from"
+        ]
+      },
+      "writing": "Write a 160 to 190 word analysis of the board's dilemma. Distinguish the confirmed timeline, Nvidia's position and lawmakers' concerns."
+    }
+  },
+  "speak": {
+    "title": "Role-play: who covers while the boss is away?",
+    "setup": "Work in pairs. Read your card, then have the conversation. Swap roles and do it again.",
+    "a": {
+      "role": "the manager",
+      "text": "You are going away for three months. You need someone to run the team in the meantime. Ask your colleague to do it. Explain what the job involves and answer their questions."
+    },
+    "b": {
+      "role": "the colleague",
+      "text": "Your manager asks you to run the team for three months while they are away. You are pleased but worried. Ask about the extra work, the pay and what happens when your manager comes back."
+    },
+    "phrases": [
+      "Would you be willing to take over for a while?",
+      "I'd be glad to, but I've got a few questions.",
+      "What happens when you get back?",
+      "I'm worried about the extra workload.",
+      "That's a fair point, so let's talk about it.",
+      "I'll let you know by Friday."
+    ],
+    "after": "Afterwards, tell the class: did the colleague accept, and what was the main worry?"
+  }
+}

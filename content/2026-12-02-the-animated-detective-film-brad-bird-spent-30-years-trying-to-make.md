@@ -1,0 +1,84 @@
+title: The Animated Detective Film Brad Bird Spent 30 Years Trying to Make
+short-title: Brad Bird's Ray Gunn
+date: 2026-12-02
+date-label: December 2026
+summary: The director of The Incredibles had the idea for Ray Gunn in the 1990s. Three decades later, his animated detective story is finally due to reach cinemas and Netflix.
+tags: Film, Culture, Work
+source: Netflix Tudum, Brad Bird's account of the project's beginnings | https://www.netflix.com/tudum/features/brad-bird-interview-ray-gunn
+source-2: Netflix Tudum, selected cinema and Netflix dates | https://www.netflix.com/tudum/articles/ray-gunn-first-look
+source-2-date: 12 November 2026
+source-3: ComicBook.com, interview with Brad Bird | https://comicbook.com/movies/news/ray-gunn-incredibles-director-brad-bird-would-not-say-no-to-making-an-r-rated-animated-film-on-one-condition-exclusive/
+source-3-date: 27 November 2026
+source-4: Entertainment Weekly, December film preview | https://ew.com/netflix-movies-december-2026-12289334
+source-4-date: 1 December 2026
+image-brief: Conceptual still life of a detective's notebook, a small model flying car and hand-drawn storyboards on an animator's desk.
+draft: yes
+layout: lesson
+---
+=== Core ===
+
+Brad Bird had an idea for a film in the 1990s. It was about a detective in a futuristic city. There would be aliens, a singer in trouble and a mystery to solve. There was another important part of the idea. It would be an animated film. Bird spent more than 30 years trying to get it made.
+
+In the meantime, he became known as the director of The Iron Giant, The Incredibles and Ratatouille. Ray Gunn, as he called the detective film, was an idea he would pitch over the years. A lot of things changed in animation during that time. The idea of an animated detective in a strange future stayed.
+
+Now the film is due for release in selected cinemas on 4 December and on Netflix on 18 December. Sam Rockwell will voice Raymond Gunn, a private detective. Scarlett Johansson plays a famous singer who gets drawn into the mystery.
+
+Bird has said he wants to reach people who do not normally watch animation. A detective story makes a good test. Its audience might turn up because they like mysteries, because they like Bird's films, or because they want to know what a detective does in a city with aliens.
+
+=== Intermediate ===
+
+Brad Bird first conceived Ray Gunn in the 1990s, before he directed The Iron Giant and long before the success of The Incredibles. It was an animated detective story that combined two familiar ingredients in an unfamiliar way. Bird wanted to take the world of film noir and place it in a brightly imagined future with aliens and flying cars.
+
+An idea can survive for years as a pitch while a director takes other jobs. Bird discussed his project publicly as it returned to attention ahead of its December release. He has described how long it took to secure funding, even as the technology used to make animated films changed and his other films found a large audience. For years it stayed a pitch while he made other films.
+
+The finished film follows a private detective in the retrofuturistic city of Metropia. Sam Rockwell and Scarlett Johansson are part of the voice cast. Bird has said he wants to interest people who would not normally choose animation. A viewer who likes crime stories might recognise the puzzle and the detective before they decide what to make of the film's visual style.
+
+It is scheduled to open in select cinemas on 4 December and arrive on Netflix on 18 December. What happens after those dates will be a different test. How many people who think of animation as a type of film for a particular audience will watch it because it is a detective story?
+
+=== Advanced ===
+
+Brad Bird's Ray Gunn began as a pitch in the 1990s and spent decades awaiting a route to the screen. Bird made The Iron Giant, The Incredibles and Ratatouille along the way. He kept returning to an animated noir about a private detective in a city where alien visitors and a famous singer belong in the same mystery.
+
+Bird had started development before computer animation became an obvious way to make a feature film. In an interview published by Netflix, he described spending years without financing for this particular idea. By the time the film was made, animation had changed enormously. The basic pitch, an animated detective story with a dash of retrofuturism, had survived the change.
+
+Film noir is a genre with recognisable settings, characters and expectations. Animation is a medium through which those elements can be expressed. There is a tension between those two labels in how a film finds an audience. A person who would pick a detective story on the strength of its plot might skip it as soon as somebody describes it as animated. Bird says he hopes to reach those people.
+
+Ray Gunn has a limited release scheduled for 4 December, before its Netflix debut on 18 December. That gives it two chances to meet an audience with different expectations. In a cinema, a viewer has already paid to watch it. Online, a picture and a few words may be all the time it gets to challenge a preconception.
+
+Thirty years is a long time to keep sending out the same idea. It may take viewers barely half a minute to decide whether it sounds like something they would watch.
+
+=== Core before you read ===
+
+- What sort of films do you watch most often?
+- Have you ever finished something you started years earlier?
+- Which animated film would you show an adult friend?
+
+=== Core talk about it ===
+
+- Would you watch a cartoon mystery?
+- Why do you think Bird kept working on the idea?
+- What sort of story would you like to see animated?
+
+=== Intermediate before you read ===
+
+- Why do some creative ideas take years to become real?
+- What do you expect from a detective film?
+- How do you choose what to see in cinemas?
+
+=== Intermediate talk about it ===
+
+- What would make a producer hesitate over this pitch?
+- Do expectations change when you find out a film is animated?
+- Which film would you make if you could combine two styles?
+
+=== Advanced before you read ===
+
+- Does labelling a film as animated shape how people imagine its audience?
+- How do directors persuade producers to back work that crosses genres?
+- What keeps a project alive when it spends years without financing?
+
+=== Advanced talk about it ===
+
+- How should a distributor market this film to someone who rarely watches animation?
+- Would changing the medium affect how a familiar story is received?
+- What would you use as evidence that the debut had reached a new audience?

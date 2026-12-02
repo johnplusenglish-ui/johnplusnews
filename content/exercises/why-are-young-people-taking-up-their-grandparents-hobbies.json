@@ -1,0 +1,497 @@
+{
+  "slug": "why-are-young-people-taking-up-their-grandparents-hobbies",
+  "levels": {
+    "core": {
+      "gap": {
+        "items": [
+          {
+            "s": "Fishing was his favourite ____ when he was a boy.",
+            "a": "pastime"
+          },
+          {
+            "s": "She dropped a ____ and had to unpick three rows.",
+            "a": "stitch"
+          },
+          {
+            "s": "The game is played with small ____ that you move around the table.",
+            "a": "tiles"
+          },
+          {
+            "s": "Our first ____ this year is saving money for a holiday.",
+            "a": "priority"
+          },
+          {
+            "s": "The survey asked 4,000 ____ about their plans.",
+            "a": "respondents"
+          },
+          {
+            "s": "The band has thousands of ____ in Brazil.",
+            "a": "fans"
+          }
+        ],
+        "extra": [
+          "needles",
+          "yarn"
+        ]
+      },
+      "match": [],
+      "grammar": {
+        "kind": "verb",
+        "items": [
+          {
+            "s": "My aunt ____ me to make a scarf last winter.",
+            "cue": "teach",
+            "a": "taught"
+          },
+          {
+            "s": "The group ____ for the first time on Saturday.",
+            "cue": "meet",
+            "a": "met"
+          },
+          {
+            "s": "We ____ mahjong at the moment.",
+            "cue": "learn",
+            "a": "are learning"
+          },
+          {
+            "s": "I ____ a card for my friend last night.",
+            "cue": "make",
+            "a": "made"
+          },
+          {
+            "s": "She ____ to the club since she was ten.",
+            "cue": "belong",
+            "a": "has belonged"
+          }
+        ]
+      },
+      "tfn": [
+        {
+          "s": "The first knitting café opened in New York.",
+          "a": "N",
+          "why": "Not stated. The text does not say where the first one opened."
+        },
+        {
+          "s": "Most of the Gen Z people in the survey wanted screen-free gifts.",
+          "a": "T",
+          "why": "Paragraph 3 says about 78% of them did."
+        },
+        {
+          "s": "Axios reported on young people trying older hobbies.",
+          "a": "T",
+          "why": "Paragraph 1 describes the report."
+        },
+        {
+          "s": "The text says learners must practise alone.",
+          "a": "F",
+          "why": "Paragraphs 2 and 4 describe learning with other people."
+        },
+        {
+          "s": "The PwC survey was carried out in the UK.",
+          "a": "F",
+          "why": "Paragraph 3 calls it a US survey."
+        }
+      ],
+      "pre": [
+        {
+          "t": "knitting",
+          "d": "making things from yarn using needles"
+        },
+        {
+          "t": "needlepoint",
+          "d": "making pictures or patterns by sewing on cloth"
+        },
+        {
+          "t": "mahjong",
+          "d": "a game for four players, played with tiles"
+        },
+        {
+          "t": "generation",
+          "d": "people of roughly the same age"
+        },
+        {
+          "t": "screen-free",
+          "d": "not using phones, tablets or computers"
+        },
+        {
+          "t": "craft",
+          "d": "making things by hand"
+        },
+        {
+          "t": "survey",
+          "d": "a set of questions asked to many people"
+        },
+        {
+          "t": "grandparents",
+          "d": "the parents of your mother or father"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Look at the word before the gap. It often decides the small word, as in talk about.",
+        "items": [
+          {
+            "s": "I learnt it ____ my grandmother.",
+            "a": "from"
+          },
+          {
+            "s": "We talked ____ our favourite games.",
+            "a": "about"
+          },
+          {
+            "s": "My friend invited me ____ the class.",
+            "a": "to"
+          },
+          {
+            "s": "How fast you learn depends ____ practice.",
+            "a": "on"
+          },
+          {
+            "s": "There were four people sitting ____ the table.",
+            "a": "around"
+          }
+        ],
+        "extra": [
+          "against",
+          "since"
+        ]
+      },
+      "writing": "Write 70 to 90 words inviting a friend to try an old-fashioned hobby with you. Explain what you would do together."
+    },
+    "intermediate": {
+      "gap": {
+        "items": [
+          {
+            "s": "The old school photographs brought on a wave of ____ for her childhood.",
+            "a": "nostalgia"
+          },
+          {
+            "s": "The band enjoyed a ____ after its music appeared in a film.",
+            "a": "revival"
+          },
+          {
+            "s": "Most survey ____ said they would take part again.",
+            "a": "respondents"
+          },
+          {
+            "s": "There is little ____ that the new rules have reduced accidents.",
+            "a": "evidence"
+          },
+          {
+            "s": "He used the broken printer as an ____ to leave the meeting early.",
+            "a": "excuse"
+          },
+          {
+            "s": "Around forty people came to the family ____ on Sunday.",
+            "a": "gathering"
+          }
+        ],
+        "extra": [
+          "appeal",
+          "trend"
+        ]
+      },
+      "match": [],
+      "grammar": {
+        "kind": "verb",
+        "items": [
+          {
+            "s": "By the time the class ended, she ____ the whole scarf.",
+            "cue": "finish",
+            "a": "had finished"
+          },
+          {
+            "s": "If I ____ more time, I would join a knitting group.",
+            "cue": "have",
+            "a": "had"
+          },
+          {
+            "s": "Axios reported that young people ____ into old pastimes.",
+            "cue": "get",
+            "a": "were getting"
+          },
+          {
+            "s": "The questionnaire ____ to every member last year.",
+            "cue": "send",
+            "a": "was sent"
+          },
+          {
+            "s": "I wish I ____ to the first session.",
+            "cue": "go",
+            "a": "had gone"
+          }
+        ]
+      },
+      "tfn": [
+        {
+          "s": "The PwC figure directly measures class attendance.",
+          "a": "F",
+          "why": "Paragraph 2 says it is about gift intentions."
+        },
+        {
+          "s": "The writer suggests practical tasks can fill pauses in conversation.",
+          "a": "T",
+          "why": "Paragraph 3 gives that explanation."
+        },
+        {
+          "s": "The writer says wholesale orders tell us more about supplies than about gatherings.",
+          "a": "T",
+          "why": "Paragraph 2 says they show interest in objects and supplies, and a full table shows something else."
+        },
+        {
+          "s": "A group craft night usually costs about ten dollars.",
+          "a": "N",
+          "why": "Not stated. The text gives no prices."
+        },
+        {
+          "s": "The writer says people feel nostalgic only for times they lived through.",
+          "a": "F",
+          "why": "Paragraph 3 says this can happen even if they never lived through that time."
+        }
+      ],
+      "pre": [
+        {
+          "t": "needlework",
+          "d": "decorative work made with a needle and thread"
+        },
+        {
+          "t": "wholesale",
+          "d": "selling goods in large quantities to businesses"
+        },
+        {
+          "t": "marketplace",
+          "d": "a website or place where many sellers offer goods"
+        },
+        {
+          "t": "drop-in",
+          "d": "open to anyone who arrives, with no booking"
+        },
+        {
+          "t": "hands-on",
+          "d": "involving doing something yourself, not just watching"
+        },
+        {
+          "t": "seasonal",
+          "d": "connected with one time of the year"
+        },
+        {
+          "t": "consumers",
+          "d": "people who buy and use goods"
+        },
+        {
+          "t": "supplies",
+          "d": "the materials you need for an activity"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Some verbs go with one fixed small word. Learn them as a pair, such as point to and depend on.",
+        "items": [
+          {
+            "s": "The article points ____ interest in older hobbies.",
+            "a": "to"
+          },
+          {
+            "s": "They asked respondents ____ their holiday plans.",
+            "a": "about"
+          },
+          {
+            "s": "Some people came ____ the company rather than the craft.",
+            "a": "for"
+          },
+          {
+            "s": "The success of a craft night depends ____ the regulars.",
+            "a": "on"
+          },
+          {
+            "s": "Several newcomers took part ____ the first session.",
+            "a": "in"
+          }
+        ],
+        "extra": [
+          "of",
+          "over"
+        ]
+      },
+      "writing": "Write a 110 to 140 word proposal for a drop-in hobby group. Explain who would come and what would make a first visit easy."
+    },
+    "advanced": {
+      "gap": {
+        "items": [
+          {
+            "s": "Sales of vinyl records have enjoyed a ____ that few analysts predicted.",
+            "a": "resurgence"
+          },
+          {
+            "s": "A single ____ about one satisfied customer proves little about the product.",
+            "a": "anecdote"
+          },
+          {
+            "s": "The clinic hoped to boost ____ of the vaccine among older residents.",
+            "a": "uptake"
+          },
+          {
+            "s": "Teenagers are often swayed more by their ____ than by their parents.",
+            "a": "peers"
+          },
+          {
+            "s": "Good ____ do not always translate into action, as any gym member knows.",
+            "a": "intentions"
+          },
+          {
+            "s": "Critics argued that the wellness ____ disguised an ordinary product.",
+            "a": "label"
+          }
+        ],
+        "extra": [
+          "momentum",
+          "surplus"
+        ]
+      },
+      "match": [],
+      "grammar": {
+        "kind": "word",
+        "items": [
+          {
+            "s": "Researchers questioned the ____ of data based on what people say they do.",
+            "cue": "RELIABLE",
+            "a": "reliability"
+          },
+          {
+            "s": "The evidence from one club is ____, so we cannot generalise.",
+            "cue": "CONCLUDE",
+            "a": "inconclusive"
+          },
+          {
+            "s": "A sample of fifty is too small to be ____ of a whole generation.",
+            "cue": "REPRESENT",
+            "a": "representative"
+          },
+          {
+            "s": "Analysts were surprised by the ____ of the trend long after the holidays.",
+            "cue": "PERSIST",
+            "a": "persistence"
+          },
+          {
+            "s": "Organisers measure community ____ by counting how many people return.",
+            "cue": "ENGAGE",
+            "a": "engagement"
+          }
+        ]
+      },
+      "tfn": [
+        {
+          "s": "The writer accepts a single club's story as proof of how common such groups are.",
+          "a": "F",
+          "why": "Paragraph 2 says an anecdote does not settle how common groups are."
+        },
+        {
+          "s": "The writer implies that the PwC figure shows what people plan to do, not what they have done.",
+          "a": "T",
+          "why": "Paragraph 2 calls it self-reported intentions."
+        },
+        {
+          "s": "Most of the extra Faire orders came from young buyers.",
+          "a": "N",
+          "why": "Not stated. The text does not say who placed the orders."
+        },
+        {
+          "s": "The writer thinks a fashionable label is of no use to a genuinely old pastime.",
+          "a": "F",
+          "why": "Paragraph 3 calls it a useful entry point."
+        },
+        {
+          "s": "The writer considers a person's return visit more telling than the first attraction.",
+          "a": "T",
+          "why": "The final paragraph calls the second visit the best clue."
+        }
+      ],
+      "pre": [
+        {
+          "t": "compatible",
+          "d": "able to exist together without conflict"
+        },
+        {
+          "t": "intergenerational",
+          "d": "involving people of different age groups"
+        },
+        {
+          "t": "sustained",
+          "d": "continuing for a long time without weakening"
+        },
+        {
+          "t": "straightforward",
+          "d": "simple and easy to understand or do"
+        },
+        {
+          "t": "newcomers",
+          "d": "people who have recently arrived or joined"
+        },
+        {
+          "t": "wholesale",
+          "d": "selling goods in large quantities to businesses"
+        },
+        {
+          "t": "marketplace",
+          "d": "a website or place where many sellers offer goods"
+        },
+        {
+          "t": "self-reported",
+          "d": "based on what people say about themselves"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Learn these C1 adjectives with their preposition as one chunk, for example contingent on.",
+        "items": [
+          {
+            "s": "The headline figure is hardly tantamount ____ proof of lasting change.",
+            "a": "to"
+          },
+          {
+            "s": "The recovery looks fraught ____ risk.",
+            "a": "with"
+          },
+          {
+            "s": "Whether the group survives is contingent ____ newcomers returning.",
+            "a": "on"
+          },
+          {
+            "s": "Such enthusiasm is indicative ____ a broader mood.",
+            "a": "of"
+          },
+          {
+            "s": "The label serves as a convenient shorthand ____ a complicated shift.",
+            "a": "for"
+          }
+        ],
+        "extra": [
+          "in",
+          "by"
+        ]
+      },
+      "writing": "Write 160 to 190 words analysing what the reporting shows about traditional hobbies. Propose a way to test whether the interest lasts."
+    }
+  },
+  "speak": {
+    "title": "Role-play: come along on Thursday",
+    "setup": "Work in pairs. Read your card, then have the conversation. Swap roles and do it again.",
+    "a": {
+      "role": "the friend who goes to the club",
+      "text": "You go to a craft night every Thursday and love it. Invite your friend. Explain what happens there and why it's relaxed. Answer their worries."
+    },
+    "b": {
+      "role": "the friend who isn't sure",
+      "text": "Your friend invites you to a craft night. You've never done anything like it and you're a little shy. Ask questions about it and decide whether to go."
+    },
+    "phrases": [
+      "Would you like to come along on Thursday?",
+      "I'm not very good at crafts, though.",
+      "Don't worry, everyone's a beginner at first.",
+      "What do people actually do there?",
+      "I'd feel better if you sat next to me.",
+      "Okay, I'll give it a try."
+    ],
+    "after": "Afterwards, tell the class: did your friend agree to go, and what persuaded them?"
+  }
+}

@@ -1,0 +1,497 @@
+{
+  "slug": "the-christmas-decorations-sao-paulo-wanted-taken-down",
+  "levels": {
+    "core": {
+      "gap": {
+        "items": [
+          {
+            "s": "On opening day, the ____ cut the ribbon at the new town library.",
+            "a": "mayor"
+          },
+          {
+            "s": "Before she started the job, she had to sign a ____.",
+            "a": "contract"
+          },
+          {
+            "s": "The children built a model house from ____ and glue.",
+            "a": "cardboard"
+          },
+          {
+            "s": "The museum was quiet in winter but full of ____ in summer.",
+            "a": "visitors"
+          },
+          {
+            "s": "The police began an ____ into the missing money.",
+            "a": "inquiry"
+          },
+          {
+            "s": "Children hang their ____ by the fireplace on Christmas Eve, hoping Santa will fill them.",
+            "a": "stockings"
+          }
+        ],
+        "extra": [
+          "lantern",
+          "banner"
+        ]
+      },
+      "match": [],
+      "grammar": {
+        "kind": "verb",
+        "items": [
+          {
+            "s": "The mayor ____ the city to take the decorations down.",
+            "cue": "order",
+            "a": "ordered"
+          },
+          {
+            "s": "Some people ____ fun of the pictures online.",
+            "cue": "make",
+            "a": "made"
+          },
+          {
+            "s": "The story ____ beyond the people who had seen the pictures.",
+            "cue": "spread",
+            "a": "spread"
+          },
+          {
+            "s": "On 30 November, a news agency ____ that prosecutors had started to look into the contracts.",
+            "cue": "report",
+            "a": "reported"
+          },
+          {
+            "s": "Last week, pictures of Santa Claus ____ up on lamp-posts across the city.",
+            "cue": "go",
+            "a": "went"
+          }
+        ]
+      },
+      "tfn": [
+        {
+          "s": "Some people said the decorations looked like children's drawings.",
+          "a": "T",
+          "why": "Paragraph 1 says they looked like children's drawings on cardboard."
+        },
+        {
+          "s": "The decorations were only on Paulista Avenue.",
+          "a": "F",
+          "why": "Paragraph 1 says they were also in other parts of the city."
+        },
+        {
+          "s": "The prosecutors had finished their inquiry by 30 November.",
+          "a": "F",
+          "why": "Paragraph 3 says they had started to look into the contracts."
+        },
+        {
+          "s": "The decorations cost more than last year's.",
+          "a": "N",
+          "why": "Not stated. The text gives no prices."
+        },
+        {
+          "s": "The mayor ordered the city to take the decorations down.",
+          "a": "T",
+          "why": "Paragraph 2 says he ordered it."
+        }
+      ],
+      "pre": [
+        {
+          "t": "decorations",
+          "d": "things you put up to make a place look nice for a celebration"
+        },
+        {
+          "t": "prosecutors",
+          "d": "officials who investigate and take legal cases for the state"
+        },
+        {
+          "t": "agreements",
+          "d": "deals or promises that people make with each other"
+        },
+        {
+          "t": "nearby",
+          "d": "close to where you are"
+        },
+        {
+          "t": "brighter",
+          "d": "with more light or colour"
+        },
+        {
+          "t": "trouble",
+          "d": "problems or difficulty"
+        },
+        {
+          "t": "display",
+          "d": "a group of things shown for people to see"
+        },
+        {
+          "t": "supposed",
+          "d": "expected or meant to do something"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Many English phrases need one small word after a verb or noun. Learn the whole phrase, such as make fun of, not just the verb.",
+        "items": [
+          {
+            "s": "Everyone was talking ____ the decorations.",
+            "a": "about"
+          },
+          {
+            "s": "People often make fun ____ new ideas.",
+            "a": "of"
+          },
+          {
+            "s": "The workers took the old signs ____ at night.",
+            "a": "down"
+          },
+          {
+            "s": "A local shop may want a brighter street ____ its customers.",
+            "a": "for"
+          },
+          {
+            "s": "The mayor apologised ____ the people of the city.",
+            "a": "to"
+          }
+        ],
+        "extra": [
+          "since",
+          "towards"
+        ]
+      },
+      "writing": "Write 70 to 90 words to your town council describing the display you would like for a local celebration."
+    },
+    "intermediate": {
+      "gap": {
+        "items": [
+          {
+            "s": "The company's decision caused a fierce ____ among its customers.",
+            "a": "backlash"
+          },
+          {
+            "s": "We hired a local ____ to rebuild the garage.",
+            "a": "contractor"
+          },
+          {
+            "s": "Many residents said the empty factory was an ____ that spoiled the view.",
+            "a": "eyesore"
+          },
+          {
+            "s": "The old clock tower is a well-known ____ in the town centre.",
+            "a": "landmark"
+          },
+          {
+            "s": "Newspaper ____ of the trial continued for several weeks.",
+            "a": "coverage"
+          },
+          {
+            "s": "The ____ of the agreement say that either side can end it after a year.",
+            "a": "terms"
+          }
+        ],
+        "extra": [
+          "ceremony",
+          "deadline"
+        ]
+      },
+      "match": [],
+      "grammar": {
+        "kind": "verb",
+        "items": [
+          {
+            "s": "By the time the council met, the photos ____ all over the internet.",
+            "cue": "spread",
+            "a": "had spread"
+          },
+          {
+            "s": "If the designs had been approved, nobody ____ so loudly.",
+            "cue": "complain",
+            "a": "would have complained"
+          },
+          {
+            "s": "Last night, the ornaments ____ from the lamp-posts by workers.",
+            "cue": "remove",
+            "a": "were removed"
+          },
+          {
+            "s": "If she ____ the facts first, she wouldn't have shared the photo.",
+            "cue": "check",
+            "a": "had checked"
+          },
+          {
+            "s": "The shop owner admitted ____ the wrong size of banner.",
+            "cue": "order",
+            "a": "ordering"
+          }
+        ]
+      },
+      "tfn": [
+        {
+          "s": "Ricardo Nunes ordered the display taken down before anyone had criticised it.",
+          "a": "F",
+          "why": "Paragraph 2 says the order came after criticism."
+        },
+        {
+          "s": "The mayor apologised, according to local coverage.",
+          "a": "T",
+          "why": "Paragraph 2 says local coverage reported that he apologised."
+        },
+        {
+          "s": "These were the most expensive decorations the city has ever bought.",
+          "a": "N",
+          "why": "Not stated. The text gives no prices."
+        },
+        {
+          "s": "The prosecutors' inquiry was about whether the decorations looked attractive.",
+          "a": "F",
+          "why": "Paragraph 3 says it was about public spending and the terms of the agreements."
+        },
+        {
+          "s": "The writer suggests that questions about spending can get mixed up with opinions about how a display looks.",
+          "a": "T",
+          "why": "Paragraph 4 says the two conversations can quickly become mixed together."
+        }
+      ],
+      "pre": [
+        {
+          "t": "festive",
+          "d": "connected with a celebration such as Christmas"
+        },
+        {
+          "t": "ornaments",
+          "d": "small decorative objects that are hung up or displayed"
+        },
+        {
+          "t": "residents",
+          "d": "people who live in a particular place"
+        },
+        {
+          "t": "historic",
+          "d": "important in history, or very old"
+        },
+        {
+          "t": "apologised",
+          "d": "said sorry"
+        },
+        {
+          "t": "criticism",
+          "d": "comments that say what is wrong with something"
+        },
+        {
+          "t": "boulevard",
+          "d": "a wide city street, often with trees"
+        },
+        {
+          "t": "promised",
+          "d": "said that you will definitely do something"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Some verbs, adjectives and nouns take a fixed preposition, such as depend on, blame someone for and different from. Learn them as a pair.",
+        "items": [
+          {
+            "s": "The success of the festival depends ____ the weather.",
+            "a": "on"
+          },
+          {
+            "s": "Residents blamed the council ____ the delay.",
+            "a": "for"
+          },
+          {
+            "s": "Several neighbours objected ____ the plan.",
+            "a": "to"
+          },
+          {
+            "s": "The police are looking ____ the missing funds.",
+            "a": "into"
+          },
+          {
+            "s": "The new design is very different ____ last year's.",
+            "a": "from"
+          }
+        ],
+        "extra": [
+          "against",
+          "with"
+        ]
+      },
+      "writing": "Write a 110 to 140 word local news update on the removal order and the inquiry. Attribute the claims you include."
+    },
+    "advanced": {
+      "gap": {
+        "items": [
+          {
+            "s": "The auditors uncovered a glaring ____ between the invoiced amount and the sum actually paid.",
+            "a": "discrepancy"
+          },
+          {
+            "s": "The new scheme will be subject to rigorous ____ by an independent panel.",
+            "a": "scrutiny"
+          },
+          {
+            "s": "The plan to close the hospital provoked a public ____ and was quickly withdrawn.",
+            "a": "outcry"
+          },
+          {
+            "s": "Her clumsy speech made her an object of ____ in the press.",
+            "a": "ridicule"
+          },
+          {
+            "s": "The wedding ____ were so complicated that the couple hired a planner.",
+            "a": "arrangements"
+          },
+          {
+            "s": "Strict public ____ rules require ministries to invite competing bids for large contracts.",
+            "a": "procurement"
+          }
+        ],
+        "extra": [
+          "negligence",
+          "endorsement"
+        ]
+      },
+      "match": [],
+      "grammar": {
+        "kind": "word",
+        "items": [
+          {
+            "s": "The committee called for a thorough ____ of how the work was awarded.",
+            "cue": "EXAMINE",
+            "a": "examination"
+          },
+          {
+            "s": "Both parties were bound by the ____ obligations set out in the deal.",
+            "cue": "CONTRACT",
+            "a": "contractual"
+          },
+          {
+            "s": "The firm failed to meet the ____ laid down in the tender.",
+            "cue": "SPECIFY",
+            "a": "specifications"
+          },
+          {
+            "s": "Campaigners insisted that officials should be held ____ for how public funds are spent.",
+            "cue": "ACCOUNT",
+            "a": "accountable"
+          },
+          {
+            "s": "Her ____ of the scheme was blunt but fair.",
+            "cue": "CRITICISE",
+            "a": "criticism"
+          }
+        ]
+      },
+      "tfn": [
+        {
+          "s": "The writer presents the inquiry as proof that the contractor failed to deliver what was specified.",
+          "a": "F",
+          "why": "The text says the arrangements were still under examination, not that anything was proved."
+        },
+        {
+          "s": "The writer regards the public mockery and the contract question as separate issues.",
+          "a": "T",
+          "why": "Paragraph 3 separates a judgement of taste from whether a contractor delivered what was specified."
+        },
+        {
+          "s": "Prosecutors are examining three separate companies.",
+          "a": "N",
+          "why": "Not stated. The text does not say how many companies are involved."
+        },
+        {
+          "s": "The writer suggests that scrutiny of public spending is justified only when the result is unpopular.",
+          "a": "F",
+          "why": "The final paragraph says the demand would still make sense if the decorations had been popular."
+        },
+        {
+          "s": "The writer implies that social media ridicule came before the mayor's decision.",
+          "a": "T",
+          "why": "Paragraph 1 describes the jokes and the wider audience, and then the mayor's order."
+        }
+      ],
+      "pre": [
+        {
+          "t": "oversight",
+          "d": "the job of checking that something is done properly"
+        },
+        {
+          "t": "widened",
+          "d": "made larger or wider"
+        },
+        {
+          "t": "judgement",
+          "d": "an opinion formed after thinking carefully"
+        },
+        {
+          "t": "mocked",
+          "d": "made fun of in an unkind way"
+        },
+        {
+          "t": "reasonably",
+          "d": "in a way that is fair and sensible"
+        },
+        {
+          "t": "routine",
+          "d": "regular and ordinary, not special"
+        },
+        {
+          "t": "delivered",
+          "d": "provided what had been promised"
+        },
+        {
+          "t": "disagree",
+          "d": "have a different opinion from someone"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "These are fixed C1 partners. Learn the adjective together with its preposition, such as tantamount to, fraught with and contingent on.",
+        "items": [
+          {
+            "s": "Ignoring the warnings was tantamount ____ a confession.",
+            "a": "to"
+          },
+          {
+            "s": "The negotiations were fraught ____ difficulty from the start.",
+            "a": "with"
+          },
+          {
+            "s": "Approval of the budget is contingent ____ the committee's report.",
+            "a": "on"
+          },
+          {
+            "s": "The proposal was devoid ____ any detail about how it would be paid for.",
+            "a": "of"
+          },
+          {
+            "s": "Public bodies are not exempt ____ inspection simply because the sums involved are small.",
+            "a": "from"
+          }
+        ],
+        "extra": [
+          "against",
+          "within"
+        ]
+      },
+      "writing": "Write a 160 to 190 word editorial proposing two changes to the way the city orders public displays. Ground the proposals in the distinction between taste and delivery."
+    }
+  },
+  "speak": {
+    "title": "Role-play: the new street decorations",
+    "setup": "Work in pairs. Read your card, then have the conversation. Swap roles and do it again.",
+    "a": {
+      "role": "the neighbour who is unhappy",
+      "text": "The council has put new decorations on your street and you think they look cheap. Tell your neighbour what you don't like. Say what you would like to do about it, and ask what they think."
+    },
+    "b": {
+      "role": "the neighbour who likes them",
+      "text": "You think the decorations are fine because they make the street feel festive. Listen to your neighbour and give two reasons. Decide if you would sign a complaint."
+    },
+    "phrases": [
+      "I'm not a fan of these decorations.",
+      "Don't you think they look a bit cheap?",
+      "I think they're fine, to be honest.",
+      "I'd like to know how much they cost.",
+      "We could write to the council together.",
+      "Let's agree to disagree."
+    ],
+    "after": "Afterwards, tell the class: did you agree, and would you write to the council?"
+  }
+}

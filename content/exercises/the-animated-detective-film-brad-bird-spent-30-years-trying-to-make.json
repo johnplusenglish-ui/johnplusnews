@@ -1,0 +1,489 @@
+{
+  "slug": "the-animated-detective-film-brad-bird-spent-30-years-trying-to-make",
+  "levels": {
+    "core": {
+      "gap": {
+        "items": [
+          {
+            "s": "The ____ asked the actors to try the scene again.",
+            "a": "director"
+          },
+          {
+            "s": "She will ____ the main character in the cartoon.",
+            "a": "voice"
+          },
+          {
+            "s": "A ____ looked for clues in the empty house.",
+            "a": "detective"
+          },
+          {
+            "s": "The story is set in a ____ city with flying cars.",
+            "a": "futuristic"
+          },
+          {
+            "s": "The ____ laughed when the door fell off.",
+            "a": "audience"
+          }
+        ],
+        "extra": [
+          "project",
+          "release"
+        ]
+      },
+      "match": [],
+      "grammar": {
+        "kind": "verb",
+        "items": [
+          {
+            "s": "Bird ____ the idea for the film in the 1990s.",
+            "cue": "have",
+            "a": "had"
+          },
+          {
+            "s": "He ____ The Iron Giant before Ray Gunn.",
+            "cue": "direct",
+            "a": "directed"
+          },
+          {
+            "s": "Scarlett Johansson ____ a famous singer in the film.",
+            "cue": "play",
+            "a": "plays"
+          },
+          {
+            "s": "I think a lot of people ____ the film on Netflix.",
+            "cue": "watch",
+            "a": "will watch"
+          },
+          {
+            "s": "Last year, I ____ a good mystery film.",
+            "cue": "see",
+            "a": "saw"
+          }
+        ]
+      },
+      "tfn": [
+        {
+          "s": "Bird first had the idea for Ray Gunn in the 1990s.",
+          "a": "T",
+          "why": "The text says he had the idea in the 1990s."
+        },
+        {
+          "s": "Ray Gunn is Bird's first film as a director.",
+          "a": "F",
+          "why": "The text says he became known for The Iron Giant, The Incredibles and Ratatouille in the meantime."
+        },
+        {
+          "s": "The film will be on Netflix on 18 December.",
+          "a": "T",
+          "why": "The text gives 18 December for Netflix."
+        },
+        {
+          "s": "Bird only wants people who already like animation to watch the film.",
+          "a": "F",
+          "why": "The text says he wants to reach people who do not normally watch animation."
+        },
+        {
+          "s": "The film cost more than 100 million dollars to make.",
+          "a": "N",
+          "why": "Not stated. The text gives no budget."
+        }
+      ],
+      "pre": [
+        {
+          "t": "animated",
+          "d": "made from drawings or models that seem to move"
+        },
+        {
+          "t": "pitch",
+          "d": "to explain an idea to people so they will support it"
+        },
+        {
+          "t": "mystery",
+          "d": "a story about a crime or event that nobody can explain at first"
+        },
+        {
+          "t": "aliens",
+          "d": "creatures from another planet"
+        },
+        {
+          "t": "singer",
+          "d": "a person whose job is to sing"
+        },
+        {
+          "t": "cinemas",
+          "d": "buildings where people go to watch films"
+        },
+        {
+          "t": "trouble",
+          "d": "problems or danger"
+        },
+        {
+          "t": "private",
+          "d": "working for yourself, not for the police or the government"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Use on with days and dates, in with months and decades, and for, about or into after certain words.",
+        "items": [
+          {
+            "s": "The story depends ____ a clever detective.",
+            "a": "on"
+          },
+          {
+            "s": "Bird was interested ____ the idea for many years.",
+            "a": "in"
+          },
+          {
+            "s": "Bird is known ____ The Iron Giant.",
+            "a": "for"
+          },
+          {
+            "s": "The film is ____ a detective in a futuristic city.",
+            "a": "about"
+          },
+          {
+            "s": "The singer gets drawn ____ the mystery.",
+            "a": "into"
+          }
+        ],
+        "extra": [
+          "at",
+          "over"
+        ]
+      },
+      "writing": "Write 70 to 90 words about a film you would like to make. Say what it would be about and who might watch it."
+    },
+    "intermediate": {
+      "gap": {
+        "items": [
+          {
+            "s": "It took the studio two years to ____ the money it needed.",
+            "a": "secure"
+          },
+          {
+            "s": "A simple cake needs basic ____ such as eggs, flour and sugar.",
+            "a": "ingredients"
+          },
+          {
+            "s": "The match is ____ to start at seven, but rain may delay it.",
+            "a": "scheduled"
+          },
+          {
+            "s": "The scandal drew a lot of media ____ to the minister.",
+            "a": "attention"
+          },
+          {
+            "s": "At the meeting, the team ____ several ways to cut costs.",
+            "a": "discussed"
+          },
+          {
+            "s": "Visitors may find the old machine ____ at first, because it works so differently.",
+            "a": "unfamiliar"
+          }
+        ],
+        "extra": [
+          "cancel",
+          "budget"
+        ]
+      },
+      "match": [],
+      "grammar": {
+        "kind": "verb",
+        "items": [
+          {
+            "s": "Bird ____ the idea for Ray Gunn long before he directed The Iron Giant.",
+            "cue": "conceive",
+            "a": "had conceived"
+          },
+          {
+            "s": "Before the premiere, the first pictures ____ to reporters.",
+            "cue": "show",
+            "a": "were shown"
+          },
+          {
+            "s": "If he ____ pitching the idea, the film would never have existed.",
+            "cue": "stop",
+            "a": "had stopped"
+          },
+          {
+            "s": "Bird says he wants ____ people who do not usually watch animation.",
+            "cue": "reach",
+            "a": "to reach"
+          },
+          {
+            "s": "The film ____ a private detective who is drawn into a case.",
+            "cue": "follow",
+            "a": "follows"
+          }
+        ]
+      },
+      "tfn": [
+        {
+          "s": "Bird thought of Ray Gunn before he made The Iron Giant.",
+          "a": "T",
+          "why": "The text says he conceived it before he directed that film."
+        },
+        {
+          "s": "Bird's earlier successes made it easy for him to find money for the film.",
+          "a": "F",
+          "why": "The text says it took a long time to secure funding, even though his other films found a large audience."
+        },
+        {
+          "s": "The writer suggests crime fans might enjoy the film before they accept its visual style.",
+          "a": "T",
+          "why": "A viewer might recognise the puzzle and the detective before deciding about the style."
+        },
+        {
+          "s": "Netflix will show the film in every cinema on 4 December.",
+          "a": "F",
+          "why": "The text says only select cinemas will show it on that date."
+        },
+        {
+          "s": "Critics have praised the film.",
+          "a": "N",
+          "why": "Not stated. The text does not report any reviews."
+        }
+      ],
+      "pre": [
+        {
+          "t": "noir",
+          "d": "a style of crime story with a dark mood"
+        },
+        {
+          "t": "funding",
+          "d": "money given to pay for a project"
+        },
+        {
+          "t": "cast",
+          "d": "all the actors in a film or play"
+        },
+        {
+          "t": "puzzle",
+          "d": "a problem that is difficult to solve"
+        },
+        {
+          "t": "pitch",
+          "d": "a short talk that tries to sell an idea"
+        },
+        {
+          "t": "retrofuturistic",
+          "d": "showing how people in the past imagined the future"
+        },
+        {
+          "t": "recognise",
+          "d": "to know something because you have seen it before"
+        },
+        {
+          "t": "audience",
+          "d": "the people who watch a film or show"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Many verbs take a fixed preposition: talk about, pitch to, arrive on. Learn the pair together.",
+        "items": [
+          {
+            "s": "Bird pitched his idea ____ several studios.",
+            "a": "to"
+          },
+          {
+            "s": "The film is set ____ a fictional city.",
+            "a": "in"
+          },
+          {
+            "s": "A noir story is often built ____ a crime.",
+            "a": "around"
+          },
+          {
+            "s": "Bird has talked ____ the long wait for money.",
+            "a": "about"
+          },
+          {
+            "s": "The film will arrive ____ Netflix on 18 December.",
+            "a": "on"
+          }
+        ],
+        "extra": [
+          "at",
+          "from"
+        ]
+      },
+      "writing": "Write a 110 to 140 word pitch for an animated film in an unexpected genre. Describe its audience as well as its story."
+    },
+    "advanced": {
+      "gap": {
+        "items": [
+          {
+            "s": "Many people hold the ____ that anything animated must be aimed at children.",
+            "a": "preconception"
+          },
+          {
+            "s": "The charity struggled to secure ____ for the new wing from private donors.",
+            "a": "financing"
+          },
+          {
+            "s": "Poetry and song both use words, but each is a different ____ of expression.",
+            "a": "medium"
+          },
+          {
+            "s": "There was visible ____ between the two negotiators, and nobody spoke.",
+            "a": "tension"
+          },
+          {
+            "s": "Few small shops ____ the arrival of the supermarket.",
+            "a": "survived"
+          }
+        ],
+        "extra": [
+          "backlash",
+          "audit"
+        ]
+      },
+      "match": [],
+      "grammar": {
+        "kind": "word",
+        "items": [
+          {
+            "s": "The first pitch met with ____ from prospective backers.",
+            "cue": "RESIST",
+            "a": "resistance"
+          },
+          {
+            "s": "Backers doubted the ____ of an adult animated noir.",
+            "cue": "FEASIBLE",
+            "a": "feasibility"
+          },
+          {
+            "s": "The marketing has to make the central idea instantly ____.",
+            "cue": "RECOGNISE",
+            "a": "recognisable"
+          },
+          {
+            "s": "Viewers who are ____ with Bird's work may not know what to expect.",
+            "cue": "FAMILIAR",
+            "a": "unfamiliar"
+          },
+          {
+            "s": "The streaming service's ____ to back the project surprised many in the industry.",
+            "cue": "WILLING",
+            "a": "willingness"
+          }
+        ]
+      },
+      "tfn": [
+        {
+          "s": "The text suggests that how a film is labelled can affect who chooses to watch it.",
+          "a": "T",
+          "why": "It says someone who would pick a detective story might skip it once it is called animated."
+        },
+        {
+          "s": "Computer animation was the obvious way to make a feature when Bird began developing the idea.",
+          "a": "F",
+          "why": "The text says development began before computer animation became an obvious choice."
+        },
+        {
+          "s": "The article treats animation and noir as interchangeable categories.",
+          "a": "F",
+          "why": "It separates a medium (animation) from a genre (noir)."
+        },
+        {
+          "s": "The writer implies online viewers may judge the film faster than cinema audiences.",
+          "a": "T",
+          "why": "In a cinema people have already paid; online a picture and a few words may be all it gets."
+        },
+        {
+          "s": "Many cinema tickets have already been booked.",
+          "a": "N",
+          "why": "Not stated. The text says nothing about ticket sales."
+        }
+      ],
+      "pre": [
+        {
+          "t": "pitch",
+          "d": "a presentation of an idea meant to win backing"
+        },
+        {
+          "t": "noir",
+          "d": "a genre of dark crime stories with morally unclear characters"
+        },
+        {
+          "t": "awaiting",
+          "d": "waiting for something to happen"
+        },
+        {
+          "t": "route",
+          "d": "a way of getting somewhere or achieving something"
+        },
+        {
+          "t": "genre",
+          "d": "a category of art or writing with recognisable features"
+        },
+        {
+          "t": "skip",
+          "d": "to choose not to watch or do something"
+        },
+        {
+          "t": "debut",
+          "d": "a first public appearance or release"
+        },
+        {
+          "t": "challenge",
+          "d": "to question whether something is right or true"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Some adjectives and phrases take fixed prepositions at this level: tantamount to, fraught with, contingent on. Learn them as a block.",
+        "items": [
+          {
+            "s": "Pitching an adult animated noir was fraught ____ risk for any studio.",
+            "a": "with"
+          },
+          {
+            "s": "The film's success may be contingent ____ how it is described to viewers.",
+            "a": "on"
+          },
+          {
+            "s": "Dismissing a film as just a cartoon is tantamount ____ refusing to look at it.",
+            "a": "to"
+          },
+          {
+            "s": "Selling an adult cartoon runs ____ the grain of what most studios expect.",
+            "a": "against"
+          },
+          {
+            "s": "Bird's idea was ahead ____ its time, since few studios backed such work.",
+            "a": "of"
+          }
+        ],
+        "extra": [
+          "by",
+          "for"
+        ]
+      },
+      "writing": "Write 160 to 190 words advising a distributor how to pitch Ray Gunn to adult mystery fans. Explain what you would emphasise and why."
+    }
+  },
+  "speak": {
+    "title": "Role-play: choosing a film",
+    "setup": "Work in pairs. Read your card, then have the conversation. Swap roles and do it again.",
+    "a": {
+      "role": "the friend who loves animation",
+      "text": "You want to see an animated detective film on Friday night. Your friend thinks cartoons are for children. Explain why this film could be different, and try to change your friend's mind."
+    },
+    "b": {
+      "role": "the friend who is not sure",
+      "text": "You usually choose crime films or comedies. Ask your friend questions about the film. Say what worries you, then decide: yes, no, or another plan."
+    },
+    "phrases": [
+      "I know it's animated, but it's a detective story.",
+      "I'd usually choose a thriller.",
+      "What's it about?",
+      "I don't think it's just for kids.",
+      "Let's give it a chance.",
+      "I'm still not sure, so can we decide on Friday?"
+    ],
+    "after": "Afterwards, tell the class: which film did you choose, and why?"
+  }
+}

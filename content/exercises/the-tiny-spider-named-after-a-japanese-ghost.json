@@ -1,0 +1,497 @@
+{
+  "slug": "the-tiny-spider-named-after-a-japanese-ghost",
+  "levels": {
+    "core": {
+      "gap": {
+        "items": [
+          {
+            "s": "The animal's brown colour makes it hard to ____ in the forest.",
+            "a": "spot"
+          },
+          {
+            "s": "The tent had a thick ____ of snow on the roof.",
+            "a": "covering"
+          },
+          {
+            "s": "This old song ____ me of my school days.",
+            "a": "reminded"
+          },
+          {
+            "s": "The ____ of the lake was calm and still.",
+            "a": "surface"
+          },
+          {
+            "s": "The scientist ____ the new bird in a magazine last month.",
+            "a": "described"
+          },
+          {
+            "s": "Scientists say it is a new ____ of spider.",
+            "a": "species"
+          }
+        ],
+        "extra": [
+          "rise",
+          "creature"
+        ]
+      },
+      "match": [],
+      "grammar": {
+        "kind": "verb",
+        "items": [
+          {
+            "s": "Researchers ____ the spider in leaf litter.",
+            "cue": "find",
+            "a": "found"
+          },
+          {
+            "s": "The scientists ____ the spider a Japanese name last month.",
+            "cue": "give",
+            "a": "gave"
+          },
+          {
+            "s": "In the story, a ghost ____ out of a rice field.",
+            "cue": "rise",
+            "a": "rises"
+          },
+          {
+            "s": "The spider's coat ____ it hide among the leaves.",
+            "cue": "help",
+            "a": "helps"
+          },
+          {
+            "s": "We ____ a tiny spider on the path yesterday.",
+            "cue": "see",
+            "a": "saw"
+          }
+        ]
+      },
+      "tfn": [
+        {
+          "s": "The spider was named after a story from Thailand.",
+          "a": "F",
+          "why": "The text says the name comes from Japanese folklore."
+        },
+        {
+          "s": "The scientists found the spider in leaf litter.",
+          "a": "T",
+          "why": "The text says they collected specimens in leaf litter."
+        },
+        {
+          "s": "Cryptothele dorotabo is the only spider that carries dirt on its body.",
+          "a": "F",
+          "why": "The text says other spiders in the same group carry dirt too."
+        },
+        {
+          "s": "Five scientists worked on the study.",
+          "a": "N",
+          "why": "Not stated. The text does not say how many people did the work."
+        },
+        {
+          "s": "The Dorotabō in the story has one eye.",
+          "a": "T",
+          "why": "The text calls it a one-eyed ghost."
+        }
+      ],
+      "pre": [
+        {
+          "t": "coat",
+          "d": "a layer that covers something"
+        },
+        {
+          "t": "blend",
+          "d": "to look so similar to the things around you that you are hard to see"
+        },
+        {
+          "t": "folklore",
+          "d": "old stories and beliefs from a country or community"
+        },
+        {
+          "t": "creature",
+          "d": "an animal or an imaginary living thing"
+        },
+        {
+          "t": "specimens",
+          "d": "examples of animals or plants collected for study"
+        },
+        {
+          "t": "journal",
+          "d": "a magazine with serious articles about science or other subjects"
+        },
+        {
+          "t": "mud",
+          "d": "wet, soft earth"
+        },
+        {
+          "t": "ghost",
+          "d": "the spirit of a dead person"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Some words go with one fixed small word, like named after and out of. Learn the two words together.",
+        "items": [
+          {
+            "s": "The spider was named ____ a ghost in a Japanese story.",
+            "a": "after"
+          },
+          {
+            "s": "Some people are afraid ____ spiders.",
+            "a": "of"
+          },
+          {
+            "s": "We found a small spider hiding ____ a large stone.",
+            "a": "under"
+          },
+          {
+            "s": "From far away, it looks ____ one more bit of earth.",
+            "a": "like"
+          },
+          {
+            "s": "The spider's body is covered ____ dry mud.",
+            "a": "with"
+          }
+        ],
+        "extra": [
+          "onto",
+          "among"
+        ]
+      },
+      "writing": "Write 70 to 90 words about an imaginary woodland animal. Describe where it lives, what it looks like and why you chose its name."
+    },
+    "intermediate": {
+      "gap": {
+        "items": [
+          {
+            "s": "The museum preserved a ____ of the leaf for future research.",
+            "a": "specimen"
+          },
+          {
+            "s": "The beach was covered in small pieces of ____ after the storm.",
+            "a": "debris"
+          },
+          {
+            "s": "The soldiers wore green and brown ____ so they were hard to see.",
+            "a": "camouflage"
+          },
+          {
+            "s": "Photographers travelled there to ____ the changing landscape.",
+            "a": "document"
+          },
+          {
+            "s": "The school's ____ was a writer from the town.",
+            "a": "namesake"
+          },
+          {
+            "s": "The disappearance of the painting remained a ____ for years.",
+            "a": "puzzle"
+          }
+        ],
+        "extra": [
+          "texture",
+          "habitat"
+        ]
+      },
+      "match": [],
+      "grammar": {
+        "kind": "verb",
+        "items": [
+          {
+            "s": "The insects ____ years ago, but nobody studied them closely until recently.",
+            "cue": "collect",
+            "a": "were collected"
+          },
+          {
+            "s": "Several rare birds ____ on the island since the survey began.",
+            "cue": "record",
+            "a": "have been recorded"
+          },
+          {
+            "s": "By the time the team published the paper, they ____ the specimens for years.",
+            "cue": "examine",
+            "a": "had been examining|had examined"
+          },
+          {
+            "s": "If the spider ____ dirt, it would be easier to see.",
+            "cue": "not carry",
+            "a": "did not carry|didn't carry"
+          },
+          {
+            "s": "The team hopes ____ more of these spiders next year.",
+            "cue": "find",
+            "a": "to find"
+          }
+        ]
+      },
+      "tfn": [
+        {
+          "s": "The new species was named after a character from Thai folklore.",
+          "a": "F",
+          "why": "The text says the character comes from Japanese folklore."
+        },
+        {
+          "s": "The text suggests that carrying dirt helps the spider avoid being noticed.",
+          "a": "T",
+          "why": "The text says the covering provides camouflage."
+        },
+        {
+          "s": "The spider usually lives for about a year.",
+          "a": "N",
+          "why": "Not stated. The text says nothing about how long it lives."
+        },
+        {
+          "s": "The text says the discovery proves the group lives nowhere else.",
+          "a": "F",
+          "why": "The text says further surveys may show where else the group occurs."
+        },
+        {
+          "s": "The writer says a spider is harder to see where it lives than in a photograph.",
+          "a": "T",
+          "why": "The last paragraph says a photograph shows a spider clearly, but it is much harder to see one where it actually lives."
+        }
+      ],
+      "pre": [
+        {
+          "t": "genus",
+          "d": "a group of closely related species"
+        },
+        {
+          "t": "ground-dwelling",
+          "d": "living on or close to the ground"
+        },
+        {
+          "t": "formally",
+          "d": "in an official way, following the proper rules"
+        },
+        {
+          "t": "overlook",
+          "d": "to fail to notice something"
+        },
+        {
+          "t": "resembling",
+          "d": "looking similar to something else"
+        },
+        {
+          "t": "surveys",
+          "d": "careful studies of an area to find out what is there"
+        },
+        {
+          "t": "folklore",
+          "d": "old stories and beliefs from a country or community"
+        },
+        {
+          "t": "covering",
+          "d": "a layer that goes over something"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Some words and phrases take a fixed preposition: belongs to, known as, named after. Learn the whole phrase, not the preposition alone.",
+        "items": [
+          {
+            "s": "The name borrows ____ a Japanese creature.",
+            "a": "from"
+          },
+          {
+            "s": "The species belongs ____ a group of related spiders.",
+            "a": "to"
+          },
+          {
+            "s": "These animals are also known ____ walking mud spiders.",
+            "a": "as"
+          },
+          {
+            "s": "The team named the spider ____ a ghost from folklore.",
+            "a": "after"
+          },
+          {
+            "s": "A new paper ____ ZooKeys describes it.",
+            "a": "in"
+          }
+        ],
+        "extra": [
+          "over",
+          "between"
+        ]
+      },
+      "writing": "Write 110 to 140 words for a museum display about this spider. Explain its camouflage and its name for visitors who have never heard of a genus."
+    },
+    "advanced": {
+      "gap": {
+        "items": [
+          {
+            "s": "The beetle's ____ markings make it almost impossible to pick out against the bark.",
+            "a": "cryptic"
+          },
+          {
+            "s": "Despite a ____ similarity in colour, the two lizards turned out to be unrelated.",
+            "a": "superficial"
+          },
+          {
+            "s": "The lichen needs a stable, rocky ____ to grow on.",
+            "a": "substrate"
+          },
+          {
+            "s": "Studying the ____ of the fossils, researchers could tell which animals were related.",
+            "a": "morphology"
+          },
+          {
+            "s": "The DNA results ____ what the researchers had suspected for years.",
+            "a": "confirmed"
+          },
+          {
+            "s": "Further fieldwork may ____ the known range of the species into neighbouring countries.",
+            "a": "extend"
+          }
+        ],
+        "extra": [
+          "elusive",
+          "vivid"
+        ]
+      },
+      "match": [],
+      "grammar": {
+        "kind": "word",
+        "items": [
+          {
+            "s": "Close inspection revealed small ____ differences between the two beetles.",
+            "cue": "ANATOMY",
+            "a": "anatomical"
+          },
+          {
+            "s": "Because so few specimens exist, the evidence remains ____.",
+            "cue": "CONCLUDE",
+            "a": "inconclusive"
+          },
+          {
+            "s": "The ____ of a breeding population on the island had not been proved.",
+            "cue": "EXIST",
+            "a": "existence"
+          },
+          {
+            "s": "Reviewers questioned the ____ of data gathered from so small a sample.",
+            "cue": "RELIABLE",
+            "a": "reliability"
+          },
+          {
+            "s": "Habitat ____ remains the greatest threat to ground-dwelling species.",
+            "cue": "DESTROY",
+            "a": "destruction"
+          }
+        ]
+      },
+      "tfn": [
+        {
+          "s": "The writer implies that the spider is harder to identify in the field than in a photograph.",
+          "a": "T",
+          "why": "The first paragraph says the outline almost disappears against leaf litter."
+        },
+        {
+          "s": "The paper shows that Cryptothele is absent from neighbouring countries.",
+          "a": "F",
+          "why": "The text says the borders are not the edge of the range; a record only shows where a finding is confirmed."
+        },
+        {
+          "s": "The scientists described the species using only its outward appearance.",
+          "a": "F",
+          "why": "They had to look beyond superficial resemblance and document features of its morphology."
+        },
+        {
+          "s": "The spider was first spotted by a local farmer.",
+          "a": "N",
+          "why": "Not stated. The text does not say who first found it."
+        },
+        {
+          "s": "The passage suggests that a species record and a memorable name serve different purposes.",
+          "a": "T",
+          "why": "The final paragraph says the name helps people remember, while the description gives researchers something to check."
+        }
+      ],
+      "pre": [
+        {
+          "t": "taxonomic",
+          "d": "relating to naming and classifying living things"
+        },
+        {
+          "t": "namesake",
+          "d": "a person or thing that shares a name with another"
+        },
+        {
+          "t": "genus",
+          "d": "a category that groups closely related species"
+        },
+        {
+          "t": "appealing",
+          "d": "attractive or interesting"
+        },
+        {
+          "t": "outline",
+          "d": "the line that shows the outer edge of a shape"
+        },
+        {
+          "t": "documented",
+          "d": "recorded in a detailed, official way"
+        },
+        {
+          "t": "defence",
+          "d": "a way of protecting yourself from attack"
+        },
+        {
+          "t": "distribution",
+          "d": "the way something is spread over an area"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Fixed phrases such as tantamount to and contingent on carry a preposition that cannot be swapped. Learn each phrase as a unit and notice it in formal writing.",
+        "items": [
+          {
+            "s": "Naming a species from damaged material alone would be tantamount ____ guesswork.",
+            "a": "to"
+          },
+          {
+            "s": "Any claim about a species' full range is contingent ____ further surveys.",
+            "a": "on"
+          },
+          {
+            "s": "Taxonomic work is often fraught ____ difficulty when only juveniles are available.",
+            "a": "with"
+          },
+          {
+            "s": "Irrespective ____ how striking a name is, a description must be verifiable.",
+            "a": "of"
+          },
+          {
+            "s": "The team drew a distinction ____ a record and a range.",
+            "a": "between"
+          }
+        ],
+        "extra": [
+          "against",
+          "amid"
+        ]
+      },
+      "writing": "Write 160 to 190 words explaining why a formal record matters. Use this example to distinguish a confirmed location from a claim about a species' full range."
+    }
+  },
+  "speak": {
+    "title": "Role-play: naming the new garden",
+    "setup": "Work in pairs. Read your card, then have the conversation. Swap roles and do it again.",
+    "a": {
+      "role": "the first neighbour",
+      "text": "Your street has a new community garden. You want to name it after an old story or legend from your area. Explain your idea and why people would remember it."
+    },
+    "b": {
+      "role": "the second neighbour",
+      "text": "You want a simple name that everyone will understand at once. Ask questions about the story, then explain your idea. You must agree on one name."
+    },
+    "phrases": [
+      "I'd like to name it after an old story.",
+      "That's a nice idea, but would everyone know it?",
+      "What does the name mean?",
+      "We're looking for something easy to remember.",
+      "Could we find a name we both like?",
+      "I think that's a good compromise."
+    ],
+    "after": "Afterwards, tell the class which name you chose and why."
+  }
+}

@@ -1,0 +1,489 @@
+{
+  "slug": "cards-have-overtaken-cash-would-you-still-carry-it",
+  "levels": {
+    "core": {
+      "gap": {
+        "items": [
+          {
+            "s": "The card ____ was broken, so we paid in cash.",
+            "a": "terminal"
+          },
+          {
+            "s": "I left my wallet at home and used my phone to make the ____.",
+            "a": "payment"
+          },
+          {
+            "s": "She put the money in the ____ and gave me my change.",
+            "a": "till"
+          },
+          {
+            "s": "We have the ____ of ordering online first.",
+            "a": "option"
+          },
+          {
+            "s": "The shop accepts both cards and ____.",
+            "a": "cash"
+          }
+        ],
+        "extra": [
+          "receipt",
+          "price"
+        ]
+      },
+      "match": [],
+      "grammar": {
+        "kind": "verb",
+        "items": [
+          {
+            "s": "I ____ by card this morning.",
+            "cue": "pay",
+            "a": "paid"
+          },
+          {
+            "s": "The bank ____ the figures in November.",
+            "cue": "publish",
+            "a": "published"
+          },
+          {
+            "s": "She usually ____ some cash.",
+            "cue": "carry",
+            "a": "carries"
+          },
+          {
+            "s": "The shop ____ two methods of payment yesterday.",
+            "cue": "accept",
+            "a": "accepted"
+          },
+          {
+            "s": "I ____ a sandwich with the last coin in my pocket.",
+            "cue": "buy",
+            "a": "bought"
+          }
+        ]
+      },
+      "tfn": [
+        {
+          "s": "Most people surveyed valued having a cash option.",
+          "a": "T",
+          "why": "Paragraph 3 says 62% of people thought keeping cash mattered."
+        },
+        {
+          "s": "The survey covered the euro area.",
+          "a": "T",
+          "why": "Paragraph 1 says the survey was about how people in the euro area pay."
+        },
+        {
+          "s": "The text says cash is rarely important for small payments.",
+          "a": "F",
+          "why": "Paragraph 4 says cash is especially important for small payments."
+        },
+        {
+          "s": "Cash accounted for 45% of in-person payments.",
+          "a": "F",
+          "why": "Paragraph 2 gives 44% for cash and 45% for cards."
+        },
+        {
+          "s": "A coffee costs about three euros in most cafés.",
+          "a": "N",
+          "why": "Not stated. The text gives no prices."
+        }
+      ],
+      "pre": [
+        {
+          "t": "survey",
+          "d": "a set of questions asked to a group of people"
+        },
+        {
+          "t": "physical",
+          "d": "that you can touch, not online or digital"
+        },
+        {
+          "t": "records",
+          "d": "information that is written down or saved"
+        },
+        {
+          "t": "figures",
+          "d": "numbers that show how much or how many"
+        },
+        {
+          "t": "cheap",
+          "d": "not costing much money"
+        },
+        {
+          "t": "expensive",
+          "d": "costing a lot of money"
+        },
+        {
+          "t": "especially",
+          "d": "more than usual; in particular"
+        },
+        {
+          "t": "directly",
+          "d": "straight to someone, with nobody in between"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Some verbs go with one small word. We pay for things, pay by card, and pay with a card or coins.",
+        "items": [
+          {
+            "s": "Can I pay ____ my card?",
+            "a": "with"
+          },
+          {
+            "s": "The survey was published ____ the bank.",
+            "a": "by"
+          },
+          {
+            "s": "Many people are interested ____ mobile payments.",
+            "a": "in"
+          },
+          {
+            "s": "Older customers are often good ____ counting change.",
+            "a": "at"
+          },
+          {
+            "s": "Can I pay ____ both coffees?",
+            "a": "for"
+          }
+        ],
+        "extra": [
+          "about",
+          "of"
+        ]
+      },
+      "writing": "Write 70 to 90 words explaining how you would prefer to pay in a new café and why."
+    },
+    "intermediate": {
+      "gap": {
+        "items": [
+          {
+            "s": "When you pay by card, the bank sends you a text after each ____.",
+            "a": "transaction"
+          },
+          {
+            "s": "The shop kept one old card machine as a ____ in case the new system crashed.",
+            "a": "fallback"
+          },
+          {
+            "s": "The council voted to ____ the old market hall rather than knock it down.",
+            "a": "retain"
+          },
+          {
+            "s": "The two figures are only ____ if they cover the same period.",
+            "a": "comparable"
+          },
+          {
+            "s": "The festival went ____ this year, so nobody could pay with notes or coins.",
+            "a": "cashless"
+          }
+        ],
+        "extra": [
+          "preference",
+          "exclude"
+        ]
+      },
+      "match": [],
+      "grammar": {
+        "kind": "verb",
+        "items": [
+          {
+            "s": "By the time the results came out, the bank ____ similar data for many years.",
+            "cue": "collect",
+            "a": "had collected"
+          },
+          {
+            "s": "If the bank had included online orders, the figures ____ very different.",
+            "cue": "look",
+            "a": "would have looked"
+          },
+          {
+            "s": "I ____ cash if every shop accepted cards.",
+            "cue": "not carry",
+            "a": "wouldn't carry"
+          },
+          {
+            "s": "Cash can ____ even when the power is off.",
+            "cue": "use",
+            "a": "be used"
+          },
+          {
+            "s": "Mobile payments ____ since 2024.",
+            "cue": "rise",
+            "a": "have risen"
+          }
+        ]
+      },
+      "tfn": [
+        {
+          "s": "Physical cards overtook cash by one percentage point.",
+          "a": "T",
+          "why": "Paragraph 1 gives 45% for cards and 44% for cash."
+        },
+        {
+          "s": "The comparison includes online orders.",
+          "a": "F",
+          "why": "Paragraph 2 says the figures refer to physical locations."
+        },
+        {
+          "s": "The study measured how much money people spent with each method.",
+          "a": "F",
+          "why": "Paragraph 2 says the figures count transactions rather than the total amount spent."
+        },
+        {
+          "s": "Card use grew fastest in Ireland.",
+          "a": "N",
+          "why": "Not stated. The text does not compare countries."
+        },
+        {
+          "s": "The survey found that 62% of people preferred cash above all else.",
+          "a": "F",
+          "why": "Paragraph 3 says 62% thought the option mattered; only 22% chose cash as their preferred method."
+        }
+      ],
+      "pre": [
+        {
+          "t": "respondents",
+          "d": "people who answered the survey questions"
+        },
+        {
+          "t": "category",
+          "d": "a group of things of the same kind"
+        },
+        {
+          "t": "preferences",
+          "d": "things you like or choose more than others"
+        },
+        {
+          "t": "regard",
+          "d": "to think of something in a particular way"
+        },
+        {
+          "t": "exchanged",
+          "d": "given by one person and received from another"
+        },
+        {
+          "t": "particular",
+          "d": "one specific thing and not another"
+        },
+        {
+          "t": "unavailable",
+          "d": "not possible to get or use"
+        },
+        {
+          "t": "overtaken",
+          "d": "gone past something in position or amount"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Many verbs and phrases need one fixed small word. Learn them as a pair: look at, account for, go back to.",
+        "items": [
+          {
+            "s": "The study looked ____ in-person payments.",
+            "a": "at"
+          },
+          {
+            "s": "Cards accounted ____ 45% of transactions.",
+            "a": "for"
+          },
+          {
+            "s": "Cards finished ahead ____ one percentage point.",
+            "a": "by"
+          },
+          {
+            "s": "There was a rise ____ the number of mobile payments.",
+            "a": "in"
+          },
+          {
+            "s": "The data go back ____ 2016.",
+            "a": "to"
+          }
+        ],
+        "extra": [
+          "from",
+          "about"
+        ]
+      },
+      "writing": "Write a 110 to 140 word recommendation for a shop considering going cashless. Use one finding from the study and explain a possible drawback."
+    },
+    "advanced": {
+      "gap": {
+        "items": [
+          {
+            "s": "Selling its thousandth car was a proud ____ for the young company.",
+            "a": "milestone"
+          },
+          {
+            "s": "The organisers had a ____ in place in case the speaker cancelled at short notice.",
+            "a": "contingency"
+          },
+          {
+            "s": "The community's ____ after the flood impressed the visiting officials.",
+            "a": "resilience"
+          },
+          {
+            "s": "No amount of praise can ____ the memory of that humiliating defeat.",
+            "a": "erase"
+          },
+          {
+            "s": "Traditional shops and online retailers can ____ in the same town.",
+            "a": "coexist"
+          },
+          {
+            "s": "There was ____ support for the proposal across every region.",
+            "a": "widespread"
+          }
+        ],
+        "extra": [
+          "setback",
+          "undermine"
+        ]
+      },
+      "match": [],
+      "grammar": {
+        "kind": "word",
+        "items": [
+          {
+            "s": "The authors stress that the evidence is not ____.",
+            "cue": "CONCLUDE",
+            "a": "conclusive"
+          },
+          {
+            "s": "The ____ of cash matters most to people without a bank account.",
+            "cue": "ACCESSIBLE",
+            "a": "accessibility"
+          },
+          {
+            "s": "The ____ between a habit and a preference is easy to overlook.",
+            "cue": "DISTINGUISH",
+            "a": "distinction"
+          },
+          {
+            "s": "The ____ of a single payment system became obvious when the network went down.",
+            "cue": "VULNERABLE",
+            "a": "vulnerability"
+          },
+          {
+            "s": "The survey results are open to more than one ____.",
+            "cue": "INTERPRET",
+            "a": "interpretation"
+          }
+        ]
+      },
+      "tfn": [
+        {
+          "s": "The 44% cash figure says nothing, on its own, about how much money was paid in cash.",
+          "a": "T",
+          "why": "Paragraph 2 says the denominator is the number of transactions, not the value of spending."
+        },
+        {
+          "s": "The 62% figure shows that most respondents would choose cash in a shop.",
+          "a": "F",
+          "why": "Paragraph 3 says 62% valued having the option, while only 22% preferred cash."
+        },
+        {
+          "s": "The survey was carried out by telephone.",
+          "a": "N",
+          "why": "Not stated. The text does not say how people were asked."
+        },
+        {
+          "s": "The writer thinks the narrow lead shows that cash should be phased out.",
+          "a": "F",
+          "why": "Paragraph 5 says the lead shows only the ranking and that removing a method is a separate question."
+        },
+        {
+          "s": "The writer suggests the two survey results do not contradict each other.",
+          "a": "T",
+          "why": "Paragraph 3 says the answers can coexist."
+        }
+      ],
+      "pre": [
+        {
+          "t": "denominator",
+          "d": "the number you divide by; here, what a percentage is a share of"
+        },
+        {
+          "t": "aggregate",
+          "d": "a total made by adding many separate figures together"
+        },
+        {
+          "t": "interchangeably",
+          "d": "in a way that treats two things as if they were the same"
+        },
+        {
+          "t": "edged",
+          "d": "moved forward by a very small amount"
+        },
+        {
+          "t": "stated",
+          "d": "said or written clearly, often in a survey"
+        },
+        {
+          "t": "attraction",
+          "d": "a quality that makes something appealing"
+        },
+        {
+          "t": "recorded",
+          "d": "written down or counted officially"
+        },
+        {
+          "t": "represented",
+          "d": "made up a certain share of a total"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "At this level, whole phrases carry their own preposition. Learn the adjective and the small word together, such as fraught with.",
+        "items": [
+          {
+            "s": "Scrapping cash entirely would be tantamount ____ telling some customers to shop elsewhere.",
+            "a": "to"
+          },
+          {
+            "s": "Any rapid switch to a cashless system would be fraught ____ difficulty for older customers.",
+            "a": "with"
+          },
+          {
+            "s": "The shop's decision is contingent ____ whether the card network proves reliable.",
+            "a": "on"
+          },
+          {
+            "s": "A narrow lead is not necessarily indicative ____ a lasting shift in habits.",
+            "a": "of"
+          },
+          {
+            "s": "Much of a small shop's strength stems ____ its willingness to accept several methods.",
+            "a": "from"
+          }
+        ],
+        "extra": [
+          "by",
+          "at"
+        ]
+      },
+      "writing": "Write 160 to 190 words for a consumer group considering a cash-acceptance policy. Explain the data and weigh the implications for customers and shops."
+    }
+  },
+  "speak": {
+    "title": "Role-play: the café that wants to stop taking cash",
+    "setup": "Work in pairs. Read your card, then have the conversation. Swap roles and do it again.",
+    "a": {
+      "role": "the café manager",
+      "text": "You want the café to stop taking cash, because counting coins takes time every evening. Explain your reasons. Ask your employee at least two questions before you decide."
+    },
+    "b": {
+      "role": "the employee",
+      "text": "You work at the café and you think some regular customers still need to pay with cash. Explain your worries and suggest another idea, for example a trial."
+    },
+    "phrases": [
+      "I'd like to talk about how we take payments.",
+      "We're spending too long counting coins every evening.",
+      "What if the card reader stops working?",
+      "I don't think that's fair on our regular customers.",
+      "That's a good point, but I'm not sure about it.",
+      "Could we try it for a month and see what happens?"
+    ],
+    "after": "Afterwards, tell the class: what did you decide, and would the café lose any customers?"
+  }
+}

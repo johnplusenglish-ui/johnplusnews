@@ -1,0 +1,489 @@
+{
+  "slug": "why-does-oslo-send-london-a-christmas-tree-every-year",
+  "levels": {
+    "core": {
+      "gap": {
+        "items": [
+          {
+            "s": "We bought her a small ____ for helping us move.",
+            "a": "gift"
+          },
+          {
+            "s": "The village held a ____ to open the new bridge.",
+            "a": "ceremony"
+          },
+          {
+            "s": "Please ____ the old newspapers.",
+            "a": "recycle"
+          },
+          {
+            "s": "The choir sang a traditional ____ at the end of the evening.",
+            "a": "carol"
+          },
+          {
+            "s": "Thousands of ____ come to the city every summer.",
+            "a": "visitors"
+          }
+        ],
+        "extra": [
+          "spruce",
+          "support"
+        ]
+      },
+      "match": [],
+      "grammar": {
+        "kind": "verb",
+        "items": [
+          {
+            "s": "Oslo ____ the first tree in 1947.",
+            "cue": "send",
+            "a": "sent"
+          },
+          {
+            "s": "Last night we ____ the lights from our window.",
+            "cue": "see",
+            "a": "saw"
+          },
+          {
+            "s": "The mayor ____ cut it down.",
+            "cue": "help",
+            "a": "helped"
+          },
+          {
+            "s": "People usually ____ together at the event.",
+            "cue": "sing",
+            "a": "sing"
+          },
+          {
+            "s": "Yesterday we ____ a tree for the school hall.",
+            "cue": "choose",
+            "a": "chose"
+          }
+        ]
+      },
+      "tfn": [
+        {
+          "s": "Oslo has sent a tree every year since 1947.",
+          "a": "T",
+          "why": "Paragraph 3 gives the year."
+        },
+        {
+          "s": "The tree travelled to London by ship.",
+          "a": "N",
+          "why": "Not stated. The text does not say how the tree travels."
+        },
+        {
+          "s": "People on social media made the final choice.",
+          "a": "F",
+          "why": "Paragraph 2 says the mayor made the final choice."
+        },
+        {
+          "s": "The tree was cut down on 20 November.",
+          "a": "T",
+          "why": "Paragraph 2 gives the date."
+        },
+        {
+          "s": "The lights are due to go on in January.",
+          "a": "F",
+          "why": "Paragraph 4 says 3 December."
+        }
+      ],
+      "pre": [
+        {
+          "t": "capital",
+          "d": "the most important city in a country"
+        },
+        {
+          "t": "mayor",
+          "d": "the person who leads a city"
+        },
+        {
+          "t": "opinions",
+          "d": "what people think about something"
+        },
+        {
+          "t": "staff",
+          "d": "the people who work for an organisation"
+        },
+        {
+          "t": "invaded",
+          "d": "entered a country with an army to take control of it"
+        },
+        {
+          "t": "government",
+          "d": "the group of people who run a country"
+        },
+        {
+          "t": "received",
+          "d": "got something that was given or sent"
+        },
+        {
+          "t": "king",
+          "d": "a man who rules a country because of his family"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Use in with years, on with dates, at with clock times and for with a length of time.",
+        "items": [
+          {
+            "s": "The gift is ____ Oslo.",
+            "a": "from"
+          },
+          {
+            "s": "Many Londoners are proud ____ the tradition.",
+            "a": "of"
+          },
+          {
+            "s": "Children sing songs ____ winter at the ceremony.",
+            "a": "about"
+          },
+          {
+            "s": "The mayor gave the tree ____ the people of London.",
+            "a": "to"
+          },
+          {
+            "s": "Norway is grateful ____ Britain's help in the war.",
+            "a": "for"
+          }
+        ],
+        "extra": [
+          "since",
+          "with"
+        ]
+      },
+      "writing": "Write 70 to 90 words about a gift your town could send another place. Explain what it would mean."
+    },
+    "intermediate": {
+      "gap": {
+        "items": [
+          {
+            "s": "The organisers welcomed ____ on the three designs.",
+            "a": "feedback"
+          },
+          {
+            "s": "The mayor will ____ the anniversary with a short speech.",
+            "a": "mark"
+          },
+          {
+            "s": "Several families sought ____ in a neighbouring village.",
+            "a": "refuge"
+          },
+          {
+            "s": "The team ____ four entries for the final.",
+            "a": "shortlisted"
+          },
+          {
+            "s": "The card expressed her ____ for a year of support.",
+            "a": "gratitude"
+          }
+        ],
+        "extra": [
+          "felling",
+          "recycling"
+        ]
+      },
+      "match": [],
+      "grammar": {
+        "kind": "verb",
+        "items": [
+          {
+            "s": "Before the ceremony began, the children ____ the carols for weeks.",
+            "cue": "rehearse",
+            "a": "had rehearsed"
+          },
+          {
+            "s": "The tree ____ after the display ends, according to the plan.",
+            "cue": "recycle",
+            "a": "will be recycled"
+          },
+          {
+            "s": "The king ____ safety in Britain during the war.",
+            "cue": "seek",
+            "a": "sought"
+          },
+          {
+            "s": "While the audience was gathering, children ____ beside the tree.",
+            "cue": "sing",
+            "a": "were singing"
+          },
+          {
+            "s": "The two cities ____ the tradition alive since 1947.",
+            "cue": "keep",
+            "a": "have kept"
+          }
+        ]
+      },
+      "tfn": [
+        {
+          "s": "City staff selected three trees for the shortlist.",
+          "a": "T",
+          "why": "Paragraph 1 gives the number."
+        },
+        {
+          "s": "The mayor had to accept the public's first choice.",
+          "a": "F",
+          "why": "Paragraph 1 says the mayor considered feedback and decided."
+        },
+        {
+          "s": "More than a thousand people commented on the shortlist online.",
+          "a": "N",
+          "why": "Not stated. The text gives no number of comments."
+        },
+        {
+          "s": "Norwegian broadcasts were made from London during the war.",
+          "a": "T",
+          "why": "Paragraph 3 describes the broadcasts."
+        },
+        {
+          "s": "Westminster plans to keep the tree permanently.",
+          "a": "F",
+          "why": "Paragraph 4 gives a removal and recycling plan."
+        }
+      ],
+      "pre": [
+        {
+          "t": "invaded",
+          "d": "entered a country by force with an army"
+        },
+        {
+          "t": "broadcasts",
+          "d": "programmes sent out on radio or television"
+        },
+        {
+          "t": "tradition",
+          "d": "a custom that is passed on over many years"
+        },
+        {
+          "t": "practical",
+          "d": "useful in real life, not only an idea"
+        },
+        {
+          "t": "considered",
+          "d": "thought about carefully"
+        },
+        {
+          "t": "posted",
+          "d": "put online for other people to see"
+        },
+        {
+          "t": "familiar",
+          "d": "well known and easy to recognise"
+        },
+        {
+          "t": "handed down",
+          "d": "passed from older people to younger ones"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Many nouns, verbs and adjectives take one fixed preposition, so learn them as chunks: a factor in, a sign of, comment on, grateful to.",
+        "items": [
+          {
+            "s": "The public's feedback was one factor ____ the decision.",
+            "a": "in"
+          },
+          {
+            "s": "The tree is a sign ____ gratitude.",
+            "a": "of"
+          },
+          {
+            "s": "People in Oslo could comment ____ the shortlist.",
+            "a": "on"
+          },
+          {
+            "s": "Westminster plans to keep the spruce ____ 5 January.",
+            "a": "until"
+          },
+          {
+            "s": "Oslo is grateful ____ Britain for its support.",
+            "a": "to"
+          }
+        ],
+        "extra": [
+          "at",
+          "with"
+        ]
+      },
+      "writing": "Write 110 to 140 words for visitors to a public ceremony. Explain the schedule and provide the history behind one part of it."
+    },
+    "advanced": {
+      "gap": {
+        "items": [
+          {
+            "s": "Paying the whole bill was a generous ____ that nobody had expected.",
+            "a": "gesture"
+          },
+          {
+            "s": "The mayor spoke of the ____ pride that a shared festival can create.",
+            "a": "civic"
+          },
+          {
+            "s": "A ____ plaque on the wall records the names of the founders.",
+            "a": "commemorative"
+          },
+          {
+            "s": "The new director promised ____ rather than upheaval during the merger.",
+            "a": "continuity"
+          },
+          {
+            "s": "Although the poster was ____ at once, nobody could say where it came from.",
+            "a": "recognisable"
+          },
+          {
+            "s": "Her sound ____ saved the company from a costly mistake.",
+            "a": "judgement"
+          }
+        ],
+        "extra": [
+          "habit",
+          "gratitude"
+        ]
+      },
+      "match": [],
+      "grammar": {
+        "kind": "word",
+        "items": [
+          {
+            "s": "Wartime broadcasts were a vital source of ____ for people living under occupation.",
+            "cue": "ENCOURAGE",
+            "a": "encouragement"
+          },
+          {
+            "s": "Critics demanded a clearer ____ for spending public money on a one-off display.",
+            "cue": "JUSTIFY",
+            "a": "justification"
+          },
+          {
+            "s": "The ____ of the original witnesses means the story now rests on records.",
+            "cue": "DISAPPEAR",
+            "a": "disappearance"
+          },
+          {
+            "s": "Part of the ceremony's charm is its ____, since the same carols are sung every year.",
+            "cue": "PREDICT",
+            "a": "predictability"
+          },
+          {
+            "s": "Organisers were delighted by the level of public ____ in the vote.",
+            "cue": "PARTICIPATE",
+            "a": "participation"
+          }
+        ]
+      },
+      "tfn": [
+        {
+          "s": "The writer implies that the short life of each tree contributes to the tradition's meaning.",
+          "a": "T",
+          "why": "The text says the short life of each display is part of how the gesture works."
+        },
+        {
+          "s": "Oslo and Westminster share the work of choosing the tree equally each year.",
+          "a": "F",
+          "why": "One city chooses the tree; the other gives it a place in its calendar."
+        },
+        {
+          "s": "The text suggests that the public's views were weighed alongside specialist advice.",
+          "a": "T",
+          "why": "It says the process made room for both professional judgement and public opinion."
+        },
+        {
+          "s": "Sending the tree costs Oslo more each year.",
+          "a": "N",
+          "why": "Not stated. The text says nothing about the cost."
+        },
+        {
+          "s": "The writer sees an object designed to last as essential to this tradition.",
+          "a": "F",
+          "why": "The writer contrasts such objects with a tree replaced within weeks; what stays is the habit."
+        }
+      ],
+      "pre": [
+        {
+          "t": "token",
+          "d": "a small thing that shows a feeling or an idea"
+        },
+        {
+          "t": "refuge",
+          "d": "protection from danger or trouble"
+        },
+        {
+          "t": "exile",
+          "d": "living away from your own country, often for political reasons"
+        },
+        {
+          "t": "shortlist",
+          "d": "a short list of the best candidates, chosen from a larger group"
+        },
+        {
+          "t": "candidate",
+          "d": "a person or thing considered for a job or a choice"
+        },
+        {
+          "t": "maintain",
+          "d": "to keep something going at the same level"
+        },
+        {
+          "t": "scheduled",
+          "d": "planned to happen at a particular time"
+        },
+        {
+          "t": "passer-by",
+          "d": "a person who happens to walk past a place"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "These are fixed phrases, so learn the whole chunk: tantamount to, fraught with, contingent on.",
+        "items": [
+          {
+            "s": "Staying silent was tantamount ____ agreeing with the proposal.",
+            "a": "to"
+          },
+          {
+            "s": "The negotiations were fraught ____ difficulty from the start.",
+            "a": "with"
+          },
+          {
+            "s": "The event remains contingent ____ the weather.",
+            "a": "on"
+          },
+          {
+            "s": "She was careful to refrain ____ naming anyone.",
+            "a": "from"
+          },
+          {
+            "s": "Growth came at the expense ____ quality.",
+            "a": "of"
+          }
+        ],
+        "extra": [
+          "for",
+          "at"
+        ]
+      },
+      "writing": "Write 160 to 190 words comparing an annual ceremony with a permanent monument. Explain what each can do for public memory."
+    }
+  },
+  "speak": {
+    "title": "Role-play: a thank-you gift for another town",
+    "setup": "Work in pairs. Read your card, then have the conversation. Swap roles and do it again.",
+    "a": {
+      "role": "the colleague with the idea",
+      "text": "Last winter a town abroad helped your town after a flood. You want to send them a thank-you gift. Suggest your idea and explain why it would mean something to them."
+    },
+    "b": {
+      "role": "the colleague with the budget",
+      "text": "You like the idea, but the money is limited. Ask at least two questions about the cost and about who will organise it. Then suggest a cheaper way to do it."
+    },
+    "phrases": [
+      "I've got an idea for a thank-you gift.",
+      "It'd mean a lot to them.",
+      "How much would it cost?",
+      "We don't have a big budget.",
+      "That's a lovely idea, but who'll organise it?",
+      "Let's make it a yearly tradition."
+    ],
+    "after": "Afterwards, tell the class: what gift did you choose, and why?"
+  }
+}

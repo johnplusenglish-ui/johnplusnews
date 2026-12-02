@@ -1,0 +1,489 @@
+{
+  "slug": "is-november-too-early-for-christmas",
+  "levels": {
+    "core": {
+      "gap": {
+        "items": [
+          {
+            "s": "We always ____ the hall before the party.",
+            "a": "decorate"
+          },
+          {
+            "s": "It is a family ____ to eat together on New Year's Day.",
+            "a": "tradition"
+          },
+          {
+            "s": "We use the same ____ tree every year, so there are no needles to sweep up.",
+            "a": "artificial"
+          },
+          {
+            "s": "The village looks particularly ____ when the lights go on.",
+            "a": "festive"
+          },
+          {
+            "s": "Soup tastes best when the herbs are ____.",
+            "a": "fresh"
+          }
+        ],
+        "extra": [
+          "celebrate",
+          "journey"
+        ]
+      },
+      "match": [],
+      "grammar": {
+        "kind": "verb",
+        "items": [
+          {
+            "s": "We ____ the tree last weekend.",
+            "cue": "buy",
+            "a": "bought"
+          },
+          {
+            "s": "The RHS ____ more trees than last year.",
+            "cue": "sell",
+            "a": "sold"
+          },
+          {
+            "s": "My parents usually ____ until December.",
+            "cue": "wait",
+            "a": "wait"
+          },
+          {
+            "s": "Last year our tree ____ its needles early.",
+            "cue": "lose",
+            "a": "lost"
+          },
+          {
+            "s": "I am ____ up the lights now.",
+            "cue": "put",
+            "a": "putting"
+          }
+        ]
+      },
+      "tfn": [
+        {
+          "s": "The tree figures are from RHS plant centres.",
+          "a": "T",
+          "why": "The text says: \"The tree figures come from the RHS shops.\""
+        },
+        {
+          "s": "A cut tree can stay fresh for around four weeks with care.",
+          "a": "T",
+          "why": "The text says: \"A cut tree can stay fresh for about four weeks if it is looked after\""
+        },
+        {
+          "s": "Artificial trees sell better than real ones.",
+          "a": "N",
+          "why": "Not stated. The text does not compare sales of the two."
+        },
+        {
+          "s": "The RHS sold fewer trees than the year before.",
+          "a": "F",
+          "why": "The text says it \"sold about 32% more trees than in the same week a year earlier\""
+        },
+        {
+          "s": "The text says every family waits until December.",
+          "a": "F",
+          "why": "The text says: \"Others like to get the job done on their first free weekend.\" Some people also put the tree up in November."
+        }
+      ],
+      "pre": [
+        {
+          "t": "calendar",
+          "d": "a page or chart that shows the days and months of the year"
+        },
+        {
+          "t": "report",
+          "d": "a piece of news in a newspaper or on TV"
+        },
+        {
+          "t": "interest",
+          "d": "the feeling of wanting to know about or buy something"
+        },
+        {
+          "t": "practical",
+          "d": "useful and sensible in real life"
+        },
+        {
+          "t": "expert",
+          "d": "a person who knows a lot about a subject"
+        },
+        {
+          "t": "needles",
+          "d": "the thin green leaves of a pine tree"
+        },
+        {
+          "t": "timing",
+          "d": "the moment when you choose to do something"
+        },
+        {
+          "t": "perfect",
+          "d": "as good as it can possibly be"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Look at the word after the gap. Is it a month, a time, a place or a number?",
+        "items": [
+          {
+            "s": "Children are often interested ____ the lights.",
+            "a": "in"
+          },
+          {
+            "s": "We put the lights ____ the tree.",
+            "a": "on"
+          },
+          {
+            "s": "I waited ____ my sister got home.",
+            "a": "until"
+          },
+          {
+            "s": "My sister is good ____ decorating the tree.",
+            "a": "at"
+          },
+          {
+            "s": "Sales rose ____ about 32%.",
+            "a": "by"
+          }
+        ],
+        "extra": [
+          "since",
+          "of"
+        ]
+      },
+      "writing": "Write 70 to 90 words about the first sign of an annual celebration in your family or town."
+    },
+    "intermediate": {
+      "gap": {
+        "items": [
+          {
+            "s": "Several high-street ____ have extended their opening hours for the festive period.",
+            "a": "retailers"
+          },
+          {
+            "s": "There was far more ____ for mince pies than the bakery had expected.",
+            "a": "demand"
+          },
+          {
+            "s": "Sales this week were higher than in the ____ week last year.",
+            "a": "equivalent"
+          },
+          {
+            "s": "Shops now stock ____ goods such as mince pies much earlier in the year.",
+            "a": "seasonal"
+          },
+          {
+            "s": "The council's ____ is that the festival will attract about 5,000 visitors.",
+            "a": "estimate"
+          },
+          {
+            "s": "The study looked at one ____ group of shoppers rather than the whole country.",
+            "a": "particular"
+          }
+        ],
+        "extra": [
+          "purchases",
+          "tradition"
+        ]
+      },
+      "match": [],
+      "grammar": {
+        "kind": "verb",
+        "items": [
+          {
+            "s": "By the start of December, many shoppers ____ their trees.",
+            "cue": "buy",
+            "a": "had bought"
+          },
+          {
+            "s": "The figures ____ in late November.",
+            "cue": "report",
+            "a": "were reported"
+          },
+          {
+            "s": "A tree that ____ regularly should last longer.",
+            "cue": "water",
+            "a": "is watered"
+          },
+          {
+            "s": "If you ____ your tree in mid-November, the needles may fall before Christmas.",
+            "cue": "decorate",
+            "a": "decorate"
+          },
+          {
+            "s": "The survey makes people wonder whether routines ____ right now.",
+            "cue": "change",
+            "a": "are changing"
+          }
+        ]
+      },
+      "tfn": [
+        {
+          "s": "The RHS figures compare the first week of sales with the same week in 2025.",
+          "a": "T",
+          "why": "The text says: \"compared with the equivalent week in 2025\""
+        },
+        {
+          "s": "Tree sales alone tell us exactly when people decorate.",
+          "a": "F",
+          "why": "The text says: \"Those figures can tell us when people shop. Most of what happens once they get home stays private.\""
+        },
+        {
+          "s": "The RHS's chief horticulturist thinks a well-looked-after cut tree should last about four weeks.",
+          "a": "T",
+          "why": "The text says: \"a well-cared-for cut tree should last around four weeks\""
+        },
+        {
+          "s": "The article says people bought less party food early.",
+          "a": "F",
+          "why": "The text says the report \"described early interest in mince pies, party food and streaming Christmas music\""
+        },
+        {
+          "s": "The tree seller who noticed the change is based in London.",
+          "a": "N",
+          "why": "Not stated. The text does not say where the seller is."
+        }
+      ],
+      "pre": [
+        {
+          "t": "previous",
+          "d": "coming before the one you are talking about"
+        },
+        {
+          "t": "figures",
+          "d": "numbers that give facts, such as how much was sold"
+        },
+        {
+          "t": "signs",
+          "d": "things that show that something is happening"
+        },
+        {
+          "t": "horticulturist",
+          "d": "an expert in growing plants"
+        },
+        {
+          "t": "newspaper",
+          "d": "a daily or weekly publication with news stories"
+        },
+        {
+          "t": "celebrations",
+          "d": "special events to mark a happy occasion"
+        },
+        {
+          "t": "appear",
+          "d": "to seem, or to become visible"
+        },
+        {
+          "t": "fixed",
+          "d": "not changing, or already decided"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Look at the word before the gap. Many nouns and verbs need one particular small word, such as rise in, rise by or run-up to.",
+        "items": [
+          {
+            "s": "Sales were up ____ 31.6% on last year.",
+            "a": "by"
+          },
+          {
+            "s": "There was a sharp rise ____ the number of orders.",
+            "a": "in"
+          },
+          {
+            "s": "Shops were busy in the run-up ____ Christmas.",
+            "a": "to"
+          },
+          {
+            "s": "You can hold off ____ the second weekend of December.",
+            "a": "until"
+          },
+          {
+            "s": "Trees can last four weeks ____ proper care.",
+            "a": "with"
+          }
+        ],
+        "extra": [
+          "from",
+          "among"
+        ]
+      },
+      "writing": "Write 110 to 140 words arguing for an appropriate time to start a public festival or celebration. Give a practical reason and a cultural reason."
+    },
+    "advanced": {
+      "gap": {
+        "items": [
+          {
+            "s": "Counting website visits is only a rough ____ for how many people actually buy anything.",
+            "a": "proxy"
+          },
+          {
+            "s": "Because fresh cream is highly ____, shops mark it down once the date nears.",
+            "a": "perishable"
+          },
+          {
+            "s": "Two shopkeepers' impressions are merely ____ evidence; they are no substitute for a survey.",
+            "a": "anecdotal"
+          },
+          {
+            "s": "Investors showed little ____ for risk after the sudden fall in prices.",
+            "a": "appetite"
+          },
+          {
+            "s": "Card ____ rose in the weeks before the holiday, according to the bank.",
+            "a": "transactions"
+          }
+        ],
+        "extra": [
+          "marginal",
+          "stagnation"
+        ]
+      },
+      "match": [],
+      "grammar": {
+        "kind": "word",
+        "items": [
+          {
+            "s": "Tree buying rose, but the timing of festive ____ is harder to measure.",
+            "cue": "OBSERVE",
+            "a": "observance"
+          },
+          {
+            "s": "Retailers track changes in customer ____.",
+            "cue": "BEHAVE",
+            "a": "behaviour"
+          },
+          {
+            "s": "The data are not necessarily ____ of the whole country.",
+            "cue": "REPRESENT",
+            "a": "representative"
+          },
+          {
+            "s": "Sales can be a useful basis for a limited ____.",
+            "cue": "COMPARE",
+            "a": "comparison"
+          },
+          {
+            "s": "The report is cautious about drawing sweeping ____ from sales data.",
+            "cue": "GENERALISE",
+            "a": "generalisations"
+          }
+        ]
+      },
+      "tfn": [
+        {
+          "s": "The writer treats the rise in tree sales as conclusive proof that households now decorate earlier.",
+          "a": "F",
+          "why": "The text calls the figures \"an imperfect proxy\" and says sales can rise \"even when households plan to mark the occasion at exactly the same time as before\""
+        },
+        {
+          "s": "The article implies that someone could buy a tree in November and still begin decorating in December.",
+          "a": "T",
+          "why": "The text says: \"An early purchase can be an act of forward planning. Putting lights on it is a separate choice.\""
+        },
+        {
+          "s": "The writer regards the seller's account as a substitute for a broader study.",
+          "a": "F",
+          "why": "The text calls it \"useful anecdotal evidence\" and then says what \"A broader study might\" do."
+        },
+        {
+          "s": "Most British households had put their trees up before December.",
+          "a": "N",
+          "why": "Not stated. The text gives sales figures, not how many households had decorated."
+        },
+        {
+          "s": "The article suggests that retailers and families may not use the same point to mark the start of Christmas.",
+          "a": "T",
+          "why": "The text says: \"Retailers count the point when someone chooses to spend money. Families have their own markers\""
+        }
+      ],
+      "pre": [
+        {
+          "t": "footing",
+          "d": "a firm base that something stands or rests on"
+        },
+        {
+          "t": "imperfect",
+          "d": "not completely accurate or free from faults"
+        },
+        {
+          "t": "reflect",
+          "d": "to show or be a sign of something"
+        },
+        {
+          "t": "households",
+          "d": "groups of people who live together in one home"
+        },
+        {
+          "t": "track",
+          "d": "to follow something over time and record it"
+        },
+        {
+          "t": "markers",
+          "d": "things that show the position or stage of something"
+        },
+        {
+          "t": "complaint",
+          "d": "a statement that something is wrong or unsatisfactory"
+        },
+        {
+          "t": "retail",
+          "d": "the selling of goods to the public in shops"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Some adjectives and verbs pair with only one preposition. Learn the whole phrase, such as tantamount to or wary of, not the adjective alone.",
+        "items": [
+          {
+            "s": "The new rule is tantamount ____ an admission that the old one failed.",
+            "a": "to"
+          },
+          {
+            "s": "Any forecast for the holiday period is fraught ____ uncertainty.",
+            "a": "with"
+          },
+          {
+            "s": "The size of the bonus is contingent ____ how the shop performs this quarter.",
+            "a": "on"
+          },
+          {
+            "s": "The chain remained wary ____ over-ordering after last year's losses.",
+            "a": "of"
+          },
+          {
+            "s": "The sudden change of plan was prompted ____ a sharp fall in visitors.",
+            "a": "by"
+          }
+        ],
+        "extra": [
+          "against",
+          "from"
+        ]
+      },
+      "writing": "Write a 160 to 190 word editorial assessing the claim that Christmas starts earlier. Explain what the evidence measures and identify one missing piece."
+    }
+  },
+  "speak": {
+    "title": "Role-play: when does the tree go up?",
+    "setup": "Work in pairs. Read your card, then have the conversation. Swap roles and do it again.",
+    "a": {
+      "role": "the flatmate who wants the tree up now",
+      "text": "It's the first week of November and you'd like to put the tree up this weekend. Explain why it matters to you. Ask your flatmate at least two questions before you decide anything."
+    },
+    "b": {
+      "role": "the flatmate who would rather wait",
+      "text": "You'd prefer to wait until December. Say why, for example the needles, the cost or the mood. Be ready to suggest a compromise."
+    },
+    "phrases": [
+      "I'd love to put the tree up this weekend.",
+      "It just doesn't feel like Christmas yet.",
+      "Don't you think it's a bit too early?",
+      "What if we buy the tree now and decorate it later?",
+      "I'm happy to wait until the first of December.",
+      "Let's split the difference and do it in mid-November."
+    ],
+    "after": "Afterwards, tell the class: when did you agree to put the tree up, and who gave way?"
+  }
+}

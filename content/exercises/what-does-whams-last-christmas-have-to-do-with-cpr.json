@@ -1,0 +1,485 @@
+{
+  "slug": "what-does-whams-last-christmas-have-to-do-with-cpr",
+  "levels": {
+    "core": {
+      "gap": {
+        "items": [
+          {
+            "s": "Clap your hands to the ____ of the music.",
+            "a": "beat"
+          },
+          {
+            "s": "That song was a huge ____ when I was at school.",
+            "a": "hit"
+          },
+          {
+            "s": "The council started a ____ to get people cycling.",
+            "a": "campaign"
+          },
+          {
+            "s": "I put a ____ on my phone before the appointment.",
+            "a": "reminder"
+          },
+          {
+            "s": "The tune sounded ____, although I couldn't name it.",
+            "a": "familiar"
+          }
+        ],
+        "extra": [
+          "chest",
+          "training"
+        ]
+      },
+      "match": [],
+      "grammar": {
+        "kind": "verb",
+        "items": [
+          {
+            "s": "I ____ that song twice yesterday morning.",
+            "cue": "hear",
+            "a": "heard"
+          },
+          {
+            "s": "The band ____ on stage at eight o'clock.",
+            "cue": "come",
+            "a": "came"
+          },
+          {
+            "s": "When the song started, I ____ in a shop.",
+            "cue": "stand",
+            "a": "was standing"
+          },
+          {
+            "s": "My sister ____ the whole song last night.",
+            "cue": "sing",
+            "a": "sang"
+          },
+          {
+            "s": "Yesterday we ____ along to the song.",
+            "cue": "clap",
+            "a": "clapped"
+          }
+        ]
+      },
+      "tfn": [
+        {
+          "s": "You have to play the song to imagine its rhythm.",
+          "a": "F",
+          "why": "Paragraph 3 says you can imagine the beat without playing it."
+        },
+        {
+          "s": "The foundation put the song's pace at about 80 beats per minute.",
+          "a": "F",
+          "why": "Paragraph 2 says about 108."
+        },
+        {
+          "s": "Last Christmas came out in 1984.",
+          "a": "T",
+          "why": "Paragraph 1 gives the year."
+        },
+        {
+          "s": "Wham! made a special recording for the campaign.",
+          "a": "N",
+          "why": "Not stated. The text does not mention a new recording."
+        },
+        {
+          "s": "The campaign includes music other than Wham!'s song.",
+          "a": "T",
+          "why": "Paragraph 3 mentions Slade."
+        }
+      ],
+      "pre": [
+        {
+          "t": "rhythm",
+          "d": "the pattern of sounds or movements"
+        },
+        {
+          "t": "charity",
+          "d": "an organisation that raises money to help people"
+        },
+        {
+          "t": "compressions",
+          "d": "repeated presses on the chest during CPR"
+        },
+        {
+          "t": "tune",
+          "d": "a series of musical notes that you can sing or hum"
+        },
+        {
+          "t": "imagine",
+          "d": "to see or hear something in your mind"
+        },
+        {
+          "t": "surprising",
+          "d": "unexpected"
+        },
+        {
+          "t": "recommends",
+          "d": "says that something is a good idea"
+        },
+        {
+          "t": "unconscious",
+          "d": "not awake and not able to see or hear"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Small words show time, place and connection. Look at what comes next: a day, a year, a place or a verb ending in -ing.",
+        "items": [
+          {
+            "s": "Clap ____ the beat.",
+            "a": "to"
+          },
+          {
+            "s": "Many people are interested ____ first aid.",
+            "a": "in"
+          },
+          {
+            "s": "Your speed depends ____ the music.",
+            "a": "on"
+          },
+          {
+            "s": "She is good ____ remembering tunes.",
+            "a": "at"
+          },
+          {
+            "s": "I can hum the tune ____ hearing it.",
+            "a": "without"
+          }
+        ],
+        "extra": [
+          "from",
+          "over"
+        ]
+      },
+      "writing": "Write 70 to 90 words about a song that helps you remember a place, person or piece of information."
+    },
+    "intermediate": {
+      "gap": {
+        "items": [
+          {
+            "s": "The drummer kept a steady ____ throughout the song.",
+            "a": "tempo"
+          },
+          {
+            "s": "A bell was our ____ to return to the classroom.",
+            "a": "cue"
+          },
+          {
+            "s": "The event aimed to raise ____ of first-aid courses.",
+            "a": "awareness"
+          },
+          {
+            "s": "The smell of pine has a strong ____ with winter for me.",
+            "a": "association"
+          },
+          {
+            "s": "The ink had faded, so I couldn't read the ____ on the price tag.",
+            "a": "figure"
+          }
+        ],
+        "extra": [
+          "compressions",
+          "playlist"
+        ]
+      },
+      "match": [],
+      "grammar": {
+        "kind": "verb",
+        "items": [
+          {
+            "s": "The track ____ on festive playlists for decades.",
+            "cue": "appear",
+            "a": "has appeared|has been appearing"
+          },
+          {
+            "s": "The song ____ in 1984.",
+            "cue": "release",
+            "a": "was released"
+          },
+          {
+            "s": "By the time I reached the hall, the lesson ____.",
+            "cue": "start",
+            "a": "had started"
+          },
+          {
+            "s": "By the end of the week, I ____ all my exams.",
+            "cue": "finish",
+            "a": "will have finished"
+          },
+          {
+            "s": "She wouldn't have remembered the steps if she ____ the routine.",
+            "cue": "practise",
+            "a": "hadn't practised"
+          }
+        ]
+      },
+      "tfn": [
+        {
+          "s": "The article distinguishes remembering a pace from learning CPR.",
+          "a": "T",
+          "why": "Paragraph 4 makes that distinction."
+        },
+        {
+          "s": "The Wham! track has a tempo outside that range.",
+          "a": "F",
+          "why": "Paragraph 1 places it inside the range."
+        },
+        {
+          "s": "The foundation chose the songs after a public vote.",
+          "a": "N",
+          "why": "Not stated. The text does not say how the songs were chosen."
+        },
+        {
+          "s": "According to the article, a campaign has succeeded if people still remember the idea after the Christmas songs stop.",
+          "a": "T",
+          "why": "Paragraph 4 says it succeeds if people remember the idea when the playlist has been put away."
+        },
+        {
+          "s": "The article says Wham! was the only act on the list.",
+          "a": "F",
+          "why": "Paragraph 3 names others."
+        }
+      ],
+      "pre": [
+        {
+          "t": "resuscitation",
+          "d": "an attempt to bring someone back to life or consciousness"
+        },
+        {
+          "t": "unconscious",
+          "d": "not awake and not able to see or hear"
+        },
+        {
+          "t": "feature",
+          "d": "an important part or quality of something"
+        },
+        {
+          "t": "selections",
+          "d": "things that have been chosen"
+        },
+        {
+          "t": "distinction",
+          "d": "a clear difference between two things"
+        },
+        {
+          "t": "festive",
+          "d": "connected with a celebration such as Christmas"
+        },
+        {
+          "t": "advises",
+          "d": "tells someone what you think they should do"
+        },
+        {
+          "t": "campaign",
+          "d": "a planned set of activities to achieve something"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Look at the word before the gap. Many verbs, nouns and adjectives take one fixed preposition.",
+        "items": [
+          {
+            "s": "The song is associated ____ winter.",
+            "a": "with"
+          },
+          {
+            "s": "Its tempo falls ____ the recommended range.",
+            "a": "within"
+          },
+          {
+            "s": "A tune can act ____ a cue.",
+            "a": "as"
+          },
+          {
+            "s": "The campaign aims to raise awareness ____ training.",
+            "a": "of"
+          },
+          {
+            "s": "The article points listeners ____ the foundation's guidance.",
+            "a": "towards"
+          }
+        ],
+        "extra": [
+          "against",
+          "between"
+        ]
+      },
+      "writing": "Write 110 to 140 words explaining a public-information campaign that uses a familiar sound or image. Describe how it would help people remember the message."
+    },
+    "advanced": {
+      "gap": {
+        "items": [
+          {
+            "s": "A rhyme can be a ____ for remembering how many days each month has.",
+            "a": "mnemonic"
+          },
+          {
+            "s": "The museum's community ____ team visits schools to attract new audiences.",
+            "a": "outreach"
+          },
+          {
+            "s": "Bright packaging adds to a product's ____ on a crowded shelf.",
+            "a": "salience"
+          },
+          {
+            "s": "Drivers' ____ with the local roads means they rarely get lost.",
+            "a": "familiarity"
+          },
+          {
+            "s": "Speaking two languages is a clear ____ when applying for jobs abroad.",
+            "a": "advantage"
+          }
+        ],
+        "extra": [
+          "limits",
+          "outcomes"
+        ]
+      },
+      "match": [],
+      "grammar": {
+        "kind": "word",
+        "items": [
+          {
+            "s": "The opening notes are instantly ____ to most listeners.",
+            "cue": "RECOGNISE",
+            "a": "recognisable"
+          },
+          {
+            "s": "Memory can be ____ when people are under stress.",
+            "cue": "RELY",
+            "a": "unreliable"
+          },
+          {
+            "s": "The ____ of the discovery was not clear until years later.",
+            "cue": "SIGNIFICANT",
+            "a": "significance"
+          },
+          {
+            "s": "Short-term ____ of facts is often weaker than people assume.",
+            "cue": "RETAIN",
+            "a": "retention"
+          },
+          {
+            "s": "Researchers want results that are ____ rather than assumed.",
+            "cue": "MEASURE",
+            "a": "measurable"
+          }
+        ]
+      },
+      "tfn": [
+        {
+          "s": "The writer assumes that everyone who knows the song will connect it with CPR.",
+          "a": "F",
+          "why": "Paragraph 3 says a listener can recognise the record and still be unsure what to learn."
+        },
+        {
+          "s": "The writer sees the tempo, rather than the chorus, as what matters for this purpose.",
+          "a": "T",
+          "why": "Paragraph 1 says the important thing to retrieve from memory is the tempo."
+        },
+        {
+          "s": "Thousands of people have signed up for CPR training since the campaign began.",
+          "a": "N",
+          "why": "Not stated. The text gives no figures for training."
+        },
+        {
+          "s": "The writer argues that counting how many people recognise the song is a reliable way to measure how many learnt CPR.",
+          "a": "F",
+          "why": "Paragraph 4 says it would tell you very little."
+        },
+        {
+          "s": "The final paragraph implies that a memorable hook is only the start of effective teaching.",
+          "a": "T",
+          "why": "It says whether the hook helps people act depends on what they learn afterwards."
+        }
+      ],
+      "pre": [
+        {
+          "t": "retrieve",
+          "d": "to get something back from memory or storage"
+        },
+        {
+          "t": "seasonal",
+          "d": "connected with a particular time of year"
+        },
+        {
+          "t": "directs",
+          "d": "sends or guides someone towards a place"
+        },
+        {
+          "t": "attached",
+          "d": "joined to something or connected with it"
+        },
+        {
+          "t": "catchy",
+          "d": "pleasant and easy to remember"
+        },
+        {
+          "t": "practical",
+          "d": "useful in real situations, not only in theory"
+        },
+        {
+          "t": "tempo",
+          "d": "the speed of a piece of music"
+        },
+        {
+          "t": "entry",
+          "d": "the way in to something, or the first step"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Some phrases take one fixed preposition. Learn the whole phrase, such as tantamount to, fraught with and contingent on.",
+        "items": [
+          {
+            "s": "Success is contingent ____ what people do after the campaign.",
+            "a": "on"
+          },
+          {
+            "s": "A catchy slogan on its own is not tantamount ____ real learning.",
+            "a": "to"
+          },
+          {
+            "s": "Measuring long-term behaviour change is fraught ____ difficulty.",
+            "a": "with"
+          },
+          {
+            "s": "Opinions on the song ranged ____ delight to irritation.",
+            "a": "from"
+          },
+          {
+            "s": "In the absence ____ firm data, the claim remains unproven.",
+            "a": "of"
+          }
+        ],
+        "extra": [
+          "by",
+          "at"
+        ]
+      },
+      "writing": "Write 160 to 190 words assessing a music-based awareness campaign. Propose two measures that distinguish attention from learning."
+    }
+  },
+  "speak": {
+    "title": "Role-play: choosing a song for a safety week",
+    "setup": "Work in pairs. Read your card, then have the conversation. Swap roles and do it again.",
+    "a": {
+      "role": "the organiser",
+      "text": "You are planning a safety awareness week at work. You want a well-known song to help people remember the message. Suggest a song and explain why. Ask what your colleague thinks."
+    },
+    "b": {
+      "role": "the colleague",
+      "text": "You like the idea, but you worry that people of different ages may not know the song. Suggest another way to help people remember the message, then agree on a plan."
+    },
+    "phrases": [
+      "I was thinking of using a song everyone knows.",
+      "I'd choose something with a clear beat.",
+      "That's a good idea, but not everyone will know it.",
+      "What if we put a reminder on the posters too?",
+      "We're running out of time, so let's decide today.",
+      "I'm happy with that plan."
+    ],
+    "after": "Afterwards, tell the class which song you chose and whether your colleague agreed."
+  }
+}
