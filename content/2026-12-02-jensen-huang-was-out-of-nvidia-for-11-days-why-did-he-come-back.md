@@ -14,8 +14,9 @@ source-4: Reuters, congressional questioning | https://www.reuters.com/world/chi
 source-4-date: 1 December 2026
 source-5: AP, the closed-door interview | https://apnews.com/article/nvidia-jensen-huang-alice-huang-trump-congress-2bce623a6511e031b82aa4da7e511f7e
 source-5-date: 1 December 2026
-image-brief: Editorial illustration of a black executive chair pulled back up to a boardroom table, with a large computer chip in sharp focus in the foreground.
-draft: yes
+image: images/jensen-huang-was-out-of-nvidia-for-11-days-why-did-he-come-back-cb08c3.jpg
+image-alt: A black leather executive chair pushed up to the far end of a long white boardroom table, with a large computer chip lying sharp in the foreground.
+image-credit-label: AI illustration
 layout: lesson
 ---
 === Core ===

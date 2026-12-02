@@ -5,8 +5,9 @@ date-label: December 2026
 summary: The British Heart Foundation has included Wham!'s festive hit on a list of songs with a beat that can help people remember the rhythm of chest compressions.
 tags: Health, Music, Culture
 source: British Heart Foundation, December 2026 Christmas campaign | https://www.bhf.org.uk/what-we-do/news-from-the-bhf/news-archive/2026/december/christmas-songs-with-right-beat-for-cpr
-image-brief: A red turntable beside a plain first-aid training mannequin in a warm winter room, arranged as an editorial still life.
-draft: yes
+image: images/what-does-whams-last-christmas-have-to-do-with-cpr-1938f3.jpg
+image-alt: Two hands pressed one over the other on the chest of a grey-beige CPR training manikin lying on a blue mat, with a phone and a green first-aid card beside it.
+image-credit-label: AI illustration
 layout: lesson
 ---
 === Core ===

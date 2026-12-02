@@ -9,8 +9,9 @@ source-date: 25 November 2026
 source-2: European Central Bank, payment attitudes study and methodology | https://www.ecb.europa.eu/stats/ecb_surveys/space/html/ecb.space2026.en.html
 source-3: RTÉ, report on cards overtaking cash | https://www.rte.ie/news/business/2026/1125/1600625-card-payments-overtake-cash-in-euro-zone-shops/
 source-3-date: 25 November 2026
-image-brief: A hand holds a contactless card above a payment terminal while a few euro coins and a folded note lie on the counter.
-draft: yes
+image: images/cards-have-overtaken-cash-would-you-still-carry-it-3a076d.jpg
+image-alt: An older man's hand taps a blue bank card on a black payment terminal beside a few euro coins and a folded banknote on a marble cafe counter.
+image-credit-label: AI illustration
 layout: lesson
 ---
 === Core ===

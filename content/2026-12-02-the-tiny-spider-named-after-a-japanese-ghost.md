@@ -10,8 +10,9 @@ source-2: Discover Wildlife, what the spider was named after | https://www.disco
 source-2-date: 30 November 2026
 source-3: Popular Science, the identification and mud coating | https://www.popsci.com/environment/spider-named-after-japanese-ghost/
 source-3-date: 1 December 2026
-image-brief: Macro editorial illustration of a tiny dirt-covered spider almost disappearing into damp leaf litter on a Thai forest floor.
-draft: yes
+image: images/the-tiny-spider-named-after-a-japanese-ghost-e0c046.jpg
+image-alt: A tiny spider coated in grey-brown mud sits on a wet green leaf next to a fingertip that shows how small it is.
+image-credit-label: AI illustration
 layout: lesson
 ---
 === Core ===

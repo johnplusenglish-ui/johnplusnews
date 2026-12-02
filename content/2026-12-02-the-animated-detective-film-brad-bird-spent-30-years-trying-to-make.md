@@ -11,8 +11,9 @@ source-3: ComicBook.com, interview with Brad Bird | https://comicbook.com/movies
 source-3-date: 27 November 2026
 source-4: Entertainment Weekly, December film preview | https://ew.com/netflix-movies-december-2026-12289334
 source-4-date: 1 December 2026
-image-brief: Conceptual still life of a detective's notebook, a small model flying car and hand-drawn storyboards on an animator's desk.
-draft: yes
+image: images/the-animated-detective-film-brad-bird-spent-30-years-trying-to-make-1b7467.jpg
+image-alt: Over her shoulder, an artist in a mustard corduroy jacket draws a blue-line retro-futuristic city on a large tablet, with pencil sketches of towers and a rocket pinned on the wall behind her.
+image-credit-label: AI illustration
 layout: lesson
 ---
 === Core ===

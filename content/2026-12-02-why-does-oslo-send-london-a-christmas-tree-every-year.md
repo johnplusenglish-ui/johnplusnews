@@ -7,8 +7,9 @@ tags: Culture, History, Society
 source: City of Oslo, this year's tree and how it was chosen | https://aktuelt.oslo.kommune.no/oslos-christmas-tree-is-coming-to-london-town
 source-date: 20 November 2026
 source-2: Westminster City Council, ceremony and history | https://www.westminster.gov.uk/node/24666
-image-brief: A tall, simply lit Norwegian spruce in Trafalgar Square, with people gathering around it at blue hour.
-draft: yes
+image: images/why-does-oslo-send-london-a-christmas-tree-every-year-8c76de.jpg
+image-alt: Three workers in orange high-visibility jackets and white helmets, seen from behind, guide a very tall spruce tree hanging from a crane in a paved square.
+image-credit-label: AI illustration
 layout: lesson
 ---
 === Core ===

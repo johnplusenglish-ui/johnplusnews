@@ -8,8 +8,9 @@ source: The Guardian, public backlash and the removal order | https://www.thegua
 source-date: 1 December 2026
 source-2: Agência Brasil, the inquiry into city contracts | https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/ministerio-publico-abre-investigacao-sobre-decoracao-de-natal-em-sp
 source-2-date: 30 November 2026
-image-brief: Editorial illustration of two pedestrians looking up at a flat cardboard-style Santa hung from a street lamp on a Brazilian boulevard.
-draft: yes
+image: images/the-christmas-decorations-sao-paulo-wanted-taken-down-17ecae.jpg
+image-alt: Pedestrians cross a sunny city avenue past a giant red bauble, a gold star and a white gift-shaped frame standing among palm trees.
+image-credit-label: AI illustration
 layout: lesson
 ---
 === Core ===

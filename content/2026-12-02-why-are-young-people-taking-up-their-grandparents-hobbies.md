@@ -7,8 +7,9 @@ tags: Lifestyle, Society, Young people
 source: Axios, holiday reporting on crafts, clubs and games | https://www.axios.com/2026/11/28/holiday-season-grandma-core-arts-crafts-hobbies-gen-z
 source-date: 28 November 2026
 source-2: PwC, US Holiday Outlook 2026 survey | https://www.pwc.com/us/en/industries/consumer-markets/library/holiday-outlook-trends.html
-image-brief: Friends in their twenties around a café table with bright balls of yarn, half-finished knitting and cups of tea.
-draft: yes
+image: images/why-are-young-people-taking-up-their-grandparents-hobbies-86ae61.jpg
+image-alt: Seen from above, a young woman's hands knit a chunky scarf in blue and red stripes on a wooden table beside balls of wool, a coffee cup, a phone and a knitting pattern.
+image-credit-label: AI illustration
 layout: lesson
 ---
 === Core ===
