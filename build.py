@@ -2018,12 +2018,12 @@ def article_page(a, newer, older, pool=()):
 {listen}
 {before}
 </header>
-<section class="ls-sec ls-sec-read">
+<div class="ls-paper"><section class="ls-sec ls-sec-read">
 <h2 class="ls-stage">{icoread}Read</h2>
 <h3 class="ls-readhead"><span class="ls-num">3</span>Read the article</h3>
 <p class="ls-how ls-readhow">The paragraphs are numbered. Look out for the key words from task 2.</p>
 {versions}
-</section>
+</section></div>
 {after}
 {words}
 {support}
