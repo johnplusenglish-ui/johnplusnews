@@ -32,15 +32,15 @@ The useful distinction is between awareness and training. A familiar tune can he
 
 === Advanced ===
 
-The British Heart Foundation found a seasonal use for a song many people already know. At around 108 beats per minute, Wham!'s Last Christmas sits within the charity's recommended rate of 100 to 120 chest compressions per minute during CPR. The chorus is instantly recognisable to many listeners. For this purpose, the important thing they might retrieve from memory is the tempo.
+The British Heart Foundation found a seasonal application for a song many people already know. Played at around 108 beats per minute, Wham!'s Last Christmas falls within the charity's recommended rate of 100 to 120 chest compressions per minute during CPR. The chorus is immediately identifiable to many listeners. For this purpose, the important thing they might retrieve from memory is the tempo.
 
-That makes the song a mnemonic for one specific piece of information, the compression rate. A rhythm is easier to recall if it is attached to something familiar. The decision to use Christmas music also gives the message seasonal salience. People may hear the same track repeatedly outside anything they would recognise as an official first-aid campaign.
+That makes the song a mnemonic for one specific piece of information, the compression rate. A rhythm is easier to recall if it is anchored in something familiar. The decision to use Christmas music also gives the message seasonal salience. People may repeatedly encounter the same track outside anything they would recognise as an official first-aid campaign.
 
-There are limits to that advantage. Familiarity differs by age and where someone grew up. A listener can recognise the record and still be unsure what the charity wants them to learn. The foundation offers several tracks, including songs by other artists, and directs people towards training and more complete guidance.
+There are limits to that advantage. The degree of familiarity varies by age and place of upbringing. Recognition of the record is no guarantee that a listener will grasp what the charity wants them to learn. The foundation offers several tracks, including songs by other artists, and signposts training and more complete guidance.
 
-The campaign is a public-facing example of the way outreach can start a conversation. Its first job is to make the subject easy to talk about. Its second is to give people somewhere to go next. Counting how many people recognise the song would tell you very little about how many followed the link to learn CPR. Those are two separate outcomes.
+The campaign shows how outreach can initiate a conversation with the wider public. Its first job is to make the subject easy to talk about. Its second is to give people somewhere to go next. Counting how many people recognise the song would tell you very little about how many followed the link to learn CPR. Those are two separate outcomes.
 
-There is a lesson in that for anyone trying to teach something practical. A catchy association can give a learner an entry point. Whether it helps them act depends on what they learn after the tune has got their attention.
+There is a lesson in that for anyone trying to teach something practical. A memorable association can give a learner an entry point. Whether it helps them act depends on what they learn once the tune has caught their attention.
 
 === Core before you read ===
 

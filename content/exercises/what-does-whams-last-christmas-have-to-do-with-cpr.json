@@ -396,36 +396,36 @@
       ],
       "pre": [
         {
+          "t": "application",
+          "d": "a practical use for a thing or idea"
+        },
+        {
+          "t": "identifiable",
+          "d": "possible to recognise or tell apart from others"
+        },
+        {
           "t": "retrieve",
-          "d": "to get something back from memory or storage"
+          "d": "bring information back into your conscious memory"
         },
         {
-          "t": "seasonal",
-          "d": "connected with a particular time of year"
+          "t": "anchored in",
+          "d": "firmly connected to something already in place"
         },
         {
-          "t": "directs",
-          "d": "sends or guides someone towards a place"
+          "t": "signposts",
+          "d": "shows people where to find further help or information"
         },
         {
-          "t": "attached",
-          "d": "joined to something or connected with it"
+          "t": "initiate",
+          "d": "cause something to begin or take place"
         },
         {
-          "t": "catchy",
-          "d": "pleasant and easy to remember"
+          "t": "association",
+          "d": "a mental link between two separate things"
         },
         {
-          "t": "practical",
-          "d": "useful in real situations, not only in theory"
-        },
-        {
-          "t": "tempo",
-          "d": "the speed of a piece of music"
-        },
-        {
-          "t": "entry",
-          "d": "the way in to something, or the first step"
+          "t": "no guarantee",
+          "d": "no assurance that a particular result will follow"
         }
       ],
       "focus": {

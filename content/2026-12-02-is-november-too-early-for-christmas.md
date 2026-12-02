@@ -35,13 +35,13 @@ Some families work around people coming home for Christmas. Others pick a date t
 
 === Advanced ===
 
-Every November, someone says Christmas has started earlier than ever. This year, The Guardian found some figures to give that complaint a firmer footing. Christmas tree purchases at Royal Horticultural Society plant centres rose 31.6% year on year in the first week of sales, after a rise the previous year. The report also pointed to an early appetite for festive food and music.
+Every November, someone says Christmas has started earlier than ever. This year, The Guardian found some figures to give that complaint firmer empirical footing. Christmas tree purchases at Royal Horticultural Society plant centres rose 31.6% year on year in the first week of sales, after a rise the previous year. The report also pointed to an early appetite for festive food and music.
 
-That is evidence about transactions at a particular retailer. It is also an imperfect proxy for a national change in behaviour. Tree sales can reflect an earlier decision to buy even when households plan to mark the occasion at exactly the same time as before. An early purchase can be an act of forward planning. Putting lights on it is a separate choice.
+That is evidence about transactions at a particular retailer. It is an imperfect proxy for a national change in behaviour. Tree sales may register an earlier buying decision even when households plan to mark the occasion at exactly the same time as before. An early purchase can reflect foresight. Buying early and putting lights on it early are not one and the same.
 
-Other accounts help fill in the picture. One seller told the newspaper that shoppers were bringing trees home earlier. It is useful anecdotal evidence from someone familiar with the trade. A broader study might track the first date trees were put up, compare several years and ask whether people had bought the tree in advance.
+Other accounts lend the figures context. One seller told the newspaper that shoppers were bringing trees home earlier. It is useful anecdotal evidence from someone familiar with the trade. A broader study might document the first date trees were put up, compare the dates against earlier years and ask whether people had bought the tree in advance.
 
-The practical limit is that a cut tree is perishable. The RHS's chief horticulturist put its indoor life at about four weeks with care. Decorations last much longer, and a playlist can start again at any time. A household may therefore observe several different start dates for the same holiday without giving the matter much thought.
+The practical limit is that a cut tree is perishable. The RHS's chief horticulturist put its indoor life at about four weeks with care. Decorations last much longer, and a playlist can start again at any time. A household may therefore observe several different start dates for the same holiday without giving the matter conscious deliberation.
 
 The article can be read as a story about retail as much as festive observance. Retailers count the point when someone chooses to spend money. Families have their own markers, from the day relatives arrive to the first song they actively want to hear.
 

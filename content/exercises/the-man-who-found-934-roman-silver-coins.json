@@ -453,36 +453,36 @@
       ],
       "pre": [
         {
-          "t": "specimen",
-          "d": "one example of something, taken to show what the others are like"
+          "t": "unearthed",
+          "d": "found and removed something buried in the ground"
         },
         {
-          "t": "vessel",
-          "d": "a container for liquid, such as a jar or bowl"
+          "t": "outlasting",
+          "d": "continuing to exist after something else has ended"
         },
         {
-          "t": "excavation",
-          "d": "the careful digging of the ground to find old things"
+          "t": "ascertain",
+          "d": "find out something with a reasonable degree of certainty"
         },
         {
-          "t": "plausible",
-          "d": "seeming likely to be true"
+          "t": "offers some insight",
+          "d": "helps people understand part of an issue"
         },
         {
-          "t": "legionary",
-          "d": "a soldier in the ancient Roman army"
+          "t": "convey",
+          "d": "make an idea clear to other people"
         },
         {
-          "t": "circulation",
-          "d": "the movement of money from one person to another"
+          "t": "intriguing",
+          "d": "interesting because it raises questions without obvious answers"
         },
         {
-          "t": "displacement",
-          "d": "being forced to leave your home or land"
+          "t": "deemed",
+          "d": "considered something to have a particular quality"
         },
         {
-          "t": "deposit",
-          "d": "an amount of something left or placed in one spot"
+          "t": "come to light",
+          "d": "been discovered or revealed after being hidden"
         }
       ],
       "focus": {

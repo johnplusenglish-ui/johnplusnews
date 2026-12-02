@@ -453,36 +453,36 @@
       ],
       "pre": [
         {
-          "t": "perceived",
-          "d": "seen or understood in a particular way"
+          "t": "debilitating",
+          "d": "making someone feel too exhausted to function normally"
         },
         {
-          "t": "fatigued",
-          "d": "very tired"
+          "t": "emerging evidence",
+          "d": "research findings that are beginning to become available"
         },
         {
-          "t": "emerging",
-          "d": "just starting to appear or become known"
+          "t": "no scope",
+          "d": "no room or opportunity for an action"
         },
         {
-          "t": "agency",
-          "d": "the power to act and make your own choices"
+          "t": "different proposition",
+          "d": "a situation that needs to be considered differently"
         },
         {
-          "t": "structural",
-          "d": "connected with how something is built or organised"
+          "t": "dilemma",
+          "d": "a difficult situation with no easy choice"
         },
         {
-          "t": "disengagement",
-          "d": "losing interest or involvement"
+          "t": "an unrewarding job",
+          "d": "work that offers little satisfaction or sense of achievement"
         },
         {
-          "t": "sustainable",
-          "d": "able to continue without causing harm or exhaustion"
+          "t": "do the heavy lifting",
+          "d": "take on most of a difficult job"
         },
         {
-          "t": "inconvenience",
-          "d": "a small problem that causes trouble or annoyance"
+          "t": "enforced disengagement",
+          "d": "being made to remain detached from meaningful activity"
         }
       ],
       "focus": {

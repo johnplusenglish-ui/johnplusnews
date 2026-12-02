@@ -52,7 +52,7 @@
         "kind": "verb",
         "items": [
           {
-            "s": "Dictionary.com ____ “maxxing” as its word of the year for 2026.",
+            "s": "Dictionary.com ____ \"maxxing\" as its word of the year for 2026.",
             "cue": "choose",
             "a": "chose|has chosen"
           },
@@ -82,12 +82,12 @@
         {
           "s": "Hudson's new word, minning, means doing something less, or not at all.",
           "a": "T",
-          "why": "The text says: “you do it less, or not at all.”"
+          "why": "The text says: \"you do it less, or not at all.\""
         },
         {
           "s": "Jennifer Donnelly says that health is something you can finish improving.",
           "a": "F",
-          "why": "The text says the opposite: “Health, sleep, friendships and habits are not tasks you complete.”"
+          "why": "The text says the opposite: \"Health, sleep, friendships and habits are not tasks you complete.\""
         },
         {
           "s": "Daria Bahtina has invented a maxxing word of her own.",
@@ -97,12 +97,12 @@
         {
           "s": "Bahtina says people understand a new maxxing word even if they have never heard it before.",
           "a": "T",
-          "why": "The text says: “people will still know what you mean straight away.”"
+          "why": "The text says: \"people will still know what you mean straight away.\""
         },
         {
           "s": "The text says that Hudson's column has started a big movement.",
           "a": "F",
-          "why": "The text says: “It is only a joke column, not a movement.”"
+          "why": "The text says: \"It is only a joke column, not a movement.\""
         }
       ],
       "pre": [
@@ -255,12 +255,12 @@
         {
           "s": "Dictionary.com compared August 2026 with a 2025 monthly average to show how fast maxxing was growing.",
           "a": "T",
-          "why": "The text says: “by August 2026 the term was appearing in digital media 19 times as often as its monthly average in 2025.”"
+          "why": "The text says: \"by August 2026 the term was appearing in digital media 19 times as often as its monthly average in 2025.\""
         },
         {
           "s": "Kelly Wright believes maxxing will disappear because middle-aged people have adopted it.",
           "a": "F",
-          "why": "The text says she suspects it will stay: “that usually kills the cool without killing the word.”"
+          "why": "The text says she suspects it will stay: \"that usually kills the cool without killing the word.\""
         },
         {
           "s": "Polly Hudson has stopped using maxxing words in her own life.",
@@ -270,12 +270,12 @@
         {
           "s": "Donnelly's concern is that the language treats parts of life as things that can be completed.",
           "a": "T",
-          "why": "The text says: “The language implies an endpoint.”"
+          "why": "The text says: \"The language implies an endpoint.\""
         },
         {
           "s": "The text suggests the minning column was based on research into how many people have given up self-improvement.",
           "a": "F",
-          "why": "The text says: “Minning is one writer's joke, not a trend anybody has measured.”"
+          "why": "The text says: \"Minning is one writer's joke, not a trend anybody has measured.\""
         }
       ],
       "pre": [
@@ -428,61 +428,61 @@
         {
           "s": "The article suggests that the speed of the parody says something about how readers feel about the suffix.",
           "a": "T",
-          "why": "The text says the speed of the parody is “itself a finding of sorts” because readers are “already tired of it.”"
+          "why": "The text says the speed of the parody is \"itself a finding of sorts\" because readers are \"already tired of it.\""
         },
         {
           "s": "According to the text, Hudson's column offers measured evidence that people have started minning.",
           "a": "F",
-          "why": "The text says: “Nobody is minning: there are no figures and no interviewed practitioners.”"
+          "why": "The text says: \"Nobody is minning: there are no figures and no interviewed practitioners.\""
         },
         {
-          "s": "Johnson predicts that maxxing will outlast the suffix “-gate”.",
+          "s": "Johnson predicts that maxxing will outlast the suffix \"-gate\".",
           "a": "N",
-          "why": "Not stated. Johnson only says that “-licious” faded while “-gate” did not."
+          "why": "Not stated. Johnson only says that \"-licious\" faded while \"-gate\" did not."
         },
         {
           "s": "Wright's reasoning suggests that adoption by brands and middle-aged people does not necessarily end a word's life.",
           "a": "T",
-          "why": "The text says this is “normally a terminal diagnosis for cool but an excellent one for survival.”"
+          "why": "The text says this is \"normally a terminal diagnosis for cool but an excellent one for survival.\""
         },
         {
           "s": "The writer thinks that optimisation language is harmful in every situation.",
           "a": "F",
-          "why": "The text says it is “useful when a problem genuinely has a solution.”"
+          "why": "The text says it is \"useful when a problem genuinely has a solution.\""
         }
       ],
       "pre": [
         {
-          "t": "ancestor",
-          "d": "an earlier form of something that came before it"
+          "t": "unambiguous",
+          "d": "clear enough to leave little room for doubt"
         },
         {
-          "t": "suffix",
-          "d": "letters added to the end of a word"
+          "t": "weighs",
+          "d": "considers evidence carefully before making a decision"
         },
         {
-          "t": "surveillance",
-          "d": "close watching of someone or something, often all the time"
+          "t": "portability",
+          "d": "the ease of transferring a pattern between contexts"
         },
         {
-          "t": "idealised",
-          "d": "shown as better or more perfect than it really is"
+          "t": "send-up",
+          "d": "a joke that makes fun of something familiar"
         },
         {
-          "t": "wordplay",
-          "d": "clever or funny use of words and their meanings"
+          "t": "longevity",
+          "d": "the ability to survive or stay relevant"
         },
         {
-          "t": "collectively",
-          "d": "all together, as a group"
+          "t": "work to our advantage",
+          "d": "produce a favourable result for us"
         },
         {
-          "t": "durable",
-          "d": "able to last for a long time"
+          "t": "corrosive",
+          "d": "gradually damaging the way people think or feel"
         },
         {
-          "t": "terminal",
-          "d": "leading to the end of something"
+          "t": "durable question",
+          "d": "an issue likely to remain relevant over time"
         }
       ],
       "focus": {

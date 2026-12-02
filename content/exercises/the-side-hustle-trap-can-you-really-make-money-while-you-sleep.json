@@ -453,36 +453,36 @@
       ],
       "pre": [
         {
+          "t": "self-sustaining",
+          "d": "able to continue operating with little outside input"
+        },
+        {
+          "t": "inherently dubious",
+          "d": "questionable because of its basic nature"
+        },
+        {
+          "t": "portrayed",
+          "d": "represented in a particular way to other people"
+        },
+        {
           "t": "counterweight",
-          "d": "something that balances or reduces the effect of another thing"
+          "d": "something that offsets the influence of another thing"
         },
         {
-          "t": "aspiration",
-          "d": "a strong hope of achieving something"
+          "t": "markedly",
+          "d": "to an extent that is clearly noticeable"
         },
         {
-          "t": "gulf",
-          "d": "a very large difference between two things"
+          "t": "cut both ways",
+          "d": "have favourable and unfavourable effects"
         },
         {
-          "t": "complication",
-          "d": "something that makes a situation harder or more confusing"
+          "t": "Costs mount",
+          "d": "expenses grow steadily over a period of time"
         },
         {
-          "t": "undermines",
-          "d": "weakens something gradually"
-        },
-        {
-          "t": "modest",
-          "d": "fairly small in size or amount"
-        },
-        {
-          "t": "prominent",
-          "d": "well known and important"
-        },
-        {
-          "t": "documented",
-          "d": "recorded in detail with evidence"
+          "t": "more lucrative",
+          "d": "likely to bring in more money or profit"
         }
       ],
       "focus": {

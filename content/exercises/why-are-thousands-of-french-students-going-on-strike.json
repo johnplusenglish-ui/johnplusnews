@@ -453,36 +453,36 @@
       ],
       "pre": [
         {
-          "t": "infrastructure",
-          "d": "the basic buildings and systems that a place needs"
+          "t": "disrepair",
+          "d": "poor condition caused by a lack of maintenance"
+        },
+        {
+          "t": "focal point",
+          "d": "a central concern that attracts attention and activity"
+        },
+        {
+          "t": "suspends lessons",
+          "d": "temporarily stops classes that would normally take place"
+        },
+        {
+          "t": "an abstraction",
+          "d": "an idea considered separately from its practical effects"
+        },
+        {
+          "t": "alleviate",
+          "d": "make a problem or difficulty less severe"
         },
         {
           "t": "stopgap",
-          "d": "a short-term solution used until a better one comes"
-        },
-        {
-          "t": "expenditure",
-          "d": "the money that a government or group spends"
-        },
-        {
-          "t": "paradox",
-          "d": "a situation that seems to contradict itself"
-        },
-        {
-          "t": "confrontations",
-          "d": "angry, sometimes violent meetings between opposing groups"
-        },
-        {
-          "t": "embody",
-          "d": "to be a clear example of an idea"
+          "d": "used for a short time until something better is arranged"
         },
         {
           "t": "constraint",
-          "d": "something that limits what you can do"
+          "d": "a limit on what someone is able to do"
         },
         {
-          "t": "underinvestment",
-          "d": "a failure to spend enough money over a long period"
+          "t": "status quo",
+          "d": "the way things are currently organised or done"
         }
       ],
       "focus": {

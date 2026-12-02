@@ -35,13 +35,13 @@ A decoration can be an eyesore to one person and a joyful landmark to another. Y
 
 === Advanced ===
 
-São Paulo's Christmas ornaments gave people something to talk about. On Paulista Avenue, images of Santa and stockings drew ridicule from residents who thought the pieces looked like children's drawings on cardboard. Social media widened the audience for the jokes. The mayor ordered the decorations removed. Had the row stopped with the order, it might have been remembered as a bad week for the city's design choices.
+São Paulo's Christmas ornaments became a talking point. On Paulista Avenue, images of Santa and stockings drew ridicule from residents who thought the pieces looked like children's drawings on cardboard. Social media amplified the jokes. The mayor ordered the removal of the decorations. Had the row stopped with the order, it might have gone down as a bad week for the city's design choices.
 
-On 30 November, prosecutors opened a civil inquiry into the contracts for the city's Christmas decorations, according to Agência Brasil. A question was whether a company involved was already required under an existing contract to supply decorations. That is a matter of procurement oversight. The contractual arrangements were still under examination when the reports appeared.
+On 30 November, prosecutors opened a civil inquiry into the contracts for the city's Christmas decorations, according to Agência Brasil. A question was whether a company involved was already required under an existing contract to supply decorations. That is a matter of procurement oversight. The contractual arrangements were still being assessed when the reports appeared.
 
-The quality of a festive display is a judgement people can reasonably disagree about. Whether a contractor delivered what was specified is a question that can be examined against documents and photographs. Ricardo Nunes said he had not liked the ornaments either. A discrepancy between an approved design and what eventually appeared would help explain why particular pieces drew criticism.
+The quality of a festive display is a subjective judgement on which people can reasonably differ. Whether a contractor delivered what had been stipulated is a question that can be examined against documents and photographs. Ricardo Nunes said he had not liked the ornaments either. A discrepancy between an approved design and what materialised would help explain why particular pieces drew criticism.
 
-Public outcry can bring routine spending decisions into view. It can also encourage people to jump straight from a mocked photograph to a claim about what happened behind the scenes. The interesting evidence lies between them: what was agreed, what was delivered, and what scrutiny was in place when the work was signed off.
+Public outcry can bring routine spending decisions into focus. It can also encourage people to leap straight from a mocked photograph to a claim about what happened behind the scenes. The interesting evidence concerns what was agreed, what was delivered, and what scrutiny preceded sign-off.
 
 For a city, accountability sometimes begins with a simple demand from the public. Show us what we paid for. That demand would still make sense if the decorations had been popular.
 

@@ -453,36 +453,36 @@
       ],
       "pre": [
         {
-          "t": "frail",
-          "d": "weak and not in good health, usually because of age"
+          "t": "protracted",
+          "d": "continuing for longer than usual or expected"
         },
         {
-          "t": "tenancy",
-          "d": "the right to live in a rented home"
+          "t": "far-reaching",
+          "d": "affecting many people, places or issues"
         },
         {
-          "t": "favourable",
-          "d": "good for you; giving you an advantage"
+          "t": "lucrative",
+          "d": "bringing in a large amount of money"
         },
         {
-          "t": "stakes",
-          "d": "what can be won or lost in a situation"
+          "t": "provoked widespread outrage",
+          "d": "caused many people to react with anger"
+        },
+        {
+          "t": "withdraws",
+          "d": "takes something out of use or circulation"
+        },
+        {
+          "t": "press for",
+          "d": "urge others to make something happen"
+        },
+        {
+          "t": "bear the brunt",
+          "d": "suffer the worst effects of something difficult"
         },
         {
           "t": "struck a nerve",
-          "d": "upset people because it touched a sensitive subject"
-        },
-        {
-          "t": "displacement",
-          "d": "being forced to leave the place where you live"
-        },
-        {
-          "t": "incentive",
-          "d": "something that encourages you to do something"
-        },
-        {
-          "t": "remedies",
-          "d": "ways of solving a problem"
+          "d": "provoked a strong reaction about a sensitive issue"
         }
       ],
       "focus": {

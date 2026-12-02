@@ -453,36 +453,36 @@
       ],
       "pre": [
         {
-          "t": "archipelago",
-          "d": "a group of islands close together"
+          "t": "negate",
+          "d": "make the effect or significance of something disappear"
         },
         {
-          "t": "unauthorised",
-          "d": "done without official permission"
+          "t": "in light of",
+          "d": "while taking a particular factor into account"
         },
         {
-          "t": "consistently",
-          "d": "in the same way every time"
+          "t": "uncontacted",
+          "d": "never reached by the outside world"
         },
         {
-          "t": "scenery",
-          "d": "the background of a place or story, seen but not really thought about"
+          "t": "indigenous",
+          "d": "belonging naturally to a particular place"
         },
         {
-          "t": "consent",
-          "d": "permission to do something, freely given"
-        },
-        {
-          "t": "intrusion",
-          "d": "entering a place or situation where you are not wanted"
-        },
-        {
-          "t": "novelty",
-          "d": "the quality of being new and unusual"
+          "t": "disregarded",
+          "d": "treated as though they did not matter"
         },
         {
           "t": "agency",
-          "d": "the ability to make your own choices and act on them"
+          "d": "the ability to make and act on choices"
+        },
+        {
+          "t": "intrusion",
+          "d": "an unwelcome entry into a space"
+        },
+        {
+          "t": "unsolicited approach",
+          "d": "an attempt at contact that nobody invited"
         }
       ],
       "focus": {

@@ -453,36 +453,36 @@
       ],
       "pre": [
         {
-          "t": "circadian",
-          "d": "following the body's natural cycle of about 24 hours"
+          "t": "encompass",
+          "d": "include several different features within a single category"
         },
         {
-          "t": "serotonin",
-          "d": "a chemical in the brain linked to mood"
+          "t": "account for",
+          "d": "provide a reason why something happens or varies"
         },
         {
-          "t": "recurrent",
-          "d": "happening again and again"
+          "t": "extrapolated",
+          "d": "extended beyond the people or conditions directly studied"
         },
         {
-          "t": "persistent",
-          "d": "lasting for a long time without going away"
+          "t": "prolonged sleep",
+          "d": "sleeping for a longer period than is usual"
         },
         {
-          "t": "ancestry",
-          "d": "the family background and origins of a person"
+          "t": "their own account",
+          "d": "what people said about their own experience"
         },
         {
-          "t": "mechanisms",
-          "d": "the processes by which something happens"
+          "t": "contributing factor",
+          "d": "one element that helps bring something about"
         },
         {
-          "t": "subgroup",
-          "d": "a smaller group within a larger group"
+          "t": "definitive answer",
+          "d": "a final explanation that settles a question"
         },
         {
-          "t": "profile",
-          "d": "a set of features that together describe someone"
+          "t": "call into question",
+          "d": "give people a reason to doubt something"
         }
       ],
       "focus": {

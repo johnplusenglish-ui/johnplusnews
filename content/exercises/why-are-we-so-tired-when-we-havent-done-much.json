@@ -453,36 +453,36 @@
       ],
       "pre": [
         {
-          "t": "exertion",
-          "d": "hard physical or mental effort"
+          "t": "sustained attention",
+          "d": "concentration maintained over a long period of time"
         },
         {
-          "t": "alters",
-          "d": "changes something, often only slightly"
+          "t": "taxing",
+          "d": "requiring considerable effort and energy to get through"
+        },
+        {
+          "t": "cognitive exertion",
+          "d": "the effort involved in demanding mental activity"
+        },
+        {
+          "t": "more qualified",
+          "d": "expressed with greater care about limits and conditions"
         },
         {
           "t": "depletion",
-          "d": "using something up until little is left"
+          "d": "a reduction in the supply of something available"
         },
         {
-          "t": "attribute",
-          "d": "to say that something is caused by something else"
+          "t": "generalised",
+          "d": "extended from a small group to other people"
         },
         {
-          "t": "institutions",
-          "d": "large organisations such as schools, hospitals and companies"
+          "t": "dismissed as routine",
+          "d": "treated as ordinary and undeserving of further attention"
         },
         {
-          "t": "implications",
-          "d": "things that may follow from a fact or decision"
-        },
-        {
-          "t": "mechanism",
-          "d": "the way that something works or happens"
-        },
-        {
-          "t": "sustained",
-          "d": "continuing for a long time without a break"
+          "t": "all-purpose explanation",
+          "d": "a single account applied to many different situations"
         }
       ],
       "focus": {

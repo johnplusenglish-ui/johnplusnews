@@ -453,36 +453,36 @@
       ],
       "pre": [
         {
+          "t": "relentless process",
+          "d": "an activity that continues with little or no relief"
+        },
+        {
+          "t": "more restrained approach",
+          "d": "a way of proceeding with more deliberate limits"
+        },
+        {
+          "t": "prompts scrutiny of",
+          "d": "leads to close examination of something"
+        },
+        {
           "t": "precedents",
-          "d": "earlier cases that are used as an example for later ones"
+          "d": "earlier examples of a similar policy or practice"
         },
         {
-          "t": "demographic",
-          "d": "about the make-up and size of a population"
+          "t": "broader implications",
+          "d": "effects or meanings that extend beyond the immediate case"
         },
         {
-          "t": "algorithm",
-          "d": "a set of rules a computer follows to solve a problem"
+          "t": "stand in for",
+          "d": "take the place of someone or something else"
         },
         {
-          "t": "aspirations",
-          "d": "strong hopes of achieving something in life"
+          "t": "intrusive",
+          "d": "unwelcome because it enters someone's private life"
         },
         {
-          "t": "marketplace",
-          "d": "a place or system where things are bought and sold"
-        },
-        {
-          "t": "fatigue",
-          "d": "a state of being very tired"
-        },
-        {
-          "t": "pilot",
-          "d": "a small trial of a new scheme before wider use"
-        },
-        {
-          "t": "maximise",
-          "d": "make something as large or as great as possible"
+          "t": "remains unproven",
+          "d": "has not yet been established by evidence"
         }
       ],
       "focus": {

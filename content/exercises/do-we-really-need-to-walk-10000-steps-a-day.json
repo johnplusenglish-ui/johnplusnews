@@ -453,36 +453,36 @@
       ],
       "pre": [
         {
-          "t": "baseline",
-          "d": "the starting level that later results are compared with"
+          "t": "near miss",
+          "d": "a result that falls just short of a target"
         },
         {
-          "t": "underlying",
-          "d": "present, but not obvious at first"
+          "t": "originated in",
+          "d": "started in a particular place or activity"
         },
         {
-          "t": "diminishing",
-          "d": "getting smaller step by step"
+          "t": "diminishing returns",
+          "d": "progressively smaller benefits for the same extra effort"
         },
         {
-          "t": "methodological",
-          "d": "to do with the way research is carried out"
+          "t": "a far cry",
+          "d": "something very different in nature or effect"
         },
         {
-          "t": "universal",
-          "d": "meant to apply to everyone"
+          "t": "distils",
+          "d": "reduces something complex to its most basic elements"
         },
         {
-          "t": "intensity",
-          "d": "how strong or hard something is"
+          "t": "registers",
+          "d": "detects or records information about something"
         },
         {
-          "t": "representation",
-          "d": "a way of showing or describing something"
+          "t": "exclusionary",
+          "d": "likely to leave some people unable to participate"
         },
         {
-          "t": "drawback",
-          "d": "a disadvantage or problem with something"
+          "t": "sustained movement",
+          "d": "physical activity that continues over time"
         }
       ],
       "focus": {

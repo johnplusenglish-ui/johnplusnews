@@ -453,36 +453,36 @@
       ],
       "pre": [
         {
-          "t": "stigma",
-          "d": "a feeling that something is shameful, held by other people"
+          "t": "yielded",
+          "d": "produced as a tangible result or effect"
         },
         {
-          "t": "provision",
-          "d": "the supply of a service or something people need"
+          "t": "clinical outcome",
+          "d": "a change in health recorded after treatment"
         },
         {
-          "t": "distress",
-          "d": "great worry, sadness or pain"
+          "t": "heightened distress",
+          "d": "a greater degree of emotional pain or suffering"
         },
         {
-          "t": "diagnosis",
-          "d": "a doctor's decision about what illness someone has"
+          "t": "disentangle",
+          "d": "separate things that are bound up with one another"
         },
         {
-          "t": "practitioner",
-          "d": "a person who works in a profession such as medicine or therapy"
+          "t": "bore in silence",
+          "d": "endured something difficult without speaking about it"
         },
         {
-          "t": "workforce",
-          "d": "all the people who are able to do a particular kind of work"
+          "t": "oversimplify",
+          "d": "make a complex matter seem misleadingly simple"
         },
         {
-          "t": "transformation",
-          "d": "a complete change in the way something looks or works"
+          "t": "masquerading as",
+          "d": "presenting itself as something it really is not"
         },
         {
-          "t": "imported",
-          "d": "brought in from somewhere else"
+          "t": "hinges on",
+          "d": "depends on something else happening or being available"
         }
       ],
       "focus": {

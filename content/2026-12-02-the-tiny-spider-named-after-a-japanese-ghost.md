@@ -37,15 +37,15 @@ The ghostly namesake is the Dorotabō, a muddy creature with one eye in Japanese
 
 === Advanced ===
 
-Put a mud-covered spider in a photograph and your eye can search for its outline. Put the same spider back in a patch of leaf litter and the outline almost disappears. The new Thai species Cryptothele dorotabo is a neat example of what makes a cryptic animal hard to notice and an appealing subject for a taxonomic paper once it has been collected.
+Show a mud-covered spider in a photograph and your eye can pick out its outline. Put the same spider back in a patch of leaf litter and the outline is almost imperceptible. The new Thai species Cryptothele dorotabo is an apt illustration of what makes a cryptic animal hard to notice and an appealing subject for a taxonomic paper once it has been collected.
 
-Researchers examining leaf-litter material described the species in ZooKeys in late November, though only the Phuket specimens could be assigned to it. As other members of the genus do, this spider carries dirt on its body. The covering makes it resemble the substrate. To identify and describe it, scientists had to look beyond that superficial resemblance and document features of its morphology.
+Researchers examining leaf-litter material described the species in ZooKeys in late November, though only the Phuket specimens could be attributed to it. As other members of the genus do, this spider carries dirt on its body. The covering allows it to blend into the substrate. To identify and describe it, scientists had to look beyond that superficial resemblance and document features of its morphology.
 
-The paper also establishes a formal record of the genus Cryptothele in Thailand. That is a statement about documented distribution. The country's borders did not suddenly become the edge of the spider's range. A record says where researchers have confirmed a finding, and a later survey can extend that picture.
+The paper also establishes a formal record of the genus Cryptothele in Thailand. That is a statement about documented distribution. The country's borders do not thereby delimit the spider's range. A record says where researchers have confirmed a finding, and a later survey can extend that picture.
 
-The second part of the name takes the story to Japan. The Dorotabō, its namesake, is a mud-covered, one-eyed figure associated with rice fields. The reference gives readers a way to picture a spider whose ordinary defence is to be hard to picture in its surroundings.
+The second part of the name takes the story to Japan. The Dorotabō, its namesake, is a mud-covered, one-eyed figure associated with rice fields. The reference gives readers a way to picture a spider whose usual defence is to remain inconspicuous in its surroundings.
 
-The photographs and the name are likely to do different jobs. The name helps people remember which spider they read about, while the description gives another researcher something to check. A small animal can become much easier to talk about once it has both.
+The photographs and the name are likely to serve distinct purposes. The name helps people remember which spider they read about, while the description gives another researcher something to check. A small animal can become much easier to talk about once it has both.
 
 === Core before you read ===
 

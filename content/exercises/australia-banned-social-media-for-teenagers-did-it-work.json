@@ -453,36 +453,36 @@
       ],
       "pre": [
         {
-          "t": "dilemma",
-          "d": "a difficult choice where every option has a problem"
+          "t": "far-reaching intervention",
+          "d": "an action that could have wide effects"
         },
         {
-          "t": "intervention",
-          "d": "an action taken to change a situation"
+          "t": "grapple with",
+          "d": "try hard to deal with a difficulty"
         },
         {
-          "t": "premature",
-          "d": "happening too early, before enough is known"
+          "t": "breathing space",
+          "d": "a short period of relief from pressure"
+        },
+        {
+          "t": "sever",
+          "d": "break a relationship or connection completely"
+        },
+        {
+          "t": "quandary",
+          "d": "a difficult situation with no easy choice"
+        },
+        {
+          "t": "initial implementation",
+          "d": "the early stages of putting rules into practice"
+        },
+        {
+          "t": "jumping the gun",
+          "d": "drawing a conclusion before enough evidence is available"
         },
         {
           "t": "futility",
-          "d": "the fact that something has no chance of working"
-        },
-        {
-          "t": "assurance",
-          "d": "checking or confirming that something is true"
-        },
-        {
-          "t": "designated",
-          "d": "officially chosen for a particular purpose"
-        },
-        {
-          "t": "implementation",
-          "d": "the process of putting a plan into action"
-        },
-        {
-          "t": "excessive",
-          "d": "much more than is reasonable or needed"
+          "d": "the fact that an effort has no useful effect"
         }
       ],
       "focus": {

@@ -453,36 +453,36 @@
       ],
       "pre": [
         {
-          "t": "fragmented",
-          "d": "broken into separate parts that do not fit together"
+          "t": "explicit terms",
+          "d": "conditions that are clearly stated and understood"
         },
         {
-          "t": "dependable",
-          "d": "able to be trusted to do what is promised"
+          "t": "readily apparent",
+          "d": "easy to see or understand without much effort"
         },
         {
-          "t": "scarce",
-          "d": "hard to find because there is not enough"
+          "t": "transparent",
+          "d": "open and easy for everyone involved to understand"
         },
         {
-          "t": "commodity",
-          "d": "something that can be bought and sold"
+          "t": "candour",
+          "d": "honesty about matters people might prefer to avoid"
         },
         {
-          "t": "romanticise",
-          "d": "to make something seem better or more attractive than it is"
+          "t": "fraught with complications",
+          "d": "full of difficulties that require careful handling"
         },
         {
-          "t": "undervalue",
-          "d": "to treat as less important or valuable than it is"
+          "t": "exacerbate",
+          "d": "make an existing difficulty or unfairness worse"
         },
         {
-          "t": "clarity",
-          "d": "the quality of being clear and easy to understand"
+          "t": "warrants closer attention",
+          "d": "deserves to be looked at more carefully"
         },
         {
-          "t": "inequalities",
-          "d": "unfair differences in wealth, chances or power"
+          "t": "scarce commodity",
+          "d": "something valuable that is difficult to find"
         }
       ],
       "focus": {

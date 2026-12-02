@@ -453,36 +453,36 @@
       ],
       "pre": [
         {
+          "t": "passed judgement",
+          "d": "made a decision about how good something was"
+        },
+        {
+          "t": "discrepancy",
+          "d": "a difference between things that ought to correspond"
+        },
+        {
           "t": "infer",
-          "d": "to work out something from evidence, not from being told"
+          "d": "draw a conclusion from information available indirectly"
         },
         {
-          "t": "retrospective",
-          "d": "looking back at something that has already happened"
+          "t": "at face value",
+          "d": "as it appears without making further checks"
         },
         {
-          "t": "universally",
-          "d": "by everyone, everywhere"
+          "t": "authoritative verdict",
+          "d": "a judgement that appears reliable and definitive"
         },
         {
-          "t": "quantified",
-          "d": "measured and turned into numbers"
+          "t": "hinder",
+          "d": "make an activity or process more difficult"
         },
         {
-          "t": "fatigue",
-          "d": "a feeling of being very tired"
+          "t": "disproportionate",
+          "d": "greater than a particular situation or problem warrants"
         },
         {
-          "t": "algorithm",
-          "d": "a set of rules a computer follows to reach a result"
-        },
-        {
-          "t": "variations",
-          "d": "small changes or differences from one time to another"
-        },
-        {
-          "t": "dismissing",
-          "d": "deciding that something is not worth considering"
+          "t": "semblance",
+          "d": "an outward appearance that may not reflect reality"
         }
       ],
       "focus": {

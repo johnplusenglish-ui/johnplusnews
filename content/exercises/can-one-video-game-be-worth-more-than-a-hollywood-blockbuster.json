@@ -453,36 +453,36 @@
       ],
       "pre": [
         {
-          "t": "retail",
-          "d": "relating to the sale of goods directly to the public"
+          "t": "put a figure",
+          "d": "gave a numerical value to something previously unquantified"
         },
         {
-          "t": "boxed",
-          "d": "sold as a physical copy in a package, not downloaded"
+          "t": "hailed as",
+          "d": "described publicly as especially good or important"
         },
         {
-          "t": "pre-orders",
-          "d": "purchases made before a product is released"
+          "t": "remains unverified by",
+          "d": "has yet to be checked by somebody else"
         },
         {
-          "t": "blockbuster",
-          "d": "a film or product that is hugely successful"
+          "t": "took in",
+          "d": "received a particular amount in sales or revenue"
         },
         {
-          "t": "analyst",
-          "d": "an expert who studies information and gives opinions on it"
+          "t": "warrants a caveat",
+          "d": "needs a qualification to avoid being misunderstood"
         },
         {
-          "t": "parent",
-          "d": "a company that owns another company"
+          "t": "retains",
+          "d": "keeps something after the rest has been distributed"
         },
         {
-          "t": "rush",
-          "d": "a sudden period of great demand or activity"
+          "t": "diverges",
+          "d": "differs from another result or figure"
         },
         {
-          "t": "rated",
-          "d": "given an official classification, such as by age"
+          "t": "by no means",
+          "d": "not at all or under any interpretation"
         }
       ],
       "focus": {

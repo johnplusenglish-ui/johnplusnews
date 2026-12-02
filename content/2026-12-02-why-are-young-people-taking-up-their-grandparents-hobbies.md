@@ -34,15 +34,15 @@ It is easy to imagine the first visit to a drop-in group as the hard part. After
 
 === Advanced ===
 
-The expression grandma core gives knitting, needlepoint and other traditional pastimes a new label. Axios's late-November report used it to describe a younger audience for those activities and games such as mahjong. There is a larger question behind the label. What makes someone who tries a traditional skill once keep showing up to do it with other people?
+The expression grandma core gives knitting, needlepoint and other long-established pastimes a new label. Axios's late-November report used it to characterise a younger audience for those activities and games such as mahjong. There is a larger question behind the label. What makes someone who tries a traditional skill once return regularly to do it with other people?
 
-PwC's US holiday survey offers self-reported intentions. Some 78% of its Gen Z respondents said they were prioritising screen-free gifts. Axios also pointed to increased orders on the wholesale marketplace Faire. Both stories are compatible with a resurgence. Neither figure shows how many people have begun to knit or continued a new hobby after the holidays. An anecdote from one club can show how a group works in practice without settling how common such groups are.
+PwC's US holiday survey offers self-reported intentions. Some 78% of its Gen Z respondents said they were prioritising screen-free gifts. Axios also pointed to increased orders on the wholesale marketplace Faire. Both accounts are consistent with a resurgence. Neither figure establishes how many people have begun to knit or continued a new hobby after the holidays. An anecdote from one club can show how a group works in practice without establishing how prevalent such groups are.
 
-A fashionable label can still be a useful entry point. Somebody might notice a craft through social media and then learn it in person. They may find an intergenerational exchange at home or meet peers at a café. In both cases the activity provides a reason to be in the room and a straightforward way to ask for help.
+A fashionable label can still be a useful entry point. Somebody might notice a craft through social media and then learn it in person. They may find an intergenerational exchange at home or meet peers at a café. In both cases the activity provides a reason to be in the room and a straightforward way to seek guidance.
 
-To measure sustained participation, follow a group over time. How many newcomers come back? Do they bring someone else? After six months, are they teaching others how to get started? Those questions would tell us more about uptake and staying power than a single holiday sales figure.
+To measure sustained participation, follow a group over time. How many newcomers come back? Do they bring someone else? After six months, are they teaching others how to get to grips with the basics? Those questions would tell us more about uptake and staying power than a single holiday sales figure.
 
-Perhaps the best clue is the second visit. By then the label has done its job. A person turns up again because they want to finish something or see someone.
+Perhaps the best clue is the second visit. By then the label has done its job. A person stops by again because they want to finish something or see someone.
 
 === Core before you read ===
 

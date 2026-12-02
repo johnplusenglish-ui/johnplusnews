@@ -453,36 +453,36 @@
       ],
       "pre": [
         {
-          "t": "motifs",
-          "d": "repeated shapes or images used in a design"
+          "t": "embody",
+          "d": "give a tangible form to an idea"
         },
         {
-          "t": "artefacts",
-          "d": "old objects made by people, often kept in museums"
+          "t": "reinterpret",
+          "d": "present something traditional in a new way"
         },
         {
-          "t": "replica",
-          "d": "an exact copy of something"
+          "t": "sits uneasily with",
+          "d": "does not fit comfortably with accepted ideas"
         },
         {
-          "t": "nostalgia",
-          "d": "a warm, slightly sad longing for the past"
+          "t": "encompasses",
+          "d": "includes a wide group of people or things"
         },
         {
-          "t": "commerce",
-          "d": "the buying and selling of goods"
+          "t": "reverence",
+          "d": "a feeling of deep respect for something"
         },
         {
-          "t": "monuments",
-          "d": "large structures built to remember a person or event"
+          "t": "at odds with",
+          "d": "in conflict or disagreement"
+        },
+        {
+          "t": "fall into disuse",
+          "d": "gradually stop being used in everyday life"
         },
         {
           "t": "conservation",
-          "d": "careful protection of old things so they last"
-        },
-        {
-          "t": "heritage",
-          "d": "traditions and history passed down from earlier times"
+          "d": "work that protects things from damage or loss"
         }
       ],
       "focus": {

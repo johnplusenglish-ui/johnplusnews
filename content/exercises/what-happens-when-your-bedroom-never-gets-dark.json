@@ -453,36 +453,36 @@
       ],
       "pre": [
         {
-          "t": "circadian",
-          "d": "following a natural cycle of about 24 hours"
+          "t": "filters through",
+          "d": "passes gradually through a material or small opening"
         },
         {
-          "t": "epidemiological",
-          "d": "to do with studying how health problems spread and what causes them in groups of people"
+          "t": "disregard",
+          "d": "give little or no attention to something"
+        },
+        {
+          "t": "disrupt",
+          "d": "interfere with something that usually follows a pattern"
+        },
+        {
+          "t": "reliable approximations",
+          "d": "estimates that are sufficiently close to actual values"
+        },
+        {
+          "t": "contend with",
+          "d": "cope with a difficult situation or competing demand"
         },
         {
           "t": "observational",
-          "d": "based on watching what happens, not on running an experiment"
+          "d": "based on watching, not on experiments"
         },
         {
-          "t": "prevalence",
-          "d": "how common something is in a group"
+          "t": "at face value",
+          "d": "as it seems without any further examination"
         },
         {
-          "t": "relative",
-          "d": "judged by comparing with something else"
-        },
-        {
-          "t": "disturbance",
-          "d": "something that interrupts or upsets sleep or rest"
-        },
-        {
-          "t": "mobility",
-          "d": "the ability to move around easily"
-        },
-        {
-          "t": "alter",
-          "d": "to change something a little"
+          "t": "plunging streets",
+          "d": "suddenly causing roads to be in darkness"
         }
       ],
       "focus": {

@@ -453,36 +453,36 @@
       ],
       "pre": [
         {
-          "t": "acquaintances",
-          "d": "people you know but are not close to"
+          "t": "a damper",
+          "d": "something that makes an experience less enjoyable"
         },
         {
-          "t": "goodwill",
-          "d": "friendly and helpful feelings between people"
+          "t": "informality",
+          "d": "the absence of strict rules or conventions"
         },
         {
-          "t": "obligation",
-          "d": "something you feel you must do"
+          "t": "unapologetically personal",
+          "d": "individual in outlook without any attempt to excuse it"
         },
         {
-          "t": "boundary",
-          "d": "a limit that shows what you will accept"
+          "t": "breed resentment",
+          "d": "cause feelings of anger about unfair treatment"
         },
         {
-          "t": "spontaneous",
-          "d": "done naturally, without planning"
+          "t": "exploitative",
+          "d": "unfairly benefiting from what someone else gives or does"
         },
         {
           "t": "explicit",
-          "d": "stated clearly, not just suggested"
+          "d": "clearly stated so others know what is meant"
         },
         {
-          "t": "independence",
-          "d": "being able to manage without help from others"
+          "t": "hinge",
+          "d": "depend for its success on something else"
         },
         {
-          "t": "resentment",
-          "d": "a bitter feeling about something unfair"
+          "t": "feel short-changed",
+          "d": "feel that you received less than you deserved"
         }
       ],
       "focus": {

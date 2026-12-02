@@ -453,36 +453,36 @@
       ],
       "pre": [
         {
-          "t": "anticipation",
-          "d": "the excited feeling you have while you wait for something"
+          "t": "welcome respite",
+          "d": "a pleasant break from something tiring or difficult"
         },
         {
-          "t": "franchise",
-          "d": "a series of games, films or products sold under one name"
+          "t": "reshuffled commitments",
+          "d": "rearranged existing duties or plans"
         },
         {
-          "t": "audit",
-          "d": "an official check of figures by someone independent"
-        },
-        {
-          "t": "forecast",
-          "d": "a statement about what is likely to happen"
+          "t": "underscores",
+          "d": "draws attention to the importance of something"
         },
         {
           "t": "attribution",
-          "d": "saying where a piece of information came from"
+          "d": "making clear who supplied a claim or figure"
         },
         {
-          "t": "pastimes",
-          "d": "activities you do for enjoyment in your free time"
+          "t": "caveats",
+          "d": "qualifications that limit how a claim is understood"
         },
         {
-          "t": "premiere",
-          "d": "the first public showing of a film"
+          "t": "a far cry",
+          "d": "something very different in nature or effect"
         },
         {
-          "t": "legitimacy",
-          "d": "the quality of being accepted as proper or reasonable"
+          "t": "from the outset",
+          "d": "from the very beginning of an event"
+        },
+        {
+          "t": "discretion",
+          "d": "freedom to make decisions based on personal judgement"
         }
       ],
       "focus": {

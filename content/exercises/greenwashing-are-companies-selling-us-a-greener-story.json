@@ -453,36 +453,36 @@
       ],
       "pre": [
         {
-          "t": "muted",
-          "d": "soft and not bright"
+          "t": "subdued",
+          "d": "deliberately soft in colour or visual effect"
         },
         {
-          "t": "exploits",
-          "d": "uses something unfairly for your own benefit"
+          "t": "outright falsehoods",
+          "d": "statements that are completely untrue"
+        },
+        {
+          "t": "glossing over",
+          "d": "giving too little attention to important details"
         },
         {
           "t": "defensible",
-          "d": "able to be supported with good reasons"
+          "d": "able to be justified with reasonable evidence"
         },
         {
-          "t": "offsetting",
-          "d": "balancing out damage by paying for good work elsewhere"
+          "t": "by no means",
+          "d": "not at all or under any interpretation"
         },
         {
-          "t": "trade-offs",
-          "d": "situations where you give up one good thing to get another"
+          "t": "sidestepped",
+          "d": "deliberately avoided rather than addressed in full"
         },
         {
-          "t": "initiatives",
-          "d": "new plans or actions to solve a problem"
+          "t": "more rigorous",
+          "d": "more thorough and demanding about accuracy"
         },
         {
-          "t": "assertions",
-          "d": "strong statements that something is true"
-        },
-        {
-          "t": "upheld",
-          "d": "decided that a complaint was right"
+          "t": "an incremental change",
+          "d": "a small improvement made in a series"
         }
       ],
       "focus": {

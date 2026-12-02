@@ -82,17 +82,17 @@
         {
           "s": "France expects to make less wine this year than last year.",
           "a": "T",
-          "why": "The text says the harvest “would be 2% less than last year”."
+          "why": "The text says the harvest \"would be 2% less than last year\"."
         },
         {
           "s": "Every French wine region produced less this year.",
           "a": "F",
-          "why": "Bordeaux is the opposite: production there “is expected to rise by 10%”."
+          "why": "Bordeaux is the opposite: production there \"is expected to rise by 10%\"."
         },
         {
           "s": "Champagne growers picked their grapes earlier than usual.",
           "a": "T",
-          "why": "The heat made the grapes build up sugar quickly, so growers “had to pick much earlier than normal”."
+          "why": "The heat made the grapes build up sugar quickly, so growers \"had to pick much earlier than normal\"."
         },
         {
           "s": "French wine will be more expensive this year.",
@@ -270,12 +270,12 @@
         {
           "s": "Bordeaux's production this year is still below its recent average.",
           "a": "T",
-          "why": "It is up 10% on last year but “still leaves it 11% below the recent average”."
+          "why": "It is up 10% on last year but \"still leaves it 11% below the recent average\"."
         },
         {
           "s": "The south-west's production is far above its level of the previous four years.",
           "a": "F",
-          "why": "The text calls its rise “essentially a return to its previous four-year level”."
+          "why": "The text calls its rise \"essentially a return to its previous four-year level\"."
         }
       ],
       "pre": [
@@ -428,7 +428,7 @@
         {
           "s": "Bordeaux's production rose even though it had less land under vines.",
           "a": "T",
-          "why": "The text gives a 10% increase on 2025 “despite a 5% cut in planted area”."
+          "why": "The text gives a 10% increase on 2025 \"despite a 5% cut in planted area\"."
         },
         {
           "s": "The writer treats the south's result as proof that heat explains the whole pattern.",
@@ -443,46 +443,46 @@
         {
           "s": "The writer implies that Mandois's comments are a poor guide to the whole vintage.",
           "a": "T",
-          "why": "His view is called “a statement about his own vineyard rather than a forecast for the vintage”."
+          "why": "His view is called \"a statement about his own vineyard rather than a forecast for the vintage\"."
         },
         {
           "s": "The report explains why the planted area fell.",
           "a": "F",
-          "why": "The text says: “The report does not say why those hectares went”."
+          "why": "The text says: \"The report does not say why those hectares went\"."
         }
       ],
       "pre": [
         {
-          "t": "preceding",
-          "d": "coming before something"
+          "t": "explanatory value",
+          "d": "how much something helps account for a result"
         },
         {
-          "t": "projected",
-          "d": "expected to happen, based on a calculation"
+          "t": "disparity",
+          "d": "a noticeable difference between two or more things"
         },
         {
-          "t": "headline",
-          "d": "the main point, as shown in a news title"
+          "t": "borne the brunt",
+          "d": "suffered the worst part of a difficult situation"
         },
         {
-          "t": "volumes",
-          "d": "amounts or quantities of something"
+          "t": "the vintage",
+          "d": "the wine harvest as a whole in one year"
         },
         {
-          "t": "accounting",
-          "d": "the careful counting of final totals"
+          "t": "the final tally",
+          "d": "the total reached after everything has been counted"
         },
         {
-          "t": "grubbed",
-          "d": "dug or pulled up out of the ground"
+          "t": "overhauling",
+          "d": "changing something thoroughly to make it work better"
         },
         {
-          "t": "fungal",
-          "d": "caused by a fungus, such as mould"
+          "t": "can diverge",
+          "d": "can develop in different directions from each other"
         },
         {
-          "t": "visibly",
-          "d": "in a way that anyone can see"
+          "t": "left unstated",
+          "d": "not formally or directly mentioned"
         }
       ],
       "focus": {

@@ -453,36 +453,36 @@
       ],
       "pre": [
         {
+          "t": "absorbed",
+          "d": "taken up a large amount of available time"
+        },
+        {
           "t": "undertaking",
-          "d": "a big, serious task that someone decides to do"
+          "d": "a substantial task that someone commits to completing"
         },
         {
-          "t": "negotiated",
-          "d": "found a way through something difficult"
+          "t": "negligible distance",
+          "d": "a distance so small it hardly seems significant"
         },
         {
-          "t": "mechanised",
-          "d": "moved or powered by a machine"
+          "t": "uncompromising",
+          "d": "allowing no exceptions or changes to what is required"
+        },
+        {
+          "t": "fell foul of",
+          "d": "got into trouble with a person or authority"
+        },
+        {
+          "t": "restrictive",
+          "d": "limiting what people are allowed to do"
+        },
+        {
+          "t": "impede progress",
+          "d": "make it harder for something to move forward"
         },
         {
           "t": "geopolitical",
-          "d": "connected with politics between countries"
-        },
-        {
-          "t": "hospitality",
-          "d": "kind and generous treatment of guests or visitors"
-        },
-        {
-          "t": "pedestrian",
-          "d": "a person who travels on foot"
-        },
-        {
-          "t": "consumed",
-          "d": "used up all of someone's time or energy"
-        },
-        {
-          "t": "stubborn",
-          "d": "refusing to change your mind or give up"
+          "d": "to do with politics between countries"
         }
       ],
       "focus": {

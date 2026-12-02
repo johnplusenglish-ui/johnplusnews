@@ -453,36 +453,36 @@
       ],
       "pre": [
         {
-          "t": "provoke",
-          "d": "to cause a strong reaction or argument"
+          "t": "elicit",
+          "d": "cause a response to come from other people"
         },
         {
-          "t": "steppe",
-          "d": "a huge area of flat grassland with few trees"
+          "t": "shedding light",
+          "d": "making a little-known matter easier to understand"
         },
         {
-          "t": "affiliated",
-          "d": "officially connected with an organisation"
+          "t": "pivotal clue",
+          "d": "a piece of evidence central to understanding something"
         },
         {
-          "t": "psychoactive",
-          "d": "affecting the mind or mood"
+          "t": "intrigue",
+          "d": "interest arising from something mysterious or unexplained"
         },
         {
-          "t": "ceremonial",
-          "d": "connected with formal rituals or special occasions"
+          "t": "conjecture",
+          "d": "a guess based on incomplete information"
         },
         {
-          "t": "principal",
-          "d": "main, most important"
+          "t": "ascribed to",
+          "d": "regarded as belonging to or connected with something"
         },
         {
-          "t": "concentration",
-          "d": "the amount of a substance in a mixture"
+          "t": "de facto",
+          "d": "existing in practice even without formal recognition"
         },
         {
-          "t": "symbolic",
-          "d": "standing for an idea rather than being practical"
+          "t": "intricate relationships",
+          "d": "connections involving many interrelated parts or details"
         }
       ],
       "focus": {

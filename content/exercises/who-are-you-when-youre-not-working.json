@@ -453,36 +453,36 @@
       ],
       "pre": [
         {
-          "t": "prestige",
-          "d": "the respect and admiration that a job or person gets"
+          "t": "elicit",
+          "d": "draw out a response from another person"
         },
         {
-          "t": "narrative",
-          "d": "a story, or the way events are told as a story"
+          "t": "woven into",
+          "d": "closely integrated into a larger part of life"
         },
         {
-          "t": "obsessed",
-          "d": "thinking about one thing all the time"
+          "t": "foster",
+          "d": "help something to develop over time"
         },
         {
-          "t": "redundancy",
-          "d": "losing your job because the company no longer needs you"
+          "t": "occupational",
+          "d": "connected with a person's job"
         },
         {
-          "t": "dimension",
-          "d": "one part or side of a larger issue"
+          "t": "amount to",
+          "d": "be effectively the same as something else"
         },
         {
-          "t": "insecure",
-          "d": "not safe or certain, such as a job that might end soon"
+          "t": "correspond to",
+          "d": "match or be in line with something"
         },
         {
-          "t": "complication",
-          "d": "something that makes a situation harder to deal with"
+          "t": "proxy",
+          "d": "stands in for something harder to measure"
         },
         {
-          "t": "networking",
-          "d": "meeting people to make useful contacts for your work"
+          "t": "more resilient",
+          "d": "better able to cope with setbacks and change"
         }
       ],
       "focus": {

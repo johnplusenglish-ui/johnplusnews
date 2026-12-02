@@ -34,15 +34,15 @@ Why does a gift like this last? A tree gives both cities a date to mark and a pr
 
 === Advanced ===
 
-Each December a Norwegian spruce stands in Trafalgar Square. To a passer-by, it can look like one more Christmas decoration. The London display is the last stage of a civic gesture that starts near Oslo and reaches back to the Second World War. One city chooses a tree. The other gives it a place in its annual calendar.
+Each December a Norwegian spruce stands in Trafalgar Square. To a passer-by, it can look like one more Christmas decoration. The London display is the culmination of a civic gesture that starts near Oslo and reaches back to the Second World War. One city chooses a tree. The other gives it a place in its annual calendar.
 
-This year the City of Oslo put three trees on a shortlist. Residents could respond through Instagram and Facebook, and the mayor considered what they said before choosing Jolly Cheery. At 21 metres and roughly 75 years old, the spruce still needed experts to identify it as a suitable candidate. The process made room for both professional judgement and public opinion.
+This year the City of Oslo drew up a shortlist of three trees. Residents could respond through Instagram and Facebook, and the mayor took their feedback into account before choosing Jolly Cheery. At 21 metres and roughly 75 years old, the spruce still needed specialists to assess its suitability. The process gave due weight to both professional judgement and public opinion.
 
-The gift goes back to 1947. After Norway was invaded in 1940, its king and government found refuge in Britain, and London became the base for its government in exile. Wartime broadcasts in Norwegian helped maintain contact with people at home and keep hope of freedom alive. Oslo's annual gift became a token of gratitude for that support.
+The gift goes back to 1947. After Norway was invaded in 1940, its king and government took refuge in Britain, and London became the base for its government in exile. Wartime broadcasts in Norwegian helped maintain contact with people at home and sustain hope of freedom. Oslo's annual gift became a token of gratitude for that support.
 
-The switch-on is scheduled for 3 December. Westminster's programme includes music, a school poetry reading and public singing. The tree is due to be recycled after 5 January. The short life of each display is part of how the commemorative gesture works. Its continuity depends on someone starting over the next year, choosing another tree and passing on the reason for the journey.
+The switch-on is scheduled for 3 December. Westminster's programme includes music, a school poetry reading and public singing. The tree is due to be recycled after 5 January. The short life of each display is integral to the commemorative gesture. Its continuity depends on someone undertaking the task afresh the next year, choosing another tree and passing on the reason for the journey.
 
-Many stories are handed down through objects designed to last. Here, the object is replaced within weeks. What stays is the habit of doing something recognisable together and explaining to the next group why it matters.
+Many stories are handed down through objects designed to stand the test of time. Here, the object is replaced within weeks. What endures is the habit of doing something recognisable together and explaining to the next group why it matters.
 
 === Core before you read ===
 

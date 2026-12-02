@@ -82,17 +82,17 @@
         {
           "s": "Tom Kerridge does not believe parents who say their children eat beetroot and feta salad.",
           "a": "T",
-          "why": "The text says: “He does not believe the parents who say their children happily eat beetroot and feta salad.”"
+          "why": "The text says: \"He does not believe the parents who say their children happily eat beetroot and feta salad.\""
         },
         {
           "s": "Helen Goh hides vegetables without telling her children.",
           "a": "F",
-          "why": "The text says: “she always tells her sons it is in there.”"
+          "why": "The text says: \"she always tells her sons it is in there.\""
         },
         {
           "s": "Ravneet Gill does not describe sugar as a treat.",
           "a": "T",
-          "why": "The text says: “She does not call it a treat.”"
+          "why": "The text says: \"She does not call it a treat.\""
         },
         {
           "s": "Tom Kerridge's son, Acey, is five years old.",
@@ -255,17 +255,17 @@
         {
           "s": "Tom Kerridge's way of dealing with hunger is to feed his son early.",
           "a": "T",
-          "why": "The text says he gets food in front of Acey “before hunger turns into a request for whatever comes in the brightest wrapper.”"
+          "why": "The text says he gets food in front of Acey \"before hunger turns into a request for whatever comes in the brightest wrapper.\""
         },
         {
           "s": "Anna Jones always refuses to make a second meal for a child.",
           "a": "F",
-          "why": "The text says she “cannot bring herself to send a child to bed hungry, so she does make alternatives.”"
+          "why": "The text says she \"cannot bring herself to send a child to bed hungry, so she does make alternatives.\""
         },
         {
           "s": "Helen Goh and Marie Mitchell both think a child should know what is in her food.",
           "a": "T",
-          "why": "Goh “tells her sons exactly what is in it” and Mitchell says a child who does not know “will never discover that she likes it.”"
+          "why": "Goh \"tells her sons exactly what is in it\" and Mitchell says a child who does not know \"will never discover that she likes it.\""
         },
         {
           "s": "Ravneet Gill's parents used sugar as a reward when she was a child.",
@@ -275,7 +275,7 @@
         {
           "s": "All of Margot Henderson's children are under thirty.",
           "a": "F",
-          "why": "The text says her children are “in their late twenties and thirties.”"
+          "why": "The text says her children are \"in their late twenties and thirties.\""
         }
       ],
       "pre": [
@@ -428,61 +428,61 @@
         {
           "s": "Marie Mitchell and Helen Goh both reject hiding vegetables, but not for the same reason.",
           "a": "T",
-          "why": "Goh does not want food to become “a trick”, while Mitchell's objection is that a child who never knows what she ate “cannot learn what she likes.”"
+          "why": "Goh does not want food to become \"a trick\", while Mitchell's objection is that a child who never knows what she ate \"cannot learn what she likes.\""
         },
         {
           "s": "According to the article, Anna Jones's eldest son began eating widely after he learned about nutrition.",
           "a": "F",
-          "why": "The text says it followed Japanese food entering his imagination “through stories about ninjas.”"
+          "why": "The text says it followed Japanese food entering his imagination \"through stories about ninjas.\""
         },
         {
           "s": "Tom Kerridge's son eats a wider range of food than most ten-year-olds.",
           "a": "N",
-          "why": "The text says only that “His own son eats well”, with no comparison to other children."
+          "why": "The text says only that \"His own son eats well\", with no comparison to other children."
         },
         {
           "s": "The writer treats the nine households as a representative sample of parents.",
           "a": "F",
-          "why": "The text calls them “nine individual households” and “none of them a sample.”"
+          "why": "The text calls them \"nine individual households\" and \"none of them a sample.\""
         },
         {
           "s": "Jackson Boxer and Rosie Birkett both had to separate their own feelings from their children's refusals.",
           "a": "T",
-          "why": "Boxer stopped taking refusal personally, and Birkett “had to separate her ego from what they were asking for.”"
+          "why": "Boxer stopped taking refusal personally, and Birkett \"had to separate her ego from what they were asking for.\""
         }
       ],
       "pre": [
         {
-          "t": "boundary",
-          "d": "a limit that shows where one person's choices end and another's begin"
+          "t": "beside the point",
+          "d": "irrelevant to the question that really matters"
         },
         {
-          "t": "ownership",
-          "d": "the feeling that something is yours and you control it"
-        },
-        {
-          "t": "nutritional",
-          "d": "connected with the substances in food that help the body to stay healthy"
-        },
-        {
-          "t": "food-literate",
-          "d": "knowing a lot about food and how to cook it"
-        },
-        {
-          "t": "insight",
-          "d": "a deep and useful understanding of something"
-        },
-        {
-          "t": "dietary",
-          "d": "connected with what a person eats and drinks"
+          "t": "pertains to",
+          "d": "is relevant to or connected with something"
         },
         {
           "t": "logistics",
-          "d": "the practical details of organising something"
+          "d": "practical arrangements that make something possible"
         },
         {
-          "t": "imagination",
-          "d": "the ability to picture things that are not in front of you"
+          "t": "ceding",
+          "d": "giving up some authority to another person"
+        },
+        {
+          "t": "instructive",
+          "d": "helpful for understanding how something works"
+        },
+        {
+          "t": "candid",
+          "d": "open and honest about a potentially awkward matter"
+        },
+        {
+          "t": "perceptive",
+          "d": "showing a good understanding of what is happening"
+        },
+        {
+          "t": "a corrective",
+          "d": "something that helps counter a mistaken idea"
         }
       ],
       "focus": {

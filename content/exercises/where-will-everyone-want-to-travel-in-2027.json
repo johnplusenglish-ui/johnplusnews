@@ -453,36 +453,36 @@
       ],
       "pre": [
         {
-          "t": "self-fulfilling",
-          "d": "coming true because people expect it to"
+          "t": "in the spotlight",
+          "d": "receiving a great deal of public attention"
         },
         {
-          "t": "spotlight",
-          "d": "public attention"
+          "t": "self-fulfilling",
+          "d": "likely to come true because people believe it"
+        },
+        {
+          "t": "impartial ranking",
+          "d": "an ordered list that does not favour particular entries"
         },
         {
           "t": "methodology",
-          "d": "the methods used to collect and study information"
+          "d": "the set of methods used to conduct research"
         },
         {
-          "t": "redirect",
-          "d": "to send something in a new direction"
+          "t": "register",
+          "d": "record a particular level of change"
         },
         {
-          "t": "metropolitan",
-          "d": "connected with a large, busy city"
+          "t": "displace",
+          "d": "move a problem or activity somewhere else"
         },
         {
-          "t": "fashionable",
-          "d": "popular at a particular time"
+          "t": "weigh up",
+          "d": "consider several factors before making a decision"
         },
         {
-          "t": "infrastructure",
-          "d": "the basic systems of a place, such as roads and water"
-        },
-        {
-          "t": "undiscovered",
-          "d": "not yet found or known by many people"
+          "t": "scramble",
+          "d": "a hurried effort to do something before others"
         }
       ],
       "focus": {

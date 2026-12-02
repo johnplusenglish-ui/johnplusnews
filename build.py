@@ -53,6 +53,7 @@ CUP_ICON = ('<svg class="cup" viewBox="0 0 24 24" width="18" height="18" aria-hi
             '<path d="M8 3.5c0 1.2 1 1.3 1 2.5M11.5 3.5c0 1.2 1 1.3 1 2.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>')   # where a reader can support the site; linked in the footer, after a lesson and on the worksheet
 TEENS_ON = False  # set by build(): the Teens link and page exist only once a Teens lesson is published
 LEVELS = ["Core", "Intermediate", "Advanced"]
+AUDIO_ON = False   # recordings and the Listen player are paused; the audio files and "audio:" lines stay in the articles
 LANGUAGE_ON = False  # the useful-language boxes are paused; the lists stay in the article files
 FREE_COUNT = 3  # unused; site.json "free_articles" decides what readers who are not signed in can open
 FREE_SLUGS = set()
@@ -391,7 +392,7 @@ def parse_versions(meta, body):
         if not body.strip():
             raise ValueError("the article text is empty")
         return [{"level": level, "text": body.strip(), "title": "", "summary": "",
-                 "audio": meta.get("audio", ""), "voice": meta.get("voice", "")}]
+                 "audio": meta.get("audio", "") if AUDIO_ON else "", "voice": meta.get("voice", "")}]
     if body[:marks[0].start()].strip():
         raise ValueError("there is text before the first === level === line")
     out = []
@@ -404,7 +405,7 @@ def parse_versions(meta, body):
         if not text:
             raise ValueError("the {} version is empty".format(level))
         out.append({"level": level, "text": text, "title": own["title"], "summary": own["summary"],
-                    "audio": own["audio"], "voice": own["voice"]})
+                    "audio": own["audio"] if AUDIO_ON else "", "voice": own["voice"]})
     names = [v["level"] for v in out]
     if len(set(names)) != len(names):
         raise ValueError("the same level appears twice")

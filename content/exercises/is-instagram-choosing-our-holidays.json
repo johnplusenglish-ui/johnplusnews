@@ -453,36 +453,36 @@
       ],
       "pre": [
         {
-          "t": "persuasive",
-          "d": "good at making you want to do something"
+          "t": "less secluded",
+          "d": "less sheltered from other people and activity"
         },
         {
-          "t": "encountered",
-          "d": "met or found, often by chance"
+          "t": "widely recognisable",
+          "d": "familiar enough for many people to identify"
         },
         {
-          "t": "excludes",
-          "d": "leaves out"
+          "t": "register immediately",
+          "d": "make an impression as soon as people look"
         },
         {
-          "t": "decorate",
-          "d": "to make something look nicer"
+          "t": "make the cut",
+          "d": "be selected for what people eventually see"
+        },
+        {
+          "t": "define our expectations",
+          "d": "shape what we think we are going to find"
+        },
+        {
+          "t": "funnel",
+          "d": "direct a large number towards a narrow space"
+        },
+        {
+          "t": "at the neighbour's expense",
+          "d": "in a way that causes inconvenience to someone else"
         },
         {
           "t": "outlast",
-          "d": "to continue for longer than something else"
-        },
-        {
-          "t": "concentrate",
-          "d": "to bring many people or things into one place"
-        },
-        {
-          "t": "rewards",
-          "d": "gives something good to"
-        },
-        {
-          "t": "arranged",
-          "d": "put in a certain position"
+          "d": "remain meaningful or present for longer than something else"
         }
       ],
       "focus": {

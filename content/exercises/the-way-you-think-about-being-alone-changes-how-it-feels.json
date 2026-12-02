@@ -453,36 +453,36 @@
       ],
       "pre": [
         {
-          "t": "commendably",
-          "d": "in a way that deserves praise"
+          "t": "reciprocal",
+          "d": "acting in both directions between two people or things"
+        },
+        {
+          "t": "diverge",
+          "d": "go in different directions or cease to match"
+        },
+        {
+          "t": "deficiency",
+          "d": "a lack of something considered necessary or important"
+        },
+        {
+          "t": "take hold",
+          "d": "become established and start to have an effect"
+        },
+        {
+          "t": "yielded",
+          "d": "produced an outcome or result"
+        },
+        {
+          "t": "demonstrate causation",
+          "d": "show that one thing directly produces another"
         },
         {
           "t": "corpus",
-          "d": "a large collection of texts used for study"
+          "d": "a collection of texts assembled for study"
         },
         {
-          "t": "causation",
-          "d": "the fact that one thing makes another happen"
-        },
-        {
-          "t": "autonomy",
-          "d": "the freedom to make your own choices"
-        },
-        {
-          "t": "instructed",
-          "d": "told what to do or believe"
-        },
-        {
-          "t": "randomised",
-          "d": "arranged by chance, not by choice"
-        },
-        {
-          "t": "frustration",
-          "d": "the feeling of being blocked from getting what you need"
-        },
-        {
-          "t": "alarm",
-          "d": "a sudden feeling of fear or worry"
+          "t": "complementary distinction",
+          "d": "a difference that adds to an existing account"
         }
       ],
       "focus": {

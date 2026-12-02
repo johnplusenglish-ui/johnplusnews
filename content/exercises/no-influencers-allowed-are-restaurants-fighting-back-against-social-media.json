@@ -453,36 +453,36 @@
       ],
       "pre": [
         {
-          "t": "intrusive",
-          "d": "disturbing people's privacy or peace without being invited"
+          "t": "clamping down",
+          "d": "taking firm steps to control unwanted behaviour"
         },
         {
-          "t": "authorisation",
-          "d": "official permission"
+          "t": "prior authorisation",
+          "d": "official permission given before an activity starts"
         },
         {
-          "t": "phenomenon",
-          "d": "something that happens or exists and is noticed by many people"
+          "t": "considerable disruption",
+          "d": "serious interference with how work normally gets done"
         },
         {
-          "t": "vain",
-          "d": "too proud of how you look or what you do"
+          "t": "curtailed photography",
+          "d": "reduced the amount of picture-taking that is allowed"
         },
         {
-          "t": "designated",
-          "d": "officially chosen for a particular purpose"
+          "t": "overriding objective",
+          "d": "the aim that matters more than anything else"
         },
         {
-          "t": "consent",
-          "d": "agreement to let something happen"
+          "t": "invasion of privacy",
+          "d": "an unwanted intrusion into someone's personal life"
         },
         {
-          "t": "intimate",
-          "d": "private and personal, usually with few people"
+          "t": "weather the storm",
+          "d": "get through a difficult period or situation"
         },
         {
-          "t": "objectionable",
-          "d": "unpleasant enough that people complain about it"
+          "t": "proportionate rules",
+          "d": "limits that match the seriousness of a problem"
         }
       ],
       "focus": {

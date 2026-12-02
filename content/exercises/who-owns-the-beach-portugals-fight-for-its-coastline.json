@@ -453,36 +453,36 @@
       ],
       "pre": [
         {
-          "t": "concessions",
-          "d": "permission to run a business in a public place"
+          "t": "gain access",
+          "d": "obtain the ability or permission to enter somewhere"
         },
         {
-          "t": "infrastructure",
-          "d": "the basic systems an area needs, such as roads and drains"
+          "t": "sharp relief",
+          "d": "a clearly visible contrast with everything around it"
         },
         {
-          "t": "ecologically",
-          "d": "in a way that relates to living things and their surroundings"
+          "t": "contain",
+          "d": "prevent something from growing or getting out of control"
         },
         {
-          "t": "mechanism",
-          "d": "a method or process that makes something happen"
+          "t": "cite",
+          "d": "mention something in support of a point"
         },
         {
-          "t": "governance",
-          "d": "the way a place or organisation is managed and controlled"
+          "t": "layer of complexity",
+          "d": "an additional factor that makes something harder to understand"
         },
         {
-          "t": "anticipated",
-          "d": "expected before it happens"
+          "t": "cap vehicle numbers",
+          "d": "set a maximum on how many vehicles enter"
         },
         {
-          "t": "discouraging",
-          "d": "making people less willing to do something"
+          "t": "borne by",
+          "d": "has to be dealt with or endured by"
         },
         {
-          "t": "distributed",
-          "d": "shared out among a group or area"
+          "t": "at stake",
+          "d": "liable to be gained or lost depending on decisions"
         }
       ],
       "focus": {

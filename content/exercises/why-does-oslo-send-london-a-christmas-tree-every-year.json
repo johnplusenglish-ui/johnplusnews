@@ -400,36 +400,36 @@
       ],
       "pre": [
         {
-          "t": "token",
-          "d": "a small thing that shows a feeling or an idea"
+          "t": "culmination",
+          "d": "the final stage after a series of events"
         },
         {
-          "t": "refuge",
-          "d": "protection from danger or trouble"
+          "t": "drew up",
+          "d": "prepared a document or list with care"
         },
         {
-          "t": "exile",
-          "d": "living away from your own country, often for political reasons"
+          "t": "suitability",
+          "d": "how well something fits a particular purpose"
         },
         {
-          "t": "shortlist",
-          "d": "a short list of the best candidates, chosen from a larger group"
+          "t": "due weight",
+          "d": "the amount of importance something properly deserves"
         },
         {
-          "t": "candidate",
-          "d": "a person or thing considered for a job or a choice"
+          "t": "took refuge",
+          "d": "went somewhere to find protection from danger"
         },
         {
-          "t": "maintain",
-          "d": "to keep something going at the same level"
+          "t": "sustain",
+          "d": "keep something going over a period of time"
         },
         {
-          "t": "scheduled",
-          "d": "planned to happen at a particular time"
+          "t": "integral to",
+          "d": "forming an essential part of something"
         },
         {
-          "t": "passer-by",
-          "d": "a person who happens to walk past a place"
+          "t": "afresh",
+          "d": "again from the beginning in a new way"
         }
       ],
       "focus": {

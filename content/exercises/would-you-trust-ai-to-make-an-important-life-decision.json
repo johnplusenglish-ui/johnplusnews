@@ -453,36 +453,36 @@
       ],
       "pre": [
         {
-          "t": "polished",
-          "d": "very smooth and carefully finished"
+          "t": "at face value",
+          "d": "as it appears without checking it further"
         },
         {
-          "t": "counterargument",
-          "d": "a reason against what someone has just said"
+          "t": "receptive to",
+          "d": "willing to consider or accept a suggestion"
         },
         {
-          "t": "apparent",
-          "d": "seeming real but perhaps not true"
+          "t": "partial",
+          "d": "inclined to favour one person or view unfairly"
         },
         {
-          "t": "fluent",
-          "d": "speaking or writing smoothly and easily"
+          "t": "disclose information",
+          "d": "make previously private details known to someone"
         },
         {
-          "t": "biases",
-          "d": "unfair opinions that favour one side"
+          "t": "overlooked",
+          "d": "failed to notice or take something into account"
         },
         {
-          "t": "attentive",
-          "d": "listening carefully and showing interest"
+          "t": "independent verification",
+          "d": "checking a claim using evidence from another source"
         },
         {
-          "t": "empathy",
-          "d": "the ability to share and understand another person's feelings"
+          "t": "glosses over",
+          "d": "draws little attention to problems or important details"
         },
         {
-          "t": "consultation",
-          "d": "a meeting to get advice from an expert"
+          "t": "apparent empathy",
+          "d": "what seems to be sensitivity to someone else's feelings"
         }
       ],
       "focus": {

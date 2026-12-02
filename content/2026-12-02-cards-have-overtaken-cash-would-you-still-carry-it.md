@@ -38,13 +38,13 @@ The bank notes that cash remains important for small payments and for money exch
 
 On 25 November, the European Central Bank reported a milestone small enough to fit inside one percentage point. At the physical point of sale, cards accounted for 45% of euro-area payments and cash for 44%. Cards had edged ahead for the first time since the bank began collecting comparable figures in 2016. Mobile payments, recorded separately from physical cards, represented 9%.
 
-The denominator here is the number of in-person transactions. It is not the value of all spending or the number of people using one method. Each recorded purchase counts once. An aggregate figure can also hide differences between countries and between purchases of different sizes. The bank identifies small purchases and payments between individuals as areas where cash still matters.
+The denominator here is the number of in-person transactions. It does not represent the total value of spending or the number of people using one method. Each recorded purchase counts once. An aggregate figure can also conceal disparities between countries and between purchases of different sizes. The bank identifies payments at the till for small purchases and payments between individuals as areas where cash retains a role.
 
-A stated preference provides a different measure. Asked what they preferred in a shop, 54% of respondents chose cards or other cashless methods and 22% chose cash. Asked whether it mattered to have the choice to use cash, 62% said it did. The answers can coexist. Using them interchangeably would erase the distinction between an everyday habit and a contingency.
+A stated preference offers a distinct measure. Asked what they preferred in a shop, 54% of respondents chose cards or other cashless methods and 22% chose cash. Asked whether it mattered to have the choice to use cash, 62% said it did. The answers can coexist. Using one as a proxy for the other would erase the distinction between an everyday habit and a contingency.
 
-For a retailer, the attraction of offering several payment methods is resilience. A customer who normally uses a phone may need an alternative when its battery dies. Another may value cash as a way to keep track of small purchases. The survey does not show why every individual gave a particular answer, but it does show how widespread support for a cash option is.
+For a retailer, the rationale for offering several payment methods is resilience. A customer who normally uses a phone may need a fallback when its battery dies. Another may value cash as a way to keep track of small purchases. The survey sheds little light on individual motives but shows how widespread support for a cash option is.
 
-A narrow lead tells us the order in which payment methods now rank. Whether there is a good case for removing one of them is a separate question.
+A narrow lead establishes the ranking. It does not, in and of itself, make a case for removing any option.
 
 === Core before you read ===
 

@@ -453,36 +453,36 @@
       ],
       "pre": [
         {
-          "t": "overproduction",
-          "d": "making more of something than people need"
+          "t": "reassuring resolution",
+          "d": "an outcome that makes a problem seem settled"
         },
         {
-          "t": "algorithmic",
-          "d": "chosen by computer rules that learn what a person likes"
+          "t": "being inundated with",
+          "d": "receiving far more of something than is manageable"
         },
         {
-          "t": "durable",
-          "d": "able to last a long time without being damaged"
+          "t": "saleable",
+          "d": "in a condition that makes selling possible"
         },
         {
-          "t": "disposal",
-          "d": "the act of getting rid of something"
+          "t": "eat into",
+          "d": "use up part of an available resource"
         },
         {
-          "t": "footwear",
-          "d": "shoes, boots and similar things"
+          "t": "pay the price",
+          "d": "suffer the consequences of an action or decision"
         },
         {
-          "t": "synthetic",
-          "d": "made by people from chemicals, not from natural materials"
+          "t": "hamper recycling",
+          "d": "make it harder to process materials for reuse"
         },
         {
-          "t": "complicate",
-          "d": "to make something harder to deal with"
+          "t": "specified exceptions",
+          "d": "particular cases to which a rule does not apply"
         },
         {
-          "t": "substantial",
-          "d": "large in amount"
+          "t": "relentless pace",
+          "d": "a speed maintained with little or no let-up"
         }
       ],
       "focus": {

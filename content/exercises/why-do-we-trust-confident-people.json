@@ -453,36 +453,36 @@
       ],
       "pre": [
         {
-          "t": "anecdote",
-          "d": "a short story about something that happened"
+          "t": "warrants attention",
+          "d": "gives people good reason to look more closely"
         },
         {
-          "t": "nomadic",
-          "d": "moving from place to place instead of staying in one"
+          "t": "unsettling anecdote",
+          "d": "a short story that makes people feel uneasy"
         },
         {
-          "t": "reflex",
-          "d": "an automatic reaction you do not plan"
+          "t": "holding forth",
+          "d": "speaking at length about a particular subject"
         },
         {
-          "t": "incompetence",
-          "d": "lack of the skill needed to do something well"
+          "t": "repertoire",
+          "d": "the set of techniques available to someone"
         },
         {
-          "t": "unaccompanied",
-          "d": "with nothing or no one alongside"
+          "t": "singled out",
+          "d": "identified separately and given particular attention"
         },
         {
-          "t": "civic",
-          "d": "connected with life as a citizen of a town or country"
+          "t": "under continual scrutiny",
+          "d": "being examined closely on a constant basis"
         },
         {
-          "t": "remedies",
-          "d": "ways of fixing a problem"
+          "t": "lucidly",
+          "d": "in a way that is clear and easy to understand"
         },
         {
-          "t": "architecture",
-          "d": "the way that something is designed and built"
+          "t": "at face value",
+          "d": "as it appears without checking it further"
         }
       ],
       "focus": {

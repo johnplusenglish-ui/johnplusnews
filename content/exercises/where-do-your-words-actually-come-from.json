@@ -453,36 +453,36 @@
       ],
       "pre": [
         {
-          "t": "stable",
-          "d": "not changing or moving around"
+          "t": "conceding",
+          "d": "acknowledging a point despite reservations about accepting it"
         },
         {
-          "t": "sincerely",
-          "d": "in a way that shows you really mean it"
+          "t": "settled definition",
+          "d": "a meaning that has been agreed and established"
         },
         {
-          "t": "viral",
-          "d": "spreading very fast online to many people"
+          "t": "pin down",
+          "d": "establish the exact nature or source of something"
         },
         {
-          "t": "establish",
-          "d": "find out and prove that something is true"
+          "t": "reshaped",
+          "d": "changed in form so it serves another purpose"
         },
         {
-          "t": "deliberately",
-          "d": "on purpose, after thinking about it"
+          "t": "authorship",
+          "d": "the fact of having created a piece of language"
+        },
+        {
+          "t": "repackaged",
+          "d": "presented in a new form for another audience"
         },
         {
           "t": "outlast",
-          "d": "continue to exist for longer than something else"
+          "d": "continue to exist longer than something else"
         },
         {
-          "t": "effectively",
-          "d": "in practice, even if not officially"
-        },
-        {
-          "t": "precise",
-          "d": "exact and clear in every detail"
+          "t": "constructive response",
+          "d": "a reaction that helps someone understand or improve something"
         }
       ],
       "focus": {

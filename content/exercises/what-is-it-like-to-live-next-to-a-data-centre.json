@@ -82,17 +82,17 @@
         {
           "s": "Johnston's garden used to get more sun than it does now.",
           "a": "T",
-          "why": "The text says: “Before, the sun used to come around here and it was lovely.”"
+          "why": "The text says: \"Before, the sun used to come around here and it was lovely.\""
         },
         {
           "s": "The politicians who supported the project have visited his garden.",
           "a": "F",
-          "why": "The text says the politicians “will not come to his garden to look at it”."
+          "why": "The text says the politicians \"will not come to his garden to look at it\"."
         },
         {
           "s": "The 315 data centres have asked for more power than Britain normally uses on a cold winter day.",
           "a": "T",
-          "why": "The text says they have asked for “far more power than the country normally uses on a cold winter day”."
+          "why": "The text says they have asked for \"far more power than the country normally uses on a cold winter day\"."
         },
         {
           "s": "The Newport data centre will employ more than 100 people.",
@@ -102,7 +102,7 @@
         {
           "s": "The number 315 shows how much electricity the centres are using.",
           "a": "F",
-          "why": "The text says: “That number is a request, not a measurement.”"
+          "why": "The text says: \"That number is a request, not a measurement.\""
         }
       ],
       "pre": [
@@ -255,12 +255,12 @@
         {
           "s": "The Welsh government has become involved in the Cardiff application.",
           "a": "T",
-          "why": "The text says the government “has ordered the council to pause the application”."
+          "why": "The text says the government \"has ordered the council to pause the application\"."
         },
         {
           "s": "Sue Elias has been collecting signatures for less than a month.",
           "a": "F",
-          "why": "The text says she has leafleted “every Wednesday for six weeks”."
+          "why": "The text says she has leafleted \"every Wednesday for six weeks\"."
         },
         {
           "s": "Hospital staff who use the park and ride will be given a new car park.",
@@ -270,12 +270,12 @@
         {
           "s": "The councillor who called some claims scaremongering later objected to the plan himself.",
           "a": "T",
-          "why": "The text says he “submitted a formal objection of his own” three weeks after the meeting."
+          "why": "The text says he \"submitted a formal objection of his own\" three weeks after the meeting."
         },
         {
           "s": "Nick Richards moved to the area after the application was made.",
           "a": "F",
-          "why": "The text says he moved there “two months before the application appeared”."
+          "why": "The text says he moved there \"two months before the application appeared\"."
         }
       ],
       "pre": [
@@ -428,12 +428,12 @@
         {
           "s": "The writer treats the developer's reassurances with some scepticism.",
           "a": "T",
-          "why": "The text says: “Residents are being asked to find that reassuring.”"
+          "why": "The text says: \"Residents are being asked to find that reassuring.\""
         },
         {
           "s": "The power figure for the 315 centres proves that the grid will be unable to cope.",
           "a": "F",
-          "why": "The text says the figure “describes what developers have applied for, not electricity anyone has used”."
+          "why": "The text says the figure \"describes what developers have applied for, not electricity anyone has used\"."
         },
         {
           "s": "The Cardiff developer is a British company.",
@@ -443,46 +443,46 @@
         {
           "s": "The Cardiff facility would create fewer than 150 jobs.",
           "a": "T",
-          "why": "The text says it “would itself employ up to 125 people”."
+          "why": "The text says it \"would itself employ up to 125 people\"."
         },
         {
           "s": "The councillor submitted his objection before the public meeting.",
           "a": "F",
-          "why": "The text says he did so “three weeks after” the boxing club meeting."
+          "why": "The text says he did so \"three weeks after\" the boxing club meeting."
         }
       ],
       "pre": [
         {
-          "t": "hyperscale",
-          "d": "describes a data centre of enormous size"
+          "t": "marketing triumph",
+          "d": "an especially successful way of promoting something"
         },
         {
-          "t": "prefabricated",
-          "d": "built in sections elsewhere and assembled on site"
+          "t": "enclave",
+          "d": "a distinct area surrounded by a different one"
         },
         {
-          "t": "fringe",
-          "d": "the outer edge of a town or city"
+          "t": "western fringe",
+          "d": "the outer edge on the west side"
         },
         {
-          "t": "triumph",
-          "d": "a great success, often one that surprises people"
+          "t": "incessant hum",
+          "d": "a low continuous sound that does not stop"
         },
         {
-          "t": "scaremongering",
-          "d": "spreading fear by exaggerating a danger"
+          "t": "requires qualification",
+          "d": "needs limits or further explanation to avoid misleading"
         },
         {
-          "t": "commissioned",
-          "d": "officially asked and paid someone to produce something"
+          "t": "contingent on",
+          "d": "dependent on a particular set of conditions"
         },
         {
-          "t": "campus",
-          "d": "a large site holding a group of related buildings"
+          "t": "to materialise",
+          "d": "to actually happen or become a reality"
         },
         {
-          "t": "turbines",
-          "d": "machines with blades that turn to generate power"
+          "t": "have lodged",
+          "d": "have formally submitted a request or complaint"
         }
       ],
       "focus": {

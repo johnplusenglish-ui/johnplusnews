@@ -82,7 +82,7 @@
         {
           "s": "Jodi Pierson found the bones on land she owned.",
           "a": "T",
-          "why": "The text says she was “looking at the ground on her own land in Montana” when she found them."
+          "why": "The text says she was \"looking at the ground on her own land in Montana\" when she found them."
         },
         {
           "s": "The skeleton sold for about the price the auction house expected.",
@@ -92,7 +92,7 @@
         {
           "s": "The name of the buyer has not been made public.",
           "a": "T",
-          "why": "The text says: “Nobody knows who bought it. The buyer has not been named.”"
+          "why": "The text says: \"Nobody knows who bought it. The buyer has not been named.\""
         },
         {
           "s": "The buyer intends to lend the skeleton to a museum.",
@@ -235,7 +235,7 @@
             "a": "competed"
           },
           {
-            "s": "The skeleton ____ “Jodi”, after Jodi Pierson.",
+            "s": "The skeleton ____ \"Jodi\", after Jodi Pierson.",
             "cue": "call",
             "a": "is called"
           },
@@ -255,12 +255,12 @@
         {
           "s": "Holtz believes the price paid for Jodi was far more than the cost of preparing a similar skeleton.",
           "a": "T",
-          "why": "He estimates a skeleton like this costs “around a million dollars at most”, against a price of $47.3 million."
+          "why": "He estimates a skeleton like this costs \"around a million dollars at most\", against a price of $47.3 million."
         },
         {
           "s": "Holtz thinks a skeleton like this costs tens of millions to excavate and prepare.",
           "a": "F",
-          "why": "The text says he estimated “around a million dollars at most”."
+          "why": "The text says he estimated \"around a million dollars at most\"."
         },
         {
           "s": "An auction price is not the same as the amount the seller receives.",
@@ -275,7 +275,7 @@
         {
           "s": "Sotheby's describes Nanotyrannus as the larger of the two dinosaurs.",
           "a": "F",
-          "why": "The text calls T. rex its “larger relative”."
+          "why": "The text calls T. rex its \"larger relative\"."
         }
       ],
       "pre": [
@@ -428,7 +428,7 @@
         {
           "s": "The writer implies that Sotheby's has a financial interest in how the dinosaur is classified.",
           "a": "T",
-          "why": "The classification is “offered while selling the object it describes”."
+          "why": "The classification is \"offered while selling the object it describes\"."
         },
         {
           "s": "The writer suggests the skeleton became more valuable during the twelve minutes of bidding.",
@@ -438,7 +438,7 @@
         {
           "s": "By Holtz's figures, the price of Jodi could have covered the shortfalls at American institutions several times over.",
           "a": "T",
-          "why": "Their shortfalls are “roughly a tenth of what Jodi fetched”, so about ten times over."
+          "why": "Their shortfalls are \"roughly a tenth of what Jodi fetched\", so about ten times over."
         },
         {
           "s": "The law is likely to be changed to prevent such sales.",
@@ -448,41 +448,41 @@
         {
           "s": "Holtz argues that a fossil in a private collection still keeps some scientific value.",
           "a": "F",
-          "why": "He says it is “for scientific purposes no different from a specimen still in the rock”."
+          "why": "He says it is \"for scientific purposes no different from a specimen still in the rock\"."
         }
       ],
       "pre": [
         {
-          "t": "attribute",
-          "d": "say that a fact or idea comes from a particular source"
+          "t": "exceptional",
+          "d": "unusual to a degree that makes something stand out"
         },
         {
-          "t": "genus",
-          "d": "a scientific group of related animals, bigger than a species"
+          "t": "comprises",
+          "d": "is made up of the parts listed"
         },
         {
-          "t": "arithmetical",
-          "d": "to do with simple sums with numbers"
+          "t": "calls for",
+          "d": "makes a particular action or response necessary"
         },
         {
-          "t": "specimen",
-          "d": "one example of an animal or plant, kept for study"
+          "t": "attribute the claim",
+          "d": "identify the source of a particular assertion"
         },
         {
-          "t": "substantial",
-          "d": "large in size or amount"
+          "t": "at the outside",
+          "d": "at the highest reasonable estimate of an amount"
         },
         {
-          "t": "unidentified",
-          "d": "not named or known"
+          "t": "premium",
+          "d": "an amount added above the basic cost"
         },
         {
-          "t": "marvel",
-          "d": "feel great wonder and surprise"
+          "t": "simultaneously",
+          "d": "in two different ways at the same time"
         },
         {
-          "t": "hammer",
-          "d": "the tool an auctioneer taps to end the bidding"
+          "t": "on a par",
+          "d": "equal in value or usefulness"
         }
       ],
       "focus": {

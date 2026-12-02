@@ -453,36 +453,36 @@
       ],
       "pre": [
         {
-          "t": "homicide",
-          "d": "the crime of killing a person"
+          "t": "chanced upon",
+          "d": "found something without looking for it"
         },
         {
-          "t": "reservoir",
-          "d": "a large lake, often made by people, that stores water"
+          "t": "macabre curiosity",
+          "d": "something disturbing that attracts interest because of death"
         },
         {
-          "t": "forensic",
-          "d": "using science to help solve a crime"
+          "t": "Conjecture spread",
+          "d": "unproven ideas began to circulate widely"
         },
         {
-          "t": "speculation",
-          "d": "guessing about something without knowing the facts"
+          "t": "undertaking",
+          "d": "a task that takes considerable time or effort"
         },
         {
-          "t": "acknowledged",
-          "d": "admitted or accepted that something is true"
+          "t": "intractable cases",
+          "d": "problems that seem very difficult to resolve"
         },
         {
-          "t": "exerted",
-          "d": "used power or influence to affect something"
+          "t": "whittled down",
+          "d": "gradually reduced the number of possibilities"
         },
         {
-          "t": "receding",
-          "d": "moving back or getting lower"
+          "t": "fell well short of",
+          "d": "did not come close to achieving the desired result"
         },
         {
-          "t": "disposed of",
-          "d": "got rid of"
+          "t": "circumstances of death",
+          "d": "the conditions in which a person died"
         }
       ],
       "focus": {

@@ -82,17 +82,17 @@
         {
           "s": "You need a partner to join a ceilidh.",
           "a": "F",
-          "why": "The text says the opposite: “You do not need a partner.”"
+          "why": "The text says the opposite: \"You do not need a partner.\""
         },
         {
           "s": "The Ivy House is usually known for rock and indie music.",
           "a": "T",
-          "why": "The text says: “The pub is better known for rock and indie music, but that night the dancefloor belonged to a folk band and a crowd of all ages.”"
+          "why": "The text says: \"The pub is better known for rock and indie music, but that night the dancefloor belonged to a folk band and a crowd of all ages.\""
         },
         {
           "s": "Jamie is 19 and has been to many ceilidhs.",
           "a": "T",
-          "why": "The text says: “Jamie, 19, has been to many and says they are becoming popular with his friends.”"
+          "why": "The text says: \"Jamie, 19, has been to many and says they are becoming popular with his friends.\""
         },
         {
           "s": "Ceilidh tickets have become more expensive.",
@@ -255,17 +255,17 @@
         {
           "s": "Eventbrite recorded faster growth in the UK than worldwide.",
           "a": "T",
-          "why": "The text says: “The ticketing platform Eventbrite says sales for ceilidh events in the UK rose 16% between 2024 and 2025, with 15% growth worldwide.”"
+          "why": "The text says: \"The ticketing platform Eventbrite says sales for ceilidh events in the UK rose 16% between 2024 and 2025, with 15% growth worldwide.\""
         },
         {
           "s": "Dancers keep the same partner for the whole evening.",
           "a": "F",
-          "why": "The text says the opposite: “partners change constantly, so nobody is left standing at the side”."
+          "why": "The text says the opposite: \"partners change constantly, so nobody is left standing at the side\"."
         },
         {
           "s": "A charity raised money from the ticket sales at the Ivy House.",
           "a": "T",
-          "why": "The text says: “Link Age Southwark raised money from ticket sales at the Ivy House, and Anna Spree, who works there, said the ceilidh revival had allowed the charity to reach new people.”"
+          "why": "The text says: \"Link Age Southwark raised money from ticket sales at the Ivy House, and Anna Spree, who works there, said the ceilidh revival had allowed the charity to reach new people.\""
         },
         {
           "s": "Most of the people at the Ivy House were under 30.",
@@ -453,36 +453,36 @@
       ],
       "pre": [
         {
-          "t": "generational",
-          "d": "connected with one age group of people"
+          "t": "unlikely contender",
+          "d": "something with little apparent chance of being chosen"
         },
         {
-          "t": "renaissance",
-          "d": "a time when something becomes popular again"
+          "t": "jaded",
+          "d": "tired of something after too much experience of it"
         },
         {
           "t": "communal",
-          "d": "shared by everyone in a group"
+          "d": "shared by people doing something together"
         },
         {
-          "t": "polished",
-          "d": "very neat and professional, with no rough edges"
+          "t": "figures dictate",
+          "d": "the patterns determine how the dancers must move"
         },
         {
-          "t": "virtues",
-          "d": "good qualities that make something worth admiring"
+          "t": "reinforce that reading",
+          "d": "give further support to that interpretation"
         },
         {
-          "t": "caller",
-          "d": "a person who tells dancers which steps to do next"
+          "t": "dispenses with",
+          "d": "does away with something previously taken for granted"
         },
         {
-          "t": "acoustic",
-          "d": "played on instruments that do not use electric power"
+          "t": "proclaiming a movement",
+          "d": "declaring publicly that a wider trend has taken shape"
         },
         {
-          "t": "ego",
-          "d": "your feeling of how important you are"
+          "t": "renaissance",
+          "d": "a period of renewed interest in something"
         }
       ],
       "focus": {

@@ -453,36 +453,36 @@
       ],
       "pre": [
         {
-          "t": "ambiguity",
-          "d": "a lack of clarity, so that something can mean more than one thing"
+          "t": "unwritten",
+          "d": "not formally written down, but understood"
         },
         {
-          "t": "disengaging",
-          "d": "slowly losing interest and pulling away"
+          "t": "spelt out",
+          "d": "explained in enough detail to prevent confusion"
         },
         {
-          "t": "misleading",
-          "d": "giving the wrong idea"
+          "t": "loose designation",
+          "d": "a name applied without a very exact meaning"
         },
         {
-          "t": "dedication",
-          "d": "strong loyalty and hard work for something"
+          "t": "unfairly lumped together",
+          "d": "put into the same group without good reason"
         },
         {
-          "t": "counterargument",
-          "d": "a reason given against an opinion"
+          "t": "at face value",
+          "d": "as it appears without checking what it really means"
         },
         {
-          "t": "transparent",
-          "d": "open, so that everyone can see how something works"
+          "t": "carries weight",
+          "d": "has enough importance or force to be persuasive"
         },
         {
-          "t": "virtuous",
-          "d": "morally good"
+          "t": "reprisals",
+          "d": "punishments imposed in response to someone's actions"
         },
         {
-          "t": "operational",
-          "d": "connected with how a business runs day to day"
+          "t": "negotiate commitments",
+          "d": "reach agreement about responsibilities and promises people accept"
         }
       ],
       "focus": {

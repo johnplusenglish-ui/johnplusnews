@@ -453,36 +453,36 @@
       ],
       "pre": [
         {
-          "t": "proximity",
-          "d": "being close to something in distance"
+          "t": "unsettled",
+          "d": "disrupted something that had previously been settled or stable"
         },
         {
-          "t": "boycott",
-          "d": "refusing to buy or use something as a protest"
+          "t": "ingrained",
+          "d": "so firmly established that it seems entirely natural"
         },
         {
-          "t": "diplomatic",
-          "d": "connected with the work of governments dealing with other countries"
+          "t": "marked decline",
+          "d": "a fall large enough to be clearly noticeable"
         },
         {
-          "t": "hostility",
-          "d": "angry and unfriendly feeling"
+          "t": "actively courted",
+          "d": "deliberately encouraged to take an interest or participate"
+        },
+        {
+          "t": "soul-searching",
+          "d": "careful consideration of one's own feelings and motives"
+        },
+        {
+          "t": "attribute",
+          "d": "regard something as resulting from a particular cause"
+        },
+        {
+          "t": "feel the full force",
+          "d": "experience how severe something can be"
         },
         {
           "t": "interdependence",
-          "d": "a situation where each side needs the other"
-        },
-        {
-          "t": "urgency",
-          "d": "the feeling that something must be done quickly"
-        },
-        {
-          "t": "ethical",
-          "d": "connected with what is right and wrong"
-        },
-        {
-          "t": "migration",
-          "d": "a regular journey from one place to another"
+          "d": "a relationship in which both sides need one another"
         }
       ],
       "focus": {

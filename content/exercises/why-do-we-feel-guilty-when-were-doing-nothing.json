@@ -453,36 +453,36 @@
       ],
       "pre": [
         {
-          "t": "inactivity",
-          "d": "a lack of movement or action"
+          "t": "nagging thought",
+          "d": "a worry or idea that keeps returning"
         },
         {
-          "t": "dimension",
-          "d": "one part or side of a larger subject"
+          "t": "nothing short of",
+          "d": "fully deserving whatever description follows"
         },
         {
-          "t": "caution",
-          "d": "great care to avoid mistakes or danger"
+          "t": "gauging",
+          "d": "judging the level or value of something"
         },
         {
-          "t": "cognitive",
-          "d": "to do with thinking and understanding"
+          "t": "spur people on",
+          "d": "encourage someone to keep going or try harder"
         },
         {
-          "t": "institutions",
-          "d": "big, important organisations such as schools or hospitals"
+          "t": "sweeping claims",
+          "d": "statements that apply too broadly to many situations"
         },
         {
-          "t": "radical",
-          "d": "very different from what is usual, and strong"
+          "t": "foster fresh thinking",
+          "d": "help new ideas to develop"
         },
         {
-          "t": "justify",
-          "d": "to show that something is right or reasonable"
+          "t": "reckon with",
+          "d": "take something into account and deal with it"
         },
         {
-          "t": "motivating",
-          "d": "making you want to do something"
+          "t": "yields",
+          "d": "produces a particular result or outcome"
         }
       ],
       "focus": {

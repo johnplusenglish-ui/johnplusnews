@@ -38,15 +38,15 @@ It is scheduled to open in select cinemas on 4 December and arrive on Netflix on
 
 === Advanced ===
 
-Brad Bird's Ray Gunn began as a pitch in the 1990s and spent decades awaiting a route to the screen. Bird made The Iron Giant, The Incredibles and Ratatouille along the way. He kept returning to an animated noir about a private detective in a city where alien visitors and a famous singer belong in the same mystery.
+Brad Bird's Ray Gunn began as a pitch in the 1990s and spent decades awaiting a route to the screen. Bird made The Iron Giant, The Incredibles and Ratatouille along the way. He repeatedly revisited an animated noir about a private detective in a city where alien visitors and a famous singer belong in the same mystery.
 
-Bird had started development before computer animation became an obvious way to make a feature film. In an interview published by Netflix, he described spending years without financing for this particular idea. By the time the film was made, animation had changed enormously. The basic pitch, an animated detective story with a dash of retrofuturism, had survived the change.
+Bird had started development before computer animation became an obvious way to make a feature film. In an interview published by Netflix, he recounted years without financing for this particular idea. By the time the film was made, the medium had undergone a profound transformation. The underlying pitch, an animated detective story with a touch of retrofuturism, had survived the change.
 
-Film noir is a genre with recognisable settings, characters and expectations. Animation is a medium through which those elements can be expressed. There is a tension between those two labels in how a film finds an audience. A person who would pick a detective story on the strength of its plot might skip it as soon as somebody describes it as animated. Bird says he hopes to reach those people.
+Film noir is a genre with established settings, characters and expectations. Animation is a medium through which those elements can be conveyed. There is a tension between those two labels in how a film finds an audience. A person who would pick a detective story on the strength of its plot might pass it over as soon as somebody describes it as animated. Bird says he hopes to reach those people.
 
-Ray Gunn has a limited release scheduled for 4 December, before its Netflix debut on 18 December. That gives it two chances to meet an audience with different expectations. In a cinema, a viewer has already paid to watch it. Online, a picture and a few words may be all the time it gets to challenge a preconception.
+Ray Gunn has a limited release scheduled for 4 December, before its Netflix debut on 18 December. That affords it two chances to meet an audience with different expectations. In a cinema, a viewer has already paid to watch it. Online, it may have only a picture and a few words to challenge a preconception before being dismissed out of hand.
 
-Thirty years is a long time to keep sending out the same idea. It may take viewers barely half a minute to decide whether it sounds like something they would watch.
+Keeping an idea in circulation for thirty years takes persistence. It may take viewers barely half a minute to decide whether it sounds like something they would watch.
 
 === Core before you read ===
 

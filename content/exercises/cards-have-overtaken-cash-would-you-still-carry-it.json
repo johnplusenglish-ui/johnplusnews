@@ -5,7 +5,7 @@
       "gap": {
         "items": [
           {
-            "s": "The card ____ was broken, so we paid in cash.",
+            "s": "The card ____ was broken, so we had to pay another way.",
             "a": "terminal"
           },
           {
@@ -400,36 +400,36 @@
       ],
       "pre": [
         {
-          "t": "denominator",
-          "d": "the number you divide by; here, what a percentage is a share of"
+          "t": "edged ahead",
+          "d": "moved very slightly in front of something"
         },
         {
-          "t": "aggregate",
-          "d": "a total made by adding many separate figures together"
+          "t": "conceal disparities",
+          "d": "hide significant differences that matter to an interpretation"
         },
         {
-          "t": "interchangeably",
-          "d": "in a way that treats two things as if they were the same"
+          "t": "retains a role",
+          "d": "continues to serve a purpose or function"
         },
         {
-          "t": "edged",
-          "d": "moved forward by a very small amount"
+          "t": "stated preference",
+          "d": "what people say they would rather choose"
         },
         {
-          "t": "stated",
-          "d": "said or written clearly, often in a survey"
+          "t": "as a proxy",
+          "d": "as a stand-in for a different measure"
         },
         {
-          "t": "attraction",
-          "d": "a quality that makes something appealing"
+          "t": "the rationale",
+          "d": "the reasoning behind a choice or action"
         },
         {
-          "t": "recorded",
-          "d": "written down or counted officially"
+          "t": "a fallback",
+          "d": "a substitute to use if something else fails"
         },
         {
-          "t": "represented",
-          "d": "made up a certain share of a total"
+          "t": "in and of itself",
+          "d": "considered alone without taking anything else into account"
         }
       ],
       "focus": {

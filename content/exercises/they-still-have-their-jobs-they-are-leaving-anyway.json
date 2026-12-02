@@ -453,36 +453,36 @@
       ],
       "pre": [
         {
-          "t": "pseudonym",
-          "d": "a false name used instead of your real one"
+          "t": "culminates in",
+          "d": "reaches its final stage in a particular outcome"
         },
         {
-          "t": "entry-level",
-          "d": "suitable for someone starting their career"
+          "t": "underpins",
+          "d": "forms the basis of something less immediately visible"
         },
         {
-          "t": "substituting",
-          "d": "using one thing in place of another"
+          "t": "prioritising",
+          "d": "giving one aim more importance than another"
         },
         {
-          "t": "supervising",
-          "d": "watching over work to make sure it is done properly"
+          "t": "ties the accounts",
+          "d": "connects separate descriptions into a coherent whole"
         },
         {
-          "t": "fundamentally",
-          "d": "in the most basic and important way"
+          "t": "substitution",
+          "d": "replacement of one thing with something else"
         },
         {
-          "t": "layoffs",
-          "d": "times when a company ends the jobs of some workers"
+          "t": "at odds with",
+          "d": "in disagreement or conflict with something else"
         },
         {
-          "t": "efficiency",
-          "d": "doing something well without wasting time or money"
+          "t": "outpacing",
+          "d": "progressing or growing faster than something else"
         },
         {
-          "t": "organises",
-          "d": "arranges into a clear pattern or order"
+          "t": "defensible move",
+          "d": "an action that can be reasonably justified"
         }
       ],
       "focus": {
