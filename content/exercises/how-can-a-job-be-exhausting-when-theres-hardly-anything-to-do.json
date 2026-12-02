@@ -428,27 +428,27 @@
         {
           "s": "The writer implies that extra tasks may not help if they are as dull as the existing ones.",
           "a": "T",
-          "why": "The text says: \"If the additional work is equally monotonous, it may increase activity without restoring engagement.\""
+          "why": "Equally monotonous work \"may increase activity without restoring engagement\"."
         },
         {
           "s": "The writer says rust-out receives less attention than burnout because its symptoms are physically obvious.",
           "a": "F",
-          "why": "The text says its symptoms \"can appear morally uncomfortable\", not physically obvious."
+          "why": "The text says the condition receives less attention because \"its symptoms can be awkward to admit to\"."
         },
         {
           "s": "The American Psychological Association recommends hiring more staff to reduce boredom.",
           "a": "N",
-          "why": "Not stated. The text gives no recommendation from the association about hiring."
+          "why": "The association discusses evidence about the effects of workplace boredom but makes no recommendation about hiring more staff."
         },
         {
           "s": "Part of the reason an employee in this position may stay silent is the pressure that other colleagues are under.",
           "a": "T",
-          "why": "The text says such an employee \"may hesitate to complain in the presence of colleagues facing intense pressure\"."
+          "why": "An exhausted employee \"may hesitate to complain in the presence of colleagues facing intense pressure\"."
         },
         {
           "s": "The writer argues that a manager's best first step is to organise a team-building afternoon.",
           "a": "F",
-          "why": "The text suggests asking staff which responsibilities they would welcome, \"rather than assuming that another team-building afternoon\" will help."
+          "why": "The writer suggests that managers start by \"asking which responsibilities staff would actually welcome\" instead of organising another social activity."
         }
       ],
       "pre": [

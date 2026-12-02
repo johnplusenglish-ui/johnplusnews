@@ -428,27 +428,27 @@
         {
           "s": "The study suggests that total time spent on a phone is the main factor behind the slowdown.",
           "a": "F",
-          "why": "The effect varied with relevance and habit, \"rather than simply the total amount of time spent using a device\"."
+          "why": "The slowdown varied with notification relevance and habits, \"rather than simply the total amount of time spent using a device\"."
         },
         {
           "s": "A notification can compete with a task even when its content turns out to be irrelevant.",
           "a": "T",
-          "why": "We assess a message's significance only after turning our attention to it, and \"that repeated appraisal competes\" with the task."
+          "why": "We assess a notification only after giving it attention, and \"That repeated appraisal competes with the activity\" we intended to complete."
         },
         {
           "s": "The writer believes that individual settings are enough on their own.",
           "a": "F",
-          "why": "Settings \"work best alongside shared expectations about urgency and availability\"."
+          "why": "Individual settings can help, but \"their effects are strongest alongside shared expectations about urgency and availability\"."
         },
         {
           "s": "The slowdown was longer for participants over forty.",
           "a": "N",
-          "why": "Not stated. The text mentions no age differences among participants."
+          "why": "The text describes differences related to notification relevance and phone habits but reports no differences between age groups."
         },
         {
           "s": "The writer accepts that phones have benefits but still wants changes in how alerts are managed.",
           "a": "T",
-          "why": "The text praises \"considerable advantages\" yet calls for distinguishing essential communication and a \"more deliberate approach to alerts\"."
+          "why": "The writer acknowledges that digital connection \"has considerable advantages\" but recommends \"A more deliberate approach to alerts\"."
         }
       ],
       "pre": [

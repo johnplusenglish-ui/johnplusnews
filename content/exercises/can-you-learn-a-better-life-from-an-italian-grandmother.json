@@ -428,27 +428,27 @@
         {
           "s": "The article suggests that the praise for slow living tells us as much about the advice around it as about the habits themselves.",
           "a": "T",
-          "why": "The text says these acts look almost radical, \"which says more about the advice than the acts\"."
+          "why": "The writer says these ordinary activities look almost radical, \"which says more about the advice than the acts\"."
         },
         {
           "s": "According to the article, the work behind a long lunch has historically been shared equally in most families.",
           "a": "F",
-          "why": "The text says that work \"has historically fallen to women, usually on top of a job\"."
+          "why": "The text says \"women have historically had to shoulder it\", often alongside paid employment."
         },
         {
           "s": "The two women were first filmed by a national television channel.",
           "a": "N",
-          "why": "The text does not say who first filmed them"
+          "why": "The text says the clips \"have resonated well beyond the town\" but does not identify who first filmed the women."
         },
         {
           "s": "The article says living slowly costs some people more effort than others.",
           "a": "T",
-          "why": "The text says: \"What is a pleasant choice for one person is an expensive piece of organisation for another\""
+          "why": "The writer contrasts a pleasant choice for one person with \"an expensive piece of organisation for another\"."
         },
         {
           "s": "The article treats minning and nonnamaxxing as two answers to the same underlying question.",
           "a": "T",
-          "why": "The text says minning \"exposes the question underneath both labels\"."
+          "why": "The writer says minning \"exposes the question underneath both labels\"."
         }
       ],
       "pre": [

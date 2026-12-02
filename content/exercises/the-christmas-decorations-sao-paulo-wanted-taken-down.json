@@ -383,27 +383,27 @@
         {
           "s": "The writer presents the inquiry as proof that the contractor failed to deliver what was specified.",
           "a": "F",
-          "why": "The text says the arrangements were still under examination, not that anything was proved."
+          "why": "The text says \"The contractual arrangements were still being assessed\", rather than presenting the inquiry as proof of wrongdoing."
         },
         {
           "s": "The writer regards the public mockery and the contract question as separate issues.",
           "a": "T",
-          "why": "Paragraph 3 separates a judgement of taste from whether a contractor delivered what was specified."
+          "why": "The writer distinguishes \"a subjective judgement on which people can reasonably differ\" from contractual questions that can be examined objectively."
         },
         {
           "s": "Prosecutors are examining three separate companies.",
           "a": "N",
-          "why": "Not stated. The text does not say how many companies are involved."
+          "why": "The text describes the inquiry into the decoration contracts but does not specify how many companies are being examined."
         },
         {
           "s": "The writer suggests that scrutiny of public spending is justified only when the result is unpopular.",
           "a": "F",
-          "why": "The final paragraph says the demand would still make sense if the decorations had been popular."
+          "why": "The demand for accountability \"would still make sense if the decorations had been popular\"."
         },
         {
           "s": "The writer implies that social media ridicule came before the mayor's decision.",
           "a": "T",
-          "why": "Paragraph 1 describes the jokes and the wider audience, and then the mayor's order."
+          "why": "The text says \"Social media amplified the jokes\" before describing the mayor's order to remove the decorations."
         }
       ],
       "pre": [

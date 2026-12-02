@@ -5,321 +5,468 @@
       "gap": {
         "items": [
           {
-            "s": "Everyone sings the ____ together, but only the singer knows every verse.",
+            "s": "Everyone sang along to the ____ when the band reached the main part of the song.",
             "a": "chorus"
           },
           {
-            "s": "The report said songs in 16 ____ reached the chart.",
-            "a": "languages"
+            "s": "The drummer kept a steady ____ throughout the performance.",
+            "a": "rhythm"
           },
           {
-            "s": "There isn't one ____ answer.",
-            "a": "proven"
-          },
-          {
-            "s": "Some people look up a ____ and love the song more.",
+            "s": "I read an English ____ of the Spanish lyrics.",
             "a": "translation"
           },
           {
-            "s": "Maybe it's the ____, the steady rhythm that makes you move.",
-            "a": "beat"
+            "s": "The band's new single reached number one in the music ____.",
+            "a": "chart"
+          },
+          {
+            "s": "The words 'night' and 'light' make a perfect ____.",
+            "a": "rhyme"
           }
         ],
         "extra": [
-          "mystery",
-          "double"
+          "company",
+          "answer"
         ]
       },
-      "match": [
+      "match": [],
+      "grammar": {
+        "kind": "verb",
+        "items": [
+          {
+            "s": "Yesterday, our music teacher ____ us a traditional song.",
+            "cue": "teach",
+            "a": "taught"
+          },
+          {
+            "s": "My brother often ____ to music while doing his homework.",
+            "cue": "listen",
+            "a": "listens"
+          },
+          {
+            "s": "We ____ that song at the school concert last week.",
+            "cue": "sing",
+            "a": "sang"
+          },
+          {
+            "s": "Listen! Someone ____ the piano downstairs.",
+            "cue": "play",
+            "a": "is playing"
+          },
+          {
+            "s": "I ____ this album twice already.",
+            "cue": "hear",
+            "a": "have heard"
+          }
+        ]
+      },
+      "tfn": [
         {
-          "t": "chorus",
-          "d": "the part of a song that comes back again and again"
+          "s": "Spotify reported that songs in 16 languages reached its Global Top 50 in 2025.",
+          "a": "T",
+          "why": "The article gives this figure from Spotify's report."
         },
         {
-          "t": "translation",
-          "d": "the same words written in another language"
+          "s": "The number of languages in the chart was lower in 2025 than in 2020.",
+          "a": "F",
+          "why": "The 2025 figure was more than double the 2020 figure."
+        },
+        {
+          "s": "Spanish was the second most common language in the 2025 chart.",
+          "a": "N",
+          "why": "The text does not rank the individual languages."
+        },
+        {
+          "s": "Finding out what a song means can change someone's opinion of it.",
+          "a": "T",
+          "why": "Some people enjoy songs more after reading translations, while others are disappointed."
+        },
+        {
+          "s": "The article says that scientists have proved why everyone enjoys foreign-language songs.",
+          "a": "F",
+          "why": "The article says there is no single proven answer."
+        }
+      ],
+      "pre": [
+        {
+          "t": "beat",
+          "d": "the regular sounds you move to in music"
+        },
+        {
+          "t": "data",
+          "d": "information collected about people, things or activities"
         },
         {
           "t": "double",
           "d": "twice as much or twice as many"
         },
         {
+          "t": "figure",
+          "d": "a number that gives information about something"
+        },
+        {
+          "t": "proven",
+          "d": "shown to be true through evidence"
+        },
+        {
+          "t": "steady",
+          "d": "regular and continuing at the same speed"
+        },
+        {
+          "t": "disappointing",
+          "d": "not as good as someone had hoped"
+        },
+        {
           "t": "mystery",
-          "d": "something that is hard to explain or understand"
+          "d": "something that remains unknown or difficult to explain"
         }
       ],
-      "grammar": {
-        "kind": "verb",
+      "focus": {
+        "type": "prepositions",
+        "note": "Learn the prepositions that commonly follow verbs used to talk about music.",
         "items": [
           {
-            "s": "In March 2026, Spotify ____ a report about its own data.",
-            "cue": "publish",
-            "a": "published"
+            "s": "My friend is interested ____ traditional music.",
+            "a": "in"
           },
           {
-            "s": "Maybe it's a voice that ____ happy, sad or strong.",
-            "cue": "sound",
-            "a": "sounds"
+            "s": "We listened ____ the album together.",
+            "a": "to"
           },
           {
-            "s": "Describe the song in three words without ____ anything.",
-            "cue": "translate",
-            "a": "translating"
+            "s": "She's really good ____ playing the guitar.",
+            "a": "at"
           },
           {
-            "s": "Then check the meaning and see if you ____ close.",
-            "cue": "be",
-            "a": "were"
+            "s": "The band is famous ____ its energetic performances.",
+            "a": "for"
           },
           {
-            "s": "Others ____ the meaning disappointing and prefer the mystery.",
-            "cue": "find",
-            "a": "find"
+            "s": "I'm not afraid ____ singing in front of the class.",
+            "a": "of"
           }
+        ],
+        "extra": [
+          "under",
+          "between"
         ]
-      },
-      "tfn": [
-        {
-          "s": "Spotify's report came out in March 2026.",
-          "a": "T",
-          "why": "The text says: \"In March 2026, the music service Spotify published a report about its own data.\""
-        },
-        {
-          "s": "The number of languages in the Global Top 50 more than doubled between 2020 and 2025.",
-          "a": "T",
-          "why": "The text says: \"songs in 16 different languages reached its Global Top 50 chart, more than double the number in 2020\""
-        },
-        {
-          "s": "The report comes from a group of different music companies.",
-          "a": "F",
-          "why": "The text says the opposite: \"That is one company's figure about its own service\""
-        },
-        {
-          "s": "Scientists have proved why people enjoy songs in languages they don't speak.",
-          "a": "F",
-          "why": "The text says the opposite: \"There isn't one proven answer.\""
-        },
-        {
-          "s": "Most listeners in the report were under 20.",
-          "a": "N",
-          "why": "Not stated. This version does not give this information."
-        }
-      ]
+      }
     },
     "intermediate": {
       "gap": {
         "items": [
           {
-            "s": "By the end of the song you're ____ the melody.",
-            "a": "humming"
+            "s": "The guitarist played a simple ____ that everyone could hum afterwards.",
+            "a": "melody"
           },
           {
-            "s": "The report was based on Spotify's own ____ data.",
+            "s": "The singer forgot the ____ halfway through the second verse.",
+            "a": "lyrics"
+          },
+          {
+            "s": "The comedian used clever ____ to make a phrase have two different meanings.",
+            "a": "wordplay"
+          },
+          {
+            "s": "The app allows unlimited music ____ without downloading individual tracks.",
             "a": "streaming"
           },
           {
-            "s": "A simple chorus is easy to ____ in, even if you only copy the sounds.",
-            "a": "join"
-          },
-          {
-            "s": "The language of a song doesn't tell us the artist's ____.",
-            "a": "nationality"
-          },
-          {
-            "s": "Rhymes, jokes and ____ often don't survive the journey.",
-            "a": "wordplay"
+            "s": "Hearing the song brought back a vivid childhood ____.",
+            "a": "memory"
           }
         ],
         "extra": [
-          "universal",
-          "recommend"
+          "nationality",
+          "figures"
         ]
       },
-      "match": [
-        {
-          "t": "nationality",
-          "d": "the country a person belongs to"
-        },
-        {
-          "t": "fragile",
-          "d": "delicate and easy to break"
-        },
-        {
-          "t": "wordplay",
-          "d": "clever use of words, such as puns"
-        },
-        {
-          "t": "universal",
-          "d": "true or the same for everyone"
-        }
-      ],
+      "match": [],
       "grammar": {
         "kind": "verb",
         "items": [
           {
-            "s": "In March 2026, Spotify ____ a report called Loud & Clear.",
-            "cue": "publish",
-            "a": "published"
+            "s": "By the end of yesterday's rehearsal, everyone ____ the chorus.",
+            "cue": "learn",
+            "a": "had learnt|had learned"
           },
           {
-            "s": "A song often ____ attached to a friend, a video or a moment.",
-            "cue": "arrive",
-            "a": "arrives"
+            "s": "The band ____ its new album for six months and still has several tracks to finish.",
+            "cue": "record",
+            "a": "has been recording"
           },
           {
-            "s": "Many fans enjoy ____ up a translation.",
-            "cue": "look",
-            "a": "looking"
+            "s": "If the song were slower, the words ____ easier to understand.",
+            "cue": "be",
+            "a": "would be"
           },
           {
-            "s": "Nobody has ever ____ the lyrics to you.",
-            "cue": "explain",
-            "a": "explained"
+            "s": "The original song ____ into English in 2022.",
+            "cue": "translate",
+            "a": "was translated"
           },
           {
-            "s": "A voice can sound playful or fragile before you ____ a single word.",
-            "cue": "understand",
-            "a": "understand"
+            "s": "While we ____ to the concert recording, the internet connection suddenly failed.",
+            "cue": "listen",
+            "a": "were listening"
           }
         ]
       },
       "tfn": [
         {
-          "s": "Spotify made its report using data from its own service.",
+          "s": "Spotify's report is based on information collected through its own service.",
           "a": "T",
-          "why": "The text says: \"In March 2026, Spotify published a report called Loud & Clear, based on its own streaming data.\""
+          "why": "The report uses Spotify's own streaming data."
         },
         {
-          "s": "The report named K-pop among the fastest-growing music styles on the service.",
-          "a": "T",
-          "why": "The text says: \"The report also named Brazilian funk, K-pop and reggaeton among the fastest-growing music styles on its service.\""
-        },
-        {
-          "s": "The language of a song tells us the nationality of the artist.",
+          "s": "The language of a song always reveals the nationality of its performer.",
           "a": "F",
-          "why": "The text says the opposite: \"the language of a song doesn't tell us the nationality of the artist\""
+          "why": "The article explicitly distinguishes a song's language from an artist's nationality."
         },
         {
-          "s": "Researchers have tested and proved why songs travel across languages.",
-          "a": "F",
-          "why": "The text says the opposite: \"Nobody has a tested, universal answer\""
-        },
-        {
-          "s": "The report says teenagers in Spain listen to more songs in other languages than anyone else.",
+          "s": "Brazilian funk grew faster than reggaeton on Spotify.",
           "a": "N",
-          "why": "Not stated. This version does not give this information."
+          "why": "Both styles are mentioned, but their growth rates are not compared."
+        },
+        {
+          "s": "Personal associations may influence how much someone enjoys a song.",
+          "a": "T",
+          "why": "Songs can become connected to people, videos and memorable moments."
+        },
+        {
+          "s": "A natural-sounding translation always preserves the effect of the original song.",
+          "a": "F",
+          "why": "Rhymes, jokes and wordplay can be lost during translation."
         }
-      ]
+      ],
+      "pre": [
+        {
+          "t": "nodding",
+          "d": "moving your head gently up and down"
+        },
+        {
+          "t": "humming",
+          "d": "making musical sounds with your mouth closed"
+        },
+        {
+          "t": "universal",
+          "d": "applying to everyone or everything without exception"
+        },
+        {
+          "t": "playful",
+          "d": "lighthearted, amusing and not particularly serious"
+        },
+        {
+          "t": "fragile",
+          "d": "easily damaged or sounding delicate and vulnerable"
+        },
+        {
+          "t": "cheerful",
+          "d": "noticeably happy, positive and full of good spirits"
+        },
+        {
+          "t": "turn out",
+          "d": "be discovered to be a particular way"
+        },
+        {
+          "t": "listen cold",
+          "d": "hear something without receiving any information beforehand"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Prepositions often form part of expressions describing preferences, connections and comparisons.",
+        "items": [
+          {
+            "s": "The singer's latest album appeals ____ a wide audience.",
+            "a": "to"
+          },
+          {
+            "s": "This song reminds me ____ our school concert.",
+            "a": "of"
+          },
+          {
+            "s": "The musician specialises ____ traditional folk songs.",
+            "a": "in"
+          },
+          {
+            "s": "The album's success relies ____ positive reviews.",
+            "a": "on"
+          },
+          {
+            "s": "The new arrangement differs significantly ____ the original.",
+            "a": "from"
+          }
+        ],
+        "extra": [
+          "under",
+          "among"
+        ]
+      }
     },
     "advanced": {
       "gap": {
         "items": [
           {
-            "s": "Weeks later you can ____ the sounds perfectly.",
-            "a": "imitate"
-          },
-          {
-            "s": "The language of a song doesn't ____ how well its listeners speak that language.",
+            "s": "The investigation failed to ____ a clear connection between the two events.",
             "a": "establish"
           },
           {
-            "s": "Learning what the words mean can ____ a song or flatten it.",
+            "s": "An extended discussion of a poem can ____ our appreciation of its imagery.",
             "a": "deepen"
           },
           {
-            "s": "A natural-sounding version might change the ____, turning slang into something polite.",
-            "a": "register"
+            "s": "The young musician could ____ the sound of several instruments remarkably accurately.",
+            "a": "imitate"
           },
           {
-            "s": "A translation might ____ a joke you missed, or a story you did not expect.",
-            "a": "reveal"
+            "s": "Removing all emotional variation from the performance would ____ its expressive effect.",
+            "a": "flatten"
+          },
+          {
+            "s": "The presence of several unreliable narrators ____ the interpretation of the novel.",
+            "a": "complicates"
           }
         ],
         "extra": [
-          "attached",
-          "cold"
+          "adores",
+          "counts"
         ]
       },
-      "match": [
-        {
-          "t": "register",
-          "d": "how formal or informal the language is"
-        },
-        {
-          "t": "deliberately",
-          "d": "done on purpose, not by accident"
-        },
-        {
-          "t": "cold",
-          "d": "without any warning or explanation beforehand"
-        },
-        {
-          "t": "flatten",
-          "d": "make something less lively or less interesting"
-        }
-      ],
+      "match": [],
       "grammar": {
         "kind": "word",
         "items": [
           {
-            "s": "The chart cannot tell us the artist's ____.",
-            "cue": "NATION",
-            "a": "nationality"
+            "s": "The artist's international ____ increased significantly after the festival.",
+            "cue": "VISIBLE",
+            "a": "visibility"
           },
           {
-            "s": "Spotify is a company with an interest in showing ____.",
-            "cue": "GROW",
-            "a": "growth"
+            "s": "The translator struggled to preserve the ____ of the original lyrics.",
+            "cue": "SUBTLE",
+            "a": "subtlety|subtleties"
           },
           {
-            "s": "____ makes a chorus easy to join.",
-            "cue": "REPEAT",
-            "a": "repetition"
+            "s": "The popularity of the song is not necessarily ____ of its artistic quality.",
+            "cue": "INDICATE",
+            "a": "indicative"
           },
           {
-            "s": "That makes a ____ more interesting than it looks.",
-            "cue": "RECOMMEND",
-            "a": "recommendation"
+            "s": "The two performances were strikingly different in their emotional ____.",
+            "cue": "INTENSE",
+            "a": "intensity"
           },
           {
-            "s": "Joining in is a way of ____.",
-            "cue": "BELONG",
-            "a": "belonging"
+            "s": "The final verse was ____ omitted to create a shorter performance.",
+            "cue": "INTENTION",
+            "a": "intentionally"
           }
         ]
       },
       "tfn": [
         {
-          "s": "A song can reach the chart because it is played often, not because listeners adore it.",
+          "s": "Spotify's commercial interest is a reason to consider how its statistics are presented.",
           "a": "T",
-          "why": "The text says: \"A chart also counts plays, not love: a song can be played often because a friend sent it or because it suits the background, not because anyone adores it.\""
+          "why": "The article notes that the company has an interest in demonstrating growth."
         },
         {
-          "s": "The report gives an exact count of the languages in the 2020 Global Top 50.",
+          "s": "A high number of streams necessarily demonstrates a strong emotional attachment among listeners.",
           "a": "F",
-          "why": "The text says the opposite: \"the report gives no exact count for 2020\""
+          "why": "Frequent plays can result from background listening or recommendations rather than affection."
         },
         {
-          "s": "The number of languages in Spotify's Global Top 50 more than doubled from 2020 to 2025.",
-          "a": "T",
-          "why": "The text says: \"songs in 16 languages reached the service's Global Top 50, more than double the number in 2020\""
-        },
-        {
-          "s": "The language of a song shows what nationality the artist has.",
-          "a": "F",
-          "why": "The text says the opposite: \"it certainly doesn't establish the artist's nationality\""
-        },
-        {
-          "s": "The report says reggaeton grew faster than K-pop.",
+          "s": "The international success of the songs was primarily driven by users discovering music through personalised recommendations.",
           "a": "N",
-          "why": "Not stated. This version does not give this information."
+          "why": "The article does not establish how listeners discovered the songs."
         },
         {
-          "s": "Some listeners avoid translations on purpose to keep the mystery of a song.",
+          "s": "Understanding the literal meaning of a song is not the same as experiencing every feature of its original language.",
           "a": "T",
-          "why": "The text says: \"Some listeners deliberately avoid translations to keep the mystery; others consider that a missed opportunity.\""
+          "why": "Translation can communicate a story while losing rhythm, humour or linguistic nuances."
+        },
+        {
+          "s": "The author regards avoiding translations as an inherently inferior way of experiencing music.",
+          "a": "F",
+          "why": "The article presents both approaches as reasonable."
         }
-      ]
+      ],
+      "pre": [
+        {
+          "t": "genres",
+          "d": "categories of art with particular stylistic characteristics"
+        },
+        {
+          "t": "drawn from",
+          "d": "obtained or developed using a particular source"
+        },
+        {
+          "t": "nationality",
+          "d": "the status of belonging to a particular nation"
+        },
+        {
+          "t": "repetition",
+          "d": "the recurrence of the same action or element"
+        },
+        {
+          "t": "belonging",
+          "d": "a feeling of acceptance within a group"
+        },
+        {
+          "t": "pun",
+          "d": "a joke exploiting different meanings or similar sounds"
+        },
+        {
+          "t": "register",
+          "d": "a style of language suited to particular circumstances"
+        },
+        {
+          "t": "deliberately",
+          "d": "in a planned, conscious and intentional manner"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Notice how fixed prepositions connect abstract ideas such as evidence, interpretation and artistic value.",
+        "items": [
+          {
+            "s": "The popularity of a song is not necessarily indicative ____ its quality.",
+            "a": "of"
+          },
+          {
+            "s": "The lyrics are open ____ several interpretations.",
+            "a": "to"
+          },
+          {
+            "s": "The music is imbued ____ a sense of nostalgia.",
+            "a": "with"
+          },
+          {
+            "s": "The musician drew inspiration ____ traditional folk melodies.",
+            "a": "from"
+          },
+          {
+            "s": "The arrangement places considerable emphasis ____ vocal harmonies.",
+            "a": "on"
+          }
+        ],
+        "extra": [
+          "under",
+          "against"
+        ]
+      }
     }
+  },
+  "speak": {
+    "title": "Create an Exchange Playlist",
+    "phrases": [
+      "For our energy track, I'd go for ...",
+      "We've chosen something calmer for the second song.",
+      "Our surprise choice is a little different because ...",
+      "You don't need to understand the lyrics to enjoy it.",
+      "I'd describe the overall feeling as ...",
+      "We think this playlist would appeal to another class because ..."
+    ]
   }
 }

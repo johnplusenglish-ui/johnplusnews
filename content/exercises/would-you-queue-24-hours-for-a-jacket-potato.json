@@ -428,27 +428,27 @@
         {
           "s": "The writer suggests that a crowd can make a restaurant look better than the food alone would.",
           "a": "T",
-          "why": "Waiting becomes \"a signal of desirability\" and the queue \"provides fresh evidence that the attraction must be worthwhile\"."
+          "why": "The expanding queue provides \"apparent confirmation that the attraction must be worthwhile\", regardless of the food itself."
         },
         {
           "s": "The text implies that a customer who waits only briefly is likely to be disappointed.",
           "a": "F",
-          "why": "A meal \"might have been entirely satisfying after a short wait\"; disappointment comes with long waits and high expectations."
+          "why": "The writer says a meal \"might have been entirely satisfying after a short wait\"."
         },
         {
           "s": "SpudBros now employs more than twenty people.",
           "a": "N",
-          "why": "Not stated. The text does not say how many people SpudBros employs."
+          "why": "The text discusses the business and the pressures on staff but does not give the number of employees."
         },
         {
           "s": "The text presents the potato queue as one example of a pattern found at other British businesses.",
           "a": "T",
-          "why": "\"The phenomenon extends well beyond potatoes. Restaurants and bakeries across Britain have discovered\" similar queues."
+          "why": "The text says \"The phenomenon extends well beyond potatoes\" and describes similar experiences at British restaurants and bakeries."
         },
         {
           "s": "The writer believes sudden fame matters more to a small business than loyal customers.",
           "a": "F",
-          "why": "\"Small businesses need loyal customers and sustainable margins, not merely a brief spell of internet celebrity.\""
+          "why": "The writer emphasises that \"Small businesses need loyal customers and sustainable margins\" rather than temporary internet fame."
         }
       ],
       "pre": [

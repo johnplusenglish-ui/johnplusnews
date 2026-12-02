@@ -5,324 +5,480 @@
       "gap": {
         "items": [
           {
-            "s": "Flores recorded a Quechua version of a Michael Jackson ____.",
-            "a": "song"
+            "s": "The festival attracts large ____ who enjoy different types of music.",
+            "a": "audiences"
           },
           {
-            "s": "Her ____ helped her translate it.",
-            "a": "grandmothers"
+            "s": "Could you ____ these Spanish lyrics into English for me?",
+            "a": "translate"
           },
           {
-            "s": "Her music combines traditional Andean ____ with trap and reggaeton.",
+            "s": "She plays several musical ____, including the violin and the flute.",
             "a": "instruments"
           },
           {
-            "s": "Children need to hear Quechua and have chances to ____ it.",
-            "a": "learn"
+            "s": "The young singer hopes to build a successful ____ in the music industry.",
+            "a": "career"
           },
           {
-            "s": "A song can reach people who would never open a language ____.",
-            "a": "textbook"
+            "s": "Treating someone unfairly because of their background is a form of ____.",
+            "a": "discrimination"
+          },
+          {
+            "s": "Language is an important part of a community's cultural ____.",
+            "a": "identity"
           }
         ],
         "extra": [
-          "stage",
-          "album"
+          "performances",
+          "record"
         ]
       },
-      "match": [
-        {
-          "t": "discrimination",
-          "d": "unfair treatment of people because of who they are"
-        },
-        {
-          "t": "contempt",
-          "d": "a feeling that someone or something is not worth respect"
-        },
-        {
-          "t": "identity",
-          "d": "who you are and the group you belong to"
-        },
-        {
-          "t": "tradition",
-          "d": "a custom or belief that has lasted for a long time"
-        }
-      ],
+      "match": [],
       "grammar": {
         "kind": "verb",
         "items": [
           {
-            "s": "Flores ____ Quechua from her grandmothers.",
-            "cue": "learn",
-            "a": "learnt|learned"
+            "s": "Our school choir ____ at a festival last Saturday.",
+            "cue": "sing",
+            "a": "sang"
           },
           {
-            "s": "She ____ a Quechua version of a Michael Jackson song.",
-            "cue": "record",
-            "a": "recorded"
+            "s": "My grandmother ____ me a traditional song yesterday.",
+            "cue": "teach",
+            "a": "taught"
           },
           {
-            "s": "The video ____ a hit on YouTube.",
-            "cue": "become",
-            "a": "became"
+            "s": "Leo usually ____ to rap on his way to school.",
+            "cue": "listen",
+            "a": "listens"
           },
           {
-            "s": "Her parents ____ not taught it to her.",
-            "cue": "have",
-            "a": "had"
+            "s": "We ____ a short music video during last week's lesson.",
+            "cue": "make",
+            "a": "made"
           },
           {
-            "s": "Younger musicians in the Ayacucho region ____ their own ways of using Quechua.",
-            "cue": "explore",
-            "a": "are exploring"
+            "s": "Look! The musicians ____ onto the stage.",
+            "cue": "walk",
+            "a": "are walking"
           }
         ]
       },
       "tfn": [
         {
-          "s": "Flores is 25 years old.",
+          "s": "Flores uses both traditional and modern musical styles.",
           "a": "T",
-          "why": "The text says: \"Flores, who is 25, first became widely known when she was fourteen\""
+          "why": "She combines traditional Andean sounds with styles such as trap and reggaeton."
         },
         {
-          "s": "Flores learnt Quechua from her parents.",
+          "s": "Flores first became widely known at the age of twenty-five.",
           "a": "F",
-          "why": "The text says: \"Flores learnt Quechua from her grandmothers because her parents had not taught it to her\""
+          "why": "She first became widely known when she was fourteen."
         },
         {
-          "s": "Flores plans to release a new album next year.",
+          "s": "Flores's grandmothers helped her with a Michael Jackson song.",
+          "a": "T",
+          "why": "They helped her produce a Quechua version of the song."
+        },
+        {
+          "s": "Flores learnt to play the guitar at school.",
           "a": "N",
-          "why": "The text does not say when Flores will release a new album."
+          "why": "The text does not mention where she learnt to play any musical instrument."
         },
         {
-          "s": "Quechua is spoken in the Andes.",
-          "a": "T",
-          "why": "The text says: \"Quechua, an Indigenous language spoken in the Andes\""
-        },
-        {
-          "s": "A popular song can replace years of learning.",
+          "s": "Popular music can provide all the support a language needs.",
           "a": "F",
-          "why": "The text says: \"it cannot replace years of learning or support for the people who speak the language\""
+          "why": "People also need opportunities to use the language in education and everyday life."
         }
-      ]
+      ],
+      "pre": [
+        {
+          "t": "Indigenous",
+          "d": "originally belonging to a particular country or region"
+        },
+        {
+          "t": "version",
+          "d": "a different form of something that already exists"
+        },
+        {
+          "t": "contempt",
+          "d": "a strong feeling of disrespect towards someone"
+        },
+        {
+          "t": "traditional",
+          "d": "following customs that have existed for generations"
+        },
+        {
+          "t": "mixture",
+          "d": "a combination of two or more things"
+        },
+        {
+          "t": "public services",
+          "d": "services provided for people in a community"
+        },
+        {
+          "t": "replace",
+          "d": "take the place of someone or something else"
+        },
+        {
+          "t": "emotional",
+          "d": "connected with strong feelings rather than facts"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Learn common adjectives and their prepositions together, such as proud of and interested in.",
+        "items": [
+          {
+            "s": "The students are proud ____ their performance.",
+            "a": "of"
+          },
+          {
+            "s": "She's interested ____ learning another language.",
+            "a": "in"
+          },
+          {
+            "s": "My brother is brilliant ____ playing the drums.",
+            "a": "at"
+          },
+          {
+            "s": "The musicians are worried ____ making mistakes during the show.",
+            "a": "about"
+          },
+          {
+            "s": "This song is suitable ____ younger listeners.",
+            "a": "for"
+          }
+        ],
+        "extra": [
+          "under",
+          "through"
+        ]
+      }
     },
     "intermediate": {
       "gap": {
         "items": [
           {
-            "s": "Rap is often ____ with English, Spanish and the major global music industries.",
-            "a": "associated"
+            "s": "Traditional dances and stories form part of a country's cultural ____.",
+            "a": "heritage"
           },
           {
-            "s": "Flores combines hip-hop, trap and reggaeton with traditional Andean ____.",
-            "a": "sounds"
+            "s": "The unfair social ____ attached to certain accents can discourage people from speaking.",
+            "a": "stigma"
           },
           {
-            "s": "The video became a viral hit and opened the ____ to a music career.",
-            "a": "door"
+            "s": "The singer's latest video became a ____ sensation within days.",
+            "a": "viral"
           },
           {
-            "s": "Flores's parents feared that she could face ____.",
-            "a": "discrimination"
+            "s": "Judging people negatively before getting to know them is an example of ____.",
+            "a": "prejudice"
           },
           {
-            "s": "An audience that enjoys a song is not necessarily going to ____ the language.",
-            "a": "learn"
+            "s": "The unusual musical style aroused the students' ____ and encouraged them to investigate further.",
+            "a": "curiosity"
           },
           {
-            "s": "Traditions can survive by changing and mixing with other ____.",
-            "a": "influences"
+            "s": "The museum plays an important role in the ____ of ancient manuscripts.",
+            "a": "preservation"
           }
         ],
         "extra": [
-          "contracts",
-          "lyrics"
+          "rhythm",
+          "commercially"
         ]
       },
-      "match": [
-        {
-          "t": "heritage",
-          "d": "the traditions and history that a group passes down"
-        },
-        {
-          "t": "stigma",
-          "d": "a strong feeling that something is shameful"
-        },
-        {
-          "t": "prejudice",
-          "d": "an unfair opinion formed without good reason"
-        },
-        {
-          "t": "preservation",
-          "d": "the act of keeping something safe so that it is not lost"
-        }
-      ],
+      "match": [],
       "grammar": {
         "kind": "verb",
         "items": [
           {
-            "s": "She first ____ attention at fourteen.",
-            "cue": "attract",
-            "a": "attracted"
+            "s": "By the time the concert began, the musicians ____ their instruments.",
+            "cue": "tune",
+            "a": "had tuned"
           },
           {
-            "s": "Flores ____ to learn from her grandmothers.",
-            "cue": "choose",
-            "a": "chose"
+            "s": "At this time tomorrow, our class ____ a traditional music workshop.",
+            "cue": "attend",
+            "a": "will be attending"
           },
           {
-            "s": "Flores ____ to develop her own sound around Quechua.",
-            "cue": "continue",
-            "a": "continued"
+            "s": "This traditional song ____ by generations of schoolchildren.",
+            "cue": "perform",
+            "a": "has been performed"
           },
           {
-            "s": "Young musicians in the Ayacucho region are ____ on similar ideas.",
-            "cue": "build",
-            "a": "building"
+            "s": "If the band had rehearsed more, they ____ fewer mistakes.",
+            "cue": "make",
+            "a": "would have made"
           },
           {
-            "s": "Quechua ____ support in education, public life and the media.",
-            "cue": "need",
-            "a": "needs"
+            "s": "When I entered the classroom, everyone ____ to a recording.",
+            "cue": "listen",
+            "a": "was listening"
           }
         ]
       },
       "tfn": [
         {
-          "s": "Flores first attracted attention when she was fourteen.",
+          "s": "Flores's parents were concerned about the social consequences of speaking Quechua.",
           "a": "T",
-          "why": "The text says: \"She first attracted attention at fourteen\""
+          "why": "They feared that she might experience discrimination."
         },
         {
-          "s": "Flores's parents taught her Quechua at home.",
+          "s": "Flores abandoned Quechua after achieving online success.",
           "a": "F",
-          "why": "The text says: \"Flores's parents did not teach her Quechua because of social stigma\""
+          "why": "She continued developing her musical style around Quechua."
         },
         {
-          "s": "Millions of people watched the first video.",
+          "s": "Music can generate interest in a language even among people who cannot fully understand it.",
+          "a": "T",
+          "why": "The text explains that rhythm, sound and performance can encourage curiosity."
+        },
+        {
+          "s": "Flores has collaborated with every Quechua musician mentioned in the report.",
           "a": "N",
-          "why": "The text does not say how many people watched the video."
+          "why": "The text does not establish which musicians she has worked with."
         },
         {
-          "s": "Quechua needs support in schools and the media.",
-          "a": "T",
-          "why": "The text says: \"Quechua needs support in education, public life and the media\""
-        },
-        {
-          "s": "Enjoying a song means a person will learn the language.",
+          "s": "The article presents cultural preservation as incompatible with musical innovation.",
           "a": "F",
-          "why": "The text says: \"An audience that enjoys a song is not necessarily going to learn the language.\""
+          "why": "It suggests that traditions can survive by adapting and combining with new influences."
         }
-      ]
+      ],
+      "pre": [
+        {
+          "t": "contemporary",
+          "d": "belonging to the present period of time"
+        },
+        {
+          "t": "movement",
+          "d": "a group of people working towards shared change"
+        },
+        {
+          "t": "social status",
+          "d": "a person's position within a particular society"
+        },
+        {
+          "t": "frozen in the past",
+          "d": "remaining unchanged despite developments in the modern world"
+        },
+        {
+          "t": "valuable",
+          "d": "important or useful enough to be appreciated"
+        },
+        {
+          "t": "genuine",
+          "d": "real and sincere rather than merely apparent"
+        },
+        {
+          "t": "influences",
+          "d": "things that affect how something develops"
+        },
+        {
+          "t": "attitudes",
+          "d": "ways of thinking or feeling about something"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Many verbs require a particular preposition before their object.",
+        "items": [
+          {
+            "s": "Several students contributed ____ the school's cultural festival.",
+            "a": "to"
+          },
+          {
+            "s": "The documentary focuses ____ the history of traditional music.",
+            "a": "on"
+          },
+          {
+            "s": "This instrument differs ____ the one we used yesterday.",
+            "a": "from"
+          },
+          {
+            "s": "The musicians specialise ____ traditional folk songs.",
+            "a": "in"
+          },
+          {
+            "s": "The audience responded ____ considerable enthusiasm.",
+            "a": "with"
+          }
+        ],
+        "extra": [
+          "against",
+          "beneath"
+        ]
+      }
     },
     "advanced": {
       "gap": {
         "items": [
           {
-            "s": "Flores challenges the assumption that cultural heritage must remain ____ in the past.",
-            "a": "rooted"
+            "s": "The community has ____ centuries of pressure to abandon its traditional language.",
+            "a": "endured"
           },
           {
-            "s": "Rather than treating the viral success as a ____, she built an artistic identity around the language.",
-            "a": "novelty"
+            "s": "The exhibition offers a ____ argument for protecting endangered languages.",
+            "a": "compelling"
           },
           {
-            "s": "Her choice to learn from her grandmothers represents more than a musical ____.",
-            "a": "preference"
+            "s": "The students sought to ____ a cultural tradition that had almost disappeared.",
+            "a": "reclaim"
           },
           {
-            "s": "Flores refuses the idea that an Indigenous language must be ____ to ceremonies and academic study.",
+            "s": "Artistic expression should not be ____ to conventional concert venues.",
             "a": "confined"
           },
           {
-            "s": "The success of a prominent performer does not ____ that children can study in Quechua.",
-            "a": "guarantee"
+            "s": "The documentary challenges deeply ingrained ____ about rural communities.",
+            "a": "stereotypes"
           },
           {
-            "s": "Celebrating culture in entertainment while failing to respect its speakers would be a ____ form of progress.",
-            "a": "shallow"
+            "s": "Passing stories between generations helps maintain cultural ____.",
+            "a": "continuity"
           }
         ],
         "extra": [
-          "gradual",
-          "expensive"
+          "overlooked",
+          "ceremonies"
         ]
       },
-      "match": [
-        {
-          "t": "stigmatised",
-          "d": "treated as shameful or not good enough"
-        },
-        {
-          "t": "authenticity",
-          "d": "the quality of being real and true to the original"
-        },
-        {
-          "t": "stereotypes",
-          "d": "fixed, simple ideas about a type of person or thing"
-        },
-        {
-          "t": "inhabit",
-          "d": "to live in or be fully part of something"
-        }
-      ],
+      "match": [],
       "grammar": {
         "kind": "word",
         "items": [
           {
-            "s": "Her music is a public statement about the value of ____ identity.",
-            "cue": "LINGUIST",
-            "a": "linguistic"
+            "s": "The cultural festival celebrates the remarkable ____ of human languages.",
+            "cue": "DIVERSE",
+            "a": "diversity"
           },
           {
-            "s": "Her work shows how preservation and ____ can reinforce each other.",
+            "s": "The museum questioned the ____ of the recently discovered manuscript.",
+            "cue": "AUTHENTIC",
+            "a": "authenticity"
+          },
+          {
+            "s": "The band's willingness to experiment demonstrates considerable artistic ____.",
             "cue": "INNOVATE",
             "a": "innovation"
           },
           {
-            "s": "Success does not guarantee that children can use Quechua without facing ____.",
-            "cue": "DISCRIMINATE",
-            "a": "discrimination"
-          },
-          {
-            "s": "Long-term change depends on opportunities for everyday ____.",
-            "cue": "COMMUNICATE",
-            "a": "communication"
-          },
-          {
-            "s": "Combining old and new can be a way of resisting ____ rather than surrendering.",
-            "cue": "APPEAR",
+            "s": "The gradual ____ of local dialects concerns many linguists.",
+            "cue": "DISAPPEAR",
             "a": "disappearance"
+          },
+          {
+            "s": "The discovery was of considerable historical ____.",
+            "cue": "SIGNIFICANT",
+            "a": "significance"
           }
         ]
       },
       "tfn": [
         {
-          "s": "Flores became well known at fourteen.",
+          "s": "Flores's musical choices can be interpreted as a response to the social pressures experienced by earlier generations.",
           "a": "T",
-          "why": "The text says: \"Now 25, Flores first gained widespread attention at the age of fourteen\""
+          "why": "Her decision to perform in Quechua openly challenges the prejudice that previously discouraged its use."
         },
         {
-          "s": "Flores's parents passed Quechua on to her.",
+          "s": "The author considers the commercial visibility of an Indigenous language sufficient evidence of its long-term security.",
           "a": "F",
-          "why": "The text says: \"Flores's parents did not pass Quechua on to her\""
+          "why": "The article distinguishes musical popularity from the wider conditions required for linguistic survival."
         },
         {
-          "s": "Flores earns more from streaming than from concerts.",
+          "s": "The article questions the assumption that cultural authenticity requires resistance to outside influences.",
+          "a": "T",
+          "why": "Flores's combination of traditional and contemporary styles demonstrates how adaptation can support preservation."
+        },
+        {
+          "s": "Flores's growing popularity has persuaded Peruvian education authorities to expand Quechua teaching.",
           "a": "N",
-          "why": "The text does not say how Flores earns most of her money."
+          "why": "The article does not establish any changes in educational policy resulting from her work."
         },
         {
-          "s": "Other young artists in Ayacucho also use Quechua.",
-          "a": "T",
-          "why": "The text says: \"Other young musicians in Ayacucho are finding ways to express modern experiences through Quechua too\""
-        },
-        {
-          "s": "Combining old and new cannot help a language survive.",
+          "s": "The author implies that appreciating a culture artistically is equivalent to treating its members respectfully.",
           "a": "F",
-          "why": "The text says: \"combining old and new can be a way of resisting disappearance\""
+          "why": "The text describes cultural celebration without everyday respect as a shallow form of progress."
         }
-      ]
+      ],
+      "pre": [
+        {
+          "t": "linguistic identity",
+          "d": "a sense of belonging shaped by language"
+        },
+        {
+          "t": "novelty",
+          "d": "something unusual that attracts interest because it is new"
+        },
+        {
+          "t": "stigmatised",
+          "d": "regarded negatively or treated as socially unacceptable"
+        },
+        {
+          "t": "obliged",
+          "d": "feeling required or pressured to do something"
+        },
+        {
+          "t": "reinforce",
+          "d": "make something stronger or more firmly established"
+        },
+        {
+          "t": "prominent",
+          "d": "well known and important within a particular field"
+        },
+        {
+          "t": "intact",
+          "d": "remaining complete and unchanged without any damage"
+        },
+        {
+          "t": "inhabit",
+          "d": "live within or fully experience a particular environment"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Learn advanced collocations as complete units, including their dependent prepositions.",
+        "items": [
+          {
+            "s": "The deliberate destruction of historical records is tantamount ____ erasing part of a community's identity.",
+            "a": "to"
+          },
+          {
+            "s": "Efforts to revive endangered languages can be fraught ____ difficulties.",
+            "a": "with"
+          },
+          {
+            "s": "The survival of the project is contingent ____ continued community participation.",
+            "a": "on"
+          },
+          {
+            "s": "The proposal is devoid ____ any meaningful discussion of cultural heritage.",
+            "a": "of"
+          },
+          {
+            "s": "The artist is well versed ____ traditional storytelling techniques.",
+            "a": "in"
+          }
+        ],
+        "extra": [
+          "against",
+          "beneath"
+        ]
+      }
     }
+  },
+  "speak": {
+    "title": "Give Tradition a Modern Twist",
+    "phrases": [
+      "Let's choose something with a recognisable rhythm.",
+      "We'd like to turn this into a modern rap song.",
+      "The part we'd definitely keep is ...",
+      "We could introduce electronic sounds without losing the original feeling.",
+      "That's what makes the tradition special.",
+      "Our version would appeal to younger audiences because ..."
+    ]
   }
 }

@@ -1,4 +1,5 @@
 title: Could Potatoes Grow on the Moon?
+short-title: Farming on the Moon
 date: 2026-11-19
 summary: Researchers grew potatoes in Earth-made material that imitates Moon soil. With enough compost mixed in, the plants did about as well as potatoes in ordinary soil. It was a greenhouse test on Earth, not real Moon soil.
 tags: Science, Food, Technology
@@ -12,6 +13,7 @@ source-2-date: 19 November 2026
 image: images/could-potatoes-grow-on-the-moon-750436.jpg
 image-alt: A small green potato plant and three potatoes sit in pale grey powdery soil in a black tray, lit from one side against a black background.
 image-credit-label: AI illustration
+layout: lesson
 ---
 === Core ===
 

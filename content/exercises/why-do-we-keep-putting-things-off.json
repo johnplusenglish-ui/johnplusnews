@@ -428,27 +428,27 @@
         {
           "s": "The writer suggests that procrastination can sometimes reflect too much concern rather than too little.",
           "a": "T",
-          "why": "The text says it is \"not necessarily an absence of concern; sometimes it is concern becoming so uncomfortable that we struggle to act\"."
+          "why": "The text says procrastination is \"not necessarily an absence of concern\" and that concern can become too uncomfortable."
         },
         {
           "s": "The Italian study found that people who procrastinate more did worse on every task measuring attention.",
           "a": "F",
-          "why": "The text says they did less well on \"some of those tasks\", not all of them."
+          "why": "People reporting more procrastination tended to \"perform less well on some of those tasks\", not all of them."
         },
         {
           "s": "The writer believes a short timer works better than breaking a task into small actions.",
           "a": "N",
-          "why": "The text recommends both but never compares them."
+          "why": "The text recommends both using a timer and breaking tasks into smaller actions but does not compare their effectiveness."
         },
         {
           "s": "The writer accepts that the suggested strategies may not fully overcome anxiety or attention difficulties.",
           "a": "T",
-          "why": "The text says such strategies \"do not remove every psychological obstacle, particularly where anxiety or attention difficulties are significant\"."
+          "why": "The text says these strategies \"do not remove every psychological obstacle\", particularly where anxiety or attention difficulties are significant."
         },
         {
           "s": "The writer's aim is to help people turn every minute into productivity.",
           "a": "F",
-          "why": "The text says \"The goal is not to turn every minute into productivity\"."
+          "why": "The writer wants people to manage discomfort \"without trying to turn every minute into productivity\"."
         }
       ],
       "pre": [

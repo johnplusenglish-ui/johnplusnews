@@ -428,27 +428,27 @@
         {
           "s": "The writer would see a patient using a chatbot to prepare questions for a consultation as appropriate.",
           "a": "T",
-          "why": "The text lists helping \"a patient prepare questions for a consultation\" among tasks that improve later decisions."
+          "why": "The writer identifies helping \"a patient prepare questions for a consultation\" as a useful application of AI."
         },
         {
           "s": "The writer treats a fluent answer as good evidence that the system understands the user's situation.",
           "a": "F",
-          "why": "The text warns that fluent language is not the same as sound judgement."
+          "why": "The writer warns that \"Fluent language alone is a poor basis\" for assessing the quality of AI advice."
         },
         {
           "s": "Most people in the survey admitted sharing private information with a chatbot.",
           "a": "N",
-          "why": "The text says people may disclose information, but gives no survey figure for it."
+          "why": "The text says people may disclose sensitive information to chatbots but provides no survey results about this behaviour."
         },
         {
           "s": "The survey was published in a different month from the one in which it was carried out.",
           "a": "T",
-          "why": "It was carried out in June 2025 and published that September."
+          "why": "The survey was conducted in June 2025, and Pew Research Center \"published the findings that September\"."
         },
         {
           "s": "The writer presents human advisers as free from the weaknesses a chatbot has.",
           "a": "F",
-          "why": "The text says human advisers \"can be biased, impatient, expensive or unavailable\"."
+          "why": "The text acknowledges that human advisers \"can also be partial, impatient, expensive or unavailable\"."
         }
       ],
       "pre": [

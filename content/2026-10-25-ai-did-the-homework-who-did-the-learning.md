@@ -1,4 +1,5 @@
 title: AI Did the Homework. Who Did the Learning?
+short-title: AI and Learning
 date: 2026-10-25
 summary: More than half of UK children aged 8 to 17 use AI, according to Ofcom. What should a student still do for themselves?
 tags: Technology, Education
@@ -10,6 +11,7 @@ source-date: 21 May 2026
 image: images/ai-did-the-homework-who-did-the-learning-f923f6.jpg
 image-alt: A smiling teenager in glasses writes in a spiral notebook beside an open laptop, with a yellow sticky note showing a drawn lightbulb on the page.
 image-credit-label: AI illustration
+layout: lesson
 ---
 === Core ===
 

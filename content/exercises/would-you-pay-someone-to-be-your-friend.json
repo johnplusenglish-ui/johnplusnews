@@ -428,27 +428,27 @@
         {
           "s": "The text suggests that a paid companion's attendance is less in doubt than a reluctant friend's.",
           "a": "T",
-          "why": "The text says: \"Unlike a reluctant friend, a paid companion has explicitly agreed to attend.\""
+          "why": "Unlike a reluctant friend, a paid companion \"has made an explicit commitment to attend\"."
         },
         {
           "s": "The writer thinks the discomfort people feel is mainly about the quality of the company provided.",
           "a": "F",
-          "why": "The text says it \"may boil down to a question of honesty rather than substance\"."
+          "why": "The writer suggests that people's discomfort \"may have more to do with candour than with the quality\" of the company."
         },
         {
           "s": "Providers of paid company earn more than tour guides.",
           "a": "N",
-          "why": "The text does not compare what companions and guides earn."
+          "why": "The text discusses paid companionship and mentions guides but does not compare their earnings."
         },
         {
           "s": "Paid companionship could widen the gap between people who can buy experiences and people who rely on personal relationships.",
           "a": "T",
-          "why": "The text says the transaction \"may sharpen existing inequalities\", because some people can purchase experiences that others reach only through personal relationships."
+          "why": "The writer says the transaction \"may also exacerbate existing inequalities\" because not everyone can afford to purchase experiences."
         },
         {
           "s": "The writer treats the rise of paid companionship as proof that people no longer value friendship.",
           "a": "F",
-          "why": "The text says it \"would be simplistic\" to write the industry off as proof that friendship has disappeared."
+          "why": "The writer says \"it would be simplistic to write the industry off\" as proof that friendship has disappeared."
         }
       ],
       "pre": [

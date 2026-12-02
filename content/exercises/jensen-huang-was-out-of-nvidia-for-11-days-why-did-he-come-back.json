@@ -375,27 +375,27 @@
         {
           "s": "The board's statement suggests it wanted to reassure observers about national security.",
           "a": "T",
-          "why": "The board expressed confidence that Huang's return posed no national security risk."
+          "why": "The board expressed confidence that \"his return posed no national security risk\"."
         },
         {
           "s": "The text implies that the board decided without any outside influence.",
           "a": "F",
-          "why": "It mentions input from senior levels of the US government and Trump publicly pressing for his return."
+          "why": "The board acknowledged that it had \"received input from senior levels of the US government\"."
         },
         {
           "s": "The text states that Nvidia has broken export rules.",
           "a": "F",
-          "why": "It says scrutiny can arise even when a company says it has followed the rules."
+          "why": "The text discusses \"possible chip diversion\" and regulatory scrutiny rather than establishing that Nvidia broke export rules."
         },
         {
           "s": "Huang resigned on 12 November because of a disagreement with the board.",
           "a": "N",
-          "why": "The text describes the resignation and the return but gives no reason for leaving."
+          "why": "The text describes Huang's resignation and reinstatement but does not explain why he resigned."
         },
         {
           "s": "The writer suggests that appointing an interim leader does not settle the question of long-term succession.",
           "a": "T",
-          "why": "The last paragraph says an interim appointment covers only the immediate vacancy."
+          "why": "The writer explicitly says that \"Temporary cover is no substitute for effective succession planning\"."
         }
       ],
       "pre": [

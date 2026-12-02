@@ -1,4 +1,5 @@
 title: Jenna Ortega Made Wednesday's Dance Her Own
+short-title: Wednesday's Unusual Dance
 date: 2026-10-25
 summary: A famous dance scene in a Netflix series was not planned by a choreographer. The actor made it up herself, and credited the performers who inspired her.
 tags: TV, Creativity
@@ -10,6 +11,7 @@ image-alt: A young woman in a dark grey knitted dress and black boots posed mid-
 image-credit-label: AI illustration
 source: Netflix Tudum, John DiLillo, "Watch Jenna Ortega Get Down in the Haunting Wednesday Dance Scene" | https://www.netflix.com/tudum/articles/wednesday-dance-scene-jenna-ortega
 source-date: 25 November 2022
+layout: lesson
 ---
 === Core ===
 

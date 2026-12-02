@@ -1,4 +1,5 @@
 title: Why Fans Queued at Midnight for a Book
+short-title: Midnight Book Launches
 date: 2026-10-25
 summary: A new novel could have been bought the next morning, but many fans came to bookshops at midnight. Reports from New York and Britain show what they came for.
 tags: Books, Fandom
@@ -12,6 +13,7 @@ source: Associated Press, Hillel Italie, Sunrise arrives at midnight for fans | 
 source-date: 18 March 2025
 source-2: The Bookseller, Waterstones launches Sunrise on the Reaping with 110 in-store midnight parties | https://www.thebookseller.com/news/waterstones-launches-sunrise-on-the-reaping-with-110-in-store-midnight-parties
 source-2-date: 18 March 2025
+layout: lesson
 ---
 === Core ===
 

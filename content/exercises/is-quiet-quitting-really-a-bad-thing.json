@@ -428,27 +428,27 @@
         {
           "s": "The writer implies that a worker in a low-paid role may find it harder to set boundaries than a well-paid one.",
           "a": "T",
-          "why": "The text says advice to set boundaries is less useful \"when an employee cannot afford to lose their job.\""
+          "why": "The text says that workers in insecure or poorly paid positions \"risk reprisals for refusing extra work\"."
         },
         {
           "s": "The writer treats Gallup's 20% figure as an estimate of how many employees are quiet quitting.",
           "a": "F",
-          "why": "The text says engagement \"is not a direct count of quiet quitters.\""
+          "why": "The writer says that interpreting low engagement as \"a count of quiet quitters would be a mistake\"."
         },
         {
           "s": "Gallup found that engagement was lower in retail than in office work.",
           "a": "N",
-          "why": "Not stated. Retail is mentioned only for unexpected demands, with no Gallup comparison."
+          "why": "The text discusses unexpected demands in different sectors but gives no comparison of their engagement figures."
         },
         {
           "s": "Praise for going the extra mile can become a problem if it changes what counts as normal effort.",
           "a": "T",
-          "why": "The text says problems arise when exceptional effort \"becomes the baseline against which everybody else is judged.\""
+          "why": "The text says problems arise when \"exceptional effort quietly becomes the baseline\"."
         },
         {
           "s": "The writer says most workplaces clearly separate contractual duties from voluntary goodwill.",
           "a": "F",
-          "why": "The text says that boundary \"is rarely made explicit.\""
+          "why": "The writer says the boundary between contractual obligation and voluntary goodwill \"is seldom spelt out\"."
         }
       ],
       "pre": [

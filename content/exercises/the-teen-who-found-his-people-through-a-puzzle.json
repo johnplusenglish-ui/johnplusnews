@@ -5,316 +5,476 @@
       "gap": {
         "items": [
           {
-            "s": "A Rubik's Cube is a puzzle that you solve by ____ it.",
-            "a": "twisting"
+            "s": "This ____ contains a hidden picture that you can reveal by moving the pieces.",
+            "a": "puzzle"
           },
           {
-            "s": "Thomas learned to solve the cube from a family ____.",
-            "a": "friend"
+            "s": "Learning to play the piano is a useful ____ that takes time to develop.",
+            "a": "skill"
           },
           {
-            "s": "That is his own skill after lots of ____, not what every learner can expect.",
-            "a": "practice"
+            "s": "Speaking regularly in class helped her build her ____.",
+            "a": "confidence"
           },
           {
-            "s": "He says he mostly enjoys the ____ side.",
-            "a": "social"
+            "s": "The reading club meets every Saturday at the local ____.",
+            "a": "library"
           },
           {
-            "s": "Louise Allinson runs a cube ____ at the local library.",
-            "a": "club"
+            "s": "More than fifty ____ entered the race, but only one could win.",
+            "a": "competitors"
+          },
+          {
+            "s": "My favourite ____ is collecting old postcards in my free time.",
+            "a": "hobby"
           }
         ],
         "extra": [
-          "prize",
-          "street"
+          "spectators",
+          "timetable"
         ]
       },
-      "match": [
-        {
-          "t": "puzzle",
-          "d": "a game or toy that you try to solve"
-        },
-        {
-          "t": "confidence",
-          "d": "a feeling that you can do something well"
-        },
-        {
-          "t": "supportive",
-          "d": "helpful and encouraging to other people"
-        },
-        {
-          "t": "competitions",
-          "d": "events in which people try to win"
-        }
-      ],
+      "match": [],
       "grammar": {
         "kind": "verb",
         "items": [
           {
-            "s": "One Christmas, Thomas ____ some Rubik's Cubes as a present.",
-            "cue": "get",
-            "a": "got"
-          },
-          {
-            "s": "Soon he ____ going to competitions.",
-            "cue": "start",
-            "a": "started"
-          },
-          {
-            "s": "Now he ____ a normal cube in about nine seconds.",
-            "cue": "solve",
-            "a": "solves"
-          },
-          {
-            "s": "The cube ____ invented by Erno Rubik in 1974.",
-            "cue": "be",
-            "a": "was"
-          },
-          {
-            "s": "Competitions have ____ Thomas confidence, his mother says.",
+            "s": "My cousin ____ me a puzzle for my birthday last year.",
             "cue": "give",
-            "a": "given"
+            "a": "gave"
+          },
+          {
+            "s": "Yesterday, I ____ the answer in less than a minute.",
+            "cue": "find",
+            "a": "found"
+          },
+          {
+            "s": "We ____ several new people at the club last Saturday.",
+            "cue": "meet",
+            "a": "met"
+          },
+          {
+            "s": "Our team ____ the competition last weekend.",
+            "cue": "win",
+            "a": "won"
+          },
+          {
+            "s": "My friend ____ some games to school yesterday.",
+            "cue": "bring",
+            "a": "brought"
           }
         ]
       },
       "tfn": [
         {
-          "s": "Thomas received some cubes as a Christmas present.",
+          "s": "Thomas first received Rubik's Cubes as a Christmas present.",
           "a": "T",
-          "why": "The text says: \"He got some Rubik's Cubes as a Christmas present.\""
+          "why": "The text explains how he received the cubes."
         },
         {
-          "s": "A normal cube takes Thomas about nine minutes on average.",
+          "s": "Thomas learnt to solve the cube completely by himself.",
           "a": "F",
-          "why": "The text says the opposite: \"in about nine seconds, on average\""
+          "why": "A family friend taught him."
         },
         {
-          "s": "Erno Rubik invented the cube while he was at university.",
+          "s": "Meeting people is an important part of cubing for Thomas.",
+          "a": "T",
+          "why": "He says that he mostly enjoys the social side."
+        },
+        {
+          "s": "Thomas keeps his first Rubik's Cube on his bedroom desk.",
           "a": "N",
-          "why": "Not stated. The text does not say where Erno Rubik was when he invented the cube."
+          "why": "The text does not say where he keeps his first cube."
         },
         {
-          "s": "Thomas helps his mother with a Rubik's Cube group at a library.",
-          "a": "T",
-          "why": "The text says: \"runs a Rubik's Cube club at the local library with him\""
-        },
-        {
-          "s": "The Darlington event had fewer than ten competitors.",
+          "s": "The competitors are unhappy whenever another person wins.",
           "a": "F",
-          "why": "The text says the opposite: \"with more than 60 competitors\""
+          "why": "Thomas's mother says that everyone is happy for the winner."
         }
-      ]
+      ],
+      "pre": [
+        {
+          "t": "twisting",
+          "d": "turning something around in different directions"
+        },
+        {
+          "t": "invented",
+          "d": "created something that did not previously exist"
+        },
+        {
+          "t": "on average",
+          "d": "typically when several results are considered together"
+        },
+        {
+          "t": "competes",
+          "d": "takes part in events against other people"
+        },
+        {
+          "t": "get on well",
+          "d": "have a friendly relationship with each other"
+        },
+        {
+          "t": "supportive",
+          "d": "helpful and encouraging towards other people"
+        },
+        {
+          "t": "arrange",
+          "d": "organise something so that it can happen"
+        },
+        {
+          "t": "beginner",
+          "d": "someone who has recently started learning something"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Remember the prepositions that go with common expressions about hobbies and teamwork.",
+        "items": [
+          {
+            "s": "My sister is good ____ solving puzzles.",
+            "a": "at"
+          },
+          {
+            "s": "I'm interested ____ joining the chess club.",
+            "a": "in"
+          },
+          {
+            "s": "The other players congratulated him ____ his victory.",
+            "a": "on"
+          },
+          {
+            "s": "Our coach is proud ____ everyone in the team.",
+            "a": "of"
+          },
+          {
+            "s": "We thanked the experienced players ____ their help.",
+            "a": "for"
+          }
+        ],
+        "extra": [
+          "beneath",
+          "throughout"
+        ]
+      }
     },
     "intermediate": {
       "gap": {
         "items": [
           {
-            "s": "A Rubik's Cube is a puzzle that is solved by ____.",
-            "a": "twisting"
+            "s": "The main ____ of the summer camp is the opportunity to meet new people.",
+            "a": "attraction"
           },
           {
-            "s": "Thomas now ____ about nine seconds on a standard cube.",
-            "a": "averages"
+            "s": "The music teacher demonstrated several ____ for improving finger movement.",
+            "a": "techniques"
           },
           {
-            "s": "The clock and the standard cube are different ____.",
-            "a": "events"
+            "s": "Her world ____ improved after she defeated several experienced players.",
+            "a": "ranking"
           },
           {
-            "s": "She says that the community is a wonderful and ____ one.",
-            "a": "supportive"
+            "s": "There is no ____ that the match will take place if it rains.",
+            "a": "guarantee"
           },
           {
-            "s": "These are the views of Thomas and his mother, not a ____.",
-            "a": "study"
+            "s": "The club has developed into a friendly ____ whose members regularly help one another.",
+            "a": "community"
+          },
+          {
+            "s": "The coach showed us a simple ____ for remembering the correct sequence of moves.",
+            "a": "method"
           }
         ],
         "extra": [
-          "award",
-          "prize"
+          "equipment",
+          "spectator"
         ]
       },
-      "match": [
-        {
-          "t": "ranked",
-          "d": "given a place in a list according to how fast or good someone is"
-        },
-        {
-          "t": "solitary",
-          "d": "done or experienced alone, without other people"
-        },
-        {
-          "t": "community",
-          "d": "a group of people who share an interest"
-        },
-        {
-          "t": "guarantee",
-          "d": "a promise that something will definitely happen"
-        }
-      ],
+      "match": [],
       "grammar": {
         "kind": "verb",
         "items": [
           {
-            "s": "Thomas learned from a family friend and soon ____ going to competitions.",
-            "cue": "begin",
-            "a": "began"
+            "s": "By the time the tournament started, she ____ the new technique.",
+            "cue": "master",
+            "a": "had mastered"
           },
           {
-            "s": "He ____ interested when he was given some cubes.",
-            "cue": "become",
-            "a": "became"
+            "s": "At four yesterday afternoon, the club members ____ for the competition.",
+            "cue": "practise",
+            "a": "were practising"
           },
           {
-            "s": "Louise Allinson ____ a club at the library.",
-            "cue": "run",
-            "a": "runs"
+            "s": "The next competition ____ at the local sports centre tomorrow.",
+            "cue": "hold",
+            "a": "will be held"
           },
           {
-            "s": "The report was ____ on 16 May 2026.",
-            "cue": "publish",
-            "a": "published"
+            "s": "If our library offered a puzzle club, I ____ part.",
+            "cue": "take",
+            "a": "would take"
           },
           {
-            "s": "She adds that children ____ to win, but that everyone is happy for whoever does.",
-            "cue": "want",
-            "a": "want"
+            "s": "Last Saturday, the newest member ____ the fastest time.",
+            "cue": "achieve",
+            "a": "achieved"
           }
         ]
       },
       "tfn": [
         {
-          "s": "On a standard cube, Thomas's typical time is about nine seconds.",
+          "s": "Thomas received help from a family friend when learning to solve the cube.",
           "a": "T",
-          "why": "The text says: \"He now averages about nine seconds on a standard 3x3 cube\""
+          "why": "The article identifies a family friend as the person he learnt from."
         },
         {
-          "s": "Thomas's main event is the standard 3x3 cube.",
+          "s": "Thomas was ranked sixth fastest in the UK for the standard cube in May 2026.",
           "a": "F",
-          "why": "The text says the opposite: \"His main event, though, is a different puzzle called the clock\""
+          "why": "His ranking was for the clock, which is a different puzzle."
         },
         {
-          "s": "Erno Rubik still works on puzzles today.",
+          "s": "A competition was organised at a railway museum in Darlington.",
+          "a": "T",
+          "why": "The event was arranged at the Hopetown Railway Museum."
+        },
+        {
+          "s": "Thomas spends an hour practising cubing every evening.",
           "a": "N",
-          "why": "Not stated. The text does not say what Erno Rubik does now."
+          "why": "The article does not state how often or how long he practises."
         },
         {
-          "s": "A competition was arranged at a railway museum in Darlington.",
-          "a": "T",
-          "why": "The text says: \"to hold a competition at the Hopetown Railway Museum in Darlington\""
-        },
-        {
-          "s": "The text says the report proves puzzles improve social skills.",
+          "s": "The report proves that puzzle clubs improve everybody's social skills.",
           "a": "F",
-          "why": "The text says the opposite: \"They do not show that puzzles improve everyone's social skills\""
+          "why": "The article explains that these are personal experiences rather than scientific findings."
         }
-      ]
+      ],
+      "pre": [
+        {
+          "t": "roughly",
+          "d": "approximately rather than with complete accuracy"
+        },
+        {
+          "t": "twisting",
+          "d": "rotating parts of something in different directions"
+        },
+        {
+          "t": "standard",
+          "d": "ordinary and following the usual design"
+        },
+        {
+          "t": "worldwide",
+          "d": "in many places across the entire world"
+        },
+        {
+          "t": "stands out",
+          "d": "is particularly noticeable compared with everything else"
+        },
+        {
+          "t": "supportive",
+          "d": "willing to provide help and encouragement"
+        },
+        {
+          "t": "solitary",
+          "d": "done alone rather than with other people"
+        },
+        {
+          "t": "exchange",
+          "d": "give and receive things with another person"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Prepositions can express the relationship between an activity and its participants.",
+        "items": [
+          {
+            "s": "The beginner benefited ____ the other players' advice.",
+            "a": "from"
+          },
+          {
+            "s": "Our club specialises ____ unusual puzzles.",
+            "a": "in"
+          },
+          {
+            "s": "The experienced player contributed ____ the success of the workshop.",
+            "a": "to"
+          },
+          {
+            "s": "A good atmosphere depends ____ how members treat each other.",
+            "a": "on"
+          },
+          {
+            "s": "The new players soon became familiar ____ the rules.",
+            "a": "with"
+          }
+        ],
+        "extra": [
+          "beneath",
+          "against"
+        ]
+      }
     },
     "advanced": {
       "gap": {
         "items": [
           {
-            "s": "It is ____ how he describes the appeal of cubing.",
-            "a": "striking"
+            "s": "Despite being fierce ____ on the court, the two players remained close friends.",
+            "a": "rivals"
           },
           {
-            "s": "A shared language is one of the quickest ways to turn a room of ____ into a group.",
+            "s": "Part of the enduring ____ of board games is their ability to bring people together.",
+            "a": "appeal"
+          },
+          {
+            "s": "The club provides a sense of ____ by giving everyone opportunities to contribute and connect.",
+            "a": "community"
+          },
+          {
+            "s": "The two supposedly opposing qualities, ambition and ____, can exist together.",
+            "a": "kindness"
+          },
+          {
+            "s": "A room full of ____ can quickly become a friendly group when everyone shares an interest.",
             "a": "strangers"
-          },
-          {
-            "s": "The comments come from Thomas and his mother, not from a ____.",
-            "a": "study"
-          },
-          {
-            "s": "In this community, the ____ seems to be true: people improve together and cheer for the winner.",
-            "a": "opposite"
-          },
-          {
-            "s": "Improving together, comparing times and cheering for the winner are all part of the same ____.",
-            "a": "activity"
           }
         ],
         "extra": [
-          "prize",
-          "ranking"
+          "recognition",
+          "accuracy"
         ]
       },
-      "match": [
-        {
-          "t": "rivals",
-          "d": "people or groups who compete against each other"
-        },
-        {
-          "t": "appeal",
-          "d": "the quality that makes something attractive or interesting"
-        },
-        {
-          "t": "welcoming",
-          "d": "friendly to new people"
-        },
-        {
-          "t": "supportive",
-          "d": "helpful and encouraging to other people"
-        }
-      ],
+      "match": [],
       "grammar": {
         "kind": "word",
         "items": [
           {
-            "s": "He says it is mainly the ____ side that he enjoys.",
-            "cue": "SOCIETY",
-            "a": "social"
+            "s": "The organisers aimed to create a genuinely ____ environment for newcomers.",
+            "cue": "WELCOME",
+            "a": "welcoming"
           },
           {
-            "s": "A library club and a local ____ make a hobby easier to join.",
+            "s": "There is a healthy sense of ____ between the two school teams.",
             "cue": "COMPETE",
             "a": "competition"
           },
           {
-            "s": "Going to competitions has given Thomas ____.",
-            "cue": "CONFIDENT",
-            "a": "confidence"
+            "s": "The instructor was particularly ____ towards less experienced players.",
+            "cue": "SUPPORT",
+            "a": "supportive"
           },
           {
-            "s": "We tend to think that competing makes people rivals, and that ____ needs a break from competing.",
-            "cue": "FRIEND",
-            "a": "friendship"
+            "s": "The students demonstrated considerable ____ in their approach to solving the puzzle.",
+            "cue": "IMAGINE",
+            "a": "imagination"
           },
           {
-            "s": "They show a hobby in which people compete and still show ____.",
-            "cue": "KIND",
-            "a": "kindness"
+            "s": "The coach believes that technical ____ is less important than a willingness to learn.",
+            "cue": "PERFECT",
+            "a": "perfection"
           }
         ]
       },
       "tfn": [
         {
-          "s": "In May 2026, five people in the UK were faster than Thomas at the clock.",
+          "s": "The writer presents competition as something that can reinforce social bonds rather than undermine them.",
           "a": "T",
-          "why": "The text says: \"ranked sixth fastest in the UK in May 2026\""
+          "why": "Comparing results, improving together and celebrating victories are presented as shared social experiences."
         },
         {
-          "s": "Thomas's main event is the standard cube.",
+          "s": "The article treats the experiences of Thomas and his mother as sufficient evidence for general conclusions about all hobby clubs.",
           "a": "F",
-          "why": "The text says the opposite: \"his main event is a different puzzle called the clock\""
+          "why": "The writer emphasises the limits of personal accounts and distinguishes them from research."
         },
         {
-          "s": "The UK Cube Association has more than 1,000 members.",
+          "s": "Providing accessible entry points into a hobby may help people develop a sense of belonging before achieving expertise.",
+          "a": "T",
+          "why": "The article highlights local clubs, competitions and the possibility of joining before becoming skilled."
+        },
+        {
+          "s": "The Darlington competition attracted a higher proportion of beginners than other competitions held in the UK that year.",
           "a": "N",
-          "why": "Not stated. The text does not say how many members the UK Cube Association has."
+          "why": "The article provides no comparative figures for participants' experience levels."
         },
         {
-          "s": "More than 60 cubers were expected at the Darlington event.",
-          "a": "T",
-          "why": "The text says: \"More than 60 competitors from around the UK were due to take part\""
-        },
-        {
-          "s": "The text says the report proves that puzzles improve everyone's ability to get on with others.",
+          "s": "The writer suggests that genuine friendship requires participants to abandon their desire to win.",
           "a": "F",
-          "why": "The text says the opposite: \"they do not show that puzzles improve everyone's social skills\""
+          "why": "The article argues that ambition and mutual support can coexist."
         }
-      ]
+      ],
+      "pre": [
+        {
+          "t": "attending",
+          "d": "going to an organised event or meeting"
+        },
+        {
+          "t": "ranked",
+          "d": "placed in order according to ability or performance"
+        },
+        {
+          "t": "striking",
+          "d": "particularly noticeable because something is unusual or impressive"
+        },
+        {
+          "t": "social skills",
+          "d": "abilities that help people interact effectively with others"
+        },
+        {
+          "t": "due to",
+          "d": "expected or scheduled to do something"
+        },
+        {
+          "t": "cheering",
+          "d": "expressing encouragement or approval through loud calls"
+        },
+        {
+          "t": "shared language",
+          "d": "common vocabulary and understanding among a group"
+        },
+        {
+          "t": "first step",
+          "d": "an initial action towards achieving a particular goal"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Learn formal collocations used to discuss inclusion, cooperation and personal development.",
+        "items": [
+          {
+            "s": "The club's atmosphere is conducive ____ collaborative learning.",
+            "a": "to"
+          },
+          {
+            "s": "Membership is not conditional ____ previous experience.",
+            "a": "on"
+          },
+          {
+            "s": "Most of the group's confidence stemmed ____ shared experience.",
+            "a": "from"
+          },
+          {
+            "s": "The experienced players were generous ____ their advice.",
+            "a": "with"
+          },
+          {
+            "s": "The programme is designed to be inclusive ____ people of all ability levels.",
+            "a": "of"
+          }
+        ],
+        "extra": [
+          "amid",
+          "beneath"
+        ]
+      }
     }
+  },
+  "speak": {
+    "title": "Make Beginners Feel Welcome",
+    "phrases": [
+      "Let's start with something everyone can manage.",
+      "We shouldn't assume that everyone knows the rules.",
+      "If you're stuck, just ask one of us for help.",
+      "Why don't we give the newest member a small role?",
+      "I'd encourage them by saying...",
+      "We want people to leave feeling that they've achieved something."
+    ]
   }
 }

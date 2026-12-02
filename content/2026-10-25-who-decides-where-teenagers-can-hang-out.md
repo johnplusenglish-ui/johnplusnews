@@ -1,4 +1,5 @@
 title: Who Decides Where Teenagers Can Hang Out?
+short-title: Spaces for Teenagers
 date: 2026-10-25
 summary: A pilot project in Barcelona asks teenagers how public spaces should work. Who should decide, and what would you change near you?
 tags: Society, Culture
@@ -9,6 +10,7 @@ source: B-Murals, +Ciutat Jugable project page (in Catalan, undated, part of Bar
 image: images/who-decides-where-teenagers-can-hang-out-f46411.jpg
 image-alt: A teenage boy with a basketball stands beside a round sign showing a basketball crossed out, while a girl sitting on a concrete block shrugs at him.
 image-credit-label: AI illustration
+layout: lesson
 ---
 === Core ===
 

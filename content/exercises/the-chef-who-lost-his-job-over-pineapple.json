@@ -428,27 +428,27 @@
         {
           "s": "The 1860 report suggests that complaints about toppings are older than the pineapple row.",
           "a": "T",
-          "why": "In 1860 authorities already dismissed anchovies, sausage and mushrooms as modern innovations."
+          "why": "In 1860, authorities already \"dismissed anchovies, sausage and mushrooms as modern innovations\"."
         },
         {
           "s": "Tamburella and Landi lost their jobs for the same reason.",
           "a": "F",
-          "why": "Tamburella refused pineapple; Landi refused to overcook pasta and to produce spaghetti bolognese."
+          "why": "Tamburella \"refused to put pineapple on a pizza\", whereas Landi refused to overcook pasta and make spaghetti bolognese."
         },
         {
           "s": "The AnaNascosta is sold by the London chain mentioned in the article.",
           "a": "N",
-          "why": "The text does not say where the AnaNascosta is sold."
+          "why": "The text describes Franco Pepe's creation and the London chain's pineapple sauce but does not say where the AnaNascosta is sold."
         },
         {
           "s": "The article implies that some Italians accept mussels with pecorino while objecting to cheese on fish in general.",
           "a": "T",
-          "why": "Grated cheese on fish causes outrage among people who happily eat mussels with pecorino."
+          "why": "Cheese on fish causes outrage among people who \"will happily eat the thoroughly traditional mussels with pecorino\"."
         },
         {
           "s": "Some Roman cooks were still putting cream in carbonara in the 1980s.",
           "a": "T",
-          "why": "The text says cream was introduced in the 1960s and \"persisted for forty years\", which covers the 1980s."
+          "why": "Cream in carbonara was \"introduced by Roman cooks in the 1960s and persisted for forty years\", covering the 1980s."
         }
       ],
       "pre": [

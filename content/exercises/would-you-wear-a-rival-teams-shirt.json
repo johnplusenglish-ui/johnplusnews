@@ -5,321 +5,472 @@
       "gap": {
         "items": [
           {
-            "s": "For a fan, a shirt shows which team you ____.",
-            "a": "support"
-          },
-          {
-            "s": "The ____ on a shirt shows the team's symbol.",
+            "s": "The school football team's ____ shows a lion above three stars.",
             "a": "badge"
           },
           {
-            "s": "A shirt has a history: old players, old ____ and special seasons.",
+            "s": "This jacket is made from a light, waterproof ____.",
+            "a": "material"
+          },
+          {
+            "s": "Our biggest ____ beat us in last year's cup final.",
+            "a": "rival"
+          },
+          {
+            "s": "Local businesses are the main ____ of the school sports tournament.",
             "a": "sponsors"
           },
           {
-            "s": "Some brands try to copy a club's history, community and ____ fans.",
-            "a": "loyal"
-          },
-          {
-            "s": "Remember that this is one writer's ____.",
-            "a": "opinion"
+            "s": "The new library has become a meeting place for the whole ____.",
+            "a": "community"
           }
         ],
         "extra": [
-          "festivals",
-          "colours"
+          "stadium",
+          "uniform"
         ]
       },
-      "match": [
-        {
-          "t": "rival",
-          "d": "a person or team that you compete against"
-        },
-        {
-          "t": "biography",
-          "d": "the story of someone's life"
-        },
-        {
-          "t": "sponsors",
-          "d": "companies that pay a team and appear on its shirts"
-        },
-        {
-          "t": "loyal",
-          "d": "staying faithful to someone or something"
-        }
-      ],
+      "match": [],
       "grammar": {
         "kind": "verb",
         "items": [
           {
-            "s": "The colour ____ perfect.",
-            "cue": "be",
-            "a": "is"
-          },
-          {
-            "s": "In August 2026, a writer ____ an article for RTÉ.",
-            "cue": "write",
-            "a": "wrote"
-          },
-          {
-            "s": "People now ____ football shirts to festivals.",
+            "s": "My brother ____ a football shirt to the party yesterday.",
             "cue": "wear",
-            "a": "wear"
+            "a": "wore"
           },
           {
-            "s": "A shirt ____ with a kind of biography.",
-            "cue": "come",
-            "a": "comes"
+            "s": "We ____ our old football shirts last weekend.",
+            "cue": "swap",
+            "a": "swapped"
           },
           {
-            "s": "A third person wears it because it ____ to someone in their family.",
+            "s": "That blue jacket ____ to my sister.",
             "cue": "belong",
-            "a": "belonged"
+            "a": "belongs"
+          },
+          {
+            "s": "If I had a sewing machine, I ____ my own clothes.",
+            "cue": "make",
+            "a": "would make"
+          },
+          {
+            "s": "Last summer, our team ____ every home game.",
+            "cue": "win",
+            "a": "won"
           }
         ]
       },
       "tfn": [
         {
-          "s": "The article was written for an Irish broadcaster.",
+          "s": "People sometimes wear football shirts away from football matches.",
           "a": "T",
-          "why": "The text says: \"the writer Katriona Flynn wrote an article for RTÉ, an Irish broadcaster\""
+          "why": "Flynn gives examples of people wearing them at festivals and on nights out."
         },
         {
-          "s": "Katriona Flynn says people only wear football shirts at matches.",
+          "s": "Everyone who wears a football shirt supports the team on it.",
           "a": "F",
-          "why": "The text says the opposite: \"She says people now wear football shirts to festivals and on nights out, and people of all ages wear them, not only at matches.\""
+          "why": "Some people wear shirts because they like their appearance."
         },
         {
-          "s": "The writer has sales numbers that prove everyone is wearing football shirts.",
-          "a": "F",
-          "why": "The text says the opposite: \"she doesn't have sales numbers to prove that everyone is wearing football shirts\""
-        },
-        {
-          "s": "Fashion brands find it hard to invent a shirt's history.",
+          "s": "Flynn believes football shirts can carry stories from the past.",
           "a": "T",
-          "why": "The text says: \"Fashion brands can't invent that.\""
+          "why": "She describes each shirt as having its own biography."
         },
         {
-          "s": "Most teenagers prefer the shirt of their own team.",
+          "s": "Flynn owns more than ten football shirts.",
           "a": "N",
-          "why": "Not stated. This version does not give this information."
+          "why": "The text does not mention her own football shirt collection."
+        },
+        {
+          "s": "The article includes sales figures proving how popular football shirts are.",
+          "a": "F",
+          "why": "The writer gives examples rather than sales figures."
         }
-      ]
+      ],
+      "pre": [
+        {
+          "t": "broadcaster",
+          "d": "an organisation that produces television or radio programmes"
+        },
+        {
+          "t": "festivals",
+          "d": "large events celebrating music, culture or other activities"
+        },
+        {
+          "t": "biography",
+          "d": "the story of someone's life and experiences"
+        },
+        {
+          "t": "loyal",
+          "d": "continuing to support someone or something over time"
+        },
+        {
+          "t": "invent",
+          "d": "to create something that did not exist before"
+        },
+        {
+          "t": "official",
+          "d": "formally accepted by people who have authority"
+        },
+        {
+          "t": "design",
+          "d": "the way something looks and is planned"
+        },
+        {
+          "t": "rivalry",
+          "d": "competition between people or groups over time"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Learn common adjectives and verbs together with their usual prepositions.",
+        "items": [
+          {
+            "s": "Our coach is proud ____ the team.",
+            "a": "of"
+          },
+          {
+            "s": "My cousin is interested ____ fashion.",
+            "a": "in"
+          },
+          {
+            "s": "She's excellent ____ drawing team logos.",
+            "a": "at"
+          },
+          {
+            "s": "The result depends ____ how well we play.",
+            "a": "on"
+          },
+          {
+            "s": "He apologised ____ laughing at the shirt.",
+            "a": "for"
+          }
+        ],
+        "extra": [
+          "by",
+          "from"
+        ]
+      }
     },
     "intermediate": {
       "gap": {
         "items": [
           {
-            "s": "A shirt arrives with a \"biography\" of ____, sponsors and eras.",
+            "s": "The museum helps preserve the cultural ____ of the region.",
             "a": "heritage"
           },
           {
-            "s": "Brands try to borrow history, ____, community and loyalty.",
+            "s": "Experts examined the signature to check its ____.",
             "a": "authenticity"
           },
           {
-            "s": "A shirt is both a ____ product and a personal object.",
-            "a": "mass-produced"
+            "s": "Winning isn't always the main ____ behind entering a competition.",
+            "a": "motive"
           },
           {
-            "s": "Some fans find it ____ when people wear a shirt without caring about the club.",
-            "a": "disrespectful"
+            "s": "The concert was a ____ to the musician who founded the school orchestra.",
+            "a": "tribute"
           },
           {
-            "s": "The evidence is mostly examples and brand ____.",
-            "a": "stories"
+            "s": "The new poster is part of a ____ to encourage students to read more.",
+            "a": "campaign"
+          },
+          {
+            "s": "The language we speak can form an important part of our ____.",
+            "a": "identity"
           }
         ],
         "extra": [
-          "tribute",
-          "festivals"
+          "spectator",
+          "fabric"
         ]
       },
-      "match": [
-        {
-          "t": "manufacture",
-          "d": "to make things in large amounts in a factory"
-        },
-        {
-          "t": "disrespectful",
-          "d": "showing a lack of respect"
-        },
-        {
-          "t": "authenticity",
-          "d": "being real and not fake"
-        },
-        {
-          "t": "motives",
-          "d": "reasons for doing something"
-        }
-      ],
+      "match": [],
       "grammar": {
         "kind": "verb",
         "items": [
           {
-            "s": "In August 2026, Katriona Flynn ____ that fashion has noticed the football shirt.",
-            "cue": "argue",
-            "a": "argued"
+            "s": "By the time the match began, everyone ____ their seats.",
+            "cue": "take",
+            "a": "had taken"
           },
           {
-            "s": "She ____ to people of every age wearing shirts far from any stadium.",
-            "cue": "point",
-            "a": "points"
+            "s": "The new team kit ____ yet, so nobody knows what it looks like.",
+            "cue": "not reveal",
+            "a": "hasn't been revealed|has not been revealed"
           },
           {
-            "s": "Others think shirts ____ to anyone who enjoys them.",
-            "cue": "belong",
-            "a": "belong"
+            "s": "If our school had its own clothing brand, we ____ the logo ourselves.",
+            "cue": "design",
+            "a": "would design"
           },
           {
-            "s": "When Arsenal ____ a pale yellow third kit, it arrived at the same time as a colour trend.",
-            "cue": "release",
-            "a": "released"
+            "s": "Look at the fabric! It ____ brighter since we washed it.",
+            "cue": "become",
+            "a": "has become"
           },
           {
-            "s": "She points to people of every age ____ shirts far from any stadium.",
-            "cue": "wear",
-            "a": "wearing"
+            "s": "While we ____ the football match, the lights suddenly went out.",
+            "cue": "watch",
+            "a": "were watching"
           }
         ]
       },
       "tfn": [
         {
-          "s": "The article appeared on a site run by an Irish broadcaster.",
+          "s": "Flynn believes football shirts were fashionable before the fashion industry recognised their appeal.",
           "a": "T",
-          "why": "The text says: \"an article for RTÉ Brainstorm, a website run by an Irish broadcaster\""
+          "why": "She argues that football shirts had been working as fashion all along."
         },
         {
-          "s": "Flynn gives a firm answer to each question she asks.",
+          "s": "Burberry's campaign featured only professional footballers.",
           "a": "F",
-          "why": "The text says the opposite: \"She also asks questions without answering them firmly.\""
+          "why": "The campaign included a mixture of models and players."
         },
         {
-          "s": "Flynn says a shirt is both a product made in large numbers and a personal object.",
-          "a": "T",
-          "why": "The text says: \"a shirt is both a mass-produced product and a personal object\""
-        },
-        {
-          "s": "The article proves that every teenager now wears football shirts.",
-          "a": "F",
-          "why": "The text says the opposite: \"There are no sales figures showing that every teenager now wears football shirts\""
-        },
-        {
-          "s": "Burberry paid football clubs to use their shirts in its campaign.",
+          "s": "Arsenal chose its pale yellow kit after consulting its supporters.",
           "a": "N",
-          "why": "Not stated. This version does not give this information."
+          "why": "The text does not describe any consultation with supporters."
+        },
+        {
+          "s": "Flynn distinguishes between buying a shirt for its appearance and wearing one to express loyalty.",
+          "a": "T",
+          "why": "She identifies design and identity as different motives."
+        },
+        {
+          "s": "The butter yellow data measures searches for football shirts.",
+          "a": "F",
+          "why": "The data concerns searches for a colour."
         }
-      ]
+      ],
+      "pre": [
+        {
+          "t": "bold",
+          "d": "strong and noticeable in colour or appearance"
+        },
+        {
+          "t": "eras",
+          "d": "periods of history with their own particular characteristics"
+        },
+        {
+          "t": "manufacture",
+          "d": "to produce or create something artificially"
+        },
+        {
+          "t": "loyalty",
+          "d": "continued support for a person or group"
+        },
+        {
+          "t": "luxury",
+          "d": "associated with expensive and high quality goods"
+        },
+        {
+          "t": "touchlines",
+          "d": "lines marking the sides of a sports pitch"
+        },
+        {
+          "t": "mass-produced",
+          "d": "made in large quantities using industrial methods"
+        },
+        {
+          "t": "disrespectful",
+          "d": "showing a lack of consideration for others"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Many abstract nouns have a fixed preposition when followed by another noun.",
+        "items": [
+          {
+            "s": "The mural is a tribute ____ the school's former pupils.",
+            "a": "to"
+          },
+          {
+            "s": "There has been an increase ____ demand for vintage sportswear.",
+            "a": "in"
+          },
+          {
+            "s": "Our team has a reputation ____ playing fairly.",
+            "a": "for"
+          },
+          {
+            "s": "There is no evidence ____ cheating in the competition.",
+            "a": "of"
+          },
+          {
+            "s": "The designer drew inspiration ____ traditional sports clothing.",
+            "a": "from"
+          }
+        ],
+        "extra": [
+          "at",
+          "under"
+        ]
+      }
     },
     "advanced": {
       "gap": {
         "items": [
           {
-            "s": "Her evidence is largely ____: shirts at festivals and on nights out.",
+            "s": "The science project relies on ____ evidence gathered by watching animals in their natural environment.",
             "a": "observational"
           },
           {
-            "s": "Brands are trying to acquire what clubs have ____ over decades.",
-            "a": "accumulated"
+            "s": "Without controlled experiments, the claims remain largely ____ and are based on individual experiences.",
+            "a": "anecdotal"
           },
           {
-            "s": "The examples are suggestive rather than ____.",
+            "s": "The DNA test provided ____ evidence of the animal's species, leaving no room for doubt.",
             "a": "conclusive"
           },
           {
-            "s": "Flynn herself ____ that fashion did not make the shirt interesting.",
-            "a": "concedes"
+            "s": "The ____ details include clothes worn by players away from the football field.",
+            "a": "off-pitch"
           },
           {
-            "s": "A shirt worn only for its colour may feel like a ____ to a long-time supporter.",
-            "a": "costume"
+            "s": "The museum's ____ collection includes thousands of objects gathered over several centuries.",
+            "a": "accumulated"
           }
         ],
         "extra": [
-          "heritage",
-          "statistic"
+          "ceremonial",
+          "synthetic"
         ]
       },
-      "match": [
-        {
-          "t": "anecdotal",
-          "d": "based on personal stories, not hard evidence"
-        },
-        {
-          "t": "suggestive",
-          "d": "hinting at something without proving it"
-        },
-        {
-          "t": "interpretation",
-          "d": "an explanation of what something means"
-        },
-        {
-          "t": "statement",
-          "d": "something that shows what you think or who you are"
-        }
-      ],
+      "match": [],
       "grammar": {
         "kind": "word",
         "items": [
           {
-            "s": "Brands want ____, which they cannot manufacture.",
+            "s": "The ____ of the historic jersey was confirmed by several independent experts.",
             "cue": "AUTHENTIC",
             "a": "authenticity"
           },
           {
-            "s": "____ to a club grows over many years.",
-            "cue": "LOYAL",
-            "a": "loyalty"
+            "s": "The photographs show the gradual ____ of sportswear into everyday fashion.",
+            "cue": "TRANSFORM",
+            "a": "transformation"
           },
           {
-            "s": "A shirt can be a ____ object as well as a product.",
-            "cue": "PERSON",
-            "a": "personal"
+            "s": "The film offers an unusual ____ of a familiar sporting tradition.",
+            "cue": "INTERPRET",
+            "a": "interpretation"
           },
           {
-            "s": "Pale yellow was ____ in luxury fashion at the time.",
-            "cue": "FASHION",
-            "a": "fashionable"
+            "s": "Some supporters questioned the ____ of wearing a rival team's shirt.",
+            "cue": "APPROPRIATE",
+            "a": "appropriateness"
           },
           {
-            "s": "Both reactions are ____.",
-            "cue": "UNDERSTAND",
-            "a": "understandable"
+            "s": "The campaign attracted considerable ____ from fashion journalists.",
+            "cue": "ATTEND",
+            "a": "attention"
           }
         ]
       },
       "tfn": [
         {
-          "s": "The article was updated in August 2026.",
+          "s": "The intended message of a football shirt and the message perceived by others may differ.",
           "a": "T",
-          "why": "The text says: \"an article for RTÉ Brainstorm, updated in August 2026\""
+          "why": "The opening suggests that wearing a shirt communicates something regardless of the wearer's intention."
         },
         {
-          "s": "Flynn says fashion is what made the football shirt interesting.",
+          "s": "Flynn's argument establishes that luxury fashion created the cultural appeal of football shirts.",
           "a": "F",
-          "why": "The text says the opposite: \"Flynn herself concedes that fashion did not make the shirt interesting\""
+          "why": "She acknowledges that fashion caught up with an existing phenomenon."
         },
         {
-          "s": "Flynn asks whether Arsenal is following fashion, but does not answer firmly.",
+          "s": "The examples of luxury brands demonstrate that commercial companies can borrow cultural associations they did not originally create.",
           "a": "T",
-          "why": "The text says: \"Flynn asks whether the club is following fashion without answering firmly\""
+          "why": "The article describes brands adopting the imagery and heritage of football."
         },
         {
-          "s": "The butter yellow statistic counts searches for football shirts.",
-          "a": "F",
-          "why": "The text says the opposite: \"concerns searches for a colour in 2024 and 2025, not for football shirts\""
-        },
-        {
-          "s": "Burberry's campaign sold more clothes than football shirts did.",
+          "s": "Traditional football supporters are more likely to accept fashion enthusiasts wearing vintage kits than contemporary ones.",
           "a": "N",
-          "why": "Not stated. This version does not give this information."
+          "why": "The article does not compare reactions to shirts from different periods."
         },
         {
-          "s": "A shirt can be mass-produced and personal at the same time.",
-          "a": "T",
-          "why": "The text says: \"the shirt is both a mass-produced product and a personal object\""
+          "s": "The article presents long-standing supporters as the sole authorities on what football shirts represent.",
+          "a": "F",
+          "why": "It recognises competing interpretations and argues that neither group controls the meaning."
         }
-      ]
+      ],
+      "pre": [
+        {
+          "t": "heritage",
+          "d": "cultural traditions and history inherited from earlier generations"
+        },
+        {
+          "t": "eras",
+          "d": "distinct periods marked by particular events or characteristics"
+        },
+        {
+          "t": "acquire",
+          "d": "to obtain something through effort or experience"
+        },
+        {
+          "t": "suggestive",
+          "d": "pointing towards a possibility without establishing its truth"
+        },
+        {
+          "t": "touchlines",
+          "d": "boundary lines along the sides of a pitch"
+        },
+        {
+          "t": "spectators",
+          "d": "people who watch an event or performance"
+        },
+        {
+          "t": "concedes",
+          "d": "admits that a particular point is true"
+        },
+        {
+          "t": "mass-produced",
+          "d": "manufactured industrially in large numbers of identical items"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Advanced collocations often depend on a particular preposition that cannot be translated literally.",
+        "items": [
+          {
+            "s": "Copying another team's badge is tantamount ____ plagiarism.",
+            "a": "to"
+          },
+          {
+            "s": "The original design is synonymous ____ the club's identity.",
+            "a": "with"
+          },
+          {
+            "s": "The success of the campaign is contingent ____ public approval.",
+            "a": "on"
+          },
+          {
+            "s": "The new uniform represents a departure ____ established tradition.",
+            "a": "from"
+          },
+          {
+            "s": "The proposal is devoid ____ any meaningful reference to local culture.",
+            "a": "of"
+          }
+        ],
+        "extra": [
+          "at",
+          "during"
+        ]
+      }
     }
+  },
+  "speak": {
+    "title": "Design a Football Kit",
+    "phrases": [
+      "We've chosen these colours because ...",
+      "This symbol represents our imaginary town's ...",
+      "There's a story behind this particular feature.",
+      "You don't need to like football to appreciate the design.",
+      "We'd like the shirt to give people a sense of belonging.",
+      "We're trying to create something that's both meaningful and stylish."
+    ]
   }
 }

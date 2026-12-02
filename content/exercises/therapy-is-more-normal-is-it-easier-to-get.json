@@ -428,27 +428,27 @@
         {
           "s": "The writer would be equally cautious about a claim that the survey proves society has become sicker.",
           "a": "T",
-          "why": "The text calls both readings, kinder or sicker, \"an argument imported from outside the data\"."
+          "why": "The writer describes interpreting the survey as proof of a kinder or sicker society as \"an argument imported from outside the data\"."
         },
         {
           "s": "The YouGov and OECD figures both measure how many people have received treatment.",
           "a": "F",
-          "why": "YouGov counted people who had seen a therapist; the OECD figures concern mental disorder and inadequate access."
+          "why": "YouGov measured how many people had \"reported having seen a therapist\", whereas the OECD figures concern mental disorders and insufficient access to care."
         },
         {
           "s": "The writer regards self-reported helpfulness as worthless as evidence.",
           "a": "F",
-          "why": "The text calls it \"a reasonable signal\", though \"a poor measure of clinical outcome\"."
+          "why": "The writer describes reported helpfulness as \"a reasonable indication of benefit and a poor measure of clinical outcome\"."
         },
         {
           "s": "The survey asked respondents which type of therapy they had tried.",
           "a": "N",
-          "why": "The text does not say what else the survey asked."
+          "why": "The text reports respondents' experiences of therapy and barriers to accessing it but does not mention questions about therapy types."
         },
         {
           "s": "The writer accepts that more people seeking help could mean the population is under greater strain.",
           "a": "T",
-          "why": "The text says a rise is \"compatible with a population under greater strain\"."
+          "why": "The writer says that an increase in people seeking help is \"compatible with a population under greater strain\"."
         }
       ],
       "pre": [

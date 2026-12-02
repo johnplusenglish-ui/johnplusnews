@@ -428,27 +428,27 @@
         {
           "s": "The writer thinks the findings show that working on your identity will improve your mental health.",
           "a": "F",
-          "why": "The text says it \"would be going too far to claim\" this."
+          "why": "The writer says \"It would be going too far to claim\" that working on your identity will improve your mental health."
         },
         {
           "s": "The writer treats the Phys.org article as weaker support for the study than a separate investigation would be.",
           "a": "T",
-          "why": "The article \"appears to repeat the university's own press announcement, so it is not independent confirmation.\""
+          "why": "The Phys.org article \"appears to reproduce the university's own press announcement\" and therefore provides no independent confirmation."
         },
         {
           "s": "Identity was assessed at more ages than mental wellbeing was.",
           "a": "T",
-          "why": "Identity at 27, 36, 42, 50 and 61 (five); wellbeing at 36, 42, 50 and 61 (four)."
+          "why": "The researchers \"examined identity at ages 27, 36, 42, 50 and 61\", but assessed mental wellbeing at only four ages."
         },
         {
           "s": "The sample included more people from cities than from rural areas.",
           "a": "N",
-          "why": "The text does not report the sample size or where the participants lived."
+          "why": "The text describes the participants' ages and assessments but does not specify whether they lived in urban or rural areas."
         },
         {
           "s": "The writer says the results tell us what will happen to any one person.",
           "a": "F",
-          "why": "The text says results \"are averages, so they say nothing certain about any one person.\""
+          "why": "The writer explains that the results are averages, so \"they say nothing certain about any one person\"."
         }
       ],
       "pre": [

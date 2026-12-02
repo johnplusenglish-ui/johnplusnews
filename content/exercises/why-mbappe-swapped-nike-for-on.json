@@ -5,321 +5,480 @@
       "gap": {
         "items": [
           {
-            "s": "A sponsor pays a player, and the player wears and ____ its products.",
-            "a": "promotes"
+            "s": "The school's new football team needs a ____ to provide its sports kit.",
+            "a": "sponsor"
           },
           {
-            "s": "Top players will ____ the company's products from the start.",
-            "a": "test"
+            "s": "The shop sells several different ____ for cleaning football boots.",
+            "a": "products"
           },
           {
-            "s": "The money is a ____. On did not say how much it is.",
-            "a": "secret"
+            "s": "Our teacher gives us the ____ to choose our own project topics.",
+            "a": "freedom"
           },
           {
-            "s": "Nike said it was proud of what they ____ together.",
-            "a": "achieved"
+            "s": "The new coach has ten years of ____ working with young players.",
+            "a": "experience"
           },
           {
-            "s": "On wants to grow ____ running and tennis into football.",
-            "a": "beyond"
+            "s": "The two clubs reached a ____ to share the same training ground.",
+            "a": "deal"
+          },
+          {
+            "s": "The film festival appointed an ____ to represent it at international events.",
+            "a": "ambassador"
           }
         ],
         "extra": [
-          "famous",
-          "boots"
+          "equipment",
+          "competition"
         ]
       },
-      "match": [
-        {
-          "t": "sponsorship deal",
-          "d": "an agreement in which a company pays someone to use and show its products"
-        },
-        {
-          "t": "equity",
-          "d": "a share in the ownership of a company"
-        },
-        {
-          "t": "ambassador",
-          "d": "a person who represents a brand or group and speaks well of it"
-        },
-        {
-          "t": "director",
-          "d": "a person in charge of one part of an organisation"
-        }
-      ],
+      "match": [],
       "grammar": {
         "kind": "verb",
         "items": [
           {
-            "s": "On 18 September 2026, Mbappé ____ a choice like this.",
+            "s": "Yesterday, our captain ____ a difficult decision.",
             "cue": "make",
             "a": "made"
           },
           {
-            "s": "Now he ____ Nike and joined On.",
-            "cue": "leave",
-            "a": "has left|left"
+            "s": "My sister ____ a new swimming club last month.",
+            "cue": "join",
+            "a": "joined"
           },
           {
-            "s": "Mbappé will also ____ with the company's product teams.",
-            "cue": "work",
-            "a": "work"
+            "s": "Our coach always ____ us useful advice.",
+            "cue": "give",
+            "a": "gives"
           },
           {
-            "s": "Mbappé wrote online that this ____ a big change in his life.",
-            "cue": "be",
-            "a": "is"
+            "s": "Last Friday, we ____ against another school.",
+            "cue": "play",
+            "a": "played"
           },
           {
-            "s": "On ____ its first football boots are planned for 2027.",
-            "cue": "say",
-            "a": "says|said"
+            "s": "The students ____ several new designs at yesterday's workshop.",
+            "cue": "choose",
+            "a": "chose"
           }
         ]
       },
       "tfn": [
         {
-          "s": "Mbappé left Nike and joined On.",
+          "s": "Mbappé changed the company that makes his sportswear.",
           "a": "T",
-          "why": "The text says: \"Now he has left Nike and joined On\""
+          "why": "He left Nike and joined On as a global ambassador."
         },
         {
-          "s": "Mbappé is moving to a new football team.",
+          "s": "The sponsorship deal means Mbappé has changed football teams.",
           "a": "F",
-          "why": "The text says the opposite: \"It is not a move to a new football team.\""
+          "why": "The text clearly distinguishes sponsorship from changing teams."
         },
         {
-          "s": "On told the public how much the deal is worth.",
-          "a": "F",
-          "why": "The text says the opposite: \"The money is a secret.\""
+          "s": "On plans to introduce its first football boots in 2027.",
+          "a": "T",
+          "why": "The company announced this planned date."
         },
         {
-          "s": "Mbappé will wear On boots at the next World Cup.",
+          "s": "Mbappé helped choose the colours of the first On football boots.",
           "a": "N",
-          "why": "Not stated. This version does not give this information."
+          "why": "The text does not describe any specific design decisions."
         },
         {
-          "s": "On plans to launch its first football boots in 2027.",
-          "a": "T",
-          "why": "The text says: \"On says its first football boots are planned for 2027.\""
+          "s": "The article says that On's future boots are definitely better than other boots.",
+          "a": "F",
+          "why": "It says that their quality is not yet known."
         }
-      ]
+      ],
+      "pre": [
+        {
+          "t": "successful",
+          "d": "achieving the results that you hoped for"
+        },
+        {
+          "t": "sportswear",
+          "d": "clothes and shoes designed for physical activity"
+        },
+        {
+          "t": "promotes",
+          "d": "encourages people to become interested in something"
+        },
+        {
+          "t": "develop",
+          "d": "create something new or make something better"
+        },
+        {
+          "t": "equity",
+          "d": "part ownership of a company or business"
+        },
+        {
+          "t": "stake",
+          "d": "a share of ownership in something"
+        },
+        {
+          "t": "former",
+          "d": "having had a particular position in the past"
+        },
+        {
+          "t": "achieved",
+          "d": "successfully completed something through work or effort"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Learn common verb and preposition combinations as complete expressions.",
+        "items": [
+          {
+            "s": "Our team believes ____ working together.",
+            "a": "in"
+          },
+          {
+            "s": "Everyone laughed ____ the mascot's funny dance.",
+            "a": "at"
+          },
+          {
+            "s": "The captain thanked us ____ our support.",
+            "a": "for"
+          },
+          {
+            "s": "We often talk ____ our next match.",
+            "a": "about"
+          },
+          {
+            "s": "This decision depends ____ the weather.",
+            "a": "on"
+          }
+        ],
+        "extra": [
+          "beneath",
+          "through"
+        ]
+      }
     },
     "intermediate": {
       "gap": {
         "items": [
           {
-            "s": "It is a sponsorship deal, not a ____, so Mbappé has not joined a new football team.",
+            "s": "The schools formed a ____ to organise joint science competitions.",
+            "a": "partnership"
+          },
+          {
+            "s": "Having a regular training schedule gives young athletes a sense of ____.",
+            "a": "stability"
+          },
+          {
+            "s": "The advertisement contains no scientific ____ that the new equipment improves performance.",
+            "a": "proof"
+          },
+          {
+            "s": "Waterproof boots are the best ____ for a wet mountain walk.",
+            "a": "footwear"
+          },
+          {
+            "s": "The player's ____ to another club was completed during the summer.",
             "a": "transfer"
           },
           {
-            "s": "On said the deal includes cash and ____, a share in the company itself.",
-            "a": "equity"
-          },
-          {
-            "s": "The ____ of the deal were not made public.",
-            "a": "terms"
-          },
-          {
-            "s": "Claims that the boots will be better are ____, not proof.",
-            "a": "promotion"
-          },
-          {
-            "s": "A famous team gives you experience, ____ and people who already know what works.",
-            "a": "stability"
+            "s": "Players with more ____ usually stay calmer in a big match.",
+            "a": "experience"
           }
         ],
         "extra": [
-          "pitch",
-          "figure"
+          "permission",
+          "promotion"
         ]
       },
-      "match": [
-        {
-          "t": "ambassador",
-          "d": "a person who represents a brand and speaks well of it"
-        },
-        {
-          "t": "elite",
-          "d": "the best and most skilled in a group"
-        },
-        {
-          "t": "equity",
-          "d": "ownership of a share in a company"
-        },
-        {
-          "t": "ambitious",
-          "d": "wanting to achieve something big or difficult"
-        }
-      ],
+      "match": [],
       "grammar": {
         "kind": "verb",
         "items": [
           {
-            "s": "On 18 September, On ____ that it was entering football.",
-            "cue": "announce",
-            "a": "announced"
+            "s": "By the time the new season began, the team ____ together for six months and was still training regularly.",
+            "cue": "train",
+            "a": "had been training"
           },
           {
-            "s": "Reuters ____ that his partnership with Nike began in 2006.",
-            "cue": "report",
-            "a": "reported"
+            "s": "Several improvements ____ to the school gym since September.",
+            "cue": "make",
+            "a": "have been made"
           },
           {
-            "s": "Wearing a brand ____ not the same as a product being tested and proven.",
-            "cue": "be",
-            "a": "is"
+            "s": "Before yesterday's meeting began, the captain ____ the new members already.",
+            "cue": "select",
+            "a": "had selected"
           },
           {
-            "s": "Mbappé ____ on social media that the move is a big change in his life.",
-            "cue": "write",
-            "a": "wrote"
+            "s": "At three o'clock tomorrow, the team ____ its new equipment.",
+            "cue": "test",
+            "a": "will be testing"
           },
           {
-            "s": "Football ____ new ideas rather than more of the same.",
-            "cue": "need",
-            "a": "needs"
+            "s": "The students ____ three different designs so far.",
+            "cue": "produce",
+            "a": "have produced"
           }
         ]
       },
       "tfn": [
         {
-          "s": "The deal does not mean Mbappé is playing for a different club.",
+          "s": "Mbappé's partnership with Nike began when he was a child.",
           "a": "T",
-          "why": "The text says: \"It is a sponsorship deal, not a transfer, so Mbappé has not joined a new football team.\""
+          "why": "Reuters reported that he was nine when the partnership began."
         },
         {
-          "s": "On said exactly how much money the deal includes.",
+          "s": "The exact financial value of the agreement was made public.",
           "a": "F",
-          "why": "The text says the opposite: \"but it gave no figure\""
+          "why": "On gave no figure for the agreement."
         },
         {
-          "s": "Reuters reported that Mbappé's partnership with Nike began in 2006.",
+          "s": "On intends to involve a player from the women's game in product testing.",
           "a": "T",
-          "why": "The text says: \"his partnership with Nike began in 2006\""
+          "why": "Sydney Schertenleib has been named as one of the players involved."
         },
         {
-          "s": "Mbappé will wear On boots at the next World Cup.",
+          "s": "The first football boots will be available in five different colours.",
           "a": "N",
-          "why": "Not stated. This version does not give this information."
+          "why": "The article provides no information about available colours."
         },
         {
-          "s": "Sydney Schertenleib will only help to test products for men.",
+          "s": "The article treats the company's promotional claims as proven facts.",
           "a": "F",
-          "why": "The text says the opposite: \"including ones for the women's game\""
+          "why": "It distinguishes promotional claims from evidence of actual performance."
         }
-      ]
+      ],
+      "pre": [
+        {
+          "t": "global ambassador",
+          "d": "someone who represents an organisation around the world"
+        },
+        {
+          "t": "sponsorship",
+          "d": "support provided in exchange for publicity or promotion"
+        },
+        {
+          "t": "supplies",
+          "d": "provides people with things that they need"
+        },
+        {
+          "t": "terms",
+          "d": "the conditions included in a particular agreement"
+        },
+        {
+          "t": "equity",
+          "d": "a share of ownership in a business"
+        },
+        {
+          "t": "ambitious",
+          "d": "aiming to achieve something difficult or impressive"
+        },
+        {
+          "t": "elite",
+          "d": "among the most skilled in a particular field"
+        },
+        {
+          "t": "enthusiastic",
+          "d": "showing a lot of interest and excitement"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Prepositions often complete the meaning of verbs describing participation and relationships.",
+        "items": [
+          {
+            "s": "The students contributed ____ the development of the new design.",
+            "a": "to"
+          },
+          {
+            "s": "The coach specialises ____ developing young athletes.",
+            "a": "in"
+          },
+          {
+            "s": "The players benefited ____ the additional training sessions.",
+            "a": "from"
+          },
+          {
+            "s": "Our school collaborated ____ another school on the project.",
+            "a": "with"
+          },
+          {
+            "s": "The club's future relies ____ the commitment of its members.",
+            "a": "on"
+          }
+        ],
+        "extra": [
+          "beneath",
+          "despite"
+        ]
+      }
     },
     "advanced": {
       "gap": {
         "items": [
           {
-            "s": "He has changed the company that makes and ____ his equipment.",
-            "a": "promotes"
+            "s": "The speaker praised the new facilities in ____ terms, describing them as absolutely outstanding.",
+            "a": "glowing"
           },
           {
-            "s": "Equity, in general, means owning a small ____ of a company.",
-            "a": "share"
+            "s": "The confidential results were eventually ____ to the members of the committee.",
+            "a": "disclosed"
           },
           {
-            "s": "Several of the claims in On's announcement are ____.",
-            "a": "promotional"
-          },
-          {
-            "s": "Staying with a famous partner offers experience, stability and a ____ way of working.",
+            "s": "The design incorporates a ____ method of reducing unnecessary waste.",
             "a": "proven"
           },
           {
-            "s": "Joining a newcomer offers less ____, but a bigger voice in what gets built.",
-            "a": "certainty"
+            "s": "The captain remained ____ to the club despite receiving several attractive offers.",
+            "a": "loyal"
+          },
+          {
+            "s": "Only ____ athletes who compete at international level qualify for the programme.",
+            "a": "elite"
+          },
+          {
+            "s": "The school's ____ video advertises its facilities to prospective students.",
+            "a": "promotional"
           }
         ],
         "extra": [
-          "disclosed",
-          "pitch"
+          "reluctant",
+          "temporary"
         ]
       },
-      "match": [
-        {
-          "t": "stake",
-          "d": "an interest in the result, because you could gain or lose by it"
-        },
-        {
-          "t": "association",
-          "d": "a connection or relationship over a long time"
-        },
-        {
-          "t": "promotional",
-          "d": "made to persuade people to buy or like something"
-        },
-        {
-          "t": "disclosed",
-          "d": "made known to the public"
-        }
-      ],
+      "match": [],
       "grammar": {
         "kind": "word",
         "items": [
           {
-            "s": "How large that stake is remains ____.",
-            "cue": "KNOWN",
-            "a": "unknown"
+            "s": "The team's remarkable ____ allowed it to recover from several defeats.",
+            "cue": "RESILIENT",
+            "a": "resilience"
           },
           {
-            "s": "Mbappé's ____ with Nike began in 2006, when he was nine.",
-            "cue": "RELATE",
-            "a": "relationship"
+            "s": "The committee questioned the ____ of completing the project within a week.",
+            "cue": "FEASIBLE",
+            "a": "feasibility"
           },
           {
-            "s": "The ____ also gave him a role in developing products.",
-            "cue": "AGREE",
-            "a": "agreement"
+            "s": "The new system was designed to encourage greater ____ among participants.",
+            "cue": "AUTONOMOUS",
+            "a": "autonomy"
           },
           {
-            "s": "Mbappé said he was now surrounded by ____ with the same dreams.",
-            "cue": "INNOVATE",
-            "a": "innovators"
+            "s": "The judges were impressed by the ____ of the proposed solution.",
+            "cue": "ORIGIN",
+            "a": "originality"
           },
           {
-            "s": "The company says its ____ will be athlete-led.",
-            "cue": "DEVELOP",
-            "a": "development"
+            "s": "The players expressed their ____ with the inconsistent selection process.",
+            "cue": "SATISFY",
+            "a": "dissatisfaction"
           }
         ]
       },
       "tfn": [
         {
-          "s": "The deal is a sponsorship, not a move to another football club.",
+          "s": "The equity component potentially gives Mbappé an interest in the company's long-term success.",
           "a": "T",
-          "why": "The text says: \"This was a sponsorship deal, not a move to a new football club.\""
+          "why": "Part ownership means that he may benefit if the company grows."
         },
         {
-          "s": "The size of Mbappé's stake in On has been announced.",
+          "s": "The public statements from the companies should be regarded as entirely independent assessments of the agreement.",
           "a": "F",
-          "why": "The text says the opposite: \"How large that stake is remains unknown.\""
+          "why": "Both companies have their own interests in how the agreement is presented."
         },
         {
-          "s": "Mbappé will play in On boots at the next World Cup.",
-          "a": "N",
-          "why": "Not stated. This version does not give this information."
-        },
-        {
-          "s": "Reuters reports that the first boots are planned for 2027.",
+          "s": "Joining a less established organisation may offer greater influence without providing the same degree of security.",
           "a": "T",
-          "why": "The text says: \"Reuters reports that the first boots are planned for 2027.\""
+          "why": "The article contrasts an established partner's stability with a newcomer's greater opportunities for input."
         },
         {
-          "s": "Nike refused to say anything about the move.",
-          "a": "F",
-          "why": "The text says the opposite: \"Nike said it was proud of what it had achieved with him on and off the pitch.\""
-        },
-        {
-          "s": "Mbappé helped to design the first On boot himself.",
+          "s": "Mbappé rejected alternative offers from several established sportswear companies before choosing On.",
           "a": "N",
-          "why": "Not stated. This version does not give this information."
+          "why": "No information is provided about competing offers."
+        },
+        {
+          "s": "The article regards remaining with an established organisation as necessarily a sign of excessive caution.",
+          "a": "F",
+          "why": "It recognises loyalty as another possible reason for staying."
         }
-      ]
+      ],
+      "pre": [
+        {
+          "t": "association",
+          "d": "an established connection between people or organisations"
+        },
+        {
+          "t": "sponsorship",
+          "d": "support exchanged for public representation or advertising"
+        },
+        {
+          "t": "equity",
+          "d": "ownership of a proportion of a company"
+        },
+        {
+          "t": "stake",
+          "d": "a personal interest in whether something succeeds"
+        },
+        {
+          "t": "innovators",
+          "d": "people who introduce original ideas or methods"
+        },
+        {
+          "t": "stability",
+          "d": "a condition of remaining secure and dependable"
+        },
+        {
+          "t": "certainty",
+          "d": "the state of having no significant doubt"
+        },
+        {
+          "t": "guarantees",
+          "d": "firm promises that particular outcomes will occur"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Formal collocations often express dependence, contrast or evaluation through fixed prepositions.",
+        "items": [
+          {
+            "s": "The proposed changes are conditional ____ the committee's approval.",
+            "a": "on"
+          },
+          {
+            "s": "The captain's approach is consistent ____ the club's established values.",
+            "a": "with"
+          },
+          {
+            "s": "The organisers remain sceptical ____ claims that the equipment improves performance.",
+            "a": "of"
+          },
+          {
+            "s": "The two proposals are fundamentally different ____ their approach to leadership.",
+            "a": "in"
+          },
+          {
+            "s": "The revised programme is conducive ____ greater creative freedom.",
+            "a": "to"
+          }
+        ],
+        "extra": [
+          "beneath",
+          "throughout"
+        ]
+      }
     }
+  },
+  "speak": {
+    "title": "Choose a Project",
+    "phrases": [
+      "I'd lean towards Offer A because it's more reliable.",
+      "Offer B would give us more room to experiment.",
+      "Before agreeing, I'd want to know ...",
+      "What's the biggest drawback of that offer?",
+      "I'd be more interested if they agreed to ...",
+      "We've come up with a compromise that would ..."
+    ]
   }
 }

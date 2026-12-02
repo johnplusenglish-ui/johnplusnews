@@ -428,27 +428,27 @@
         {
           "s": "The writer suggests that habit made Canadian holidays in the United States easy to abandon.",
           "a": "T",
-          "why": "The text says such trips \"were habitual rather than deliberate\" and so \"proved unusually vulnerable\"."
+          "why": "The text says that because the trips \"were habitual rather than deliberate\", they were particularly easy to abandon."
         },
         {
           "s": "The writer claims that one political cause explains every cancelled trip.",
           "a": "F",
-          "why": "The text says it \"would be inaccurate to put every cancelled trip down to a single political cause\"."
+          "why": "The text says \"It would be inaccurate to attribute every cancelled trip to a single political cause\"."
         },
         {
           "s": "Most Canadians who changed their plans chose Mexico.",
           "a": "N",
-          "why": "The text mentions alternatives elsewhere but never names Mexico or says where most people went."
+          "why": "The text mentions travellers who \"have found alternatives elsewhere\" but does not identify their preferred destinations."
         },
         {
           "s": "Discounts may deal with price but not with the feeling of being unwelcome.",
           "a": "T",
-          "why": "The text says promotional discounts \"can address price\" but \"work less well against\" feeling like an unwanted guest."
+          "why": "Discounts can address prices but \"work less well against the sense of having been made to feel like an unwanted guest\"."
         },
         {
           "s": "The text says close economic ties make a quarrel between neighbours less costly.",
           "a": "F",
-          "why": "The text says interdependence \"simply raises the cost of a quarrel\"."
+          "why": "The text says economic interdependence \"simply raises the cost of a quarrel\"."
         }
       ],
       "pre": [

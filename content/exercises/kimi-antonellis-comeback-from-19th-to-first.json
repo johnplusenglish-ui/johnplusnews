@@ -5,316 +5,480 @@
       "gap": {
         "items": [
           {
-            "s": "Antonelli started the race in 19th ____.",
-            "a": "place"
-          },
-          {
-            "s": "A crash stopped the race for a while. This is called a red ____.",
-            "a": "flag"
-          },
-          {
-            "s": "Antonelli went into the pits and changed to fresh ____.",
-            "a": "tyres"
-          },
-          {
-            "s": "Russell drives for the same team, so he is Antonelli's ____.",
+            "s": "My ____ passed me the ball just before I scored.",
             "a": "teammate"
           },
           {
-            "s": "Antonelli said that the moment in the gravel was ____.",
-            "a": "frightening"
+            "s": "The mechanic checked the car's ____ before starting the motor.",
+            "a": "engine"
+          },
+          {
+            "s": "The cyclists had to be careful on the loose ____ covering the path.",
+            "a": "gravel"
+          },
+          {
+            "s": "The runners completed five ____ of the athletics track.",
+            "a": "laps"
+          },
+          {
+            "s": "The cyclist replaced both worn ____ before the race.",
+            "a": "tyres"
+          },
+          {
+            "s": "The team took the ____ when their captain scored the first goal.",
+            "a": "lead"
           }
         ],
         "extra": [
-          "weeks",
-          "gears"
+          "flag",
+          "place"
         ]
       },
-      "match": [
-        {
-          "t": "laps",
-          "d": "full trips around the race track"
-        },
-        {
-          "t": "pits",
-          "d": "the area beside the track where cars stop during a race for repairs or other work"
-        },
-        {
-          "t": "gravel",
-          "d": "small stones on the side of a track"
-        },
-        {
-          "t": "recovered",
-          "d": "got back into a good position after a problem"
-        }
-      ],
+      "match": [],
       "grammar": {
         "kind": "verb",
         "items": [
           {
-            "s": "At the end of the race, he ____ first.",
-            "cue": "finish",
-            "a": "finished"
+            "s": "Our school team ____ the match yesterday.",
+            "cue": "win",
+            "a": "won"
           },
           {
-            "s": "Before the restart, Antonelli had already ____ up the order.",
+            "s": "Last Saturday, the runner ____ to the front of the group.",
             "cue": "move",
             "a": "moved"
           },
           {
-            "s": "Antonelli ____ Russell with four laps to go.",
-            "cue": "pass",
-            "a": "passed"
+            "s": "The cyclist ____ off her bike during yesterday's competition.",
+            "cue": "fall",
+            "a": "fell"
           },
           {
-            "s": "Near the end, Russell had problems, and Antonelli ____ him.",
-            "cue": "catch",
-            "a": "caught"
+            "s": "My friend ____ football every Tuesday.",
+            "cue": "play",
+            "a": "plays"
           },
           {
-            "s": "Antonelli said that it ____ like a dream.",
-            "cue": "feel",
-            "a": "felt"
+            "s": "The two players ____ hands after the match yesterday.",
+            "cue": "shake",
+            "a": "shook"
           }
         ]
       },
       "tfn": [
         {
-          "s": "Antonelli began the race behind eighteen other drivers.",
+          "s": "Antonelli started the Italian Grand Prix in 19th place.",
           "a": "T",
-          "why": "The text says: \"he started in 19th place\""
+          "why": "Eighteen drivers were ahead of him at the start."
         },
         {
-          "s": "Antonelli drives for a team called Ferrari.",
+          "s": "Antonelli was still in 19th place when the race was stopped.",
           "a": "F",
-          "why": "The text says the opposite: \"He drives for the Mercedes Formula 1 team\""
+          "why": "He had already moved up to 12th place."
         },
         {
-          "s": "It rained during the race.",
+          "s": "Antonelli changed his tyres during a Virtual Safety Car period.",
+          "a": "T",
+          "why": "He used this opportunity to visit the pits."
+        },
+        {
+          "s": "Antonelli's family watched the race from the Mercedes garage.",
           "a": "N",
-          "why": "Not stated. The text does not say what the weather was like."
+          "why": "The text does not mention where his family watched the race."
         },
         {
-          "s": "Antonelli overtook Russell late in the race.",
-          "a": "T",
-          "why": "The text says: \"With four laps to go, Antonelli passed Russell.\""
-        },
-        {
-          "s": "No Italian driver had won the race for five years.",
+          "s": "George Russell won the race.",
           "a": "F",
-          "why": "The text says the opposite: \"He is the first Italian driver to win it for 60 years\""
+          "why": "Antonelli passed Russell and finished first."
         }
-      ]
+      ],
+      "pre": [
+        {
+          "t": "Grand Prix",
+          "d": "an important international motor racing competition"
+        },
+        {
+          "t": "crash",
+          "d": "an accident involving a vehicle hitting something"
+        },
+        {
+          "t": "red flag",
+          "d": "a signal telling drivers that racing must stop"
+        },
+        {
+          "t": "field",
+          "d": "all the competitors taking part in a race"
+        },
+        {
+          "t": "Virtual Safety Car",
+          "d": "a system requiring racing drivers to slow down"
+        },
+        {
+          "t": "pits",
+          "d": "an area where racing cars receive mechanical attention"
+        },
+        {
+          "t": "recovered",
+          "d": "returned to a better position after a difficulty"
+        },
+        {
+          "t": "frightening",
+          "d": "making someone feel afraid or very nervous"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Learn the prepositions that connect common sporting expressions to their objects.",
+        "items": [
+          {
+            "s": "Our team is capable ____ winning the competition.",
+            "a": "of"
+          },
+          {
+            "s": "She's very good ____ long-distance running.",
+            "a": "at"
+          },
+          {
+            "s": "The players are preparing ____ Saturday's match.",
+            "a": "for"
+          },
+          {
+            "s": "The result depends ____ how well we play together.",
+            "a": "on"
+          },
+          {
+            "s": "Our school took part ____ a swimming competition.",
+            "a": "in"
+          }
+        ],
+        "extra": [
+          "beneath",
+          "towards"
+        ]
+      }
     },
     "intermediate": {
       "gap": {
         "items": [
           {
-            "s": "Antonelli started 19th after taking new power unit ____.",
+            "s": "The two cyclists narrowly avoided a serious ____ at the junction.",
+            "a": "collision"
+          },
+          {
+            "s": "We replaced several damaged ____ inside the school's old computer.",
             "a": "components"
           },
           {
-            "s": "Antonelli moved through the order quickly at the ____.",
+            "s": "The players returned to the pitch immediately after the ____ of the match.",
             "a": "restart"
           },
           {
-            "s": "Russell stayed out and struggled with his ____ late in the race.",
-            "a": "tyres"
+            "s": "Practising every day improved her ____ of winning the tournament.",
+            "a": "odds"
           },
           {
-            "s": "He passed Russell with four laps ____.",
-            "a": "remaining"
+            "s": "We had to leave the building through the emergency ____.",
+            "a": "exit"
           },
           {
-            "s": "A bad start changes the odds, but it does not ____ the result.",
-            "a": "decide"
+            "s": "The cyclist checked her starting ____ on the official race list.",
+            "a": "position"
           }
         ],
         "extra": [
-          "colours",
-          "seasons"
+          "gravel",
+          "teammate"
         ]
       },
-      "match": [
-        {
-          "t": "red flag",
-          "d": "a signal that stops a race for safety"
-        },
-        {
-          "t": "chicane",
-          "d": "a sharp double bend on a race track"
-        },
-        {
-          "t": "teammate",
-          "d": "a person who is on the same team as you"
-        },
-        {
-          "t": "gravel",
-          "d": "small stones on the side of a track"
-        }
-      ],
+      "match": [],
       "grammar": {
         "kind": "verb",
         "items": [
           {
-            "s": "On 6 September 2026, Antonelli ____ the Italian Grand Prix.",
-            "cue": "win",
-            "a": "won"
+            "s": "By the time the race was stopped, the driver ____ several competitors.",
+            "cue": "overtake",
+            "a": "had overtaken"
           },
           {
-            "s": "The race was red-flagged early after Charles Leclerc ____ at the final corner.",
-            "cue": "crash",
-            "a": "crashed"
+            "s": "Our team ____ for the tournament since the beginning of term.",
+            "cue": "train",
+            "a": "has been training"
           },
           {
-            "s": "He said afterwards that he had never ____ to be in this position.",
-            "cue": "expect",
-            "a": "expected"
+            "s": "If the goalkeeper had reacted sooner, she ____ the shot.",
+            "cue": "save",
+            "a": "would have saved"
           },
           {
-            "s": "Later, a Virtual Safety Car ____ out, which makes all drivers slow down.",
-            "cue": "come",
-            "a": "came"
+            "s": "Yesterday's cycling competition ____ because of dangerous weather.",
+            "cue": "cancel",
+            "a": "was cancelled"
           },
           {
-            "s": "After a near-collision at the first chicane, Antonelli ____ onto the gravel.",
-            "cue": "go",
-            "a": "went"
+            "s": "While the mechanics ____ the car, the driver was talking to his coach.",
+            "cue": "repair",
+            "a": "were repairing"
           }
         ]
       },
       "tfn": [
         {
-          "s": "A crash by Leclerc caused the race to be stopped.",
+          "s": "Antonelli's starting position was connected to changes made to his car.",
           "a": "T",
-          "why": "The text says: \"after Charles Leclerc crashed at the final corner\""
+          "why": "He started 19th after taking new power unit components."
         },
         {
-          "s": "Russell made a pit stop under the Virtual Safety Car.",
+          "s": "Antonelli and Russell changed to fresher tyres during the same Virtual Safety Car period.",
           "a": "F",
-          "why": "The text says the opposite: \"His teammate George Russell stayed out on his old tyres\""
+          "why": "Russell remained on his older tyres."
         },
         {
-          "s": "Antonelli's team told him to slow down.",
+          "s": "Antonelli went onto the gravel shortly before taking the lead.",
+          "a": "T",
+          "why": "He recovered from the incident and then passed Russell."
+        },
+        {
+          "s": "Mercedes had planned Antonelli's late tyre change before the race started.",
           "a": "N",
-          "why": "Not stated. This version does not give this information."
+          "why": "The article does not describe the team's original tyre strategy."
         },
         {
-          "s": "Antonelli is the first Italian winner of the race since 1966.",
-          "a": "T",
-          "why": "The text says: \"since Ludovico Scarfiotti in 1966\""
-        },
-        {
-          "s": "The text says Antonelli won only because he never gave up.",
+          "s": "Antonelli's win from 19th represents the lowest starting position ever to produce a Grand Prix winner.",
           "a": "F",
-          "why": "The text says the opposite: \"It would be wrong to say that he won only because he never gave up\""
+          "why": "The report describes it as the second-lowest starting position."
         }
-      ]
+      ],
+      "pre": [
+        {
+          "t": "power unit",
+          "d": "the system that produces power in a vehicle"
+        },
+        {
+          "t": "red-flagged",
+          "d": "temporarily stopped because continuing would be unsafe"
+        },
+        {
+          "t": "corner",
+          "d": "a section of a track where vehicles turn"
+        },
+        {
+          "t": "through the order",
+          "d": "past competitors towards a higher racing position"
+        },
+        {
+          "t": "pits",
+          "d": "an area where racing cars receive mechanical attention"
+        },
+        {
+          "t": "struggled",
+          "d": "experienced difficulty doing or dealing with something"
+        },
+        {
+          "t": "chicane",
+          "d": "a series of tight turns on a racing track"
+        },
+        {
+          "t": "remaining",
+          "d": "still left before something is finished"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Verbs describing challenges, decisions and recovery frequently take fixed prepositions.",
+        "items": [
+          {
+            "s": "The team recovered ____ a disappointing start.",
+            "a": "from"
+          },
+          {
+            "s": "The captain insisted ____ changing the team's formation.",
+            "a": "on"
+          },
+          {
+            "s": "The driver was competing ____ the national title.",
+            "a": "for"
+          },
+          {
+            "s": "The runner succeeded ____ improving her personal best.",
+            "a": "in"
+          },
+          {
+            "s": "The coach congratulated the players and attributed their success ____ teamwork.",
+            "a": "to"
+          }
+        ],
+        "extra": [
+          "beneath",
+          "alongside"
+        ]
+      }
     },
     "advanced": {
       "gap": {
         "items": [
           {
-            "s": "Antonelli started so far back after taking new power unit components, which brings a grid ____.",
+            "s": "The final substitution proved ____ in determining the outcome of the match.",
+            "a": "decisive"
+          },
+          {
+            "s": "The athlete completed a remarkable ____ after missing an entire season.",
+            "a": "comeback"
+          },
+          {
+            "s": "The team revised its ____ when its strongest player became unavailable.",
+            "a": "strategy"
+          },
+          {
+            "s": "The gymnast ____ from the additional coaching she received before the competition.",
+            "a": "benefited"
+          },
+          {
+            "s": "The referee imposed a ____ for deliberately breaking the rules.",
             "a": "penalty"
           },
           {
-            "s": "After a near-collision, Antonelli went onto the gravel. He ____ and passed Russell.",
-            "a": "recovered"
-          },
-          {
-            "s": "Antonelli pitted and changed to fresher ____.",
-            "a": "tyres"
-          },
-          {
-            "s": "A bad start changes the ____; it does not decide the result.",
-            "a": "odds"
-          },
-          {
-            "s": "A lot depends on people who are not in the ____, such as the crew in the pit lane.",
-            "a": "headline"
+            "s": "The success of the coordinated move depended on impeccable ____ rather than individual speed.",
+            "a": "timing"
           }
         ],
         "extra": [
-          "weather",
-          "fuel"
+          "components",
+          "imagined"
         ]
       },
-      "match": [
-        {
-          "t": "strategy",
-          "d": "a plan for how to reach a goal"
-        },
-        {
-          "t": "restart",
-          "d": "the moment when a stopped race begins again"
-        },
-        {
-          "t": "benefited",
-          "d": "received an advantage from something"
-        },
-        {
-          "t": "chicane",
-          "d": "a sharp double bend on a race track"
-        }
-      ],
+      "match": [],
       "grammar": {
         "kind": "word",
         "items": [
           {
-            "s": "The ____ moment came under a Virtual Safety Car.",
-            "cue": "DECIDE",
-            "a": "decisive"
+            "s": "The coach praised the team's ____ in responding to unexpected difficulties.",
+            "cue": "ADAPT",
+            "a": "adaptability"
           },
           {
-            "s": "It would be easy to turn this into a lesson about ____.",
-            "cue": "BELIEVE",
-            "a": "belief"
+            "s": "The athlete's remarkable ____ allowed her to remain calm under pressure.",
+            "cue": "COMPOSE",
+            "a": "composure"
           },
           {
-            "s": "He said that the moment in the gravel was ____.",
-            "cue": "FRIGHT",
-            "a": "frightening"
+            "s": "The sudden change in conditions exposed the ____ of the team's original plan.",
+            "cue": "FLEXIBLE",
+            "a": "inflexibility"
           },
           {
-            "s": "Stopping at the right moment was a decision for the team as well as the ____.",
-            "cue": "DRIVE",
-            "a": "driver"
+            "s": "The team's improved ____ was evident in the accuracy of its passing.",
+            "cue": "COORDINATE",
+            "a": "coordination"
           },
           {
-            "s": "That is a more ____ lesson than \"never give up\".",
-            "cue": "USE",
-            "a": "useful"
+            "s": "The unexpected defeat challenged the assumption of the team's ____.",
+            "cue": "INVINCIBLE",
+            "a": "invincibility"
           }
         ]
       },
       "tfn": [
         {
-          "s": "Antonelli won at Monza after starting 19th.",
+          "s": "Antonelli's victory illustrates how external disruptions can create opportunities for competitors.",
           "a": "T",
-          "why": "The text says: \"At Monza on 6 September 2026, Kimi Antonelli turned that starting position into a win.\""
+          "why": "The interruptions enabled changes in race position and tyre strategy."
         },
         {
-          "s": "Russell made a pit stop while Antonelli stayed out.",
+          "s": "The article considers personal determination sufficient to explain Antonelli's victory.",
           "a": "F",
-          "why": "The text says the opposite: \"while his teammate, George Russell, stayed out\""
+          "why": "It emphasises timing, equipment, strategy and team contributions alongside his driving."
         },
         {
-          "s": "Antonelli's team has not yet decided on its plan for the next race.",
+          "s": "Russell's decision to stay out contributed indirectly to Antonelli's eventual opportunity to pass him.",
+          "a": "T",
+          "why": "Russell's older tyres became a disadvantage towards the end of the race."
+        },
+        {
+          "s": "Mercedes' engineers had calculated before the race that a Virtual Safety Car period would offer Antonelli his best opportunity to win.",
           "a": "N",
-          "why": "Not stated. The text does not say anything about the next race."
+          "why": "The team's advance calculations and expectations are not disclosed."
         },
         {
-          "s": "Antonelli is the first Italian to win the Italian Grand Prix since 1966.",
-          "a": "T",
-          "why": "The text says: \"since Ludovico Scarfiotti in 1966\""
-        },
-        {
-          "s": "The text says that confidence alone explains the win.",
+          "s": "The article implies that maintaining an original strategy is preferable to responding to changing circumstances.",
           "a": "F",
-          "why": "The text says the opposite: \"that would leave out most of the story\""
+          "why": "It argues that recognising and responding to new opportunities is essential."
         }
-      ]
+      ],
+      "pre": [
+        {
+          "t": "grid",
+          "d": "the arrangement of racing vehicles before a race begins"
+        },
+        {
+          "t": "power unit",
+          "d": "the combination of systems generating a vehicle's power"
+        },
+        {
+          "t": "red-flagged",
+          "d": "suspended temporarily because racing conditions became unsafe"
+        },
+        {
+          "t": "pitted",
+          "d": "entered the service area during a motor race"
+        },
+        {
+          "t": "near-collision",
+          "d": "an incident in which vehicles almost hit each other"
+        },
+        {
+          "t": "chicane",
+          "d": "a sequence of tight bends designed to reduce speed"
+        },
+        {
+          "t": "odds",
+          "d": "the relative likelihood of a particular outcome"
+        },
+        {
+          "t": "headline",
+          "d": "the main title of a news report"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Advanced collocations help explain the relationship between preparation, circumstances and outcomes.",
+        "items": [
+          {
+            "s": "The team's recovery was contingent ____ a rapid change of strategy.",
+            "a": "on"
+          },
+          {
+            "s": "The eventual victory was attributable ____ several tactical decisions.",
+            "a": "to"
+          },
+          {
+            "s": "The athletes remained undeterred ____ their disappointing start.",
+            "a": "by"
+          },
+          {
+            "s": "The revised approach was instrumental ____ securing the result.",
+            "a": "in"
+          },
+          {
+            "s": "The team emerged ____ the competition with renewed confidence.",
+            "a": "from"
+          }
+        ],
+        "extra": [
+          "beneath",
+          "towards"
+        ]
+      }
     }
+  },
+  "speak": {
+    "title": "Turn a Bad Start Around",
+    "phrases": [
+      "At first, everything's going according to plan until ...",
+      "That's when things start to go wrong.",
+      "They decide that it's time to try a different approach.",
+      "Luckily, there's someone who can help.",
+      "They couldn't have predicted what happened next.",
+      "I'd say the most important factor was ..."
+    ]
   }
 }

@@ -428,27 +428,27 @@
         {
           "s": "The findings may not predict how people would act when given a real job offer.",
           "a": "T",
-          "why": "The survey records stated priorities, \"not proof\" that people would reject higher pay."
+          "why": "The survey captures stated priorities \"without proving that they would reject higher pay\" when offered a real job."
         },
         {
           "s": "The survey covered more countries than industries.",
           "a": "T",
-          "why": "It covered 36 countries and 21 industries."
+          "why": "The survey involved employees from \"36 countries and 21 industries\"."
         },
         {
           "s": "The fieldwork was carried out in the same month that the report appeared.",
           "a": "F",
-          "why": "Fieldwork took place in June and July; the report was released in November."
+          "why": "The report appeared in November, whereas \"The fieldwork took place in June and July\"."
         },
         {
           "s": "Workers with the longest commutes were the most likely to name work-life balance as their main reason.",
           "a": "N",
-          "why": "The text does not link commute length to the survey answers."
+          "why": "The text discusses the costs of commuting but does not link commute length to respondents' answers."
         },
         {
           "s": "The writer argues that a high salary always makes a job worthwhile.",
           "a": "F",
-          "why": "The text says a well-paid job \"can still be a poor bargain\" if it leaves little time or energy."
+          "why": "The writer says a job with a good salary \"can still be a poor bargain\" if it leaves little time or energy."
         }
       ],
       "pre": [

@@ -5,321 +5,468 @@
       "gap": {
         "items": [
           {
-            "s": "The project asks teenagers how public ____ should work.",
-            "a": "places"
+            "s": "The trees provide ____ from the hot afternoon sun.",
+            "a": "shade"
           },
           {
-            "s": "A ____ is a small test of a new idea.",
-            "a": "pilot"
-          },
-          {
-            "s": "Students design and build ____, which are first versions that other places could copy.",
+            "s": "The science club built several ____ before choosing the final design.",
             "a": "prototypes"
           },
           {
-            "s": "The project page describes plans, not ____.",
-            "a": "results"
+            "s": "The new benches provide comfortable ____ for people waiting outside.",
+            "a": "seats"
           },
           {
-            "s": "A place can be good because it has seats, shade, light or ____ to move.",
-            "a": "room"
+            "s": "The competition has three ____: a local round, a regional round and a final.",
+            "a": "stages"
+          },
+          {
+            "s": "The school introduced a small ____ to test the idea before making permanent changes.",
+            "a": "pilot"
           }
         ],
         "extra": [
-          "city",
-          "stages"
+          "signs",
+          "streets"
         ]
       },
-      "match": [
-        {
-          "t": "round table",
-          "d": "a meeting where people sit together and discuss a topic"
-        },
-        {
-          "t": "compulsory",
-          "d": "something you must do because of a rule"
-        },
-        {
-          "t": "shade",
-          "d": "a cool area where the sun's light does not reach"
-        },
-        {
-          "t": "take part",
-          "d": "to join in an activity with other people"
-        }
-      ],
+      "match": [],
       "grammar": {
         "kind": "verb",
         "items": [
           {
-            "s": "The café ____ money.",
-            "cue": "cost",
-            "a": "costs"
+            "s": "Last Saturday, the students ____ a model of their ideal park.",
+            "cue": "build",
+            "a": "built"
           },
           {
-            "s": "One project in Barcelona's 2026 architecture programme ____ called +Ciutat Jugable.",
-            "cue": "be",
-            "a": "is"
+            "s": "Our teacher usually ____ us work in groups.",
+            "cue": "let",
+            "a": "lets"
           },
           {
-            "s": "It ____ from the ideas of a group of teenagers.",
-            "cue": "start",
-            "a": "started"
+            "s": "Yesterday, we ____ a quiet place to sit near the library.",
+            "cue": "find",
+            "a": "found"
           },
           {
-            "s": "Four groups of students at the school ____ part.",
+            "s": "Look! The students ____ a picture of their new courtyard.",
+            "cue": "draw",
+            "a": "are drawing"
+          },
+          {
+            "s": "Last year, the school ____ away the old wooden benches.",
             "cue": "take",
-            "a": "take"
-          },
-          {
-            "s": "The first two stages were ____ for January to June 2026.",
-            "cue": "plan",
-            "a": "planned"
+            "a": "took"
           }
         ]
       },
       "tfn": [
         {
-          "s": "The project is a small test, called a pilot.",
+          "s": "The Barcelona project asks teenagers for their ideas about public places.",
           "a": "T",
-          "why": "The text says: \"It is a pilot, which means a small test.\""
+          "why": "The project asks teenagers how public places should work."
         },
         {
-          "s": "The project page says teenagers' needs are already well included in plans.",
+          "s": "Students from twenty different schools take part in the project.",
           "a": "F",
-          "why": "The text says the opposite: \"Its page says that the needs and experiences of teenagers are often missing from plans for streets and squares.\""
+          "why": "Four groups of students at one secondary school take part."
         },
         {
-          "s": "The students are in the last year of compulsory secondary school in Spain.",
-          "a": "T",
-          "why": "The text says: \"They are in the fourth year of ESO, the last year of compulsory secondary school in Spain.\""
-        },
-        {
-          "s": "The project page reports what was built and whether it worked.",
-          "a": "F",
-          "why": "The text says the opposite: \"The project page describes plans, not results.\""
-        },
-        {
-          "s": "The students chose to build a skate park.",
+          "s": "The students meet every Friday to discuss their designs.",
           "a": "N",
-          "why": "Not stated. This version does not give this information."
+          "why": "The text does not mention their weekly meeting times."
+        },
+        {
+          "s": "The project includes plans for activities involving the public.",
+          "a": "T",
+          "why": "The third stage includes walks and a round table for the public."
+        },
+        {
+          "s": "The project page explains whether the designs were successful.",
+          "a": "F",
+          "why": "The page describes plans rather than results."
         }
-      ]
+      ],
+      "pre": [
+        {
+          "t": "architecture",
+          "d": "the design of buildings and other structures"
+        },
+        {
+          "t": "public",
+          "d": "available for everyone to use or visit"
+        },
+        {
+          "t": "compulsory",
+          "d": "required by a rule or law"
+        },
+        {
+          "t": "secondary school",
+          "d": "a school for older children and teenagers"
+        },
+        {
+          "t": "versions",
+          "d": "different forms of the same thing"
+        },
+        {
+          "t": "round table",
+          "d": "a meeting where people discuss ideas together"
+        },
+        {
+          "t": "limits",
+          "d": "things that restrict what is possible"
+        },
+        {
+          "t": "results",
+          "d": "what happens after an activity or test"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Learn common adjectives and their prepositions together, such as proud of and good at.",
+        "items": [
+          {
+            "s": "The students are proud ____ their model.",
+            "a": "of"
+          },
+          {
+            "s": "My brother is good ____ drawing buildings.",
+            "a": "at"
+          },
+          {
+            "s": "Our class is interested ____ improving the playground.",
+            "a": "in"
+          },
+          {
+            "s": "The final decision depends ____ the weather.",
+            "a": "on"
+          },
+          {
+            "s": "We apologised ____ making so much noise.",
+            "a": "for"
+          }
+        ],
+        "extra": [
+          "under",
+          "from"
+        ]
+      }
     },
     "intermediate": {
       "gap": {
         "items": [
           {
-            "s": "They aren't doing anything wrong, but nowhere clearly says they are ____.",
-            "a": "welcome"
-          },
-          {
-            "s": "The organisers want to design more ____ public spaces.",
-            "a": "inclusive"
-          },
-          {
-            "s": "Asking young people helps, but it doesn't ____ that everybody will be happy.",
-            "a": "guarantee"
-          },
-          {
-            "s": "Every design is a ____, and someone has to choose.",
+            "s": "After a long discussion, the two teams reached a ____ that suited both sides.",
             "a": "compromise"
           },
           {
-            "s": "The neighbourhood is going through a major ____.",
+            "s": "The old warehouse has undergone a complete ____ into a modern sports centre.",
             "a": "transformation"
+          },
+          {
+            "s": "Environmental considerations are an important part of urban ____.",
+            "a": "planning"
+          },
+          {
+            "s": "The map shows several cycling ____ connecting the school to the park.",
+            "a": "routes"
+          },
+          {
+            "s": "The teacher encouraged students to write personal ____ on what they had learnt.",
+            "a": "reflections"
           }
         ],
         "extra": [
-          "neighbour",
-          "subject"
+          "organisers",
+          "experiences"
         ]
       },
-      "match": [
-        {
-          "t": "compulsory",
-          "d": "something you must do because of a rule"
-        },
-        {
-          "t": "pilot",
-          "d": "a small test of a new idea"
-        },
-        {
-          "t": "sustainable",
-          "d": "able to continue without using up resources or harming the environment"
-        },
-        {
-          "t": "round table",
-          "d": "a meeting where people sit together and discuss a topic"
-        }
-      ],
+      "match": [],
       "grammar": {
         "kind": "verb",
         "items": [
           {
-            "s": "The page ____ the pilot with several city plans.",
-            "cue": "connect",
-            "a": "connects"
+            "s": "By the time the meeting began, the students ____ their final design.",
+            "cue": "complete",
+            "a": "had completed"
           },
           {
-            "s": "They ____ in the fourth year of ESO.",
-            "cue": "be",
-            "a": "are"
+            "s": "The courtyard ____ since January and will finally reopen tomorrow.",
+            "cue": "close",
+            "a": "has been closed"
           },
           {
-            "s": "A sports area ____ people who run and shout.",
-            "cue": "attract",
-            "a": "attracts"
+            "s": "If we had more space, we ____ a basketball court.",
+            "cue": "add",
+            "a": "would add"
           },
           {
-            "s": "It ____ from the reflections of a group of teenagers.",
-            "cue": "begin",
-            "a": "began"
+            "s": "At this time yesterday, the students ____ their proposals to the class.",
+            "cue": "present",
+            "a": "were presenting"
           },
           {
-            "s": "The first two stages were ____ for January to June 2026.",
-            "cue": "plan",
-            "a": "planned"
+            "s": "The committee ____ three suggestions at last week's meeting.",
+            "cue": "reject",
+            "a": "rejected"
           }
         ]
       },
       "tfn": [
         {
-          "s": "Barcelona's 2026 architecture programme includes the project.",
+          "s": "The project began with ideas from teenagers in a neighbourhood undergoing significant change.",
           "a": "T",
-          "why": "The text says: \"it is part of Barcelona's 2026 architecture programme\""
+          "why": "It began with reflections from teenagers in Marina del Prat Vermell."
         },
         {
-          "s": "The students in the project are in their first year of secondary school.",
+          "s": "The organisers want public spaces to be designed without consulting their users.",
           "a": "F",
-          "why": "The text says the opposite: \"They are in the fourth year of ESO, the last year of compulsory secondary school in Spain.\""
+          "why": "They want to design spaces together with the people who use them."
         },
         {
-          "s": "The last stage of the project was planned for October 2026.",
-          "a": "T",
-          "why": "The text says: \"The first two stages were planned for January to June 2026, and the last for October 2026.\""
-        },
-        {
-          "s": "The page says the pilot proved that the students' designs work.",
-          "a": "F",
-          "why": "The text says the opposite: \"The page describes plans, not results\""
-        },
-        {
-          "s": "The students voted on which square to redesign.",
+          "s": "Students must receive a passing grade for their designs.",
           "a": "N",
-          "why": "Not stated. This version does not give this information."
+          "why": "The text does not explain how the students' work is assessed."
+        },
+        {
+          "s": "Different users of a square may have conflicting preferences.",
+          "a": "T",
+          "why": "Some users might prefer quiet while others want music or sport."
+        },
+        {
+          "s": "Consulting teenagers guarantees that everyone will support the final design.",
+          "a": "F",
+          "why": "The text explicitly says that consultation does not guarantee everyone's happiness."
         }
-      ]
+      ],
+      "pre": [
+        {
+          "t": "to spare",
+          "d": "available to use because it is not needed elsewhere"
+        },
+        {
+          "t": "inclusive",
+          "d": "welcoming people with different needs and backgrounds"
+        },
+        {
+          "t": "neighbourhood",
+          "d": "a particular area of a town or city"
+        },
+        {
+          "t": "compulsory",
+          "d": "required rather than left to personal choice"
+        },
+        {
+          "t": "sustainable",
+          "d": "able to continue without causing serious environmental damage"
+        },
+        {
+          "t": "attracts",
+          "d": "encourages people to come to a particular place"
+        },
+        {
+          "t": "guarantee",
+          "d": "make certain that something will happen"
+        },
+        {
+          "t": "redesign",
+          "d": "change the design of something that already exists"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Many verbs and adjectives require a particular preposition before their object.",
+        "items": [
+          {
+            "s": "Everyone should be able to contribute ____ the discussion.",
+            "a": "to"
+          },
+          {
+            "s": "The students participated ____ a design competition.",
+            "a": "in"
+          },
+          {
+            "s": "The organisers are responsible ____ arranging the meeting.",
+            "a": "for"
+          },
+          {
+            "s": "The committee insisted ____ keeping the trees.",
+            "a": "on"
+          },
+          {
+            "s": "The new design is compatible ____ the school's safety requirements.",
+            "a": "with"
+          }
+        ],
+        "extra": [
+          "under",
+          "of"
+        ]
+      }
     },
     "advanced": {
       "gap": {
         "items": [
           {
-            "s": "Asking the people who would use a place can ____ needs that are easy to miss.",
+            "s": "The sports hall is currently ____ extensive renovation work.",
+            "a": "undergoing"
+          },
+          {
+            "s": "The consultation was specifically designed to ____ previously overlooked needs.",
             "a": "reveal"
           },
           {
-            "s": "Giving students a voice will not remove those ____, but it can make the choices clearer.",
-            "a": "disagreements"
+            "s": "Rather than accepting the existing arrangements, students wanted to ____ future policy.",
+            "a": "shape"
           },
           {
-            "s": "The first stages were ____ for January to June 2026.",
+            "s": "The research team ____ its findings at a public conference.",
+            "a": "reported"
+          },
+          {
+            "s": "The exhibition is ____ for the second week of December.",
             "a": "scheduled"
-          },
-          {
-            "s": "Music can make a square ____ to friends and tiring for a neighbour.",
-            "a": "welcoming"
-          },
-          {
-            "s": "The aim is to ____ what students notice in everyday life with what could be designed.",
-            "a": "connect"
           }
         ],
         "extra": [
-          "attraction",
-          "playground"
+          "paying",
+          "belong"
         ]
       },
-      "match": [
-        {
-          "t": "pilot",
-          "d": "a small trial of an idea before it is used more widely"
-        },
-        {
-          "t": "compulsory",
-          "d": "required by a rule or law, so you cannot choose"
-        },
-        {
-          "t": "undergoing",
-          "d": "going through a process or a big change"
-        },
-        {
-          "t": "eventually",
-          "d": "after a long time, or at the end of a process"
-        }
-      ],
+      "match": [],
       "grammar": {
         "kind": "word",
         "items": [
           {
-            "s": "The pilot began with ideas from teenagers in a Barcelona ____.",
-            "cue": "NEIGHBOUR",
-            "a": "neighbourhood"
+            "s": "Greater public ____ could lead to more representative decisions.",
+            "cue": "PARTICIPATE",
+            "a": "participation"
           },
           {
-            "s": "A ____ place to sit together would do.",
-            "cue": "COMFORT",
-            "a": "comfortable"
+            "s": "The ____ of the courtyard depends partly on how easily people can enter it.",
+            "cue": "ACCESS",
+            "a": "accessibility"
           },
           {
-            "s": "The idea of a ____ city usually brings children to mind.",
-            "cue": "PLAY",
-            "a": "playable"
+            "s": "The proposal received ____ positive feedback from the students.",
+            "cue": "OVERWHELM",
+            "a": "overwhelmingly"
           },
           {
-            "s": "The organisers want students to help make those ____.",
-            "cue": "DECIDE",
-            "a": "decisions"
+            "s": "The committee questioned the ____ of installing permanent sports equipment.",
+            "cue": "FEASIBLE",
+            "a": "feasibility"
           },
           {
-            "s": "Public walks and a round-table ____ are part of the programme too.",
-            "cue": "DISCUSS",
-            "a": "discussion"
+            "s": "The designers had to accommodate the ____ preferences of several groups.",
+            "cue": "CONFLICT",
+            "a": "conflicting"
           }
         ]
       },
       "tfn": [
         {
-          "s": "The first stages of the plan were scheduled for the first half of 2026.",
+          "s": "The project treats teenagers as potential contributors to urban planning rather than merely users of its outcomes.",
           "a": "T",
-          "why": "The text says: \"The first stages were scheduled for January to June 2026, with the public activities in October.\""
+          "why": "Students are invited to influence design decisions themselves."
         },
         {
-          "s": "The project page reports how well the students' ideas worked.",
+          "s": "The initiative assumes that teenagers require expensive recreational attractions to feel welcome.",
           "a": "F",
-          "why": "The text says the opposite: \"it does not report what was eventually built or how well it worked\""
+          "why": "Simple features such as seats, shade and adequate lighting may meet their needs."
         },
         {
-          "s": "The organisers say young people's needs are often missing from decisions about public places.",
-          "a": "T",
-          "why": "The text says: \"say young people's needs are often missing from decisions about streets and squares\""
-        },
-        {
-          "s": "The students are in the first year of secondary school.",
-          "a": "F",
-          "why": "The text says the opposite: \"They are in the fourth year of ESO, the final year of compulsory secondary education in Spain.\""
-        },
-        {
-          "s": "The city council pays for the project.",
+          "s": "Teenagers' proposals were given greater priority than residents' objections during the design process.",
           "a": "N",
-          "why": "Not stated. The text does not say who pays for the project."
+          "why": "The text does not establish how competing proposals were prioritised."
         },
         {
-          "s": "Giving students a voice will not end every disagreement about a square.",
+          "s": "The value of consultation may lie partly in exposing needs that professional planners have overlooked.",
           "a": "T",
-          "why": "The text says: \"Giving students a voice will not remove those disagreements.\""
+          "why": "Direct experience can reveal things that are not obvious from a planning desk."
+        },
+        {
+          "s": "The article presents youth participation as a means of eliminating disagreements over shared spaces.",
+          "a": "F",
+          "why": "Participation can clarify competing needs without removing the disagreements."
         }
-      ]
+      ],
+      "pre": [
+        {
+          "t": "grand",
+          "d": "impressive in size, importance or ambition"
+        },
+        {
+          "t": "architecture",
+          "d": "the practice of designing buildings and physical spaces"
+        },
+        {
+          "t": "pilot",
+          "d": "a limited trial conducted before wider implementation"
+        },
+        {
+          "t": "compulsory",
+          "d": "required by an official rule or regulation"
+        },
+        {
+          "t": "neighbourhood",
+          "d": "a local district within a larger urban area"
+        },
+        {
+          "t": "round-table discussion",
+          "d": "an exchange of views between several participants"
+        },
+        {
+          "t": "eventually",
+          "d": "in the end, after some time has passed"
+        },
+        {
+          "t": "disagreements",
+          "d": "situations in which people hold different opinions"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Advanced collocations often contain fixed prepositions that cannot be replaced by similar ones.",
+        "items": [
+          {
+            "s": "The success of the proposal is contingent ____ public approval.",
+            "a": "on"
+          },
+          {
+            "s": "The current arrangement is conducive ____ social interaction.",
+            "a": "to"
+          },
+          {
+            "s": "The original design was devoid ____ practical seating.",
+            "a": "of"
+          },
+          {
+            "s": "The consultation process was fraught ____ difficulties.",
+            "a": "with"
+          },
+          {
+            "s": "The students' proposal was rooted ____ their everyday experiences.",
+            "a": "in"
+          }
+        ],
+        "extra": [
+          "against",
+          "for"
+        ]
+      }
     }
+  },
+  "speak": {
+    "title": "Design a Shared Square",
+    "phrases": [
+      "We've designed this space for two different groups.",
+      "We'd add this because it wouldn't cost much.",
+      "One group needs a place where they can relax.",
+      "That might be a problem for the other users.",
+      "We've come up with a compromise that could suit both groups.",
+      "We think our design works because ..."
+    ]
   }
 }

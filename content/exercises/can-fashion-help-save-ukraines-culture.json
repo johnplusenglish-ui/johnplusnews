@@ -428,27 +428,27 @@
         {
           "s": "The Ukrainian government funds the company's work.",
           "a": "N",
-          "why": "Not stated. The text does not say who pays for the company's work."
+          "why": "The text describes the company's business activities and production network but does not mention government funding."
         },
         {
           "s": "The writer implies that buyers' spending can protect a craft more reliably than admiration for it.",
           "a": "T",
-          "why": "The text says commercial demand \"supplies something that reverence cannot: a livelihood\"."
+          "why": "The text says commercial demand \"supplies a livelihood attached to a disappearing skill\", which admiration alone cannot provide."
         },
         {
           "s": "The writer believes good intentions are enough to settle disputes over credit and pricing.",
           "a": "F",
-          "why": "The text says the questions are not \"settled by good intentions\" and must be managed case by case."
+          "why": "The text states that \"Good intentions cannot settle them\" and explains that each case requires decisions about pricing and credit."
         },
         {
           "s": "The writer treats an unchanging practice as more vulnerable than an adapted one.",
           "a": "T",
-          "why": "The text says \"a practice incapable of change is a practice waiting to be catalogued\"."
+          "why": "The writer explains that \"Techniques survive partly because they are adapted\" and suggests that unchanging practices risk disappearing."
         },
         {
           "s": "The writer considers protecting monuments harder than keeping the network of makers intact.",
           "a": "F",
-          "why": "The text says protecting monuments is \"comparatively straightforward\" while the network may need \"as much creativity as conservation\"."
+          "why": "The writer states that \"Protecting the monuments is comparatively straightforward\", whereas keeping the network intact may require considerable creativity."
         }
       ],
       "pre": [

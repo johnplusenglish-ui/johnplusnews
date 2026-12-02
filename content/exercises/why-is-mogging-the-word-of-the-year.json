@@ -428,27 +428,27 @@
         {
           "s": "The earliest users of mogging were adults.",
           "a": "T",
-          "why": "The text says it \"was coined by grown men in gyms and forums\"."
+          "why": "The text says mogging \"was coined by grown men in gyms and forums\"."
         },
         {
           "s": "Collins and Dictionary.com chose the same word for the year.",
           "a": "F",
-          "why": "Collins chose mogging, while \"Dictionary.com, separately, chose maxxing\"."
+          "why": "Collins selected mogging, while \"Dictionary.com, separately, chose maxxing\"."
         },
         {
           "s": "The writer thinks a teenager who says mogging is endorsing its original meaning.",
           "a": "F",
-          "why": "The text says \"It does not follow that a teenager saying the word endorses any of this\"."
+          "why": "The writer says \"It does not follow that a teenager saying the word endorses\" its original associations."
         },
         {
           "s": "Maxxing was used more often than mogging this year.",
           "a": "N",
-          "why": "The text gives no usage figures for maxxing."
+          "why": "The text gives figures for the growth in mogging's usage but provides no comparable figures for maxxing."
         },
         {
           "s": "Mogging was already in use around ten years before Collins named it word of the year.",
           "a": "T",
-          "why": "It \"surfaces around 2016\", and Collins named it in 2026."
+          "why": "The word \"surfaces around 2016 as gym vocabulary\", and Collins selected it in 2026."
         }
       ],
       "pre": [

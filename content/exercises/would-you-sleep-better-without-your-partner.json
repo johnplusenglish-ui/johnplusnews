@@ -428,27 +428,27 @@
         {
           "s": "The writer would still call a couple close if they slept in different rooms.",
           "a": "T",
-          "why": "The text says two people can \"sleep in different rooms and maintain a close partnership\"."
+          "why": "The writer says two people can \"sleep in different rooms and maintain a close partnership\"."
         },
         {
           "s": "According to the text, couples who share a bed are always emotionally close.",
           "a": "F",
-          "why": "The text says two people \"can share a bed and feel emotionally distant\"."
+          "why": "The text explicitly states that two people \"can share a bed and feel emotionally distant\"."
         },
         {
           "s": "Couples who sleep in separate beds divorce less often than those who share.",
           "a": "N",
-          "why": "The text gives no figures about divorce or separation rates."
+          "why": "The text discusses sleeping arrangements and relationship wellbeing but does not compare divorce rates."
         },
         {
           "s": "Sleeping apart is likely to be easier for couples who live in larger homes.",
           "a": "T",
-          "why": "The text says separate rooms \"require space that many couples ... simply do not have\"."
+          "why": "The text explains that separate rooms \"require space that many couples\" simply do not have."
         },
         {
           "s": "The writer believes that separate bedrooms fully solve the problem of loud snoring.",
           "a": "F",
-          "why": "The text warns that the \"underlying cause should not be brushed aside\" and may be sleep apnoea."
+          "why": "The writer warns that snoring may indicate sleep apnoea and that \"the underlying cause should not be brushed aside\"."
         }
       ],
       "pre": [

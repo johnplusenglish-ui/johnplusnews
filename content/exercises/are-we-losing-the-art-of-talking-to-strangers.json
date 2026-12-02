@@ -428,27 +428,27 @@
         {
           "s": "The article suggests that people tend to expect a conversation to be worse than it proves to be.",
           "a": "T",
-          "why": "The text says that \"the anticipation can be awkward, while the conversation itself turns out to be warmer than expected\"."
+          "why": "The text suggests that we may \"systematically underestimate the pleasure of talking to unfamiliar people\"."
         },
         {
           "s": "The writer thinks that passengers who stay silent on a train are behaving badly.",
           "a": "F",
-          "why": "The text says: \"Neither is behaving badly\"."
+          "why": "The writer explicitly says of the two silent passengers that \"Neither is behaving badly\"."
         },
         {
           "s": "Researchers have measured how long the average unplanned conversation lasts.",
           "a": "N",
-          "why": "Not stated. This version does not give this information."
+          "why": "The text discusses the pleasure of talking to strangers but gives no measurements of how long conversations last."
         },
         {
           "s": "The writer accepts that a call for more conversation may affect people differently depending on how safe they feel.",
           "a": "T",
-          "why": "The text says any appeal \"must acknowledge unequal experiences of safety\"."
+          "why": "The text says that any appeal for more spontaneous interaction \"must acknowledge unequal experiences of safety\"."
         },
         {
           "s": "The writer expects talking to strangers to cure loneliness.",
           "a": "F",
-          "why": "The text says brief conversations are \"hardly a cure for loneliness\"."
+          "why": "The writer explicitly states that brief conversations are \"hardly a cure for loneliness\"."
         }
       ],
       "pre": [

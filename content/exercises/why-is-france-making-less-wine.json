@@ -426,29 +426,29 @@
       },
       "tfn": [
         {
-          "s": "Bordeaux's production rose even though it had less land under vines.",
+          "s": "Bordeaux expects its production to rise even though it has less land under vines.",
           "a": "T",
-          "why": "The text gives a 10% increase on 2025 \"despite a 5% cut in planted area\"."
+          "why": "The text says Bordeaux \"expects a 10% increase on 2025 despite a 5% cut in planted area\"."
         },
         {
           "s": "The writer treats the south's result as proof that heat explains the whole pattern.",
           "a": "F",
-          "why": "The writer says heat alone does not explain it, since the hottest regions did not suffer most."
+          "why": "The writer argues that \"the hottest regions would have borne the brunt\" if heat alone explained the harvest, but the south did not."
         },
         {
           "s": "The writer expects the ministry's estimates to prove too low.",
           "a": "N",
-          "why": "The text stresses that these are estimates and that the final accounting comes later, but it never predicts which way they will move."
+          "why": "The text says \"the final tally arrives later\" but does not predict whether the estimates will be too low."
         },
         {
           "s": "The writer implies that Mandois's comments are a poor guide to the whole vintage.",
           "a": "T",
-          "why": "His view is called \"a statement about his own vineyard rather than a forecast for the vintage\"."
+          "why": "Mandois's comments are described as \"a statement about his own vineyard rather than a forecast for the vintage\"."
         },
         {
           "s": "The report explains why the planted area fell.",
           "a": "F",
-          "why": "The text says: \"The report does not say why those hectares went\"."
+          "why": "The text explicitly says \"the reasons for the loss are left unstated\"."
         }
       ],
       "pre": [

@@ -428,27 +428,27 @@
         {
           "s": "The writer suggests that a person with few friends could feel better supported than someone with a full diary.",
           "a": "T",
-          "why": "The text says someone with a small circle \"may feel supported\" while a person with a busy social life \"may lack anyone\" to be vulnerable with."
+          "why": "The text says \"Someone with a small circle may feel supported\", while someone with a busy social life may lack emotional support."
         },
         {
           "s": "The writer says that infrequent contact with an old friend is of little value.",
           "a": "F",
-          "why": "The text says such contact \"can remain deeply meaningful.\""
+          "why": "The writer says infrequent but reliable contact with a longstanding friend \"can remain deeply meaningful\"."
         },
         {
           "s": "The writer believes employers should give staff paid time off for socialising.",
           "a": "N",
-          "why": "Not stated. The text only says employers \"may\" influence whether adults have time to build connections."
+          "why": "The text says employers may influence opportunities for friendship but does not suggest giving employees paid time off to socialise."
         },
         {
           "s": "The writer says daily messages with many acquaintances are as good as having one person to rely on in a crisis.",
           "a": "F",
-          "why": "The text says frequent contact \"is not identical to emotional support.\""
+          "why": "The text says \"frequent contact is not identical to emotional support\"."
         },
         {
           "s": "The writer implies that failing to find time to meet is rarely a sign that two people do not care about each other.",
           "a": "T",
-          "why": "The text says two people can \"care deeply about each other and still struggle to find an evening.\""
+          "why": "The text says two people can \"care deeply about each other and still struggle to find an evening\"."
         }
       ],
       "pre": [

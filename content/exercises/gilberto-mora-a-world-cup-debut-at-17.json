@@ -5,321 +5,468 @@
       "gap": {
         "items": [
           {
-            "s": "Mora plays for a club called Tijuana, and he plays in ____.",
-            "a": "midfield"
+            "s": "Sixteen schools are taking part in a basketball ____ to decide the regional champion.",
+            "a": "tournament"
           },
           {
-            "s": "He came on as a ____ in Mexico's first match.",
+            "s": "When one player hurt his ankle, the coach sent on a ____ to replace him.",
             "a": "substitute"
           },
           {
-            "s": "Mora can find a ____ that nobody else sees.",
-            "a": "pass"
-          },
-          {
-            "s": "Mora turned with one touch and left an ____ behind.",
+            "s": "The tennis player shook hands with her ____ after beating her in the final.",
             "a": "opponent"
           },
           {
-            "s": "Mora also ____, and he loves maths.",
-            "a": "studies"
+            "s": "The school band's performance attracted a lot of ____ from the local media.",
+            "a": "attention"
+          },
+          {
+            "s": "Learning a new musical instrument takes time and ____.",
+            "a": "patience"
           }
         ],
         "extra": [
-          "shock",
-          "energy"
+          "goalkeeper",
+          "coach"
         ]
       },
-      "match": [
-        {
-          "t": "substitute",
-          "d": "a player who comes on to replace another during a match"
-        },
-        {
-          "t": "midfield",
-          "d": "the middle part of a football pitch, between defence and attack"
-        },
-        {
-          "t": "tournament",
-          "d": "a competition in which many teams or players take part"
-        },
-        {
-          "t": "newcomer",
-          "d": "a person who has just arrived in a group"
-        }
-      ],
+      "match": [],
       "grammar": {
         "kind": "verb",
         "items": [
           {
-            "s": "In June 2026, he ____ at the World Cup.",
-            "cue": "play",
-            "a": "played"
-          },
-          {
-            "s": "Mexico ____ the first match 2-0.",
+            "s": "Our team ____ its first match of the season yesterday.",
             "cue": "win",
             "a": "won"
           },
           {
-            "s": "Abreu ____ that Mora is special.",
-            "cue": "say",
-            "a": "says"
+            "s": "During yesterday's game, the goalkeeper ____ the ball with both hands.",
+            "cue": "catch",
+            "a": "caught"
           },
           {
-            "s": "Mora ____ not the biggest or the fastest player.",
-            "cue": "be",
-            "a": "is"
+            "s": "Last Saturday, the youngest player ____ two goals.",
+            "cue": "score",
+            "a": "scored"
           },
           {
-            "s": "Rodríguez ____ the first time he saw Mora train.",
-            "cue": "remember",
-            "a": "remembers"
+            "s": "Our captain always ____ everyone a chance to speak.",
+            "cue": "give",
+            "a": "gives"
+          },
+          {
+            "s": "We ____ a new player at training last Tuesday.",
+            "cue": "meet",
+            "a": "met"
           }
         ]
       },
       "tfn": [
         {
-          "s": "Mora played at the World Cup in June 2026.",
+          "s": "Mora was 17 when he played at the World Cup.",
           "a": "T",
-          "why": "The text says: \"In June 2026, he played at the World Cup\""
+          "why": "The text states that he was only 17."
         },
         {
-          "s": "Mora plays for a club in Spain.",
+          "s": "Mora started Mexico's first match against South Africa.",
           "a": "F",
-          "why": "The text says the opposite: \"Mora plays for a club called Tijuana\""
+          "why": "He came on as a substitute in that match."
         },
         {
-          "s": "Mora scored a goal at the World Cup.",
+          "s": "Mora's favourite school subject before he started playing football was history.",
           "a": "N",
-          "why": "Not stated. The text does not say whether Mora scored a goal."
+          "why": "The text mentions his love of maths but not his earlier favourite subject."
         },
         {
-          "s": "Mora gets to training early in the morning.",
+          "s": "Abreu believes that Mora can see passes that other players miss.",
           "a": "T",
-          "why": "The text says: \"he arrives at training at seven in the morning\""
+          "why": "His coach praises his ability to find passes that nobody else sees."
         },
         {
-          "s": "Rodríguez says the attention has changed Mora.",
+          "s": "Rodriguez thinks that becoming famous has changed Mora's personality.",
           "a": "F",
-          "why": "The text says the opposite: \"He says Mora is still the same person.\""
+          "why": "He says that Mora is still the same person."
         }
-      ]
+      ],
+      "pre": [
+        {
+          "t": "midfield",
+          "d": "the central part of a football pitch"
+        },
+        {
+          "t": "routine",
+          "d": "the things someone regularly does each day"
+        },
+        {
+          "t": "newcomer",
+          "d": "someone who has recently joined a group"
+        },
+        {
+          "t": "teammates",
+          "d": "people who play in the same team"
+        },
+        {
+          "t": "shock",
+          "d": "a feeling of very strong surprise"
+        },
+        {
+          "t": "training",
+          "d": "regular practice to improve particular skills"
+        },
+        {
+          "t": "fresh ideas",
+          "d": "new and different ways of thinking"
+        },
+        {
+          "t": "touch",
+          "d": "a single contact with the ball"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Notice which prepositions naturally follow words describing feelings and relationships.",
+        "items": [
+          {
+            "s": "The younger players look up ____ their captain.",
+            "a": "to"
+          },
+          {
+            "s": "Leo is interested ____ joining the school football team.",
+            "a": "in"
+          },
+          {
+            "s": "Everyone was proud ____ the youngest player's performance.",
+            "a": "of"
+          },
+          {
+            "s": "The team relies ____ its goalkeeper during difficult matches.",
+            "a": "on"
+          },
+          {
+            "s": "The club is famous ____ helping young players develop.",
+            "a": "for"
+          }
+        ],
+        "extra": [
+          "under",
+          "between"
+        ]
+      }
     },
     "intermediate": {
       "gap": {
         "items": [
           {
-            "s": "FIFA says his first match made him the sixth-youngest ____ in World Cup history.",
-            "a": "debutant"
+            "s": "The young musician made her professional ____ at the age of sixteen.",
+            "a": "debut"
           },
           {
-            "s": "Mexico's coach was ____ with him in the first matches.",
-            "a": "careful"
+            "s": "The coach was full of ____ for the players' teamwork and determination.",
+            "a": "praise"
           },
           {
-            "s": "Abreu says Mora's strength is his ____: a pause at the right moment and a clever touch.",
-            "a": "thinking"
+            "s": "A serious knee ____ prevented the runner from entering the race.",
+            "a": "injury"
           },
           {
-            "s": "Rodríguez says Mora has not been ____ by all the praise.",
-            "a": "distracted"
+            "s": "Our coach asked me to play in a different ____ on the pitch.",
+            "a": "position"
           },
           {
-            "s": "These comments are friendly voices, not ____ ones.",
-            "a": "neutral"
+            "s": "Working together regularly helps build mutual ____ between teammates.",
+            "a": "trust"
           }
         ],
         "extra": [
-          "physical",
-          "captain"
+          "captain",
+          "league"
         ]
       },
-      "match": [
-        {
-          "t": "substitute",
-          "d": "a player who comes on to replace another during a match"
-        },
-        {
-          "t": "debutant",
-          "d": "a person who plays or performs for the first time"
-        },
-        {
-          "t": "praise",
-          "d": "words that show you admire what someone has done"
-        },
-        {
-          "t": "distracted",
-          "d": "unable to focus because something else takes your attention"
-        }
-      ],
+      "match": [],
       "grammar": {
         "kind": "verb",
         "items": [
           {
-            "s": "Sebastián Abreu ____ FIFA that Mora is not a physical player.",
-            "cue": "tell",
-            "a": "told"
+            "s": "By the time she joined the senior team, she ____ several national competitions.",
+            "cue": "win",
+            "a": "had won"
           },
           {
-            "s": "In a training exercise, Mora ____ the ball and turned with one touch.",
-            "cue": "receive",
-            "a": "received"
+            "s": "The injured player ____ by the team doctor at the moment.",
+            "cue": "examine",
+            "a": "is being examined"
           },
           {
-            "s": "Antonio Rodríguez ____ the first time he noticed him.",
-            "cue": "remember",
-            "a": "remembers"
+            "s": "If the coach gave him more opportunities, he ____ his full potential.",
+            "cue": "develop",
+            "a": "could develop|would develop"
           },
           {
-            "s": "A groin injury ____ Mora out for about two months.",
-            "cue": "keep",
-            "a": "kept"
+            "s": "Since joining the club, our new goalkeeper ____ five matches without conceding a goal.",
+            "cue": "play",
+            "a": "has played"
           },
           {
-            "s": "The Associated Press ____ that he is the youngest Mexican player ever to appear at a World Cup.",
-            "cue": "report",
-            "a": "reports"
+            "s": "We ____ for the final when the lights suddenly went out.",
+            "cue": "prepare",
+            "a": "were preparing"
           }
         ]
       },
       "tfn": [
         {
-          "s": "FIFA says Mora is the sixth-youngest debutant in World Cup history.",
+          "s": "Mora played in Mexico's top league before playing for the national team.",
           "a": "T",
-          "why": "The text says: \"made him the sixth-youngest debutant in World Cup history\""
+          "why": "He made his league debut at 15 and played for the national team at 16."
         },
         {
-          "s": "Mora had never played in Mexico's top league before the World Cup.",
+          "s": "Abreu wants Mora to remain in one fixed position.",
           "a": "F",
-          "why": "The text says the opposite: \"after making his debut in Mexico's top league at 15\""
+          "why": "Abreu prefers him to move freely around the pitch."
         },
         {
-          "s": "Mora scored in his first World Cup match.",
+          "s": "Mora receives additional mathematics lessons from a private tutor.",
           "a": "N",
-          "why": "Not stated. The text does not say whether Mora scored."
+          "why": "The text discusses his studies but gives no information about private lessons."
         },
         {
-          "s": "Abreu says Mora loves mathematics.",
+          "s": "Mora missed about two months of football because of an injury.",
           "a": "T",
-          "why": "The text says: \"Abreu says he loves mathematics.\""
+          "why": "A groin injury kept him out for about two months."
         },
         {
-          "s": "Rodríguez says the praise has distracted Mora.",
+          "s": "The article treats the opinions of Mora's coach and teammate as completely neutral.",
           "a": "F",
-          "why": "The text says the opposite: \"has not been distracted by all the praise\""
+          "why": "It acknowledges that they are friendly voices who know him well."
         }
-      ]
+      ],
+      "pre": [
+        {
+          "t": "midfielder",
+          "d": "a player operating mainly in central areas"
+        },
+        {
+          "t": "substitute",
+          "d": "a player who replaces another during a match"
+        },
+        {
+          "t": "opponent",
+          "d": "someone competing against you in a contest"
+        },
+        {
+          "t": "distracted",
+          "d": "unable to concentrate because of something else"
+        },
+        {
+          "t": "neutral",
+          "d": "not supporting one particular person or side"
+        },
+        {
+          "t": "groin",
+          "d": "the area between the abdomen and upper legs"
+        },
+        {
+          "t": "national team",
+          "d": "a group of athletes representing their country"
+        },
+        {
+          "t": "belong",
+          "d": "feel accepted as part of a group"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Fixed verb and adjective combinations are particularly useful when discussing achievement and teamwork.",
+        "items": [
+          {
+            "s": "The coach congratulated the players ____ reaching the final.",
+            "a": "on"
+          },
+          {
+            "s": "The younger athletes benefited ____ the captain's experience.",
+            "a": "from"
+          },
+          {
+            "s": "The newcomer quickly adapted ____ the team's style of play.",
+            "a": "to"
+          },
+          {
+            "s": "The club specialises ____ developing young footballers.",
+            "a": "in"
+          },
+          {
+            "s": "Every player is capable ____ making a valuable contribution.",
+            "a": "of"
+          }
+        ],
+        "extra": [
+          "under",
+          "between"
+        ]
+      }
     },
     "advanced": {
       "gap": {
         "items": [
           {
-            "s": "Mexico's coach, Javier Aguirre, was ____ with him in the first matches.",
-            "a": "careful"
-          },
-          {
-            "s": "Abreu told FIFA that Mora is an ____ case.",
+            "s": "It takes an ____ level of ability to outperform experienced international athletes at such a young age.",
             "a": "exceptional"
           },
           {
-            "s": "Mora took the ball, turned with a single touch and left an ____ behind.",
-            "a": "opponent"
+            "s": "The player made a ____ movement of his shoulder that was barely noticeable but completely fooled the defender.",
+            "a": "subtle"
           },
           {
-            "s": "Rodríguez also praises Mora's ____ on the ball.",
-            "a": "calmness"
+            "s": "The decision to switch from four defenders to three was a deliberate ____ adjustment.",
+            "a": "tactical"
           },
           {
-            "s": "Words like gem and next big star can be encouraging, and they can also be ____.",
-            "a": "heavy"
+            "s": "Instead of arguing about the defeat, the team had a ____ discussion that resulted in several practical improvements.",
+            "a": "productive"
+          },
+          {
+            "s": "An independent referee must remain ____ rather than favouring either team.",
+            "a": "neutral"
           }
         ],
         "extra": [
-          "family",
-          "headlines"
+          "glamorous",
+          "physical"
         ]
       },
-      "match": [
-        {
-          "t": "neutral",
-          "d": "not supporting either side"
-        },
-        {
-          "t": "debutant",
-          "d": "a person who plays or performs for the first time"
-        },
-        {
-          "t": "tactical",
-          "d": "connected with a plan for how to play or compete"
-        },
-        {
-          "t": "subtle",
-          "d": "delicate and not obvious"
-        }
-      ],
+      "match": [],
       "grammar": {
         "kind": "word",
         "items": [
           {
-            "s": "His daily life is less ____ than the headlines suggest.",
-            "cue": "GLAMOUR",
-            "a": "glamorous"
+            "s": "The newcomer received plenty of ____ from the older members of the team.",
+            "cue": "ENCOURAGE",
+            "a": "encouragement"
           },
           {
-            "s": "Mora walked into a competition full of older, more ____ players.",
+            "s": "The young captain showed remarkable ____ when dealing with criticism.",
+            "cue": "MATURE",
+            "a": "maturity"
+          },
+          {
+            "s": "She accepted the opportunity to lead the team without any ____.",
+            "cue": "HESITATE",
+            "a": "hesitation"
+          },
+          {
+            "s": "The academy encourages a healthy ____ spirit without placing excessive pressure on its players.",
+            "cue": "COMPETE",
+            "a": "competitive"
+          },
+          {
+            "s": "Even highly ____ athletes occasionally make basic mistakes.",
             "cue": "EXPERIENCE",
             "a": "experienced"
-          },
-          {
-            "s": "Abreu argues that any tactical disorder Mora creates will be ____ for the team.",
-            "cue": "PRODUCE",
-            "a": "productive"
-          },
-          {
-            "s": "Rodríguez adds that the ____ has not changed him.",
-            "cue": "ATTEND",
-            "a": "attention"
-          },
-          {
-            "s": "A groin ____ kept him out for about two months earlier this year.",
-            "cue": "INJURE",
-            "a": "injury"
           }
         ]
       },
       "tfn": [
         {
-          "s": "Mora started a match against Czechia on 24 June.",
+          "s": "Abreu appears to regard freedom of movement as an asset rather than a tactical weakness in Mora's game.",
           "a": "T",
-          "why": "The text says: \"started against Czechia on 24 June\""
+          "why": "He considers the tactical disorder Mora creates beneficial and avoids fixing him in one position."
         },
         {
-          "s": "Abreu wants to fix Mora in one position.",
+          "s": "The article encourages readers to accept predictions about Mora's future success without reservation.",
           "a": "F",
-          "why": "The text says the opposite: \"Abreu says he does not want to fix him in one position.\""
+          "why": "It cautions against excessive praise and acknowledges the partiality of those commenting on him."
         },
         {
-          "s": "Mora has signed for a European club.",
+          "s": "Mora performs better when he receives feedback after matches rather than advice beforehand.",
           "a": "N",
-          "why": "Not stated. The text does not say whether Mora has signed for a club in Europe."
+          "why": "The article raises these approaches as discussion points without comparing their effects on Mora."
         },
         {
-          "s": "Mexico's coach was careful with Mora in the first matches.",
+          "s": "The account of Mora's daily routine challenges the glamorous image associated with international football.",
           "a": "T",
-          "why": "The text says: \"was careful with him in the first matches\""
+          "why": "His long days at the club and academic responsibilities contrast with the excitement of the headlines."
         },
         {
-          "s": "Rodríguez says the attention has changed Mora.",
+          "s": "The article equates early selection for an international tournament with having completed one's development as a player.",
           "a": "F",
-          "why": "The text says the opposite: \"Rodríguez adds that the attention has not changed him\""
-        },
-        {
-          "s": "Mora will play in the next World Cup.",
-          "a": "N",
-          "why": "Not stated. This version does not give this information."
+          "why": "It emphasises that Mora still has room to grow despite his achievements."
         }
-      ]
+      ],
+      "pre": [
+        {
+          "t": "debutant",
+          "d": "someone making their first appearance in an event"
+        },
+        {
+          "t": "dribble",
+          "d": "movement with a ball while maintaining close control"
+        },
+        {
+          "t": "disorder",
+          "d": "a lack of established arrangement or organisation"
+        },
+        {
+          "t": "passing option",
+          "d": "an opportunity to send the ball to a teammate"
+        },
+        {
+          "t": "calmness",
+          "d": "the ability to remain composed under pressure"
+        },
+        {
+          "t": "headlines",
+          "d": "prominent news titles attracting public attention"
+        },
+        {
+          "t": "groin injury",
+          "d": "damage to the area between the abdomen and thighs"
+        },
+        {
+          "t": "room to grow",
+          "d": "opportunities for further improvement and development"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Formal adjective and participle combinations help express precise relationships between ideas.",
+        "items": [
+          {
+            "s": "Excessive pressure can be detrimental ____ a young athlete's development.",
+            "a": "to"
+          },
+          {
+            "s": "The captain's calm approach was at variance ____ the coach's aggressive instructions.",
+            "a": "with"
+          },
+          {
+            "s": "Young players should be shielded ____ unnecessary public criticism.",
+            "a": "from"
+          },
+          {
+            "s": "The experienced goalkeeper was instrumental ____ securing the team's victory.",
+            "a": "in"
+          },
+          {
+            "s": "The coach's feedback was constructive and entirely devoid ____ personal insults.",
+            "a": "of"
+          }
+        ],
+        "extra": [
+          "on",
+          "for"
+        ]
+      }
     }
+  },
+  "speak": {
+    "title": "Welcome to the Team",
+    "phrases": [
+      "We're really glad you've decided to join us.",
+      "One useful tip I'd give you is ...",
+      "You don't need to get everything right straight away.",
+      "We'd love to hear your ideas about ...",
+      "I think this sounds welcoming because ...",
+      "I'd change this part so it doesn't sound like a test."
+    ]
   }
 }

@@ -428,27 +428,27 @@
         {
           "s": "The writer implies that customers should not expect a hired visitor to become a relative.",
           "a": "T",
-          "why": "The text says the relationship is \"explicitly professional\" and that neither motive \"makes the visitor a relative\"."
+          "why": "The text describes the relationship as professional and explains that neither reason for hiring someone \"makes the visitor a relative\"."
         },
         {
           "s": "The writer argues that the service will push families to take on more responsibility for older relatives.",
           "a": "F",
-          "why": "The text warns that a commercial solution \"quietly relieves families\" of obligations."
+          "why": "The writer warns that \"a commercial solution quietly relieves families\" and other organisations of their obligations."
         },
         {
           "s": "Most of the women who work for the service used to have jobs in caring.",
           "a": "N",
-          "why": "Not stated. The text says nothing about the women's earlier careers."
+          "why": "The text describes the services the women currently provide but gives no information about their previous careers."
         },
         {
           "s": "Taeko Kaji's experience supports the view that older people can be skilled contributors.",
           "a": "T",
-          "why": "The text says her positive account \"challenges a persistent assumption\" that older people are mainly recipients of care."
+          "why": "Kaji's positive experience challenges the assumption that older people are mainly \"recipients of care rather than as skilled and independent contributors\"."
         },
         {
           "s": "The writer regards paying for support outside the family as a modern invention.",
           "a": "F",
-          "why": "The text says people \"have always sought wisdom and support beyond their immediate families\"; only the honesty of the financial terms may be new."
+          "why": "The writer suggests that what may be new is \"not the arrangement itself but the honesty of its financial terms\"."
         }
       ],
       "pre": [

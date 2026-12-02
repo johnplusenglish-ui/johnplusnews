@@ -426,29 +426,29 @@
       },
       "tfn": [
         {
-          "s": "The writer implies that Civita looks far busier in summer than it is lived in.",
+          "s": "The writer implies that Civita has far more visitors than permanent residents.",
           "a": "T",
-          "why": "The text contrasts \"a crowded visitor route\" with \"a nearly empty village\"."
+          "why": "The text contrasts \"a crowded visitor route and a nearly empty village\"."
         },
         {
           "s": "The writer believes cultural projects reliably turn publicity into lasting jobs.",
           "a": "F",
-          "why": "The text says such projects \"often struggle to convert short-term attention into durable economic opportunities\"."
+          "why": "Cultural projects often struggle to create \"durable economic opportunities\" from temporary attention."
         },
         {
           "s": "Bolsena will host more of the 2028 events than Civita.",
           "a": "N",
-          "why": "The text does not say how the events will be shared between the two places."
+          "why": "The text describes the joint designation and artistic programme but does not explain how events will be divided between the two places."
         },
         {
           "s": "The writer suggests that Civita's problem is shared by other places, though few face it so sharply.",
           "a": "T",
-          "why": "The text says the question \"is hardly unique to Civita, but few places in Italy pose it quite so starkly\"."
+          "why": "The writer says the question \"is hardly unique to Civita\" but few Italian places face it so starkly."
         },
         {
           "s": "The writer says the programme will be judged mainly by the size of the 2028 crowds.",
           "a": "F",
-          "why": "The text says its significance \"will depend on what survives it\", and that a crowded calendar will not secure a future."
+          "why": "The programme's significance \"will therefore depend on what survives it\", rather than the number of visitors it attracts."
         }
       ],
       "pre": [

@@ -428,27 +428,27 @@
         {
           "s": "A meal at the café has a more predictable value to a collector than the money from selling scrap.",
           "a": "T",
-          "why": "The text contrasts \"a fluctuating scrap price\" with a meal, \"a known quantity\"."
+          "why": "The text says \"A meal is a known quantity, whereas a fluctuating scrap price is not\"."
         },
         {
           "s": "The writer sees the amount of plastic removed as the café's main achievement.",
           "a": "F",
-          "why": "The writer calls the tonnage \"a drop in the ocean\" and looks for its real achievement elsewhere."
+          "why": "The writer says the café \"collects a drop in the ocean\" and identifies its real achievement elsewhere."
         },
         {
           "s": "Other Indian cities have copied the café's approach.",
           "a": "N",
-          "why": "The text never mentions other cities or imitations."
+          "why": "The text describes Ambikapur's approach to waste management but does not mention other cities copying it."
         },
         {
           "s": "The writer thinks schemes like this work best alongside regular waste collection.",
           "a": "T",
-          "why": "They \"work best when they sit on top of functioning collection services, not in place of them\"."
+          "why": "Such schemes work best when they \"complement each regular round of waste collection without taking its place\"."
         },
         {
           "s": "The text claims a compassionate policy will necessarily tackle the causes of poverty.",
           "a": "F",
-          "why": "It says a policy \"can be compassionate and still leave the structural causes of poverty entirely untouched\"."
+          "why": "A compassionate policy can still \"leave the structural causes of poverty entirely untouched\"."
         }
       ],
       "pre": [

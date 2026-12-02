@@ -5,324 +5,468 @@
       "gap": {
         "items": [
           {
-            "s": "The researchers studied information from around 3.3 ____ students.",
-            "a": "million"
-          },
-          {
-            "s": "In some schools, phones had to stay inside locked ____ for the whole day.",
+            "s": "The students stored their phones in small lockable ____ during the exam.",
             "a": "pouches"
           },
           {
-            "s": "The change was small, but it could become important over several ____.",
-            "a": "years"
+            "s": "After practising every day, she made excellent ____ with her French.",
+            "a": "progress"
           },
           {
-            "s": "It can be a relief not to check every ____.",
+            "s": "A ____ appeared on my screen to tell me that I had a new message.",
             "a": "notification"
           },
           {
-            "s": "Some students may use their phones to contact family ____.",
-            "a": "members"
+            "s": "It was a huge ____ to discover that the missing homework was still in my bag.",
+            "a": "relief"
+          },
+          {
+            "s": "The school keeps a first aid kit nearby for medical ____.",
+            "a": "emergencies"
           }
         ],
         "extra": [
-          "tablets",
-          "exams"
+          "journeys",
+          "devices"
         ]
       },
-      "match": [
-        {
-          "t": "modest",
-          "d": "small or limited in size"
-        },
-        {
-          "t": "strict",
-          "d": "very firm, with no room for breaking the rules"
-        },
-        {
-          "t": "concerns",
-          "d": "worries about something"
-        },
-        {
-          "t": "emergencies",
-          "d": "sudden and serious situations that need quick action"
-        }
-      ],
+      "match": [],
       "grammar": {
         "kind": "verb",
         "items": [
           {
-            "s": "Schools in different places ____ rules like this.",
-            "cue": "introduce",
-            "a": "have introduced"
+            "s": "Last Monday our teacher ____ everyone's phones before the lesson.",
+            "cue": "collect",
+            "a": "collected"
           },
           {
-            "s": "The researchers ____ small improvements in learning.",
-            "cue": "find",
-            "a": "found"
+            "s": "I usually ____ my phone in my schoolbag during maths.",
+            "cue": "keep",
+            "a": "keep"
           },
           {
-            "s": "Their results ____ reported on 17 November 2026.",
-            "cue": "be",
-            "a": "were"
+            "s": "Yesterday my friend ____ her phone at home.",
+            "cue": "leave",
+            "a": "left"
           },
           {
-            "s": "They ____ students' progress before and after the new rules.",
-            "cue": "compare",
-            "a": "compared"
+            "s": "The students ____ more time talking to each other last week.",
+            "cue": "spend",
+            "a": "spent"
           },
           {
-            "s": "In some schools, phones ____ to stay inside locked pouches.",
-            "cue": "have",
-            "a": "had"
+            "s": "Our teacher always ____ us to put our phones away before tests.",
+            "cue": "tell",
+            "a": "tells"
           }
         ]
       },
       "tfn": [
         {
-          "s": "The study looked at information from around 3.3 million students.",
+          "s": "The study examined information from thousands of schools.",
           "a": "T",
-          "why": "The text says: \"studied information from around 3.3 million students in 4,600 schools\""
+          "why": "It included around 4,600 schools."
         },
         {
-          "s": "The researchers found big improvements in learning.",
+          "s": "The researchers found enormous improvements in learning.",
           "a": "F",
-          "why": "The text says: \"The researchers found small improvements in learning at these schools.\""
+          "why": "The improvements were described as small."
         },
         {
-          "s": "Most students said they liked the locked pouches.",
+          "s": "Phones can help students with translation.",
+          "a": "T",
+          "why": "Translation is mentioned as one of their useful functions."
+        },
+        {
+          "s": "Most parents supported the use of locked phone pouches.",
           "a": "N",
-          "why": "The text does not say what students thought about the pouches."
+          "why": "The text does not report parents' opinions."
         },
         {
-          "s": "The extra progress was similar to one or two weeks of learning in a school year.",
-          "a": "T",
-          "why": "The text says: \"similar to gaining one or two weeks of learning during a school year\""
-        },
-        {
-          "s": "The study looked at all the ways phones affect friendships.",
+          "s": "The study answered every question about students' friendships and wellbeing.",
           "a": "F",
-          "why": "The text says: \"It looked at learning results, not all the ways phones affect friendships or wellbeing.\""
+          "why": "It focused on learning results rather than all aspects of school life."
         }
-      ]
+      ],
+      "pre": [
+        {
+          "t": "introduced",
+          "d": "started using a new rule or system"
+        },
+        {
+          "t": "strict",
+          "d": "requiring people to follow rules very carefully"
+        },
+        {
+          "t": "estimated",
+          "d": "calculated something without knowing the exact amount"
+        },
+        {
+          "t": "modest",
+          "d": "fairly small and not particularly impressive"
+        },
+        {
+          "t": "out of sight",
+          "d": "somewhere that people cannot see something"
+        },
+        {
+          "t": "concerns",
+          "d": "worries about something that could cause problems"
+        },
+        {
+          "t": "depend on",
+          "d": "need something in order to manage successfully"
+        },
+        {
+          "t": "get in the way",
+          "d": "make it difficult for something else to happen"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Use fixed prepositions to explain rules, feelings and everyday problems.",
+        "items": [
+          {
+            "s": "Some pupils are worried ____ missing important messages.",
+            "a": "about"
+          },
+          {
+            "s": "Our teacher is responsible ____ organising the classroom.",
+            "a": "for"
+          },
+          {
+            "s": "My classmates are tired ____ hearing the same notification sound.",
+            "a": "of"
+          },
+          {
+            "s": "He's finding it difficult to concentrate ____ his homework.",
+            "a": "on"
+          },
+          {
+            "s": "The students were interested ____ discussing the new rules.",
+            "a": "in"
+          }
+        ],
+        "extra": [
+          "beneath",
+          "across"
+        ]
+      }
     },
     "intermediate": {
       "gap": {
         "items": [
           {
-            "s": "The study compared progress in maths and ____ before and after schools introduced phone rules.",
-            "a": "reading"
+            "s": "The library introduced new ____ limiting the use of mobile phones in study areas.",
+            "a": "restrictions"
           },
           {
-            "s": "The clearest results came from schools using lockable ____.",
-            "a": "pouches"
+            "s": "Putting the phone in another room removes the ____ to check it every few minutes.",
+            "a": "temptation"
           },
           {
-            "s": "Little changes can add ____ over several years.",
-            "a": "up"
+            "s": "The rule applies to everyone, although medical needs may justify certain ____.",
+            "a": "exceptions"
           },
           {
-            "s": "Students might find it easier to ____ in lessons.",
-            "a": "concentrate"
+            "s": "The teacher confirmed the travel ____ for the school trip, including departure times.",
+            "a": "arrangements"
           },
           {
-            "s": "Some teenagers need phones for travel, family, medical or ____ reasons.",
-            "a": "accessibility"
-          },
-          {
-            "s": "The researchers were ____ about some findings, especially statewide policies.",
-            "a": "cautious"
+            "s": "One of the main ____ of regular revision is improved memory.",
+            "a": "benefits"
           }
         ],
         "extra": [
-          "dramatic",
-          "expensive"
+          "comparisons",
+          "policies"
         ]
       },
-      "match": [
-        {
-          "t": "temptation",
-          "d": "a strong wish to do something you should not do"
-        },
-        {
-          "t": "objections",
-          "d": "reasons why someone disagrees with an idea"
-        },
-        {
-          "t": "exceptions",
-          "d": "special cases where a rule does not apply"
-        },
-        {
-          "t": "equivalent",
-          "d": "equal in value or size"
-        }
-      ],
+      "match": [],
       "grammar": {
         "kind": "verb",
         "items": [
           {
-            "s": "A study ____ in November 2026 has added fresh evidence to the debate.",
-            "cue": "publish",
-            "a": "published"
+            "s": "By the time the lesson started, everyone ____ their phones in the cupboard.",
+            "cue": "place",
+            "a": "had placed"
           },
           {
-            "s": "Researchers ____ information from around 3.3 million pupils.",
-            "cue": "analyse",
-            "a": "analysed"
+            "s": "At ten yesterday morning, the school council ____ the proposed phone rule.",
+            "cue": "discuss",
+            "a": "was discussing"
           },
           {
-            "s": "Little changes can ____ up over several years.",
-            "cue": "add",
-            "a": "add"
+            "s": "The new restrictions ____ at the beginning of last term.",
+            "cue": "introduce",
+            "a": "were introduced"
           },
           {
-            "s": "Teenagers sometimes ____ their phones for travel arrangements.",
-            "cue": "need",
-            "a": "need"
+            "s": "If students had greater freedom, they ____ to manage distractions themselves.",
+            "cue": "learn",
+            "a": "would learn"
           },
           {
-            "s": "The study did not ____ that every social benefit actually occurred.",
-            "cue": "prove",
-            "a": "prove"
+            "s": "Our school ____ three different phone policies since September.",
+            "cue": "test",
+            "a": "has tested"
           }
         ]
       },
       "tfn": [
         {
-          "s": "The study used information from around 3.3 million pupils.",
+          "s": "The study compared academic progress before and after the introduction of phone rules.",
           "a": "T",
-          "why": "The text says: \"analysed information from around 3.3 million pupils attending 4,600 schools\""
+          "why": "It examined changes in maths and reading progress."
         },
         {
-          "s": "The study found that phone rules made no difference at all.",
+          "s": "The study confirmed that phone restrictions improved students' happiness.",
           "a": "F",
-          "why": "The text says: \"These restrictions were linked to modest improvements in academic progress.\""
+          "why": "It did not establish every possible social or emotional benefit."
         },
         {
-          "s": "Most teachers in the study supported the pouches.",
+          "s": "The article recognises that some pupils have valid reasons to use their phones.",
+          "a": "T",
+          "why": "Medical, accessibility and communication needs are mentioned."
+        },
+        {
+          "s": "The researchers interviewed every participating school's headteacher.",
           "a": "N",
-          "why": "The text does not say what teachers in the study thought."
+          "why": "The text does not describe interviews with headteachers."
         },
         {
-          "s": "The researchers were careful about results involving statewide policies.",
-          "a": "T",
-          "why": "The text says: \"The researchers were cautious about some findings, particularly comparisons involving statewide policies\""
-        },
-        {
-          "s": "The study proved that phone rules improve happiness and mental health.",
+          "s": "The researchers were equally confident about every comparison in their study.",
           "a": "F",
-          "why": "The text says: \"Yet the study did not prove that every possible social or emotional benefit actually occurred.\""
+          "why": "They were cautious about comparisons involving statewide policies."
         }
-      ]
+      ],
+      "pre": [
+        {
+          "t": "lockable",
+          "d": "able to be closed securely using a locking mechanism"
+        },
+        {
+          "t": "academic",
+          "d": "connected with learning and performance in educational subjects"
+        },
+        {
+          "t": "equivalent",
+          "d": "equal in amount value or practical effect"
+        },
+        {
+          "t": "add up",
+          "d": "gradually combine to produce a more significant result"
+        },
+        {
+          "t": "obliged",
+          "d": "feeling that something is required or expected"
+        },
+        {
+          "t": "legitimate",
+          "d": "reasonable acceptable or supported by valid arguments"
+        },
+        {
+          "t": "accessibility",
+          "d": "the ease with which people can use something"
+        },
+        {
+          "t": "resent",
+          "d": "feel annoyed about something perceived as unfair"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Learn the prepositions that commonly follow words used in discussions about rules.",
+        "items": [
+          {
+            "s": "Several students objected ____ the proposed restrictions.",
+            "a": "to"
+          },
+          {
+            "s": "The new policy resulted ____ fewer classroom interruptions.",
+            "a": "in"
+          },
+          {
+            "s": "The teacher prevented students ____ checking their phones during the test.",
+            "a": "from"
+          },
+          {
+            "s": "The school consulted pupils ____ the proposed changes.",
+            "a": "about"
+          },
+          {
+            "s": "Everyone is expected to comply ____ the agreed rules.",
+            "a": "with"
+          }
+        ],
+        "extra": [
+          "beneath",
+          "among"
+        ]
+      }
     },
     "advanced": {
       "gap": {
         "items": [
           {
-            "s": "Schools using lockable pouches achieved an average improvement in annual learning ____.",
-            "a": "growth"
+            "s": "The redesign brought about a complete ____ of the school's outdated library.",
+            "a": "transformation"
           },
           {
-            "s": "Small annual gains can ____ when students spend several years in the same school.",
-            "a": "accumulate"
+            "s": "There is an important ____ between offering guidance and imposing unnecessary control.",
+            "a": "distinction"
           },
           {
-            "s": "A phone can divert ____ through notifications and social expectations.",
-            "a": "attention"
+            "s": "Students must exercise sound ____ when deciding whether online sources are trustworthy.",
+            "a": "judgement"
           },
           {
-            "s": "The study was based on observed changes, not on an ____ randomly assigning schools to policies.",
-            "a": "experiment"
+            "s": "She resisted the ____ to look at the answers before completing the quiz.",
+            "a": "temptation"
           },
           {
-            "s": "Some teenagers argue that schools should help them use technology ____.",
-            "a": "responsibly"
-          },
-          {
-            "s": "The authors warned that results about statewide restrictions could reflect pre-existing ____.",
-            "a": "trends"
+            "s": "Background conversations and flashing screens are common classroom ____.",
+            "a": "distractions"
           }
         ],
         "extra": [
-          "punishment",
-          "funding"
+          "policies",
+          "limitations"
         ]
       },
-      "match": [
-        {
-          "t": "accumulate",
-          "d": "to grow gradually as more is added"
-        },
-        {
-          "t": "divert",
-          "d": "to turn attention or effort away from something"
-        },
-        {
-          "t": "plausible",
-          "d": "likely to be true or reasonable"
-        },
-        {
-          "t": "pre-existing",
-          "d": "already there before something else began"
-        }
-      ],
+      "match": [],
       "grammar": {
         "kind": "word",
         "items": [
           {
-            "s": "A phone can divert attention through notifications and social ____.",
-            "cue": "EXPECT",
-            "a": "expectations"
+            "s": "The proposal was criticised for placing ____ restrictions on students' freedom.",
+            "cue": "PROPORTION",
+            "a": "disproportionate"
           },
           {
-            "s": "That is hardly a ____ transformation.",
-            "cue": "SPECTACLE",
-            "a": "spectacular"
+            "s": "The researchers questioned the ____ of applying identical rules in every school.",
+            "cue": "APPROPRIATE",
+            "a": "appropriateness"
           },
           {
-            "s": "For critics, the rule is an ____ controlling measure.",
+            "s": "Schools should encourage students to develop greater ____ when using technology.",
+            "cue": "DEPEND",
+            "a": "independence"
+          },
+          {
+            "s": "The ____ of the policy will depend on how consistently teachers apply it.",
+            "cue": "EFFECTIVE",
+            "a": "effectiveness"
+          },
+          {
+            "s": "Some pupils regarded the removal of useful technology as entirely ____.",
             "cue": "NECESSARY",
-            "a": "unnecessarily"
-          },
-          {
-            "s": "There is a legitimate ____ between protecting concentration and controlling a pupil's whole day.",
-            "cue": "DISTINGUISH",
-            "a": "distinction"
-          },
-          {
-            "s": "Supporters must explain how policies can be fair, practical and ____ to students' needs.",
-            "cue": "RESPOND",
-            "a": "responsive"
+            "a": "unnecessary"
           }
         ]
       },
       "tfn": [
         {
-          "s": "Dartmouth and NWEA were partners in the study.",
+          "s": "The educational significance of small annual improvements may be greater when considered cumulatively.",
           "a": "T",
-          "why": "The text says: \"alongside partners at Dartmouth and NWEA\""
+          "why": "The article explains that modest gains can accumulate over several years."
         },
         {
-          "s": "The study was a randomised experiment.",
+          "s": "The study's design eliminates the possibility that unrelated changes influenced academic progress.",
           "a": "F",
-          "why": "The text says: \"It was based on observed changes in achievement rather than a single experiment randomly assigning schools to different policies.\""
+          "why": "The study was observational and some comparisons may have been affected by existing trends."
         },
         {
-          "s": "The study measured how long students spent on social media at home.",
+          "s": "A policy that improves academic achievement could nevertheless create difficulties in other aspects of school life.",
+          "a": "T",
+          "why": "Learning benefits do not remove concerns about accessibility, communication or individual needs."
+        },
+        {
+          "s": "The researchers excluded schools with previously unsuccessful technology policies from their analysis.",
           "a": "N",
-          "why": "The text does not say whether the study measured time spent on social media at home."
+          "why": "The article does not specify such an exclusion criterion."
         },
         {
-          "s": "The gains appeared similar across different groups of students.",
-          "a": "T",
-          "why": "The text says: \"The researchers also found that the gains appeared broadly consistent across different school and student groups.\""
-        },
-        {
-          "s": "The study showed that phone restrictions solve every problem linked to digital life.",
+          "s": "The author regards external restrictions as an adequate substitute for developing independent digital judgement.",
           "a": "F",
-          "why": "The text says: \"An improvement in reading and maths should not be treated as proof that restrictions solve every problem associated with digital life.\""
+          "why": "The article advocates opportunities to develop responsible technology use alongside restrictions."
         }
-      ]
+      ],
+      "pre": [
+        {
+          "t": "overdue",
+          "d": "needed or expected considerably earlier than it happened"
+        },
+        {
+          "t": "self-discipline",
+          "d": "the ability to control one's own actions and impulses"
+        },
+        {
+          "t": "accumulate",
+          "d": "gradually increase as additional amounts are added"
+        },
+        {
+          "t": "plausible",
+          "d": "reasonable enough to be considered possibly true"
+        },
+        {
+          "t": "divert",
+          "d": "redirect something away from its original direction or purpose"
+        },
+        {
+          "t": "blanket ban",
+          "d": "a prohibition applied generally without individual distinctions"
+        },
+        {
+          "t": "pre-existing",
+          "d": "already present before a particular event or change"
+        },
+        {
+          "t": "responsive",
+          "d": "able to react appropriately to changing needs"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Policy discussions often use formal collocations to express justification, responsibility and proportionality.",
+        "items": [
+          {
+            "s": "The restrictions must be proportionate ____ the problem they address.",
+            "a": "to"
+          },
+          {
+            "s": "The policy should be compatible ____ students' accessibility needs.",
+            "a": "with"
+          },
+          {
+            "s": "The argument is predicated ____ the assumption that phones undermine concentration.",
+            "a": "on"
+          },
+          {
+            "s": "Students should not be deprived ____ opportunities to develop independent decision-making skills.",
+            "a": "of"
+          },
+          {
+            "s": "The proposed measure was introduced ____ the interests of classroom concentration.",
+            "a": "in"
+          }
+        ],
+        "extra": [
+          "beneath",
+          "among"
+        ]
+      }
     }
+  },
+  "speak": {
+    "title": "Agree on a Phone Rule",
+    "phrases": [
+      "We're proposing this rule because ...",
+      "Students wouldn't be allowed to use their phones during ...",
+      "I'd like to request an exception for ...",
+      "That's understandable, but what if ...?",
+      "We could make an exception provided that ...",
+      "We've agreed on a compromise that allows students to ..."
+    ]
   }
 }

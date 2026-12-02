@@ -428,27 +428,27 @@
         {
           "s": "The study can say little about how a person's symptoms change over time.",
           "a": "T",
-          "why": "The data were \"gathered at a single point in time\", so changes over time cannot be shown."
+          "why": "The data were \"gathered at a single point in time\", limiting what the study can reveal about changes over time."
         },
         {
           "s": "The authors recommend that patients with this profile switch to light therapy.",
           "a": "F",
-          "why": "The text says the treatments \"are not blanket recommendations\" and that the study \"did not test those treatments\"."
+          "why": "The study \"did not test those treatments\", and the researchers avoided making blanket recommendations."
         },
         {
           "s": "The independent expert criticised the researchers for relying on what patients reported about their treatment.",
           "a": "N",
-          "why": "The text says only that an independent expert called the work exploratory."
+          "why": "The text says an independent expert \"called the work exploratory\" but gives no specific criticism of patient reports."
         },
         {
           "s": "Recognising the subtype could one day reduce trial-and-error prescribing.",
           "a": "T",
-          "why": "The text says it \"could eventually help clinicians move beyond a trial-and-error approach\"."
+          "why": "Recognising such patterns \"could eventually help clinicians move beyond\" repeatedly switching treatments without clear guidance."
         },
         {
           "s": "Anyone who stays up late by choice can be assumed to have circadian depression.",
           "a": "F",
-          "why": "The text says: \"Being a night owl is not a diagnosis.\""
+          "why": "The writer explicitly states that \"Being a night owl is not a diagnosis\"."
         }
       ],
       "pre": [

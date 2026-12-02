@@ -428,27 +428,27 @@
         {
           "s": "The writer implies that the capybaras' behaviour on the lawns is typical of the species.",
           "a": "T",
-          "why": "The text calls it \"entirely ordinary wetland behaviour, performed in an extraordinary setting\"."
+          "why": "The writer describes the capybaras' activity as \"ordinary wetland behaviour in an extraordinary setting\"."
         },
         {
           "s": "The writer treats relocation as an easy solution.",
           "a": "F",
-          "why": "Relocation \"depends on there being somewhere suitable to move the animals to\", which the development has done away with."
+          "why": "Relocation requires \"somewhere suitable to move the animals to\", but the development has eliminated such habitat."
         },
         {
           "s": "The investigation into the shooting has concluded.",
           "a": "N",
-          "why": "The text says an investigation followed but not how it ended."
+          "why": "The text reports that complaints and an investigation followed the shooting but does not give the outcome."
         },
         {
           "s": "The writer considers the word \"invasion\" misleading in this case.",
           "a": "T",
-          "why": "The text says what some call an invasion is \"better understood as the survival of wildlife\"."
+          "why": "What residents call an invasion is \"more aptly described as the survival of wildlife\"."
         },
         {
           "s": "Nordelta's artificial lakes make the area less attractive to capybaras.",
           "a": "F",
-          "why": "The text says the waterways \"have proved attractive habitat\" for them."
+          "why": "The waterways and vegetation \"have provided inviting habitat for the original inhabitants\"."
         }
       ],
       "pre": [

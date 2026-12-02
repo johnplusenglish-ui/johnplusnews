@@ -428,27 +428,27 @@
         {
           "s": "The writer treats the developer's reassurances with some scepticism.",
           "a": "T",
-          "why": "The text says: \"Residents are being asked to find that reassuring.\""
+          "why": "After outlining the developer's assurances, the writer remarks that \"Residents are being asked to find that reassuring\"."
         },
         {
           "s": "The power figure for the 315 centres proves that the grid will be unable to cope.",
           "a": "F",
-          "why": "The text says the figure \"describes what developers have applied for, not electricity anyone has used\"."
+          "why": "The comparison \"describes applications by developers\", while actual electricity consumption depends on how the facilities operate."
         },
         {
           "s": "The Cardiff developer is a British company.",
           "a": "N",
-          "why": "Not stated. The text never says where the developer is based."
+          "why": "The text discusses the developer's proposal and regulatory obligations but does not identify its nationality."
         },
         {
           "s": "The Cardiff facility would create fewer than 150 jobs.",
           "a": "T",
-          "why": "The text says it \"would itself employ up to 125 people\"."
+          "why": "The Cardiff facility \"would itself employ up to 125 people\"."
         },
         {
           "s": "The councillor submitted his objection before the public meeting.",
           "a": "F",
-          "why": "The text says he did so \"three weeks after\" the boxing club meeting."
+          "why": "The councillor objected \"Three weeks after a boxing club filled up with his own constituents\"."
         }
       ],
       "pre": [

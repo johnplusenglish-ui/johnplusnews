@@ -428,27 +428,27 @@
         {
           "s": "The $850 billion figure tells us how much retailers lose on returns.",
           "a": "F",
-          "why": "The text calls it \"the value of the goods, not the cost of processing them\"."
+          "why": "The figure represents \"the value of the goods, not the cost of processing them\"."
         },
         {
           "s": "The 19.3% return rate and the $850 billion projection both relate to the same year.",
           "a": "T",
-          "why": "Both are given for 2025 in the same sentence."
+          "why": "The text gives the return rate for 2025 and says the federation \"projected nearly $850 billion in returned merchandise\" for the same year."
         },
         {
           "s": "A customer who cancels on day fourteen after delivery can still post the goods back.",
           "a": "T",
-          "why": "Customers have a \"further fourteen days to send the goods back\" after cancelling."
+          "why": "After cancelling, customers have a \"further fourteen days to send the goods back\"."
         },
         {
           "s": "The Which? investigation found that retailers withheld refunds deliberately.",
           "a": "N",
-          "why": "It found refunds were not provided in accordance with the law, but gives no reason."
+          "why": "The investigation found that retailers had \"failed to provide refunds in accordance with the law\" but does not establish whether this was deliberate."
         },
         {
           "s": "The writer is confident that treating returns as a predictable expense would cost less.",
           "a": "F",
-          "why": "The text says: \"That approach is not necessarily cheaper\"."
+          "why": "The writer explicitly states that \"That approach is not necessarily cheaper\"."
         }
       ],
       "pre": [

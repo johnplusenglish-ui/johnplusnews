@@ -1,4 +1,5 @@
 title: Should School Be Getting Less Digital?
+short-title: Schools Go Less Digital
 date: 2026-11-09
 summary: Australia's education ministers want fewer screens and less AI in classrooms. The evidence about technology and learning is more mixed than the headlines suggest.
 tags: School, Technology
@@ -12,6 +13,7 @@ source-2-date: 5 November 2026
 image: images/should-school-be-getting-less-digital-80a622.jpg
 image-alt: Close side view of a hand drawing a wavy pencil line across lined paper, with a tablet in a blue case blurred behind.
 image-credit-label: AI illustration
+layout: lesson
 ---
 === Core ===
 

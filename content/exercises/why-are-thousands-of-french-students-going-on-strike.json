@@ -428,27 +428,27 @@
         {
           "s": "The writer suggests the campaign had gathered pace before Greta Thunberg arrived.",
           "a": "T",
-          "why": "The text says the campaign \"had already developed its own momentum\"."
+          "why": "The text says the campaign \"had already gathered its own momentum\"."
         },
         {
           "s": "The writer thinks the promise of extra replacement teachers will fully solve the problem.",
           "a": "F",
-          "why": "The text says it \"may alleviate immediate disruption\" but cannot make up for sustained underinvestment."
+          "why": "Additional teachers may reduce immediate disruption, but temporary staffing measures \"cannot make up for sustained underinvestment\"."
         },
         {
           "s": "Most of the injuries at the demonstrations were suffered by police officers.",
           "a": "N",
-          "why": "The text mentions injuries and arrests but does not say who was hurt."
+          "why": "The text says confrontations \"have resulted in injuries and arrests\" but does not identify who was injured."
         },
         {
           "s": "Campaigners and authorities disagree about the cause of the violence at some demonstrations.",
           "a": "T",
-          "why": "Campaigners accuse officers of excessive force, while authorities point to incidents of violence."
+          "why": "Campaigners have \"accused officers of excessive force\", while authorities emphasise violence and maintaining public order."
         },
         {
           "s": "Ministers who accept the students' case in principle but withhold funds are likely to end the dispute.",
           "a": "F",
-          "why": "The text says such ministers \"are unlikely to satisfy anyone for long\"."
+          "why": "Ministers who withhold funding \"are unlikely to satisfy anyone for long\"."
         }
       ],
       "pre": [

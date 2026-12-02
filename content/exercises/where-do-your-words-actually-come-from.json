@@ -428,7 +428,7 @@
         {
           "s": "The writer suggests that a person who makes a word famous is not necessarily its creator.",
           "a": "T",
-          "why": "The text says \"Visibility is not authorship\" and that the platform where you found a word is rarely where it was made."
+          "why": "The text says \"Visibility should not be conflated with authorship\"."
         },
         {
           "s": "The writer believes the internet has created a completely new way for slang to spread.",
@@ -438,12 +438,12 @@
         {
           "s": "The rap song the phrase came from was widely criticised by teachers.",
           "a": "N",
-          "why": "The text does not say what teachers thought of the song."
+          "why": "The text explains where the phrase originated but does not say what teachers thought of the song."
         },
         {
           "s": "The writer thinks both adults and young speakers hold a limited view of how people use language.",
           "a": "T",
-          "why": "The text says \"Both readings miss how much range people already have\"."
+          "why": "The text says \"Both readings overlook how wide a range people already have\"."
         },
         {
           "s": "The writer says two speakers of the same age will always understand the same words.",

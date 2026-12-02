@@ -5,316 +5,480 @@
       "gap": {
         "items": [
           {
-            "s": "The band is not real, but the ____ you hear are real people.",
-            "a": "voices"
-          },
-          {
-            "s": "The team met every ____ on video calls.",
-            "a": "week"
-          },
-          {
-            "s": "A music company called THEBLACKLABEL created the ____.",
+            "s": "The drummer played a steady ____ for everyone to follow.",
             "a": "beat"
           },
           {
-            "s": "EJAE came up with the ____ very quickly, in a taxi.",
+            "s": "I recognised the ____ immediately, even though nobody was singing.",
             "a": "melody"
           },
           {
-            "s": "The song also had to be very hard to ____.",
-            "a": "sing"
+            "s": "The singer released two different ____ of the same song.",
+            "a": "versions"
+          },
+          {
+            "s": "The band's new song reached number one on the music ____.",
+            "a": "chart"
+          },
+          {
+            "s": "I've got a dentist's ____ at four o'clock.",
+            "a": "appointment"
+          },
+          {
+            "s": "The superheroes fight evil ____ in the fantasy story.",
+            "a": "demons"
           }
         ],
         "extra": [
-          "colour",
-          "poster"
+          "voices",
+          "directors"
         ]
       },
-      "match": [
-        {
-          "t": "beat",
-          "d": "the steady rhythm in music that you can tap your foot to"
-        },
-        {
-          "t": "memo",
-          "d": "a short written note that says what is planned or needed"
-        },
-        {
-          "t": "superhuman",
-          "d": "much stronger or better than any normal person"
-        },
-        {
-          "t": "trainee",
-          "d": "a person who is learning a skill by practising it"
-        }
-      ],
+      "match": [],
       "grammar": {
         "kind": "verb",
         "items": [
           {
-            "s": "EJAE also ____ her own life.",
-            "cue": "use",
-            "a": "used"
-          },
-          {
-            "s": "The film's directors ____ a memo about what the song needed to do.",
+            "s": "Our school band ____ a new song last week.",
             "cue": "write",
             "a": "wrote"
           },
           {
-            "s": "The team ____ five or six versions of the song before the final one.",
-            "cue": "make",
-            "a": "made"
+            "s": "The singer ____ a beautiful song at yesterday's concert.",
+            "cue": "sing",
+            "a": "sang"
           },
           {
-            "s": "She ____ a K-pop trainee for ten years.",
-            "cue": "be",
-            "a": "was"
+            "s": "My brother usually ____ the guitar after dinner.",
+            "cue": "practise",
+            "a": "practises"
           },
           {
-            "s": "The characters are ____, but the people behind them are real.",
-            "cue": "draw",
-            "a": "drawn"
+            "s": "We ____ tickets for the school concert yesterday.",
+            "cue": "buy",
+            "a": "bought"
+          },
+          {
+            "s": "Listen! Someone ____ the piano upstairs.",
+            "cue": "play",
+            "a": "is playing"
           }
         ]
       },
       "tfn": [
         {
-          "s": "Real people perform for the cartoon band in the film.",
+          "s": "HUNTR/X is a fictional pop group.",
           "a": "T",
-          "why": "The text says: \"But the voices you hear are real people.\""
+          "why": "The group consists of animated characters in a film."
         },
         {
-          "s": "The writers always met in the same room.",
+          "s": "The singing voices were entirely created by computers.",
           "a": "F",
-          "why": "The text says the opposite: \"they met every week on video calls\""
+          "why": "Three real singers provide the group's singing voices."
         },
         {
-          "s": "The film cost 100 million dollars to make.",
+          "s": "EJAE wrote the melody while travelling in a taxi.",
+          "a": "T",
+          "why": "She was on her way to a dentist's appointment."
+        },
+        {
+          "s": "The songwriters first met at a music festival.",
           "a": "N",
-          "why": "Not stated. The text does not say how much the film cost to make."
+          "why": "The text does not explain how they first met."
         },
         {
-          "s": "The song had to help tell the story.",
-          "a": "T",
-          "why": "The text says: \"It had to help tell the story, and it had to be a real pop hit.\""
-        },
-        {
-          "s": "The team tried only one version of the song.",
+          "s": "The writers finished the song on their first attempt.",
           "a": "F",
-          "why": "The text says the opposite: \"The team made five or six versions of the song before the final one.\""
+          "why": "They produced five or six versions."
         }
-      ]
+      ],
+      "pre": [
+        {
+          "t": "animated",
+          "d": "made using drawings or computer images that move"
+        },
+        {
+          "t": "protects",
+          "d": "keeps someone or something safe from danger"
+        },
+        {
+          "t": "stage",
+          "d": "a raised area where people perform"
+        },
+        {
+          "t": "memo",
+          "d": "a short written message containing important information"
+        },
+        {
+          "t": "hit",
+          "d": "a song that becomes extremely popular"
+        },
+        {
+          "t": "superhuman",
+          "d": "beyond what an ordinary person can achieve"
+        },
+        {
+          "t": "trainee",
+          "d": "someone learning the skills needed for a job"
+        },
+        {
+          "t": "personal",
+          "d": "closely connected to someone's own life or feelings"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Remember the prepositions that commonly follow words about music and hobbies.",
+        "items": [
+          {
+            "s": "My cousin is a big fan ____ pop music.",
+            "a": "of"
+          },
+          {
+            "s": "We listened ____ the new song during lunch.",
+            "a": "to"
+          },
+          {
+            "s": "She's interested ____ learning to play the drums.",
+            "a": "in"
+          },
+          {
+            "s": "He's really keen ____ joining the school band.",
+            "a": "on"
+          },
+          {
+            "s": "This singer is famous ____ her powerful voice.",
+            "a": "for"
+          }
+        ],
+        "extra": [
+          "beneath",
+          "across"
+        ]
+      }
     },
     "intermediate": {
       "gap": {
         "items": [
           {
-            "s": "The song was written by a team ____ across the world.",
-            "a": "spread"
+            "s": "The singer forgot some of the ____ and had to start the verse again.",
+            "a": "lyrics"
           },
           {
-            "s": "The directors began with a seven-page ____ explaining what the song had to do.",
-            "a": "memo"
-          },
-          {
-            "s": "The song's main ____, its catchiest part, had to be hard to sing.",
+            "s": "The catchy ____ is the part of the song that everyone remembers.",
             "a": "hook"
           },
           {
-            "s": "The song drops from upbeat pop to something ____ and darker.",
-            "a": "quieter"
+            "s": "The music's cheerful rhythm created a positive ____ in the room.",
+            "a": "mood"
           },
           {
-            "s": "It is sensible to treat the figures as the platform's ____, not independent measurements.",
-            "a": "claims"
+            "s": "The backing singers recorded their ____ separately from the instruments.",
+            "a": "vocals"
+          },
+          {
+            "s": "The company wanted to attract more listeners and increase its online ____.",
+            "a": "streams"
+          },
+          {
+            "s": "The director sent a detailed ____ explaining the requirements for the project.",
+            "a": "memo"
           }
         ],
         "extra": [
-          "albums",
-          "tickets"
+          "producer",
+          "appointment"
         ]
       },
-      "match": [
-        {
-          "t": "upbeat",
-          "d": "cheerful and full of energy"
-        },
-        {
-          "t": "memo",
-          "d": "a short written note that says what is planned or needed"
-        },
-        {
-          "t": "superhuman",
-          "d": "much stronger or better than any normal person"
-        },
-        {
-          "t": "trainee",
-          "d": "a person who is learning a skill by practising it"
-        }
-      ],
+      "match": [],
       "grammar": {
         "kind": "verb",
         "items": [
           {
-            "s": "The film was ____ in June 2025.",
-            "cue": "release",
-            "a": "released"
+            "s": "By the time the singer arrived, the band ____ the instrumental track.",
+            "cue": "record",
+            "a": "had recorded"
           },
           {
-            "s": "The song had to ____ the story forward.",
-            "cue": "move",
-            "a": "move"
+            "s": "The students ____ their new musical since the beginning of term.",
+            "cue": "rehearse",
+            "a": "have been rehearsing"
           },
           {
-            "s": "The music supervisor says that the team ____ five or six versions before they found the final one.",
-            "cue": "write",
-            "a": "wrote"
+            "s": "If the songwriter had chosen a slower rhythm, the song ____ very different.",
+            "cue": "sound",
+            "a": "would have sounded"
           },
           {
-            "s": "The article says that the song has ____ eight weeks at number one.",
-            "cue": "spend",
-            "a": "spent"
+            "s": "The music for last year's school play ____ by two students.",
+            "cue": "compose",
+            "a": "was composed"
           },
           {
-            "s": "After the plan was ready, a production team called THEBLACKLABEL ____ the beat.",
-            "cue": "create",
-            "a": "created"
+            "s": "While the singer ____ her part, the producer was adjusting the volume.",
+            "cue": "record",
+            "a": "was recording"
           }
         ]
       },
       "tfn": [
         {
-          "s": "Three real performers provide the singing voices of the band.",
+          "s": "The directors wanted the song to succeed both as storytelling and as popular music.",
           "a": "T",
-          "why": "The text says: \"the singing voices of HUNTR/X belong to three real performers\""
+          "why": "The memo required it to move the story forward and sound like a genuine hit."
         },
         {
-          "s": "The song was written by one person alone.",
+          "s": "The songwriters completed the lyrics before deciding how each section would work.",
           "a": "F",
-          "why": "The text says the opposite: \"The song was written by a team spread across the world.\""
+          "why": "They planned the different sections before writing the lyrics."
         },
         {
-          "s": "EJAE has won a prize for the song.",
+          "s": "EJAE's previous experience as a trainee influenced her connection to the song.",
+          "a": "T",
+          "why": "She drew on her ten years as a K-pop trainee."
+        },
+        {
+          "s": "The team met online every Wednesday evening.",
           "a": "N",
-          "why": "Not stated. The text does not say whether EJAE has won a prize."
+          "why": "The specific day and time of their meetings are not given."
         },
         {
-          "s": "EJAE says her years as a K-pop trainee made the song feel personal.",
-          "a": "T",
-          "why": "The text says: \"EJAE says she could draw on her own ten years as a K-pop trainee\""
-        },
-        {
-          "s": "The article says the figures are independent measurements.",
+          "s": "The article presents Netflix's audience figures as independently verified measurements.",
           "a": "F",
-          "why": "The text says the opposite: \"it is sensible to treat them as the platform's claims, not independent measurements\""
+          "why": "It recommends treating them as the platform's own claims."
         }
-      ]
+      ],
+      "pre": [
+        {
+          "t": "fictional",
+          "d": "invented for a story rather than actually existing"
+        },
+        {
+          "t": "performers",
+          "d": "people who entertain an audience through artistic activities"
+        },
+        {
+          "t": "producer",
+          "d": "someone who manages the creation of a production"
+        },
+        {
+          "t": "superhuman",
+          "d": "exceeding the normal abilities of a human being"
+        },
+        {
+          "t": "supervisor",
+          "d": "someone who oversees and guides other people's work"
+        },
+        {
+          "t": "upbeat",
+          "d": "cheerful, energetic and positive in tone"
+        },
+        {
+          "t": "draw on",
+          "d": "use existing experiences or knowledge to create something"
+        },
+        {
+          "t": "independent",
+          "d": "not influenced or controlled by another interested organisation"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Learn the complete expressions used to describe artistic inspiration and musical contributions.",
+        "items": [
+          {
+            "s": "The musician drew ____ her childhood memories when composing the piece.",
+            "a": "on"
+          },
+          {
+            "s": "The soundtrack consists ____ twelve original songs.",
+            "a": "of"
+          },
+          {
+            "s": "The singer contributed ____ the development of the chorus.",
+            "a": "to"
+          },
+          {
+            "s": "The new song differs considerably ____ the band's earlier work.",
+            "a": "from"
+          },
+          {
+            "s": "The students succeeded ____ producing a professional recording.",
+            "a": "in"
+          }
+        ],
+        "extra": [
+          "beneath",
+          "towards"
+        ]
+      }
     },
     "advanced": {
       "gap": {
         "items": [
           {
-            "s": "Fictional does not mean ____.",
-            "a": "artificial"
+            "s": "The script underwent numerous ____ before the director approved it.",
+            "a": "revisions"
           },
           {
-            "s": "The writers mapped the song section by section before writing any ____.",
-            "a": "lyrics"
+            "s": "The final arrangement emerged from a lengthy ____ between the composers, who initially disagreed.",
+            "a": "negotiation"
           },
           {
-            "s": "The central hook had to be extremely ____ to sing.",
-            "a": "difficult"
+            "s": "The film's ____ incorporates orchestral music and contemporary pop songs.",
+            "a": "soundtrack"
           },
           {
-            "s": "The totals are best read as the company's own ____.",
-            "a": "claims"
+            "s": "The novel's complex ____ gradually reveals the connections between its characters.",
+            "a": "plot"
           },
           {
-            "s": "Knowing the real singers can add something, because it shows the feeling was built by ____.",
-            "a": "people"
+            "s": "The singer's vocal range seemed almost ____ when she reached the extraordinary high notes.",
+            "a": "superhuman"
+          },
+          {
+            "s": "The exhibition explores how online ____ can develop around invented characters and imaginary worlds.",
+            "a": "fandom"
           }
         ],
         "extra": [
-          "machines",
-          "trend"
+          "artificial",
+          "totals"
         ]
       },
-      "match": [
-        {
-          "t": "oral history",
-          "d": "a record of events told in the words of those who were there"
-        },
-        {
-          "t": "hook",
-          "d": "the part of a song that stays in your head"
-        },
-        {
-          "t": "fandom",
-          "d": "the community of fans who love the same thing"
-        },
-        {
-          "t": "superhuman",
-          "d": "much stronger or better than any normal person"
-        }
-      ],
+      "match": [],
       "grammar": {
         "kind": "word",
         "items": [
           {
-            "s": "The ____ of the song was a negotiation between two jobs.",
-            "cue": "CREATE",
-            "a": "creation"
+            "s": "The success of the school musical depended on effective ____ between several departments.",
+            "cue": "COLLABORATE",
+            "a": "collaboration"
           },
           {
-            "s": "The middle of the song is a storytelling ____ as much as a musical one.",
-            "cue": "DECIDE",
-            "a": "decision"
+            "s": "The singer's emotional ____ made the performance especially moving.",
+            "cue": "AUTHENTIC",
+            "a": "authenticity"
           },
           {
-            "s": "Making the song do both jobs took real singers, writers and a lot of ____.",
-            "cue": "REVISE",
-            "a": "revisions"
+            "s": "The song's apparent ____ concealed an exceptionally complicated musical arrangement.",
+            "cue": "SIMPLE",
+            "a": "simplicity"
           },
           {
-            "s": "Liking a character's song is not liking something ____.",
-            "cue": "REAL",
-            "a": "unreal"
+            "s": "The producer recognised the ____ of balancing artistic ambition with audience expectations.",
+            "cue": "NECESSARY",
+            "a": "necessity"
           },
           {
-            "s": "Netflix's article also reports the song's ____, including eight weeks at number one.",
-            "cue": "SUCCEED",
-            "a": "success"
+            "s": "The abrupt change in tempo contributed to the emotional ____ of the scene.",
+            "cue": "INTENSE",
+            "a": "intensity"
           }
         ]
       },
       "tfn": [
         {
-          "s": "The soundtrack was released at the same time as the film.",
+          "s": "The requirements established by the filmmakers meant that commercial appeal alone would not have been sufficient.",
           "a": "T",
-          "why": "The text says: \"The film and its soundtrack came out in June 2025.\""
+          "why": "The song also needed to advance the plot and communicate the character's extraordinary abilities."
         },
         {
-          "s": "The text says a computer wrote the song.",
+          "s": "The article suggests that emotional attachment to a fictional band is based entirely on imaginary experiences.",
           "a": "F",
-          "why": "The text says the opposite: \"every note was performed by a person, and every line was written by one\""
+          "why": "It emphasises that the voices, melodies and artistic contributions are real."
         },
         {
-          "s": "EJAE plans to release a new song next year.",
+          "s": "The transition to a darker musical mood serves a purpose beyond musical variety.",
+          "a": "T",
+          "why": "The change helps communicate the character's emotional experience within the story."
+        },
+        {
+          "s": "The writers considered removing the darker middle section to improve the song's commercial appeal.",
           "a": "N",
-          "why": "Not stated. The text does not say whether EJAE has plans for a new song."
+          "why": "The article does not describe any disagreement or proposed changes concerning that section."
         },
         {
-          "s": "The writers produced several drafts of the song.",
-          "a": "T",
-          "why": "The text says: \"the team wrote five or six versions before settling on one\""
-        },
-        {
-          "s": "The text says the eight weeks at number one were independently measured.",
+          "s": "Discovering the identities of the real singers necessarily undermines the listener's appreciation of the fictional characters.",
           "a": "F",
-          "why": "The text says the opposite: \"they are best read as the company's own claims rather than independent measurements\""
+          "why": "The article argues that appreciation of the performers can complement attachment to the characters."
         }
-      ]
+      ],
+      "pre": [
+        {
+          "t": "fictional",
+          "d": "existing within an invented narrative rather than reality"
+        },
+        {
+          "t": "oral history",
+          "d": "an account assembled from people's spoken personal recollections"
+        },
+        {
+          "t": "vocals",
+          "d": "the sung parts of a musical recording"
+        },
+        {
+          "t": "in its own right",
+          "d": "independently deserving recognition without relying on something else"
+        },
+        {
+          "t": "hook",
+          "d": "a memorable musical element designed to attract attention"
+        },
+        {
+          "t": "mapped",
+          "d": "planned the structure and relationships between different elements"
+        },
+        {
+          "t": "settling on",
+          "d": "finally choosing something after considering several alternatives"
+        },
+        {
+          "t": "hesitate",
+          "d": "pause because of uncertainty about a decision"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Precise prepositional collocations help you discuss the creative demands and effects of a musical work.",
+        "items": [
+          {
+            "s": "The success of the soundtrack was contingent ____ close cooperation between the writers.",
+            "a": "on"
+          },
+          {
+            "s": "The musical arrangement was integral ____ the emotional impact of the scene.",
+            "a": "to"
+          },
+          {
+            "s": "The finished song was imbued ____ a sense of optimism.",
+            "a": "with"
+          },
+          {
+            "s": "The producer was mindful ____ the constraints imposed by the storyline.",
+            "a": "of"
+          },
+          {
+            "s": "The singer refrained ____ revealing the ending during the interview.",
+            "a": "from"
+          }
+        ],
+        "extra": [
+          "beneath",
+          "alongside"
+        ]
+      }
     }
+  },
+  "speak": {
+    "title": "Invent a Fictional Band",
+    "phrases": [
+      "Our band's called ...",
+      "We'd describe their first song as energetic and uplifting.",
+      "The song's meant to show how the main character feels.",
+      "Our songwriter's responsible for developing the melody.",
+      "The producer would decide what the recording sounds like.",
+      "We'd want the audience to come away feeling ..."
+    ]
   }
 }

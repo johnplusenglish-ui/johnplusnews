@@ -1,4 +1,5 @@
 title: Were Children Making Art Thousands of Years Ago?
+short-title: Ancient Young Artists
 date: 2026-11-11
 summary: Archaeologists studied tiny clay figures from three sites in Israel and found fingerprints from adults and children. The fingerprints show children took part in shaping the clay, but why they did it is still a question.
 tags: Science, History, Creativity
@@ -12,6 +13,7 @@ source-2-date: 11 November 2026
 image: images/were-children-making-art-thousands-of-years-ago-40b079.jpg
 image-alt: A small hand-pinched clay animal figure with a fingerprint pattern on its back lies on a white bench beside a steel ruler and tweezers.
 image-credit-label: AI illustration
+layout: lesson
 ---
 === Core ===
 

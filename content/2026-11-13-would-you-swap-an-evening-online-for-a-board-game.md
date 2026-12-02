@@ -1,4 +1,5 @@
 title: Would You Swap an Evening Online for a Board Game?
+short-title: The Board Game Revival
 date: 2026-11-13
 summary: A big games company says young people are choosing tabletops over screens. How much can its own sales figures and survey really tell us?
 tags: Games, Lifestyle
@@ -12,6 +13,7 @@ source-2-date: 13 November 2026
 image: images/would-you-swap-an-evening-online-for-a-board-game-0ee8fa.jpg
 image-alt: Three friends laugh around a table covered with hexagonal board game tiles, small wooden houses and cards, with a bowl of phones pushed to one side.
 image-credit-label: AI illustration
+layout: lesson
 ---
 === Core ===
 

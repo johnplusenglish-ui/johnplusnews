@@ -428,27 +428,27 @@
         {
           "s": "Both 2025 reviews gave strong support to the idea that nature improves attention.",
           "a": "F",
-          "why": "The first review found attention findings inconsistent, and the second suggested only \"modest\" benefits."
+          "why": "The first review found that findings concerning \"memory and attention varied across the studies\", while the second suggested only modest attention benefits."
         },
         {
           "s": "The writer argues that the research should mainly be used to urge individuals to spend more time outdoors.",
           "a": "F",
-          "why": "The writer says policymakers should treat it as evidence for accessible public spaces, \"rather than\" another instruction to individuals."
+          "why": "Rather than giving individuals another instruction, the writer suggests policymakers could use the research as evidence for \"public spaces\" that are accessible and properly designed."
         },
         {
           "s": "Advice to visit nature would be harder to follow in a neighbourhood with heavy traffic and few public transport links.",
           "a": "T",
-          "why": "Residents of such areas \"may come up against obstacles that personal motivation cannot solve\"."
+          "why": "The text explains that residents of such neighbourhoods \"may encounter barriers that personal motivation cannot solve\"."
         },
         {
           "s": "The reviews included studies carried out in more than one country.",
           "a": "N",
-          "why": "Not stated. The text does not say where the studies took place."
+          "why": "The text discusses the findings of the reviews but does not identify the countries where the studies took place."
         },
         {
           "s": "The two reviews appeared in the same month.",
           "a": "N",
-          "why": "Only the first review's month (November 2025) is given; the second is just \"a second 2025 review\"."
+          "why": "The first review was published in November 2025, but the other is described only as \"A second 2025 review\"."
         }
       ],
       "pre": [

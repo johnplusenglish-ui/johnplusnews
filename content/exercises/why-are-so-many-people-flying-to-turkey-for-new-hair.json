@@ -428,7 +428,7 @@
         {
           "s": "The writer treats both a low price and strong advertising as unreliable signs of quality.",
           "a": "T",
-          "why": "A low price \"says nothing about how complications would be handled\", and the strongest advertiser is \"not necessarily\" the best."
+          "why": "A low price reveals nothing about handling complications, and the strongest advertiser is \"not necessarily the one offering the best care\"."
         },
         {
           "s": "The writer argues that people who choose treatment are more authentic than those who accept baldness.",
@@ -438,17 +438,17 @@
         {
           "s": "Complications are more common in Istanbul than in western Europe.",
           "a": "N",
-          "why": "The text discusses risks and price but gives no comparison of complication rates."
+          "why": "The text discusses medical risks and differences in price but does not compare complication rates."
         },
         {
           "s": "The writer suggests that public reviews and comparisons can shape attitudes before people have judged whether a transplant suits them.",
           "a": "T",
-          "why": "The text says such visibility \"tends to normalise a treatment long before most people have examined whether it suits them\"."
+          "why": "Public visibility \"tends to normalise a treatment\" before people have considered whether it suits them."
         },
         {
           "s": "The writer implies that a clinic's honesty about timing is worth less than an attractive price.",
           "a": "F",
-          "why": "A candid clinic is \"offering something more valuable than an attractive quotation\"."
+          "why": "A clinic that is honest about timing offers \"something more valuable than an attractive quotation\"."
         }
       ],
       "pre": [

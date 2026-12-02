@@ -428,27 +428,27 @@
         {
           "s": "The writer implies that habits built around phones no longer protect privacy once cameras sit in glasses.",
           "a": "T",
-          "why": "The text says norms built around raising a phone \"offer little guidance once a camera sits permanently at eye level.\""
+          "why": "Social norms based on raising a phone \"offer scant guidance once a camera sits permanently at eye level\"."
         },
         {
           "s": "The Greens' proposal would have restricted imports of glasses sold as disability aids.",
           "a": "F",
-          "why": "The text says it came \"with exemptions for genuine disability aids.\""
+          "why": "The proposed restrictions came \"with exemptions for genuine disability aids\"."
         },
         {
           "s": "Vision Australia asked the federal government to reject the import ban.",
           "a": "N",
-          "why": "The text says only that Chris Edwards works with Vision Australia; it reports no request from the organisation."
+          "why": "The text mentions Chris Edwards's work with Vision Australia but reports no request from the organisation to the government."
         },
         {
           "s": "The writer believes the only choices are banning smart glasses or ignoring privacy.",
           "a": "F",
-          "why": "The text says \"the choice need not be between banning useful technology and abandoning privacy altogether.\""
+          "why": "The writer says \"the choice need not be between banning useful technology and abandoning privacy altogether\"."
         },
         {
           "s": "The government's privacy plans were wider in scope than the Greens' proposal.",
           "a": "T",
-          "why": "The Greens proposed an import ban, while the government was \"pursuing broader privacy reforms.\""
+          "why": "The Greens proposed import restrictions, whereas the government \"was pursuing broader privacy reforms\"."
         }
       ],
       "pre": [

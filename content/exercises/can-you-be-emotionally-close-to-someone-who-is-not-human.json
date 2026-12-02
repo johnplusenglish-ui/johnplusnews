@@ -428,27 +428,27 @@
         {
           "s": "The link between sexual intimacy and satisfaction differed between in-person couples and the other two groups.",
           "a": "T",
-          "why": "It held for chatbot and long-distance relationships but \"not in in-person ones\"."
+          "why": "The text reports that sexual intimacy was \"linked with greater satisfaction\" in the chatbot group and couples living apart, but not couples who met in person."
         },
         {
           "s": "The authors treat the chatbot loneliness result as unremarkable.",
           "a": "F",
-          "why": "The paper \"singles out\" it as its most noteworthy result."
+          "why": "The paper describes the apparent contradiction as \"its most striking finding\"."
         },
         {
           "s": "For long-distance partners, intellectual intimacy was linked with both satisfaction and wellbeing.",
           "a": "F",
-          "why": "Among long-distance partners it was linked with wellbeing alone."
+          "why": "The text says intellectual intimacy among couples living apart was associated \"with wellbeing alone\"."
         },
         {
           "s": "The text says how many chatbot users had previously been in a human relationship.",
           "a": "N",
-          "why": "Nothing is said about earlier relationships."
+          "why": "The text describes participants as \"already in relationships\" but gives no information about their previous relationships."
         },
         {
           "s": "The authors' reading implies that chatbot users with plenty of human support are less likely to show the closeness and loneliness link.",
           "a": "T",
-          "why": "The link vanished once perceived social support was included, which the authors read as human relationships shaping the effect."
+          "why": "The text says the chatbot link \"vanished\" once social support was included, which the authors read as human relationships shaping the effect."
         }
       ],
       "pre": [

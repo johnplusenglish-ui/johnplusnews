@@ -1,4 +1,5 @@
 title: What Makes a Bad Photo a Good Memory?
+short-title: Photos and Memories
 date: 2026-10-25
 summary: Some people are going back to older digital cameras. What can a blurry photo give you that a perfect one can't?
 tags: Technology, Culture
@@ -10,6 +11,7 @@ source-date: 8 August 2026
 image: images/what-makes-a-bad-photo-a-good-memory-581c24.jpg
 image-alt: A young person grinning and holding up a blurry instant photo of two laughing faces.
 image-credit-label: AI illustration
+layout: lesson
 ---
 === Core ===
 

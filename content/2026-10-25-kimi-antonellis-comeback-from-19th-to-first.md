@@ -1,4 +1,5 @@
 title: Kimi Antonelli's Comeback from 19th to First
+short-title: From Last to First
 date: 2026-10-25
 summary: A Formula 1 driver won his home race after starting 19th. The turning points show that a bad start is not the whole story.
 tags: Sport, Teamwork
@@ -10,6 +11,7 @@ image-alt: A young racing driver in a silver suit holding up a golden trophy and
 image-credit-label: AI illustration
 source: Formula 1, Antonelli's Italian Grand Prix victory from P19 | https://www.formula1.com/en/latest/article/could-never-have-imagined-antonellis-italian-grand-prix-victory-from-p19-a-dream-coming-true.7oXpbc6pFWmhLpIULsFBfG
 source-date: 6 September 2026
+layout: lesson
 ---
 === Core ===
 

@@ -428,27 +428,27 @@
         {
           "s": "The poll's result supports the idea that many holidaymakers want to recover, but it cannot show that slow travel is growing.",
           "a": "T",
-          "why": "The text says recovery is \"a major motivation\" but \"The survey did not directly measure slow travel\"."
+          "why": "The poll shows that recovery is \"a major motivation for taking time away\", but \"The survey did not directly measure slow travel\"."
         },
         {
           "s": "The writer believes that seeing many places in a short time is always a sign of superficial travel.",
           "a": "F",
-          "why": "The text says seeing several remarkable places \"is not necessarily a sign of superficial travel\"."
+          "why": "The writer says that visiting several remarkable places \"is not necessarily a sign of superficial travel\"."
         },
         {
           "s": "Most of the Americans in the survey took their summer holidays abroad.",
           "a": "N",
-          "why": "Not stated. The text does not say where the respondents planned to travel."
+          "why": "The text describes Americans' reasons for taking summer holidays but does not specify their destinations."
         },
         {
           "s": "The writer accepts that a traveller who will visit a country only once may sensibly choose a busy schedule.",
           "a": "T",
-          "why": "The text says an ambitious itinerary can be \"a rational choice for somebody who may never return to the destination\"."
+          "why": "The writer describes an ambitious itinerary as potentially \"a rational choice for somebody who may never return\"."
         },
         {
           "s": "The writer treats travelling slowly and staying still as the same thing.",
           "a": "F",
-          "why": "The text says: \"There is a subtle difference between travelling slowly and simply staying still.\""
+          "why": "The writer identifies \"a subtle distinction between travelling slowly and simply staying still\"."
         }
       ],
       "pre": [

@@ -1,4 +1,5 @@
 title: Why Dress Up an Avatar Nobody Can Touch?
+short-title: Designing Digital Identities
 date: 2026-10-25
 summary: Players spend time choosing outfits for characters that exist only on a screen. A look at one Roblox experience shows why, and where trying ends and buying begins.
 tags: Games, Technology
@@ -10,6 +11,7 @@ image-alt: A young man pointing and grinning at a life-size cardboard cutout of 
 image-credit-label: AI illustration
 source: Roblox, Catalog Avatar Creator (experience page by Muneeb) | https://www.roblox.com/games/7041939546/Catalog-Avatar-Creator
 source-date: undated; checked 25 October 2026
+layout: lesson
 ---
 === Core ===
 

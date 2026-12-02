@@ -428,27 +428,27 @@
         {
           "s": "The hoard contains coins made under more than one system of government.",
           "a": "T",
-          "why": "The oldest dates from when \"the republic still governed Rome\", the youngest from Hadrian's reign."
+          "why": "The oldest coin dates from when \"the republic still governed Rome\", while the youngest dates from Hadrian's reign."
         },
         {
           "s": "Archaeologists have established why the coins were buried.",
           "a": "F",
-          "why": "The text says the original purpose is \"much harder to establish\" and an attractive explanation is not a demonstrated one."
+          "why": "The text cautions that \"a persuasive explanation is not necessarily a demonstrated one\"."
         },
         {
           "s": "The vessel that held the coins was made of pottery.",
           "a": "N",
-          "why": "The text mentions a vessel but never says what it was made of."
+          "why": "The text mentions traces of a vessel examined during excavation but does not identify its material."
         },
         {
           "s": "The political system that gave the coins their value had ended long before they were found.",
           "a": "T",
-          "why": "The text says the hoard \"outlasted the political system that gave the coins their value\"."
+          "why": "The hoard survived for almost nineteen centuries, \"outlasting the political system that gave the coins their value\"."
         },
         {
           "s": "Specialists describe the comparison with a legionary's income as exact.",
           "a": "F",
-          "why": "The text says such comparisons are \"necessarily approximate\"."
+          "why": "The text explicitly states that \"Such comparisons are necessarily approximate\"."
         }
       ],
       "pre": [

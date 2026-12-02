@@ -428,27 +428,27 @@
         {
           "s": "The writers would accept that a person with a full diary could still be bored.",
           "a": "T",
-          "why": "The text says \"someone can be busy yet deeply bored if their activities feel meaningless\"."
+          "why": "The text says that someone \"can be busy yet deeply bored if their activities feel meaningless\"."
         },
         {
           "s": "The article claims that screen time of any kind makes people more bored.",
           "a": "F",
-          "why": "It says the problem is not that entertainment is \"uniquely harmful\" and that treating all screen time alike \"obscures\" differences."
+          "why": "The text explains that digital tools can support \"meaningful friendships, education and artistic work\"."
         },
         {
           "s": "The article suggests that boredom is more common among teenagers than among older adults.",
           "a": "N",
-          "why": "A teenager is mentioned as an example, but no age comparison is made."
+          "why": "The text mentions an isolated teenager using online communities but does not compare boredom across age groups."
         },
         {
           "s": "The writer implies that the same platform could help one person and disappoint another.",
           "a": "T",
-          "why": "The same platform can \"provide relief, meaningful engagement or an unsatisfying sequence of distractions\"."
+          "why": "The same platform can \"offer relief or meaningful engagement\" or lead to unsatisfying distractions."
         },
         {
           "s": "The text argues that earlier generations were more attentive than people today.",
           "a": "F",
-          "why": "It says earlier generations \"did not automatically lead richer, more attentive lives\"."
+          "why": "The text says earlier generations \"did not automatically lead richer, more attentive lives\"."
         }
       ],
       "pre": [

@@ -1,4 +1,5 @@
 title: The Stranger Things Episode That Never Arrived
+short-title: The Missing Episode
 date: 2026-10-25
 summary: Some fans were sure a secret extra episode of Stranger Things would appear on 7 January 2026. It never did.
 tags: TV, Society
@@ -10,6 +11,7 @@ image-alt: A young woman sitting cross-legged on a cushion with a bowl of popcor
 image-credit-label: AI illustration
 source: LBC, William Mata, why Stranger Things did not have a secret final episode | https://www.lbc.co.uk/article/stranger-things-conformity-gate-not-real-5HjdQQ5_2/
 source-date: 8 January 2026, updated 10 February 2026
+layout: lesson
 ---
 === Core ===
 

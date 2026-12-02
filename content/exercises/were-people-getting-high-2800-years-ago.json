@@ -428,27 +428,27 @@
         {
           "s": "The writer implies that written accounts are a weaker basis for the claim than the chemical analysis.",
           "a": "T",
-          "why": "Ancient texts \"must be treated with caution\", while chemical residues allow \"a more specific argument\"."
+          "why": "Ancient accounts \"must be treated with caution\", while chemical residues allow researchers to make \"a more precise case about exposure\"."
         },
         {
           "s": "The hair evidence shows that cannabis was part of everyday life for the Scythians.",
           "a": "F",
-          "why": "The traces cannot establish \"whether it occurred in ordinary daily life\"."
+          "why": "The chemical traces cannot establish \"whether it occurred in ordinary daily life\"."
         },
         {
           "s": "The researchers plan to test hair from other Scythian burials.",
           "a": "N",
-          "why": "The text mentions no plans for further testing."
+          "why": "The text describes the examination of hair from one tomb but mentions no plans for further testing."
         },
         {
           "s": "Seeds are less informative than hair because cannabis had uses unrelated to intoxication.",
           "a": "T",
-          "why": "Seeds alone say little since the plant was valuable \"for making fibre, oil and other products\"."
+          "why": "Seeds alone reveal less because cannabis was also valuable \"for making fibre, oil and other products\"."
         },
         {
           "s": "The writer concludes that the long history of cannabis should settle modern policy debates.",
           "a": "F",
-          "why": "The text warns that historical use should not be confused with \"a modern endorsement of any particular policy\"."
+          "why": "The writer says historical use does not constitute a modern \"endorsement of any particular policy or health claim\"."
         }
       ],
       "pre": [

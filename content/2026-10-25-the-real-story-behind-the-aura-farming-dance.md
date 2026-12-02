@@ -1,4 +1,5 @@
 title: The Real Story Behind the "Aura Farming" Dance
+short-title: Behind Aura Farming
 date: 2026-10-25
 summary: Millions of people copied a boy's dance on a racing boat in Indonesia. What was he actually doing, and what does a meme leave behind?
 tags: Culture, Social media
@@ -10,6 +11,7 @@ image-alt: A young dancer in traditional Malay dress and sunglasses standing cal
 image-credit-label: AI illustration
 source: BBC News, Fan Wang, Astudestra Ajengrastri and Johanes Hutabarat | https://www.bbc.com/news/articles/czxe7ey59r0o
 source-date: 11 July 2025
+layout: lesson
 ---
 === Core ===
 

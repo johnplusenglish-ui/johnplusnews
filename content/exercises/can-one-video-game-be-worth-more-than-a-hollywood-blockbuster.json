@@ -428,22 +428,22 @@
         {
           "s": "The writer implies that GTA VI's day-one figure and Endgame's opening measure different things.",
           "a": "T",
-          "why": "A film's opening shows how many people turned up; a game's day one shows how much people were willing to pay."
+          "why": "A film's opening shows \"how many people turned up\", while a game's sales show \"how much people were willing to pay\"."
         },
         {
           "s": "The Sensor Tower estimate is presented as proof that Take-Two overstated its sales.",
           "a": "F",
-          "why": "The text says it was measuring \"something different at a different moment\"."
+          "why": "The text says Sensor Tower was measuring \"something different at a different moment\"."
         },
         {
           "s": "Take-Two has said when the next GTA Online will be released.",
           "a": "N",
-          "why": "The text only says an analyst thinks the timing of the next GTA Online matters."
+          "why": "The text discusses \"the timing and size of the next GTA Online\" without giving a release date."
         },
         {
           "s": "According to the text, the day-one total may include demand built up before launch.",
           "a": "T",
-          "why": "The text says \"we cannot tell how much of the total was a first-day rush and how much was demand built up over months\"."
+          "why": "The text acknowledges that some of the total may represent \"demand generated over months\"."
         },
         {
           "s": "The writer argues that a big budget removes the need to keep earning after day one.",

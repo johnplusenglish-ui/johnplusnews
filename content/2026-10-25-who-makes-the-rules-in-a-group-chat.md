@@ -1,4 +1,5 @@
 title: Who Makes the Rules in a Group Chat?
+short-title: Group Chat Rules
 date: 2026-10-25
 summary: A UNICEF guide for teenagers in Argentina came with a glossary of more than 100 expressions that young people use online. Chat messages can mean different things in different groups.
 tags: Technology, Society
@@ -12,6 +13,7 @@ source-2-date: 2025
 image: images/who-makes-the-rules-in-a-group-chat-011daf.jpg
 image-alt: A young woman in a mustard cardigan holding a phone in both hands, one eyebrow raised and her lips pressed in a doubtful look, against a green background.
 image-credit-label: AI illustration
+layout: lesson
 ---
 === Core ===
 

@@ -428,27 +428,27 @@
         {
           "s": "The writer admits that their own article belongs to the kind of coverage the researchers studied.",
           "a": "T",
-          "why": "The text calls a news article \"a small addition to the corpus the researchers measured\"."
+          "why": "The writer describes the news article as \"a small addition to the corpus the researchers measured\"."
         },
         {
           "s": "The authors of the 2025 paper conclude that negative beliefs cause loneliness.",
           "a": "F",
-          "why": "The text says their studies \"cannot demonstrate causation\" and the arrow may point both ways."
+          "why": "The authors state that their \"observational studies cannot demonstrate causation\" and acknowledge that the relationship may work both ways."
         },
         {
           "s": "The article says which newspapers gave the most negative coverage.",
           "a": "N",
-          "why": "The text names no newspapers."
+          "why": "The text reports the findings from 144 American newspaper articles but does not identify individual newspapers."
         },
         {
           "s": "Two people with the same amount of free time may not have the same chance of solitude.",
           "a": "T",
-          "why": "The text says a parent of young children and someone far from friends \"do not face the same menu\"."
+          "why": "The writer explains that \"Choice is not distributed evenly\" because people's personal circumstances differ."
         },
         {
           "s": "The writer suggests that editors find the positive view of solitude attractive.",
           "a": "F",
-          "why": "The text says the quieter proposition \"makes a weak headline\"."
+          "why": "The writer says that the more positive view of time alone \"makes an unappealing headline\"."
         }
       ],
       "pre": [

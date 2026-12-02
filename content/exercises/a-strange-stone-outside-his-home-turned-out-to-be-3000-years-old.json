@@ -428,27 +428,27 @@
         {
           "s": "The writer implies that a head displayed in a museum may have lost part of its historical value.",
           "a": "T",
-          "why": "The text says a head in a museum may be impressive, but its original position \"could answer questions the carving alone cannot\"."
+          "why": "The writer explains that the head's original position \"could answer questions the carving alone cannot\"."
         },
         {
           "s": "The complete figure was more than five times taller than the head that was found.",
           "a": "T",
-          "why": "The head was about 1.6 metres tall and the figure about 8.5 metres, and 8.5 divided by 1.6 is just over five."
+          "why": "The head was about 1.6 metres tall, while the original figure is believed to have \"stood around 8.5 metres high\", just over five times taller."
         },
         {
           "s": "The original arrangement of the statues is already well understood.",
           "a": "F",
-          "why": "The text says the fragments \"do not yet give a complete picture of the statues or their original arrangement\"."
+          "why": "The text says the fragments \"do not yet give a complete picture\" of the statues or their original arrangement."
         },
         {
           "s": "The resident was paid a reward by the Supreme Council of Antiquities.",
           "a": "N",
-          "why": "The text does not say whether the resident received any payment."
+          "why": "The text describes how the resident reported the stone but does not say whether he received a reward."
         },
         {
           "s": "Experts have ruled out changing their explanation of the site.",
           "a": "F",
-          "why": "The text says further excavation and comparisons \"may change the explanation\"."
+          "why": "The text says further excavation and comparisons with other finds \"may overturn the current explanation\"."
         }
       ],
       "pre": [

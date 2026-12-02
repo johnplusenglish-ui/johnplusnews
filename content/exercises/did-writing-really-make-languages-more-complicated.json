@@ -428,27 +428,27 @@
         {
           "s": "The authors would probably accept that a study of clause nesting cannot settle whether writing changes vocabulary.",
           "a": "T",
-          "why": "The text says clause counts and nesting depth capture \"not vocabulary, rhetoric\" or other effects."
+          "why": "The text says clause counts and nesting depth \"capture one aspect of syntax, not vocabulary\"."
         },
         {
           "s": "The study's two analyses were designed to answer exactly the same question about modern speakers.",
           "a": "F",
-          "why": "One concerns \"how people use language today\", the other \"how grammars have evolved\"."
+          "why": "One analysis concerns \"how people use language today\" and the other concerns \"how grammars have evolved\"."
         },
         {
           "s": "Cathcart's view is that complex sentences are rare among speakers outside Western societies.",
           "a": "F",
-          "why": "He says a global view shows sentences \"can be hugely complex in any setting and for any speaker\"."
+          "why": "Cathcart says sentences \"can be hugely complex in any setting and for any speaker\"."
         },
         {
           "s": "The article treats Bickel's comparison with AI as less reliable than the study's own findings.",
           "a": "T",
-          "why": "It calls the comparison \"an inference, not a result\" to be taken with \"a pinch of salt\"."
+          "why": "The writer says Bickel's inference \"goes beyond the results and should be treated with caution\"."
         },
         {
           "s": "The final printed version of the paper differs from the online release.",
           "a": "N",
-          "why": "The text only says readers should check the final version; it does not say it differs."
+          "why": "The text advises that \"readers should check the final version\" but does not say whether it differs from the online release."
         }
       ],
       "pre": [

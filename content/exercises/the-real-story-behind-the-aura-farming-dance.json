@@ -5,316 +5,472 @@
       "gap": {
         "items": [
           {
-            "s": "He said the dance was ____, which means he did not plan it.",
-            "a": "spontaneous"
-          },
-          {
-            "s": "The video was filmed at a boat ____ called Pacu Jalur.",
-            "a": "race"
-          },
-          {
-            "s": "The dancer's job is to give the ____ energy.",
+            "s": "The entire ____ worked together to move the boat through the water.",
             "a": "crew"
           },
           {
-            "s": "\"Aura farming\" means looking ____ and building your aura.",
-            "a": "cool"
+            "s": "Making special cakes every spring is an old family ____.",
+            "a": "tradition"
           },
           {
-            "s": "A short video can travel far, but it can lose its ____.",
-            "a": "story"
+            "s": "The lifeguards carried out a successful ____ when a swimmer got into trouble.",
+            "a": "rescue"
+          },
+          {
+            "s": "The school chose a student to become an ____ for its reading programme.",
+            "a": "ambassador"
+          },
+          {
+            "s": "The actor has natural ____ and makes everyone want to listen to him.",
+            "a": "charisma"
           }
         ],
         "extra": [
-          "quiet",
-          "weak"
+          "equipment",
+          "competition"
         ]
       },
-      "match": [
-        {
-          "t": "spontaneous",
-          "d": "done suddenly, without planning"
-        },
-        {
-          "t": "crew",
-          "d": "the group of people who work together on a boat"
-        },
-        {
-          "t": "ambassador",
-          "d": "a person chosen to represent a place or a group"
-        },
-        {
-          "t": "tradition",
-          "d": "a custom that people have kept for many years"
-        }
-      ],
+      "match": [],
       "grammar": {
         "kind": "verb",
         "items": [
           {
-            "s": "He ____ up the dance himself.",
+            "s": "Yesterday, we ____ a video of a traditional dance.",
+            "cue": "watch",
+            "a": "watched"
+          },
+          {
+            "s": "The dancer ____ sunglasses during the performance last Saturday.",
+            "cue": "wear",
+            "a": "wore"
+          },
+          {
+            "s": "My classmates ____ up a new dance during yesterday's break.",
             "cue": "make",
             "a": "made"
           },
           {
-            "s": "In 2025, Rayyan ____ eleven years old.",
-            "cue": "be",
-            "a": "was"
+            "s": "Last summer, we ____ a boat race for the first time.",
+            "cue": "see",
+            "a": "saw"
           },
           {
-            "s": "People all over the world ____ his dance.",
-            "cue": "copy",
-            "a": "copied"
-          },
-          {
-            "s": "The governor ____ him a cultural ambassador.",
-            "cue": "name",
-            "a": "named"
-          },
-          {
-            "s": "He ____ sunglasses and moves his arms slowly and calmly.",
-            "cue": "wear",
-            "a": "wears"
+            "s": "Our teacher ____ us about the festival yesterday.",
+            "cue": "tell",
+            "a": "told"
           }
         ]
       },
       "tfn": [
         {
-          "s": "Rayyan was eleven years old in 2025.",
+          "s": "Rayyan invented the dance himself.",
           "a": "T",
-          "why": "The text says: \"In 2025, he was eleven years old.\""
+          "why": "He told the BBC that he made it up himself."
         },
         {
-          "s": "Rayyan learned the dance from a teacher.",
+          "s": "Rayyan's job was to help the people rowing the boat feel energetic.",
+          "a": "T",
+          "why": "The dancer's job is to give the crew energy."
+        },
+        {
+          "s": "The dance was carefully planned before the race.",
           "a": "F",
-          "why": "The text says the opposite: \"He told the BBC that he made up the dance himself.\""
+          "why": "Rayyan said that the dance was spontaneous."
         },
         {
-          "s": "Rayyan wants to be a footballer.",
+          "s": "Rayyan learnt to swim when he was five.",
           "a": "N",
-          "why": "Not stated. The text does not say what job Rayyan wants to do."
+          "why": "The text does not say when he learnt to swim."
         },
         {
-          "s": "Rayyan became a cultural ambassador for his province.",
-          "a": "T",
-          "why": "The text says: \"The governor of his province named him a cultural ambassador.\""
-        },
-        {
-          "s": "There is no rescue team near the boats.",
+          "s": "Only people in Indonesia copied Rayyan's dance.",
           "a": "F",
-          "why": "The text says the opposite: \"She said there is a rescue team near the boats.\""
+          "why": "People around the world copied it, including famous sports teams."
         }
-      ]
+      ],
+      "pre": [
+        {
+          "t": "spontaneous",
+          "d": "happening naturally without being planned"
+        },
+        {
+          "t": "rowing",
+          "d": "moving a boat through water using long wooden poles"
+        },
+        {
+          "t": "national",
+          "d": "connected with a whole country"
+        },
+        {
+          "t": "governor",
+          "d": "a person responsible for leading a particular region"
+        },
+        {
+          "t": "province",
+          "d": "one of the main regions of a country"
+        },
+        {
+          "t": "cultural",
+          "d": "connected with the customs and arts of a society"
+        },
+        {
+          "t": "government",
+          "d": "the group of people responsible for running a country"
+        },
+        {
+          "t": "phrase",
+          "d": "a group of words with a particular meaning"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Learn adjectives together with the prepositions that normally follow them.",
+        "items": [
+          {
+            "s": "His family is proud ____ his achievement.",
+            "a": "of"
+          },
+          {
+            "s": "She's interested ____ traditional music.",
+            "a": "in"
+          },
+          {
+            "s": "My brother is good ____ dancing.",
+            "a": "at"
+          },
+          {
+            "s": "We're worried ____ the possibility of rain.",
+            "a": "about"
+          },
+          {
+            "s": "The dancer is responsible ____ encouraging the team.",
+            "a": "for"
+          }
+        ],
+        "extra": [
+          "under",
+          "between"
+        ]
+      }
     },
     "intermediate": {
       "gap": {
         "items": [
           {
-            "s": "Rayyan wore a traditional outfit and a ____ at the national race.",
-            "a": "headcloth"
-          },
-          {
-            "s": "The dancer's job is to ____ the crew.",
-            "a": "energise"
-          },
-          {
-            "s": "Rayyan was making his ____ at the national race.",
+            "s": "The young musician made her professional ____ at the town festival.",
             "a": "debut"
           },
           {
-            "s": "\"Aura farming\" is a phrase that the internet attached ____.",
-            "a": "afterwards"
+            "s": "The gymnast lost her ____ and landed on the mat.",
+            "a": "balance"
           },
           {
-            "s": "The dancer must keep his ____ while also motivating the rowers.",
-            "a": "balance"
+            "s": "The singer's natural ____ made her popular with audiences everywhere.",
+            "a": "charisma"
+          },
+          {
+            "s": "He wore a colourful ____ consisting of a jacket, trousers and a matching hat.",
+            "a": "outfit"
+          },
+          {
+            "s": "A white dove is often used as a ____ of peace.",
+            "a": "symbol"
+          },
+          {
+            "s": "There was no smile or frown, just a completely blank facial ____.",
+            "a": "expression"
           }
         ],
         "extra": [
-          "festival",
-          "prize"
+          "rhythm",
+          "permission"
         ]
       },
-      "match": [
-        {
-          "t": "charisma",
-          "d": "a special quality that makes people admire you and want to watch you"
-        },
-        {
-          "t": "crew",
-          "d": "the group of people who work together on a boat"
-        },
-        {
-          "t": "ambassador",
-          "d": "a person chosen to represent a place or a group"
-        },
-        {
-          "t": "tradition",
-          "d": "a custom that people have kept for many years"
-        }
-      ],
+      "match": [],
       "grammar": {
         "kind": "verb",
         "items": [
           {
-            "s": "Rayyan ____ eleven at the time.",
-            "cue": "be",
-            "a": "was"
+            "s": "By the time the competition began, the dancers ____ their routine.",
+            "cue": "learn",
+            "a": "had learnt|had learned"
           },
           {
-            "s": "He ____ BBC Indonesia that he created the moves himself.",
-            "cue": "tell",
-            "a": "told"
+            "s": "At this time yesterday, the team ____ for the school festival.",
+            "cue": "practise",
+            "a": "was practising"
           },
           {
-            "s": "You have probably seen the clip. A boy in sunglasses ____ on the tip of a long, fast boat and blows kisses to each side.",
-            "cue": "stand",
-            "a": "stands"
+            "s": "The official results ____ by the organisers tomorrow.",
+            "cue": "announce",
+            "a": "will be announced"
           },
           {
-            "s": "By July 2025, people across the world were ____ him.",
-            "cue": "copy",
-            "a": "copying"
+            "s": "If our school had a dance club, I ____ it.",
+            "cue": "join",
+            "a": "would join"
           },
           {
-            "s": "Rayyan was ____ a cultural ambassador by the governor of his province.",
-            "cue": "name",
-            "a": "named"
+            "s": "While we were watching the race, one of the boats suddenly ____.",
+            "cue": "stop",
+            "a": "stopped"
           }
         ]
       },
       "tfn": [
         {
-          "s": "Rayyan was eleven at the time of the clip.",
+          "s": "Rayyan's appearance at the national race was his first.",
           "a": "T",
-          "why": "The text says: \"who was eleven at the time\""
+          "why": "The text describes it as his debut at the national race."
         },
         {
-          "s": "The boat is rowed by two people.",
+          "s": "The dancer has a practical role as well as a visual one.",
+          "a": "T",
+          "why": "He motivates the rowers while maintaining his balance."
+        },
+        {
+          "s": "The expression 'aura farming' was originally the traditional name for the dancer's role.",
           "a": "F",
-          "why": "The text says the opposite: \"the boat is rowed by at least eleven adults\""
+          "why": "The internet attached that label afterwards."
         },
         {
-          "s": "Rayyan has won a national dance prize.",
+          "s": "Rayyan practised swimming every weekend before the race.",
           "a": "N",
-          "why": "Not stated. The text does not say whether Rayyan has won any dance prize."
+          "why": "His swimming ability is mentioned, but his training routine is not."
         },
         {
-          "s": "A provincial governor made Rayyan a cultural ambassador.",
-          "a": "T",
-          "why": "The text says: \"Rayyan was named a cultural ambassador by the governor of his province\""
-        },
-        {
-          "s": "The dancer's job is to steer the boat.",
+          "s": "Rayyan's mother believed there was no possibility of him falling.",
           "a": "F",
-          "why": "The text says the opposite: \"his job is to energise the crew\""
+          "why": "She said she worried that he might fall."
         }
-      ]
+      ],
+      "pre": [
+        {
+          "t": "spontaneous",
+          "d": "done naturally without preparation or advance planning"
+        },
+        {
+          "t": "energise",
+          "d": "make someone feel more active and enthusiastic"
+        },
+        {
+          "t": "headcloth",
+          "d": "a piece of material worn around the head"
+        },
+        {
+          "t": "motivating",
+          "d": "encouraging people to make an effort"
+        },
+        {
+          "t": "rowers",
+          "d": "people who move a boat using oars"
+        },
+        {
+          "t": "ambassador",
+          "d": "someone chosen to represent a place or organisation"
+        },
+        {
+          "t": "viral",
+          "d": "spreading extremely quickly among people on the internet"
+        },
+        {
+          "t": "attached",
+          "d": "added or connected something to something else"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Verbs often require a particular preposition before their object.",
+        "items": [
+          {
+            "s": "The term refers ____ a particular style of dancing.",
+            "a": "to"
+          },
+          {
+            "s": "The success of the performance depends ____ teamwork.",
+            "a": "on"
+          },
+          {
+            "s": "The festival consists ____ several traditional events.",
+            "a": "of"
+          },
+          {
+            "s": "Everyone participated ____ the celebrations.",
+            "a": "in"
+          },
+          {
+            "s": "The younger dancers benefited ____ the instructor's experience.",
+            "a": "from"
+          }
+        ],
+        "extra": [
+          "beneath",
+          "despite"
+        ]
+      }
     },
     "advanced": {
       "gap": {
         "items": [
           {
-            "s": "The Togak Luan's role is to ____ the crew.",
-            "a": "energise"
+            "s": "The jazz musician's unexpected change of melody was a brilliant piece of ____.",
+            "a": "improvisation"
           },
           {
-            "s": "Rayyan was making his ____ at the national Pacu Jalur boat race.",
+            "s": "The speaker's natural ____ kept the entire audience engaged.",
+            "a": "charisma"
+          },
+          {
+            "s": "The photographer received no ____ when her image was reproduced in the school magazine.",
+            "a": "credit"
+          },
+          {
+            "s": "The dancer made her professional ____ at the age of seventeen.",
             "a": "debut"
           },
           {
-            "s": "The clip came to stand for \"aura farming\", an internet ____.",
-            "a": "phrase"
-          },
-          {
-            "s": "\"Aura farming\" is a ____ that internet users attached later.",
-            "a": "label"
-          },
-          {
-            "s": "Credit is what turns a copy into a ____.",
-            "a": "conversation"
+            "s": "His expression remained completely blank, giving nothing away beneath the ____.",
+            "a": "surface"
           }
         ],
         "extra": [
-          "result",
-          "victory"
+          "rehearsal",
+          "precision"
         ]
       },
-      "match": [
-        {
-          "t": "modest",
-          "d": "not boasting about your own success"
-        },
-        {
-          "t": "improvisation",
-          "d": "something done without preparation, as the moment demands"
-        },
-        {
-          "t": "credit",
-          "d": "public recognition of who made something"
-        },
-        {
-          "t": "tangled",
-          "d": "mixed together in a way that is hard to separate"
-        }
-      ],
+      "match": [],
       "grammar": {
         "kind": "word",
         "items": [
           {
-            "s": "He moves his arms with a calm, ____ confidence.",
+            "s": "The actor maintained an entirely ____ face throughout the comedy sketch.",
             "cue": "EXPRESSION",
             "a": "expressionless"
           },
           {
-            "s": "For millions of viewers, he is a performer displaying ____ cool.",
+            "s": "Years of practice made the difficult routine look almost ____.",
             "cue": "EFFORT",
             "a": "effortless"
           },
           {
-            "s": "Neither reading is ____, but only one of them knows what the dance is for.",
-            "cue": "FOOL",
-            "a": "foolish"
-          },
-          {
-            "s": "The minister pointed to the ____ side of the dance.",
-            "cue": "PRACTICE",
-            "a": "practical"
-          },
-          {
-            "s": "When a local tradition becomes ____ famous, outsiders can choose to learn something from it.",
+            "s": "The festival attracted considerable ____ attention.",
             "cue": "NATION",
-            "a": "internationally"
+            "a": "international|national"
+          },
+          {
+            "s": "The performers demonstrated remarkable ____ despite the size of the audience.",
+            "cue": "CONFIDENT",
+            "a": "confidence"
+          },
+          {
+            "s": "The band's ____ was immediately apparent in its unusual arrangements.",
+            "cue": "ORIGINAL",
+            "a": "originality"
           }
         ]
       },
       "tfn": [
         {
-          "s": "The rowers and many online viewers understand the dancer's role differently.",
+          "s": "The writer considers online popularity and cultural understanding to be separate achievements.",
           "a": "T",
-          "why": "The text says: \"For the rowers, the dancer is part of the effort. For millions of viewers, he is a performer displaying effortless cool.\""
+          "why": "The clip became famous without necessarily communicating the original purpose of the dance."
         },
         {
-          "s": "The rowers came up with the term aura farming.",
+          "s": "The article presents online reinterpretations of traditional practices as inherently disrespectful.",
           "a": "F",
-          "why": "The text says the opposite: \"And \"aura farming\" is a label that internet users attached later.\""
+          "why": "The writer accepts that copying a dance can be a compliment."
         },
         {
-          "s": "Rayyan has appeared in a television advert.",
+          "s": "Rayyan's ability to maintain his composure had a practical significance beyond entertaining viewers.",
+          "a": "T",
+          "why": "He needed to balance on the boat while encouraging the crew."
+        },
+        {
+          "s": "Rayyan's international popularity subsequently increased participation in local Pacu Jalur races.",
           "a": "N",
-          "why": "Not stated. The text does not say whether Rayyan has appeared in any advert."
+          "why": "The article provides no information about subsequent participation levels."
         },
         {
-          "s": "The governor of his province gave Rayyan the title of cultural ambassador.",
-          "a": "T",
-          "why": "The text says: \"He was named a cultural ambassador by the governor of his province\""
-        },
-        {
-          "s": "Rayyan recognised all the famous people who copied him.",
+          "s": "The writer believes that recognising the original performer is sufficient to explain the entire cultural tradition.",
           "a": "F",
-          "why": "The text says the opposite: \"he did not recognise the famous people who had copied him\""
+          "why": "The writer also recommends explaining the place and purpose of the performance."
         }
-      ]
+      ],
+      "pre": [
+        {
+          "t": "spontaneous",
+          "d": "arising naturally rather than through deliberate preparation"
+        },
+        {
+          "t": "energise",
+          "d": "stimulate enthusiasm and activity in other people"
+        },
+        {
+          "t": "tangled",
+          "d": "mixed together in a complicated and confusing way"
+        },
+        {
+          "t": "in transit",
+          "d": "while being transported or passed between places"
+        },
+        {
+          "t": "modest",
+          "d": "not inclined to boast about personal achievements"
+        },
+        {
+          "t": "motivating",
+          "d": "giving others a reason to exert effort"
+        },
+        {
+          "t": "compliment",
+          "d": "an expression of admiration or approval"
+        },
+        {
+          "t": "outsiders",
+          "d": "people who do not belong to a particular community"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Fixed combinations are particularly useful when discussing cultural interpretation and representation.",
+        "items": [
+          {
+            "s": "The performance is deeply rooted ____ local customs.",
+            "a": "in"
+          },
+          {
+            "s": "Removing the original context can be detrimental ____ people's understanding.",
+            "a": "to"
+          },
+          {
+            "s": "The dance is inseparable ____ the tradition that produced it.",
+            "a": "from"
+          },
+          {
+            "s": "An accurate caption should be consistent ____ the facts.",
+            "a": "with"
+          },
+          {
+            "s": "The performers are conscious ____ their responsibility to represent the community.",
+            "a": "of"
+          }
+        ],
+        "extra": [
+          "amid",
+          "throughout"
+        ]
+      }
     }
+  },
+  "speak": {
+    "title": "Give the Clip Context",
+    "phrases": [
+      "Let's make the first caption funny but vague.",
+      "If you only read this caption, you'd think that...",
+      "What we're actually seeing is...",
+      "We should explain why they're doing it.",
+      "I'd say this version is slightly misleading.",
+      "The second caption gives us a better understanding of what's happening."
+    ]
   }
 }

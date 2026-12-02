@@ -1,4 +1,5 @@
 title: Can a Repair Make Your Clothes More You?
+short-title: Repair With Style
 date: 2026-10-25
 summary: A San Francisco library advertised a teen workshop on mending and upcycling clothes. Would you hide a repair, or let it show?
 tags: Environment, Lifestyle
@@ -10,6 +11,7 @@ source-date: event listed for 19 April 2026
 image: images/can-a-repair-make-your-clothes-more-you-ada8d1.jpg
 image-alt: A young person holding up a denim jacket with a bright yellow star patch sewn on.
 image-credit-label: AI illustration
+layout: lesson
 ---
 === Core ===
 

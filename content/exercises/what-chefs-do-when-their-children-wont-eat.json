@@ -428,27 +428,27 @@
         {
           "s": "Marie Mitchell and Helen Goh both reject hiding vegetables, but not for the same reason.",
           "a": "T",
-          "why": "Goh does not want food to become \"a trick\", while Mitchell's objection is that a child who never knows what she ate \"cannot learn what she likes.\""
+          "why": "Goh \"does not want food to become a trick\", while Mitchell argues that an uninformed child \"cannot learn what she likes\"."
         },
         {
           "s": "According to the article, Anna Jones's eldest son began eating widely after he learned about nutrition.",
           "a": "F",
-          "why": "The text says it followed Japanese food entering his imagination \"through stories about ninjas.\""
+          "why": "Jones's eldest began eating widely after discovering Japanese food \"through stories about ninjas\"."
         },
         {
           "s": "Tom Kerridge's son eats a wider range of food than most ten-year-olds.",
           "a": "N",
-          "why": "The text says only that \"His own son eats well\", with no comparison to other children."
+          "why": "The text says \"His own son eats well\" but does not compare the variety of his diet with that of other children."
         },
         {
           "s": "The writer treats the nine households as a representative sample of parents.",
           "a": "F",
-          "why": "The text calls them \"nine individual households\" and \"none of them a sample.\""
+          "why": "The writer describes them as \"nine individual households\" and explicitly says \"none of them a sample\"."
         },
         {
           "s": "Jackson Boxer and Rosie Birkett both had to separate their own feelings from their children's refusals.",
           "a": "T",
-          "why": "Boxer stopped taking refusal personally, and Birkett \"had to separate her ego from what they were asking for.\""
+          "why": "Boxer \"used to take refusal personally\", while Birkett \"had to separate her ego from what they were asking for\"."
         }
       ],
       "pre": [

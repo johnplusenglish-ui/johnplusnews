@@ -1,4 +1,5 @@
 title: Why Is Porridge Cool Again?
+short-title: The Porridge Comeback
 date: 2026-10-24
 summary: Oats are a very old breakfast, but searches and sales at some shops are rising. Is porridge really back, or is it just a nicer photo?
 tags: Food, Lifestyle, Culture
@@ -12,6 +13,7 @@ source-2-date: 14 October 2026
 image: images/why-is-porridge-cool-again-985ca4.jpg
 image-alt: Seen from above on a pale blue table: a bowl of porridge topped with caramelised banana, blueberries, hazelnuts and peanut butter, a hand with a spoon, a mug of tea and a jar of oats.
 image-credit-label: AI illustration
+layout: lesson
 ---
 === Core ===
 

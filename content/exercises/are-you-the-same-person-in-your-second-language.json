@@ -428,27 +428,27 @@
         {
           "s": "The authors imply that earlier research gave too little attention to differences between individual decision makers.",
           "a": "T",
-          "why": "The text says the literature paid attention to the language and \"little to the person making the decision\"."
+          "why": "The authors argue that earlier research paid attention to language and \"little to the person making the decision\"."
         },
         {
           "s": "Greek speakers reported stronger emotions than English speakers across all four dilemmas.",
           "a": "F",
-          "why": "English brought stronger emotions generally; Greek was stronger only for the sacrificial dilemmas."
+          "why": "The text says the group using English \"generally indicated stronger emotions\", although emotional intensity was stronger in Greek for the sacrificial dilemmas."
         },
         {
           "s": "The design lets the authors say how one bilingual would behave in each language.",
           "a": "F",
-          "why": "Each person used one language, so the design compares groups, \"not individuals\"."
+          "why": "Each participant used only one language, so the design \"compares groups rather than individual behaviour in each language\"."
         },
         {
           "s": "The researchers recruited their participants through universities.",
           "a": "N",
-          "why": "The text does not say how the participants were found."
+          "why": "The text describes the participants' native language and English proficiency but does not explain how they were recruited."
         },
         {
           "s": "The article treats \"language never matters\" as no more defensible than \"language automatically changes choices\".",
           "a": "T",
-          "why": "The text calls the first claim \"equally wrong\" to the second."
+          "why": "The writer rejects both extremes, saying it would be \"equally untenable to say the language never matters\"."
         }
       ],
       "pre": [

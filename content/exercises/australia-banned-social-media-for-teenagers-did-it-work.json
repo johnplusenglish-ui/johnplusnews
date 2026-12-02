@@ -428,27 +428,27 @@
         {
           "s": "The writer implies that a company's total of closed accounts is not evidence that teenagers benefit.",
           "a": "T",
-          "why": "The text says the large number \"does not tell us whether teenagers spend less time online, move to other apps or feel any better\"."
+          "why": "The number of removed accounts \"does not tell us whether teenagers spend less time online\" or feel any better."
         },
         {
           "s": "According to the text, the 2026 research answered most questions about long-term effects.",
           "a": "F",
-          "why": "The text says it left \"many longer-term outcomes unresolved\"."
+          "why": "The research clarified aspects of the initial implementation but left many questions about future outcomes unresolved, making \"confident claims in either direction hard to sustain\"."
         },
         {
           "s": "The eSafety Commissioner's research found that many teenagers had moved to other apps.",
           "a": "N",
-          "why": "Not stated. The text only says the research offered insight into the initial implementation."
+          "why": "The text says the research \"clarified some aspects of the initial implementation\" but does not report whether teenagers moved to other apps."
         },
         {
           "s": "The writer suggests the policy would look like a failure if people expected it to end all contact with social-media content.",
           "a": "T",
-          "why": "The text says a measure \"judged against a promise it never made will always look like a failure\", and that the policy does not outlaw every encounter."
+          "why": "The policy does not prohibit all contact with such content, and a measure \"judged against a promise it never made\" will look like a failure."
         },
         {
           "s": "The writer treats precise wording about the policy as a minor concern.",
           "a": "F",
-          "why": "The text says: \"Precision here is not pedantry: it determines what the policy can reasonably be expected to achieve.\""
+          "why": "The writer says that \"Precision here goes beyond pedantry\" because it determines what the policy can reasonably achieve."
         }
       ],
       "pre": [

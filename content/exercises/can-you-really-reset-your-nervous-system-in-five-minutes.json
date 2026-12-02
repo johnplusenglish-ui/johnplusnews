@@ -428,12 +428,12 @@
         {
           "s": "The review found that slow breathing raised heart rate variability only during a session, not afterwards.",
           "a": "F",
-          "why": "The text says it was higher \"during a session, immediately afterwards and after multi-session programmes\"."
+          "why": "The review found higher variability \"during a session, immediately afterwards\" and following programmes involving several sessions."
         },
         {
           "s": "The evidence for acupressure mats is weaker than the evidence for slow breathing.",
           "a": "T",
-          "why": "Slow breathing \"has the clearest support\", while evidence for acupressure mats \"is thinner still\"."
+          "why": "Slow breathing \"has the strongest evidential backing\", while evidence for acupressure mats \"is even more limited\"."
         },
         {
           "s": "The text says consumer vagus nerve devices have been proven not to work.",
@@ -443,12 +443,12 @@
         {
           "s": "The review found that slow breathing worked better in younger people than in older people.",
           "a": "N",
-          "why": "The text does not say anything about age in the review."
+          "why": "The text describes changes in heart rate variability at different times but does not compare age groups."
         },
         {
           "s": "The text suggests that a better heart rate variability reading does not by itself prove a health benefit.",
           "a": "T",
-          "why": "The text says \"a better reading on it is not the same as a proven health benefit\"."
+          "why": "The text says a better reading \"falls short of proving a health benefit\"."
         }
       ],
       "pre": [

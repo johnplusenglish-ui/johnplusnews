@@ -1,4 +1,5 @@
 title: Should Schools Lock Students' Phones Away?
+short-title: Phones Locked Away
 date: 2026-11-17
 summary: A large American study suggests that locking phones away at school brings small but real learning gains. Would you want your school to do it?
 tags: Education, Technology, Young people
@@ -12,6 +13,7 @@ source-2-date: 17 November 2026
 image: images/should-schools-lock-students-phones-away-425cb3.jpg
 image-alt: Against a bright yellow background, one hand lowers a pale blue phone with stickers on its case into a grey lockable pouch held open by another hand wearing a digital watch.
 image-credit-label: AI illustration
+layout: lesson
 ---
 === Core ===
 

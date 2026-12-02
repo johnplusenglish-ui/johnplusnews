@@ -1,4 +1,5 @@
 title: How One Piece Made Chopper Feel Real
+short-title: Bringing Chopper to Life
 date: 2026-10-25
 summary: A drawn reindeer-doctor from a Japanese comic had to share the screen with live actors. A Netflix behind-the-scenes story shows the mix of design and performance that made him work.
 tags: TV, Creativity
@@ -12,6 +13,7 @@ source: Netflix Tudum, introducing Tony Tony Chopper | https://www.netflix.com/t
 source-date: 2 June 2025
 source-2: Netflix Tudum, Bringing Chopper to Life in ONE PIECE Season 2 (video page) | https://www.netflix.com/tudum/videos/one-piece-season-2-bringing-chopper-to-life
 source-2-date: March 2026
+layout: lesson
 ---
 === Core ===
 

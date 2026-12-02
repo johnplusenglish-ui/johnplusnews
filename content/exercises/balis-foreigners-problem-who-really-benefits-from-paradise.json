@@ -428,27 +428,27 @@
         {
           "s": "The figure of 342 deportations does not by itself show how many influencers were removed.",
           "a": "T",
-          "why": "The text calls it \"misleading to present them all as influencers\", so the total says nothing about influencers alone."
+          "why": "The deportations involved various infringements, and the text says it would be \"misleading to present them all as influencers\"."
         },
         {
           "s": "The writer suggests that foreign creators have done nothing to benefit local businesses.",
           "a": "F",
-          "why": "The text says \"Foreign creators have helped restaurants and guesthouses reach international customers.\""
+          "why": "The text says that \"Foreign creators have helped restaurants and guesthouses reach international customers\"."
         },
         {
           "s": "Officials plan to review the 18 restricted categories next year.",
           "a": "N",
-          "why": "Not stated. The text does not mention any review of the restrictions."
+          "why": "The text describes the investment restrictions and reactions to them but does not mention plans for a future review."
         },
         {
           "s": "Critics and supporters of the investment limits both worry about their effect on the local economy.",
           "a": "T",
-          "why": "Critics fear the rules \"discourage legitimate businesses\", while supporters fear newcomers could \"hollow out an economy\"."
+          "why": "Critics fear the rules risk \"deterring legitimate businesses\", while supporters fear wealthy newcomers could \"hollow out an economy\"."
         },
         {
           "s": "The article says visa rules are already clear and fairly applied.",
           "a": "F",
-          "why": "The text calls for \"Transparent visa rules\" and says the boundary between personal and commercial activity is not clearly defined."
+          "why": "The text identifies an unresolved issue concerning \"the boundary between personal expression and commercial activity\" and calls for clearer visa rules."
         }
       ],
       "pre": [

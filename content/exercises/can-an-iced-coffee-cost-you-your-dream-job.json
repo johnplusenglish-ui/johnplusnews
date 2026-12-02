@@ -428,27 +428,27 @@
         {
           "s": "The article suggests that employers who claim to want independent thinkers may still reward conformity.",
           "a": "T",
-          "why": "The text says employers want independent thinkers, \"yet applicants are often encouraged\" to stick to unwritten conventions."
+          "why": "Although employers say they want independent thinkers, applicants must demonstrate their suitability by \"adhering to unwritten conventions\"."
         },
         {
           "s": "The text claims that structured questions completely remove the effect of first impressions.",
           "a": "F",
-          "why": "The text says first impressions can influence assessments \"even when later questions are highly structured\"."
+          "why": "The text says first impressions can influence subsequent assessments \"even when later questions are highly structured\"."
         },
         {
           "s": "Wehniainen's video was viewed more than a million times.",
           "a": "N",
-          "why": "Not stated. The text gives no viewing figures."
+          "why": "The text describes the backlash against Wehniainen's comments but provides no viewing figures."
         },
         {
           "s": "The writer thinks arriving on time is a more reasonable thing to judge than carrying a drink.",
           "a": "T",
-          "why": "The text gives punctuality as a \"legitimate\" reason, but calls the drink a detail with \"little evidence\" that it predicts performance."
+          "why": "The writer says punctuality can \"reveal something about reliability and interpersonal skills\", whereas carrying a drink has little proven relevance to performance."
         },
         {
           "s": "The writer believes that only candidates are responsible for showing good judgement.",
           "a": "F",
-          "why": "The text says: \"the burden of good judgement belongs to interviewers too.\""
+          "why": "The writer explicitly says that \"the burden of good judgement belongs to interviewers too\"."
         }
       ],
       "pre": [

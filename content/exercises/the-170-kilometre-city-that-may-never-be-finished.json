@@ -428,27 +428,27 @@
         {
           "s": "The writer treats the gap between announced ambitions and delivery as a problem found in other countries too.",
           "a": "T",
-          "why": "The text calls it \"a gap that is hardly unique to Saudi Arabia\" and mentions megaprojects elsewhere."
+          "why": "The writer describes the difference between ambition and delivery as \"a gap that is hardly unique to Saudi Arabia\"."
         },
         {
           "s": "The writer expects a project delayed by ten years to return to the same technologies and costs.",
           "a": "F",
-          "why": "The text says such a scheme \"re-emerges into a world whose technologies, costs and priorities have all moved on\"."
+          "why": "A project delayed by a decade returns to a world whose \"technologies, costs and priorities have all moved on\"."
         },
         {
           "s": "The cost of the project has risen by more than half since it was announced.",
           "a": "N",
-          "why": "Not stated. The text gives no figures for the cost."
+          "why": "The text discusses construction costs and financial difficulties but gives no figures showing how much costs have increased."
         },
         {
           "s": "The text suggests that Semafor's report and an official cancellation amount to the same thing.",
           "a": "F",
-          "why": "The text says the report \"should not be confused with an official declaration\" of cancellation."
+          "why": "The report \"should not be confused with an official declaration\" that the project has been cancelled."
         },
         {
           "s": "The text treats the project's striking image as an achievement that did not settle whether it could be delivered.",
           "a": "T",
-          "why": "It calls the image \"a considerable achievement\", but says the scale \"complicated any credible assessment\" of delivery."
+          "why": "The striking design is described as \"achieving something considerable in its own right\", but the project's scale made delivery harder to assess."
         }
       ],
       "pre": [

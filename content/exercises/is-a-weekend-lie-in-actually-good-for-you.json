@@ -428,27 +428,27 @@
         {
           "s": "The conclusions rest on observing people's habits rather than controlling them.",
           "a": "T",
-          "why": "The researchers \"did not assign people different amounts of weekend sleep\", so they observed existing habits."
+          "why": "The researchers \"did not assign people different amounts of weekend sleep\", instead analysing existing habits."
         },
         {
           "s": "The text suggests that sleeping until midday may bring the same benefits as an extra hour.",
           "a": "F",
-          "why": "Very large differences in routine can disrupt the body clock, so midday is called \"a very different proposition\"."
+          "why": "Sleeping until midday is described as \"a very different proposition from an extra hour in bed\" because substantial changes in routine can disrupt the body clock."
         },
         {
           "s": "The study found that desk workers benefited more than manual workers.",
           "a": "N",
-          "why": "Occupation is mentioned only as a possible influence; no groups are compared."
+          "why": "Occupation is mentioned as a possible influence on the findings, but different types of workers are not compared."
         },
         {
           "s": "The writer implies that early risers are not necessarily less tired than late risers.",
           "a": "T",
-          "why": "Neither being called lazy nor being praised for discipline \"tells us much about how tired those people actually are\"."
+          "why": "The writer says neither judgement about sleeping habits \"tells us much about how tired those people actually are\"."
         },
         {
           "s": "The writer treats the figure of one hour and twenty-seven minutes as an exact instruction for everyone.",
           "a": "F",
-          "why": "The text says it would be misleading to interpret it \"as an exact prescription for every tired adult\"."
+          "why": "The text says it would be misleading to treat the figure \"as an exact prescription for every tired adult\"."
         }
       ],
       "pre": [

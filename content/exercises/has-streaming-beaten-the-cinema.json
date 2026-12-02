@@ -428,27 +428,27 @@
         {
           "s": "The writer implies that cinemas can no longer rely on exclusive access to new films.",
           "a": "T",
-          "why": "Access \"was the thing it used to own outright\", but the same film is now available both ways."
+          "why": "The text says access \"was the thing it used to own outright\", but films are now available both ways."
         },
         {
           "s": "The BFI found that most young adults wanted cinemas to be more relaxed about phones.",
           "a": "F",
-          "why": "Only 14% wanted venues to be more relaxed about talking or phones."
+          "why": "The BFI found that only 14% wanted cinemas \"to be more relaxed about talking or phones\"."
         },
         {
           "s": "Global takings grew in 2025, yet were still lower than before the pandemic.",
           "a": "T",
-          "why": "They \"grew roughly 5%\" but \"still sat about 30% below their pre-pandemic average\"."
+          "why": "Global takings \"grew roughly 5% in the same year\" but remained around 30% below their average before the pandemic."
         },
         {
           "s": "Streaming services now release more quiet films than big spectacles.",
           "a": "N",
-          "why": "Not stated. The text only worries that quieter films may lose their route to an audience at cinemas."
+          "why": "The text discusses the risk of quieter films losing cinema audiences but does not compare the types of films released by streaming services."
         },
         {
           "s": "The writer treats the AP-NORC results as proof that cinema is declining worldwide.",
           "a": "F",
-          "why": "The poll \"is American and measures frequency, so it cannot be stretched into a global judgement\"."
+          "why": "The text says the American poll \"cannot be extrapolated to a global judgement\"."
         }
       ],
       "pre": [

@@ -428,27 +428,27 @@
         {
           "s": "The writer implies that advice to rest more can be unrealistic for some people.",
           "a": "T",
-          "why": "Telling a care worker or single parent to rest \"may sound absurd\" if they lack control over their schedule."
+          "why": "Advice to prioritise downtime \"may sound absurd if their problem is insufficient control over their schedule\"."
         },
         {
           "s": "The writer treats Jebelli's interview as stronger evidence than a scientific study.",
           "a": "F",
-          "why": "The text calls it \"an interview, not a study\" and presents it as a challenge to a culture, not as proof."
+          "why": "The writer notes that his comments come from \"an interview rather than a study\", which signals weaker evidence, not stronger."
         },
         {
           "s": "Jebelli became less productive after he changed his attitude to work.",
           "a": "N",
-          "why": "Not stated. The text does not say what happened to his output."
+          "why": "The text discusses Jebelli's attitude to work but gives no information about changes in his productivity."
         },
         {
           "s": "The writer finds the productivity defence of rest convincing to employers but incomplete.",
           "a": "T",
-          "why": "It is \"persuasive to an employer, yet it leaves little room for experiences valuable simply because they are pleasurable\"."
+          "why": "The argument is \"persuasive to employers\" but \"leaves little room for experiences valued simply because they are pleasurable\"."
         },
         {
           "s": "The writer is certain that stepping away from a problem improves creativity.",
           "a": "F",
-          "why": "The text says it \"can sometimes support fresh thinking\" and warns that broad claims \"require caution\"."
+          "why": "The text says stepping away from a problem \"can sometimes foster fresh thinking\", rather than guaranteeing greater creativity."
         }
       ],
       "pre": [

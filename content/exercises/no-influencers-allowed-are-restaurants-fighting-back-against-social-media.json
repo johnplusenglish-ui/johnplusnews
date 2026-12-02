@@ -428,27 +428,27 @@
         {
           "s": "The writer implies that venues gain from the same activity they now restrict.",
           "a": "T",
-          "why": "The \"striking contradiction\" is that hospitality depends on visual appeal yet bans photography."
+          "why": "Despite restrictions on photography, many businesses \"owe their success to customers who shared a photograph\"."
         },
         {
           "s": "The Antibes hotel and the Cheshire farm shop apply identical restrictions.",
           "a": "F",
-          "why": "The hotel requires authorisation for organised shoots; the farm shop restricts photography during its busiest hours."
+          "why": "The hotel \"requires prior authorisation for organised photoshoots\", whereas the farm shop restricts photography \"during its busiest daytime hours\"."
         },
         {
           "s": "The Hollies has lost customers since it restricted filming.",
           "a": "N",
-          "why": "The text does not report any effect on customer numbers."
+          "why": "The text describes the restrictions introduced by The Hollies but does not report any subsequent changes in customer numbers."
         },
         {
           "s": "The article suggests that a person's job matters less than how they behave.",
           "a": "T",
-          "why": "\"The real dividing line may be behaviour rather than professional status\"."
+          "why": "The writer says that \"The real dividing line may be behaviour rather than professional status\"."
         },
         {
           "s": "The article claims influencers are useful only to large companies.",
           "a": "F",
-          "why": "It says they help \"when traditional advertising is beyond a small company's budget\"."
+          "why": "The writer says influencers can be valuable \"when traditional advertising is beyond a small company's budget\"."
         }
       ],
       "pre": [

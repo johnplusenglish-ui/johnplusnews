@@ -1,4 +1,5 @@
 title: The Teen Who Found His People Through a Puzzle
+short-title: More Than a Puzzle
 date: 2026-10-25
 summary: A 15-year-old from the north of England got a Rubik's Cube as a present, then found a community of people who love the same puzzle.
 tags: Hobbies, Young people
@@ -10,6 +11,7 @@ image-alt: Two young people sitting on wooden stools against an orange backgroun
 image-credit-label: AI illustration
 source: BBC News, Rubik's Cubes give us friendship and a community | https://www.bbc.com/news/articles/c1k2z18wppgo
 source-date: 16 May 2026
+layout: lesson
 ---
 === Core ===
 

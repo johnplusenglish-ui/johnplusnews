@@ -428,27 +428,27 @@
         {
           "s": "The text suggests that a device built for safety can create a different problem for a child.",
           "a": "T",
-          "why": "It says shutting out group chats \"could protect a child from harmful content while simultaneously making them feel excluded\"."
+          "why": "Blocking harmful content could protect children while \"simultaneously leaving them feeling sidelined\"."
         },
         {
           "s": "The same features that give parents confidence also let them follow a child's movements.",
           "a": "T",
-          "why": "Location tracking gives confidence, but the text asks about freedom if \"every movement can be monitored\"."
+          "why": "Location tracking can reassure parents, but the text questions children's freedom if \"parents can monitor every movement\"."
         },
         {
           "s": "Families already using the phone have shown that children spend more time outdoors.",
           "a": "F",
-          "why": "The text says its effects on behaviour \"remained largely untested\" at launch."
+          "why": "The text says claims about the phone's effects on childhood behaviour \"remained largely untested in practice\"."
         },
         {
           "s": "Rival companies have announced similar devices for children.",
           "a": "N",
-          "why": "The text does not mention any other company's product."
+          "why": "The text describes Freckle's device but does not mention products announced by rival companies."
         },
         {
           "s": "The writer suggests the phone's limits will suit every child.",
           "a": "F",
-          "why": "The text says it \"may suit some children, while others will need a different approach\"."
+          "why": "The text says the device \"may suit some children, while others will need a different approach\"."
         }
       ],
       "pre": [

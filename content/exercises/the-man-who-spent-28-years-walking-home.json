@@ -428,27 +428,27 @@
         {
           "s": "The writer implies that officials were harder for Bushby to deal with than the terrain.",
           "a": "T",
-          "why": "The text says walking was the straightforward part, while \"persuading officials\" to let him continue was not."
+          "why": "The writer explains that walking was \"much simpler than persuading officials to let him carry on\"."
         },
         {
           "s": "Bushby swam the Caspian Sea before the pandemic began.",
           "a": "F",
-          "why": "The text mentions the pandemic first and dates the Caspian swim to 2024."
+          "why": "The text discusses the pandemic before stating that \"In 2024 he crossed it by swimming\"."
         },
         {
           "s": "Bushby's son has criticised his father's decision to keep walking.",
           "a": "N",
-          "why": "Not stated. The text only says Bushby has been absent for much of his son's life."
+          "why": "The text says Bushby has been \"absent for much of his son's life\" but does not report his son's opinion."
         },
         {
           "s": "The writer suggests the end of the walk may be harder personally than physically.",
           "a": "T",
-          "why": "The text says the final miles may need less stamina, but the transition to everyday life offers \"no marked trail\"."
+          "why": "The final miles may require less stamina, but \"the transition from expedition to everyday life offers no marked trail\"."
         },
         {
           "s": "The writer presents the expedition as a straightforward success with no real costs.",
           "a": "F",
-          "why": "The text says its human costs \"resist such a tidy conclusion\"."
+          "why": "The writer explicitly acknowledges the sacrifices involved, stating that \"its human costs resist such a tidy conclusion\"."
         }
       ],
       "pre": [

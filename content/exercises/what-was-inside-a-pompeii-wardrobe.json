@@ -5,324 +5,480 @@
       "gap": {
         "items": [
           {
-            "s": "Pompeii was covered in volcanic material when Mount ____ erupted in AD 79.",
-            "a": "Vesuvius"
+            "s": "The unexpected ____ of an ancient skeleton surprised the researchers.",
+            "a": "discovery"
           },
           {
-            "s": "There were also 38 bronze ____.",
-            "a": "coins"
+            "s": "The volcanic ____ sent clouds of ash into the sky.",
+            "a": "eruption"
           },
           {
-            "s": "One of the most touching items was a child's ____.",
-            "a": "necklace"
+            "s": "Use the ____ to remove the tiny piece of wood from the model.",
+            "a": "tweezers"
           },
           {
-            "s": "The objects tell a story about ordinary people, not just famous ____.",
-            "a": "emperors"
+            "s": "The bracelet had several small silver ____ shaped like stars.",
+            "a": "charms"
           },
           {
-            "s": "The necklace might have made a ____ as the child moved.",
-            "a": "sound"
+            "s": "Helmets provide important ____ against head injuries.",
+            "a": "protection"
+          },
+          {
+            "s": "Remember to collect all your personal ____ before leaving the classroom.",
+            "a": "belongings"
           }
         ],
         "extra": [
-          "swords",
-          "paintings"
+          "rulers",
+          "monuments"
         ]
       },
-      "match": [
-        {
-          "t": "archaeologists",
-          "d": "scientists who study the past by digging up old objects"
-        },
-        {
-          "t": "eruption",
-          "d": "the moment when a volcano throws out hot rock and ash"
-        },
-        {
-          "t": "charm",
-          "d": "a small object believed to bring luck"
-        },
-        {
-          "t": "protection",
-          "d": "keeping someone safe from harm"
-        }
-      ],
+      "match": [],
       "grammar": {
         "kind": "verb",
         "items": [
           {
-            "s": "Pompeii ____ covered in volcanic material.",
-            "cue": "be",
-            "a": "was"
+            "s": "The researchers ____ an old ring in the garden yesterday.",
+            "cue": "find",
+            "a": "found"
           },
           {
-            "s": "Many buildings and objects ____ hidden for centuries.",
-            "cue": "stay",
-            "a": "stayed"
-          },
-          {
-            "s": "The finds ____ tweezers for make-up and a small glass bottle.",
-            "cue": "include",
-            "a": "included"
-          },
-          {
-            "s": "Archaeologists ____ a discovery like this in Pompeii.",
+            "s": "Someone ____ this necklace hundreds of years ago.",
             "cue": "make",
-            "a": "have made"
+            "a": "made"
           },
           {
-            "s": "People in ancient Rome ____ about their appearance.",
-            "cue": "worry",
-            "a": "worried"
+            "s": "The old town ____ by a volcanic eruption.",
+            "cue": "destroy",
+            "a": "was destroyed"
+          },
+          {
+            "s": "Nobody knows who ____ this room in the past.",
+            "cue": "own",
+            "a": "owned"
+          },
+          {
+            "s": "We ____ several ancient objects at the museum last Saturday.",
+            "cue": "see",
+            "a": "saw"
           }
         ]
       },
       "tfn": [
         {
-          "s": "Mount Vesuvius erupted in AD 79.",
+          "s": "Pompeii was covered by volcanic material in AD 79.",
           "a": "T",
-          "why": "The text says: \"Pompeii was covered in volcanic material when Mount Vesuvius erupted in AD 79.\""
+          "why": "The text gives AD 79 as the year Mount Vesuvius erupted."
         },
         {
-          "s": "The cupboard held 20 bronze coins.",
+          "s": "The cupboard contained only jewellery.",
           "a": "F",
-          "why": "The text says: \"There were also 38 bronze coins\""
+          "why": "It also contained coins, a lamp and other everyday objects."
         },
         {
-          "s": "The child who wore the necklace escaped the eruption.",
+          "s": "The researchers know exactly which child wore the necklace.",
+          "a": "F",
+          "why": "They cannot be certain who wore it."
+        },
+        {
+          "s": "The necklace may have helped adults know where a child was.",
+          "a": "T",
+          "why": "The charms might have made a sound when the child moved."
+        },
+        {
+          "s": "The perfume bottle contained rose perfume.",
           "a": "N",
-          "why": "The text does not say what happened to the child who wore the necklace."
-        },
-        {
-          "s": "Archaeologists think the necklace may have been a lucky charm.",
-          "a": "T",
-          "why": "The text says: \"Archaeologists think it may have been a lucky charm, worn for protection.\""
-        },
-        {
-          "s": "Finding the necklace proves who owned it.",
-          "a": "F",
-          "why": "The text says: \"Finding a necklace in a cupboard does not prove who owned it.\""
+          "why": "The text does not identify a particular perfume."
         }
-      ]
+      ],
+      "pre": [
+        {
+          "t": "archaeologists",
+          "d": "people who study history through ancient objects"
+        },
+        {
+          "t": "emperors",
+          "d": "powerful people who rule over large empires"
+        },
+        {
+          "t": "volcanic",
+          "d": "connected with mountains that release hot rock"
+        },
+        {
+          "t": "inscriptions",
+          "d": "words written or cut into hard surfaces"
+        },
+        {
+          "t": "incense burner",
+          "d": "a container used to produce pleasant smelling smoke"
+        },
+        {
+          "t": "bronze",
+          "d": "a brown metal made mainly from copper"
+        },
+        {
+          "t": "appearance",
+          "d": "the way someone or something looks"
+        },
+        {
+          "t": "familiar",
+          "d": "easily recognised because of previous experience"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Prepositions help explain who objects belong to and what they are used for.",
+        "items": [
+          {
+            "s": "This tool is used ____ cutting thin pieces of wood.",
+            "a": "for"
+          },
+          {
+            "s": "The necklace belongs ____ the museum's collection.",
+            "a": "to"
+          },
+          {
+            "s": "The children were curious ____ the mysterious object.",
+            "a": "about"
+          },
+          {
+            "s": "She's particularly interested ____ Roman history.",
+            "a": "in"
+          },
+          {
+            "s": "The cupboard was full ____ old toys.",
+            "a": "of"
+          }
+        ],
+        "extra": [
+          "at",
+          "by"
+        ]
+      }
     },
     "intermediate": {
       "gap": {
         "items": [
           {
-            "s": "Archaeologists at Pompeii in southern ____ uncovered a wooden cupboard.",
-            "a": "Italy"
+            "s": "The photographs offer a fascinating ____ into life inside a medieval castle.",
+            "a": "glimpse"
           },
           {
-            "s": "The layers that destroyed the city also ____ traces of buildings and objects.",
-            "a": "preserved"
+            "s": "The building contained ancient ____ carved into its stone walls.",
+            "a": "inscriptions"
           },
           {
-            "s": "The cupboard held 38 bronze coins and lead ____ that may have been connected with trade.",
-            "a": "weights"
+            "s": "The museum keeps its oldest letters in a locked ____.",
+            "a": "cupboard"
           },
           {
-            "s": "The necklace was made from at least 24 miniature ____.",
-            "a": "charms"
+            "s": "The researchers disagreed about the correct ____ of the mysterious symbol.",
+            "a": "interpretation"
           },
           {
-            "s": "History lessons often concentrate on battles, emperors and major ____ events.",
-            "a": "political"
+            "s": "Regular evening ____ can help children prepare for sleep.",
+            "a": "routines"
           },
           {
-            "s": "Archaeologists must resist filling every ____ with imagination.",
-            "a": "gap"
+            "s": "The documentary describes the singer's life without revealing details about her personal ____.",
+            "a": "possessions"
           }
         ],
         "extra": [
-          "gold",
-          "tourists"
+          "eruption",
+          "monument"
         ]
       },
-      "match": [
-        {
-          "t": "glimpse",
-          "d": "a short look at something"
-        },
-        {
-          "t": "remarkable",
-          "d": "very unusual and worth noticing"
-        },
-        {
-          "t": "inscriptions",
-          "d": "words carved or written on a surface"
-        },
-        {
-          "t": "distant",
-          "d": "far away in time or space"
-        }
-      ],
+      "match": [],
       "grammar": {
         "kind": "verb",
         "items": [
           {
-            "s": "Pompeii ____ buried by volcanic material in AD 79.",
+            "s": "By the time the researchers arrived, the workers ____ the damaged doorway.",
+            "cue": "uncover",
+            "a": "had uncovered"
+          },
+          {
+            "s": "The necklace ____ yet because experts are still examining it.",
+            "cue": "not display",
+            "a": "hasn't been displayed|has not been displayed"
+          },
+          {
+            "s": "If the objects could speak, they ____ us fascinating stories.",
+            "cue": "tell",
+            "a": "would tell"
+          },
+          {
+            "s": "While the students ____ the ruins, they noticed an unusual carving.",
+            "cue": "explore",
+            "a": "were exploring"
+          },
+          {
+            "s": "The missing piece ____ found by another group yesterday.",
             "cue": "be",
             "a": "was"
-          },
-          {
-            "s": "Researchers ____ finds from a cupboard in a house.",
-            "cue": "describe",
-            "a": "described"
-          },
-          {
-            "s": "The cupboard also ____ 38 bronze coins.",
-            "cue": "hold",
-            "a": "held"
-          },
-          {
-            "s": "Archaeologists ____ the necklace was probably worn by a child.",
-            "cue": "believe",
-            "a": "believe"
-          },
-          {
-            "s": "Parents have always ____ for ways to protect their children.",
-            "cue": "look",
-            "a": "looked"
           }
         ]
       },
       "tfn": [
         {
-          "s": "Pompeii is in southern Italy.",
+          "s": "The material that buried Pompeii also helped preserve evidence of life there.",
           "a": "T",
-          "why": "The text says: \"Archaeologists working at Pompeii in southern Italy\""
+          "why": "The volcanic layers preserved traces of buildings and objects."
         },
         {
-          "s": "The exact owner of the house is known for certain.",
+          "s": "The inscriptions linking the house to Cornelius Maximus are still visible.",
           "a": "F",
-          "why": "The text says: \"so the identity of the people who lived there remains uncertain\""
+          "why": "The text states that they are no longer visible."
         },
         {
-          "s": "The necklace is now in a museum in Naples.",
+          "s": "The necklace contained at least 24 small charms.",
+          "a": "T",
+          "why": "The researchers identified at least 24 miniature charms."
+        },
+        {
+          "s": "The lead weights were manufactured in Pompeii.",
           "a": "N",
-          "why": "The text does not say where the necklace is kept now."
+          "why": "Their place of manufacture is not given."
         },
         {
-          "s": "The cupboard contained 38 bronze coins.",
-          "a": "T",
-          "why": "The text says: \"The cupboard also held 38 bronze coins\""
-        },
-        {
-          "s": "Archaeologists are completely sure the necklace belonged to a child.",
+          "s": "The researchers can confidently reconstruct everything that happened in the house before the eruption.",
           "a": "F",
-          "why": "The text says: \"Archaeologists believe it was probably worn by a child.\""
+          "why": "The text emphasises the limits of the available evidence."
         }
-      ]
+      ],
+      "pre": [
+        {
+          "t": "uncovered",
+          "d": "found something that had previously been hidden"
+        },
+        {
+          "t": "preserved",
+          "d": "protected something from damage or destruction over time"
+        },
+        {
+          "t": "associated with",
+          "d": "connected with a particular person or thing"
+        },
+        {
+          "t": "ointment",
+          "d": "a thick substance applied to the skin"
+        },
+        {
+          "t": "miniature",
+          "d": "much smaller than the usual size"
+        },
+        {
+          "t": "protective",
+          "d": "intended to keep someone safe from harm"
+        },
+        {
+          "t": "household",
+          "d": "people who live together in one home"
+        },
+        {
+          "t": "reconstruct",
+          "d": "to recreate something using the available evidence"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Academic descriptions often use fixed combinations to express evidence, connections and uncertainty.",
+        "items": [
+          {
+            "s": "The object bears a strong resemblance ____ a modern hairbrush.",
+            "a": "to"
+          },
+          {
+            "s": "The researchers are sceptical ____ the claim that it belonged to a ruler.",
+            "a": "about"
+          },
+          {
+            "s": "The display consists ____ twelve ancient objects.",
+            "a": "of"
+          },
+          {
+            "s": "Our explanation is based ____ the available evidence.",
+            "a": "on"
+          },
+          {
+            "s": "The researchers distinguished the original object ____ a modern copy.",
+            "a": "from"
+          }
+        ],
+        "extra": [
+          "at",
+          "during"
+        ]
+      }
     },
     "advanced": {
       "gap": {
         "items": [
           {
-            "s": "Pompeii was buried in AD 79, an event that ____ the town.",
-            "a": "devastated"
-          },
-          {
-            "s": "The facade of the house was first ____ in 1912.",
-            "a": "excavated"
-          },
-          {
-            "s": "Lead weights may indicate ____ activity within the household.",
-            "a": "commercial"
-          },
-          {
-            "s": "Cosmetics point towards personal ____.",
-            "a": "presentation"
-          },
-          {
-            "s": "Such interpretations remain ____.",
+            "s": "At this early stage, the researchers' explanation is ____ and could change with new evidence.",
             "a": "tentative"
           },
           {
-            "s": "We are left with ____ of individual lives rather than a finished story.",
-            "a": "fragments"
+            "s": "The earthquake ____ the coastal village, leaving most buildings badly damaged.",
+            "a": "devastated"
+          },
+          {
+            "s": "Personal diaries can ____ aspects of history that official documents overlook.",
+            "a": "illuminate"
+          },
+          {
+            "s": "Traditional history books sometimes ____ military achievements at the expense of ordinary experiences.",
+            "a": "privilege"
+          },
+          {
+            "s": "The remains looked ____ at first, but closer examination revealed something extraordinary.",
+            "a": "unremarkable"
+          },
+          {
+            "s": "The documentary makes a ____ case for preserving historic buildings, supported by convincing evidence.",
+            "a": "compelling"
           }
         ],
         "extra": [
-          "armour",
-          "sculptures"
+          "undermine",
+          "ornamental"
         ]
       },
-      "match": [
-        {
-          "t": "illuminate",
-          "d": "to make something clearer"
-        },
-        {
-          "t": "tentative",
-          "d": "not certain or final"
-        },
-        {
-          "t": "domestic",
-          "d": "connected with the home"
-        },
-        {
-          "t": "remote",
-          "d": "far away or distant"
-        }
-      ],
+      "match": [],
       "grammar": {
         "kind": "word",
         "items": [
           {
-            "s": "Archaeologists examined the ____ of a household cupboard.",
-            "cue": "REMAIN",
-            "a": "remains"
+            "s": "The careful ____ of ancient textiles requires specialist knowledge.",
+            "cue": "PRESERVE",
+            "a": "preservation"
           },
           {
-            "s": "The objects offer a vivid ____ that ancient people had practical concerns.",
-            "cue": "REMIND",
-            "a": "reminder"
+            "s": "The ____ of the damaged sculpture took several months.",
+            "cue": "RESTORE",
+            "a": "restoration"
           },
           {
-            "s": "The items illuminate the details of ordinary ____.",
-            "cue": "EXIST",
-            "a": "existence"
-          },
-          {
-            "s": "Domestic objects provide a more ____ perspective.",
-            "cue": "INTIMACY",
-            "a": "intimate"
-          },
-          {
-            "s": "The cupboard is a window into the past and a lesson in ____.",
+            "s": "The exact origin of the object remains a matter of considerable ____.",
             "cue": "CERTAIN",
             "a": "uncertainty"
+          },
+          {
+            "s": "The ____ of the site revealed several previously unknown rooms.",
+            "cue": "EXCAVATE",
+            "a": "excavation"
+          },
+          {
+            "s": "The findings challenged several long-established historical ____.",
+            "cue": "ASSUME",
+            "a": "assumptions"
           }
         ]
       },
       "tfn": [
         {
-          "s": "The facade of the house was first excavated in 1912.",
+          "s": "An ordinary household object can have considerable historical value without being especially rare or expensive.",
           "a": "T",
-          "why": "The text says: \"Its facade was first excavated in 1912\""
+          "why": "The article values everyday possessions for what they reveal about domestic life."
         },
         {
-          "s": "The inscriptions naming Cornelius Maximus are still clearly visible.",
+          "s": "The presence of cosmetics provides sufficient evidence to identify the gender of their owner.",
           "a": "F",
-          "why": "The text says: \"because of inscriptions that are no longer visible\""
+          "why": "The article explicitly warns against applying modern gender associations to ancient objects."
         },
         {
-          "s": "The necklace was made of gold.",
+          "s": "The suggestion that the necklace helped adults locate a child illustrates how objects may have served several purposes.",
+          "a": "T",
+          "why": "The necklace may have offered symbolic protection and practical assistance."
+        },
+        {
+          "s": "The researchers' interpretation of the necklace was influenced by comparisons with similar discoveries elsewhere in Italy.",
           "a": "N",
-          "why": "The text does not say what material the necklace was made of."
+          "why": "The article does not explain whether comparative archaeological evidence informed their interpretation."
         },
         {
-          "s": "The scholars' interpretations of the necklace are tentative.",
-          "a": "T",
-          "why": "The text says: \"Such interpretations remain tentative\""
-        },
-        {
-          "s": "We can know every thought of the people who owned the objects.",
+          "s": "The article suggests that archaeological uncertainty makes the study of individual lives historically worthless.",
           "a": "F",
-          "why": "The text says: \"it does not reveal every thought, relationship or event associated with an object\""
+          "why": "It presents incomplete personal stories as both meaningful and powerful."
         }
-      ]
+      ],
+      "pre": [
+        {
+          "t": "domestic",
+          "d": "relating to the home and family life"
+        },
+        {
+          "t": "facade",
+          "d": "the front exterior of a building"
+        },
+        {
+          "t": "vessel",
+          "d": "a container used for holding liquids or substances"
+        },
+        {
+          "t": "depictions",
+          "d": "visual representations of people, things or events"
+        },
+        {
+          "t": "divine",
+          "d": "relating to gods or other sacred beings"
+        },
+        {
+          "t": "intimate",
+          "d": "closely connected with private and personal experiences"
+        },
+        {
+          "t": "fragments",
+          "d": "small surviving pieces of something originally larger"
+        },
+        {
+          "t": "millennia",
+          "d": "periods lasting one thousand years each"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "These formal combinations are particularly useful when evaluating historical interpretations and evidence.",
+        "items": [
+          {
+            "s": "The object is indicative ____ sophisticated craftsmanship.",
+            "a": "of"
+          },
+          {
+            "s": "The original theory is incompatible ____ the latest findings.",
+            "a": "with"
+          },
+          {
+            "s": "Access to the excavation is contingent ____ favourable weather conditions.",
+            "a": "on"
+          },
+          {
+            "s": "The surviving fragments offer insights ____ ancient domestic practices.",
+            "a": "into"
+          },
+          {
+            "s": "The researchers attributed the damage ____ prolonged exposure to moisture.",
+            "a": "to"
+          }
+        ],
+        "extra": [
+          "among",
+          "during"
+        ]
+      }
     }
+  },
+  "speak": {
+    "title": "The Mystery Cupboard",
+    "phrases": [
+      "The first object in my imaginary cupboard is ...",
+      "It might have belonged to someone who ...",
+      "I'd guess that the owner was interested in ...",
+      "Another possible explanation is that ...",
+      "We can't be completely certain about that.",
+      "That's the conclusion I'm most confident about."
+    ]
   }
 }

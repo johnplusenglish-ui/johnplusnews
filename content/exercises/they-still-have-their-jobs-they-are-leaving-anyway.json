@@ -428,27 +428,27 @@
         {
           "s": "Sharma and Hsia both left their fields to study arts or humanities subjects.",
           "a": "T",
-          "why": "Sharma will study poetry and Hsia left for a master's in comparative literature."
+          "why": "Sharma left to study for \"a degree in poetry\", while Hsia pursued \"a master's in comparative literature\"."
         },
         {
           "s": "Amodei's 2025 forecast and the Economist's figures point the same way.",
           "a": "F",
-          "why": "He predicted half of entry-level jobs would go, but the Economist counts more jobs created than lost."
+          "why": "Amodei predicted substantial job losses, but the Economist reports \"roughly a million American jobs created by AI\" against 200,000 losses."
         },
         {
           "s": "The article states Sharma's salary at Anthropic.",
           "a": "N",
-          "why": "The text does not mention his pay."
+          "why": "The text discusses Sharma's resignation and future studies but gives no details about his salary."
         },
         {
           "s": "The article argues that Horvath's former colleagues kept their job titles even though their daily work had changed.",
           "a": "T",
-          "why": "It calls this \"a quiet substitution of one occupation for another behind an unchanged job title\"."
+          "why": "The writer describes the change as a substitution of occupations \"behind an unchanged job title\"."
         },
         {
           "s": "The article says workers are routinely consulted about how AI is introduced.",
           "a": "F",
-          "why": "The text says \"very few of the people doing the work are being asked which\"."
+          "why": "The writer says that \"very few of the people doing the work are being asked\" how the time saved should be used."
         }
       ],
       "pre": [

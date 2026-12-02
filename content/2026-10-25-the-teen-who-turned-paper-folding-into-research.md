@@ -1,4 +1,5 @@
 title: The Teen Who Turned Paper Folding into Research
+short-title: The Science of Folding
 date: 2026-10-25
 summary: A 17-year-old from Japan won a top science prize for studying how folded shapes move, starting from a ladybird's wing.
 tags: Science, Young people
@@ -10,6 +11,7 @@ image-alt: A young man studying a folded white paper model shaped like a wing, w
 image-credit-label: AI illustration
 source: Science News Explores, Katie Grace Carpenter, 2026 Regeneron ISEF winners | https://www.snexplores.org/article/2026-regeneron-isef-winners-origami
 source-date: 18 May 2026
+layout: lesson
 ---
 === Core ===
 

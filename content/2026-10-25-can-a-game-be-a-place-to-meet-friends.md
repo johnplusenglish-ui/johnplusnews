@@ -1,4 +1,5 @@
 title: Can a Game Be a Place to Meet Friends?
+short-title: Gaming and Friendship
 date: 2026-10-25
 summary: A US survey found that most teenage players play with other people, and almost half have made an online friend through a game. What does that tell us?
 tags: Technology, Relationships
@@ -12,6 +13,7 @@ source-2-date: 2024
 image: images/can-a-game-be-a-place-to-meet-friends-fda804.jpg
 image-alt: Two teenagers laughing at each other on a large yellow beanbag, each holding a game controller, against a plain purple background.
 image-credit-label: AI illustration
+layout: lesson
 ---
 === Core ===
 

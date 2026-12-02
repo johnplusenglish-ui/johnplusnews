@@ -428,27 +428,27 @@
         {
           "s": "The article calls for a return to the elaborate dinner party.",
           "a": "F",
-          "why": "The text says the opposite: \"What may need reviving is not the elaborate dinner party but the modest invitation.\""
+          "why": "The writer calls for \"the modest invitation, in place of the elaborate dinner party\"."
         },
         {
           "s": "Restaurants can be a fair choice of meeting place, especially for people with small homes.",
           "a": "T",
-          "why": "The text says: \"Restaurants can offer genuinely neutral ground, especially for people whose homes are small or shared.\""
+          "why": "The text says restaurants \"can offer genuinely neutral ground\" for people whose homes are small or shared."
         },
         {
           "s": "British people host friends at home less often than Americans do.",
           "a": "N",
-          "why": "Not stated. The text does not compare British and American hosting."
+          "why": "The text discusses American survey findings and international cultural differences but does not compare British and American hosting habits."
         },
         {
           "s": "The writer suggests that easy home entertainment makes company seem more costly by comparison.",
           "a": "T",
-          "why": "The text says convenience \"has quietly raised the relative cost of company\"."
+          "why": "The text says convenience has \"tipped the balance against company by raising its relative cost\"."
         },
         {
           "s": "The writer believes the survey proves that hosting has disappeared.",
           "a": "F",
-          "why": "The text says: \"Such figures do not prove that hosting has disappeared\"."
+          "why": "The writer explicitly says the figures \"do not prove that hosting has disappeared\"."
         }
       ],
       "pre": [

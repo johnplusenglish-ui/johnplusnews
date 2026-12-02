@@ -428,27 +428,27 @@
         {
           "s": "Public figures are better placed than private individuals to correct a fake quickly.",
           "a": "T",
-          "why": "Private individuals seldom have the contacts \"that allow a public figure to mount a rapid correction.\""
+          "why": "Private individuals seldom have the resources \"that allow a public figure to issue a prompt correction\"."
         },
         {
           "s": "The Danish proposal would send people who create deepfakes to prison.",
           "a": "N",
-          "why": "The text does not say what penalties the proposal would include."
+          "why": "The text explains the purpose of the proposed legislation but does not specify any penalties."
         },
         {
           "s": "A correction usually reaches everyone who saw the original fake.",
           "a": "F",
-          "why": "The impression survives in places \"where no correction ever reaches it.\""
+          "why": "The original impression survives in private groups and other places \"where no correction ever reaches it\"."
         },
         {
           "s": "The writer believes legal measures alone will be enough to deal with enforcement.",
           "a": "F",
-          "why": "Legal remedies \"may therefore need to be combined with better platform policies\" and a more sceptical public."
+          "why": "Legal remedies may need to \"be combined with better platform policies\" and greater public scepticism."
         },
         {
           "s": "A fake can go on doing harm after it has been shown to be false.",
           "a": "T",
-          "why": "\"Even once the falsehood has been exposed, the original impression often survives.\""
+          "why": "The text says \"Even once the falsehood has been exposed, the original impression often survives\"."
         }
       ],
       "pre": [

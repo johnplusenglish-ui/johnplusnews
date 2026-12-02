@@ -428,27 +428,27 @@
         {
           "s": "The designers see FirstDate as the opposite of a service that encourages users to keep browsing.",
           "a": "T",
-          "why": "Commercial platforms benefit when people keep returning, while FirstDate proposes \"a more limited selection\"."
+          "why": "The text describes FirstDate as a service that \"deliberately limits the incentive to keep browsing\"."
         },
         {
           "s": "The creators of FirstDate say its main purpose is to raise Singapore's birth rate.",
           "a": "F",
-          "why": "They are \"careful to sidestep that framing\" and describe it as a pilot to improve the experience of dating."
+          "why": "The creators describe FirstDate as a pilot \"aimed at improving the experience of dating\" rather than raising the birth rate."
         },
         {
           "s": "A decision on expanding the pilot is expected next year.",
           "a": "N",
-          "why": "Not stated. The text says only that there is \"no decision about expansion\"."
+          "why": "The text says there is \"no decision about expansion\" and gives no expected date for one."
         },
         {
           "s": "Official interest in couples' relationships in Singapore is not new.",
           "a": "T",
-          "why": "The text says efforts to encourage relationships \"have precedents stretching back decades\"."
+          "why": "The text says official efforts to encourage relationships \"have precedents stretching back decades\"."
         },
         {
           "s": "The writer believes a good algorithmic match would guarantee emotional warmth.",
           "a": "F",
-          "why": "The text says shared values \"cannot guarantee emotional warmth, good timing or a sense of humour\"."
+          "why": "The writer explains that shared values \"cannot guarantee emotional warmth, good timing or a sense of humour\"."
         }
       ],
       "pre": [

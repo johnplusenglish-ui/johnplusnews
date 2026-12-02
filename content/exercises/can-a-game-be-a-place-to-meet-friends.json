@@ -5,321 +5,480 @@
       "gap": {
         "items": [
           {
-            "s": "While you ____ for your friend, nobody talks about winning.",
-            "a": "wait"
+            "s": "We completed a ____ about our favourite after-school activities.",
+            "a": "survey"
           },
           {
-            "s": "Someone had called them an ____ name.",
-            "a": "offensive"
+            "s": "The main ____ I joined the club was to meet new people.",
+            "a": "reason"
           },
           {
-            "s": "A good team is patient with ____.",
+            "s": "The coach organised an easy training session for complete ____.",
             "a": "beginners"
           },
           {
-            "s": "Not every game group is ____ to new players.",
-            "a": "friendly"
+            "s": "We packed some ____ to eat during the long bus journey.",
+            "a": "snacks"
           },
           {
-            "s": "The numbers don't ____ that games help people make better friends.",
-            "a": "prove"
+            "s": "The school has clear rules about acceptable ____ in the classroom.",
+            "a": "behaviour"
+          },
+          {
+            "s": "Repeated unwanted messages can be a form of ____.",
+            "a": "harassment"
           }
         ],
         "extra": [
-          "harassment",
-          "join"
+          "room",
+          "evening"
         ]
       },
-      "match": [
-        {
-          "t": "harassment",
-          "d": "unkind and hostile behaviour towards someone"
-        },
-        {
-          "t": "beginners",
-          "d": "people who are new to something"
-        },
-        {
-          "t": "left out",
-          "d": "not included in what a group is doing"
-        },
-        {
-          "t": "survey",
-          "d": "a set of questions asked to many people"
-        }
-      ],
+      "match": [],
       "grammar": {
         "kind": "verb",
         "items": [
           {
-            "s": "Researchers ____ 1,423 teenagers about video games.",
-            "cue": "ask",
-            "a": "asked"
+            "s": "Our team ____ the match last Saturday.",
+            "cue": "win",
+            "a": "won"
           },
           {
-            "s": "47 out of 100 players say they have ____ a friend online.",
+            "s": "My friend ____ a funny story during yesterday's game.",
+            "cue": "tell",
+            "a": "told"
+          },
+          {
+            "s": "I ____ two new friends at the club last summer.",
             "cue": "make",
             "a": "made"
           },
           {
-            "s": "Does a good team ____ kind when it's losing?",
-            "cue": "stay",
-            "a": "stay"
+            "s": "The other players ____ for us at the moment.",
+            "cue": "wait",
+            "a": "are waiting"
           },
           {
-            "s": "Imagine it's Friday evening and your team ____ ready.",
-            "cue": "be",
-            "a": "is"
-          },
-          {
-            "s": "Many players say the other people ____ part of the reason they play.",
-            "cue": "be",
-            "a": "are"
+            "s": "Our captain always ____ everyone a chance to play.",
+            "cue": "give",
+            "a": "gives"
           }
         ]
       },
       "tfn": [
         {
-          "s": "The Pew survey asked teenagers in the United States.",
+          "s": "The survey involved American teenagers aged 13 to 17.",
           "a": "T",
-          "why": "The text says: \"The Pew Research Center, in the United States, asked 1,423 teenagers aged 13 to 17 about video games.\""
+          "why": "The text gives this country and age range."
         },
         {
-          "s": "Most players in the survey play only on their own.",
+          "s": "Most players play video games alone.",
           "a": "F",
-          "why": "The text says the opposite: \"Most players, about 89 out of 100, play with other people, either in the same room or online.\""
+          "why": "About 89 out of 100 players play with other people."
         },
         {
-          "s": "Almost half of the players say they have made an online friend through a game.",
+          "s": "Some players have made friends through games they both play.",
           "a": "T",
-          "why": "The text says: \"And 47 out of 100 players say they have made a friend online because of a game they both play.\""
+          "why": "Forty-seven out of 100 players reported doing this."
         },
         {
-          "s": "The survey also asked teenagers how many hours a week they play.",
+          "s": "The survey asked teenagers about their favourite video game characters.",
           "a": "N",
-          "why": "Not stated. The text does not say how long the teenagers play each week."
+          "why": "The text does not mention questions about favourite characters."
         },
         {
-          "s": "The numbers prove that games help people make better friends.",
+          "s": "The article proves that gaming creates better friendships.",
           "a": "F",
-          "why": "The text says the opposite: \"They don't prove that games help people make better friends.\""
+          "why": "The article explains that the survey cannot prove this."
         }
-      ]
+      ],
+      "pre": [
+        {
+          "t": "joined",
+          "d": "became part of a group or activity"
+        },
+        {
+          "t": "winning",
+          "d": "being more successful than the other competitors"
+        },
+        {
+          "t": "argue",
+          "d": "express disagreement with someone about something"
+        },
+        {
+          "t": "hostile",
+          "d": "very unfriendly or aggressive towards someone"
+        },
+        {
+          "t": "offensive",
+          "d": "likely to upset or insult people"
+        },
+        {
+          "t": "online",
+          "d": "connected to or using the internet"
+        },
+        {
+          "t": "left out",
+          "d": "not included in a group or activity"
+        },
+        {
+          "t": "prove",
+          "d": "show that something is definitely true"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "The preposition after a verb often depends on its meaning.",
+        "items": [
+          {
+            "s": "I apologised ____ interrupting the game.",
+            "a": "for"
+          },
+          {
+            "s": "We congratulated our teammates ____ their victory.",
+            "a": "on"
+          },
+          {
+            "s": "Nobody should laugh ____ someone who is still learning.",
+            "a": "at"
+          },
+          {
+            "s": "Everyone can take part ____ the next match.",
+            "a": "in"
+          },
+          {
+            "s": "She belongs ____ the school chess club.",
+            "a": "to"
+          }
+        ],
+        "extra": [
+          "above",
+          "beneath"
+        ]
+      }
     },
     "intermediate": {
       "gap": {
         "items": [
           {
-            "s": "The survey of teenagers was ____ out in autumn 2023.",
-            "a": "carried"
+            "s": "We waited in the hotel ____ until our rooms were ready.",
+            "a": "lobby"
           },
           {
-            "s": "Only about four in ten teenagers ____ themselves a gamer.",
-            "a": "call"
+            "s": "Getting exercise is one of the advantages of this outdoor ____.",
+            "a": "activity"
           },
           {
-            "s": "The figure for gamers was 68%, ____ with 29% for other players.",
-            "a": "compared"
+            "s": "The word 'beginner' is just a ____ and tells you little about someone's potential.",
+            "a": "label"
           },
           {
-            "s": "Most teenagers said ____ over video games is a problem for people their age.",
+            "s": "The school takes online ____ seriously and investigates repeated abusive messages.",
             "a": "harassment"
           },
           {
-            "s": "The survey can't ____ that games improve friendships.",
-            "a": "prove"
+            "s": "Our instructor gave us some useful ____ for improving our tennis serve.",
+            "a": "tips"
+          },
+          {
+            "s": "Working backstage at the school play was an unforgettable ____.",
+            "a": "experience"
           }
         ],
         "extra": [
-          "lobby",
-          "swapping"
+          "character",
+          "survey"
         ]
       },
-      "match": [
-        {
-          "t": "label",
-          "d": "a word used to describe what a person is"
-        },
-        {
-          "t": "compared with",
-          "d": "looked at together to see how they differ"
-        },
-        {
-          "t": "beginner",
-          "d": "someone who is new and still learning"
-        },
-        {
-          "t": "entirely",
-          "d": "completely, with nothing else included"
-        }
-      ],
+      "match": [],
       "grammar": {
         "kind": "verb",
         "items": [
           {
-            "s": "In May 2024, Pew ____ a survey of 1,423 teenagers.",
+            "s": "By the time I joined the game yesterday, everyone else ____ their characters.",
+            "cue": "choose",
+            "a": "had chosen"
+          },
+          {
+            "s": "My friends ____ online since four o'clock and they still haven't finished.",
+            "cue": "play",
+            "a": "have been playing"
+          },
+          {
+            "s": "The results of yesterday's competition ____ on the school website tomorrow morning.",
             "cue": "publish",
-            "a": "published"
+            "a": "will be published"
           },
           {
-            "s": "Among gamers, 68% had ____ an online friend through a game.",
-            "cue": "make",
-            "a": "made"
+            "s": "When the internet connection failed, we ____ the final match.",
+            "cue": "watch",
+            "a": "were watching"
           },
           {
-            "s": "A team that ____ for a beginner can turn a game into a place to meet.",
-            "cue": "wait",
-            "a": "waits"
-          },
-          {
-            "s": "Games ____ out to be a social activity for most players.",
-            "cue": "turn",
-            "a": "turned"
-          },
-          {
-            "s": "Is that a game, or a place to ____?",
-            "cue": "meet",
-            "a": "meet"
+            "s": "If our team had more members, we ____ a bigger competition.",
+            "cue": "organise",
+            "a": "would organise"
           }
         ]
       },
       "tfn": [
         {
-          "s": "The teenagers were asked about video games in the autumn of 2023.",
+          "s": "The survey was conducted before the year in which its findings were published.",
           "a": "T",
-          "why": "The text says: \"In May 2024, the Pew Research Center published a survey of 1,423 teenagers aged 13 to 17 in the United States, carried out in autumn 2023.\""
+          "why": "It was conducted in autumn 2023 and published in May 2024."
         },
         {
-          "s": "Nearly nine in ten players said they play with other people.",
-          "a": "T",
-          "why": "The text says: \"About nine in ten (89%) said they play with other people, in person or online, and only 11% play entirely on their own.\""
-        },
-        {
-          "s": "Most players play entirely on their own.",
+          "s": "All teenagers who play video games describe themselves as gamers.",
           "a": "F",
-          "why": "The text says the opposite: \"About nine in ten (89%) said they play with other people, in person or online, and only 11% play entirely on their own.\""
+          "why": "Another 45% of teenagers play games but do not identify as gamers."
         },
         {
-          "s": "Players who call themselves gamers were more likely to have made an online friend through a game.",
+          "s": "Less than half of all teenagers surveyed had made a friend online through gaming.",
           "a": "T",
-          "why": "The text says: \"Among players who call themselves gamers, 68% had made an online friend through a game, compared with 29% of players who don't use that label.\""
+          "why": "The figure for all teenagers in the survey was 40%."
         },
         {
-          "s": "The researchers asked teenagers to stop playing games for a week.",
+          "s": "The majority of players reported being called an offensive name.",
+          "a": "F",
+          "why": "The proportion reporting this experience was 41%."
+        },
+        {
+          "s": "Players who prefer sports games experience less harassment than those who prefer adventure games.",
           "a": "N",
-          "why": "Not stated. This version does not give this information."
+          "why": "The text does not compare experiences across different game genres."
         }
-      ]
+      ],
+      "pre": [
+        {
+          "t": "swapping",
+          "d": "giving things to someone and receiving others in return"
+        },
+        {
+          "t": "carried out",
+          "d": "performed or completed a planned piece of work"
+        },
+        {
+          "t": "entirely",
+          "d": "completely and without any exceptions"
+        },
+        {
+          "t": "in person",
+          "d": "physically present rather than communicating from a distance"
+        },
+        {
+          "t": "offensive",
+          "d": "likely to cause insult or upset"
+        },
+        {
+          "t": "compared with",
+          "d": "considered in relation to something else"
+        },
+        {
+          "t": "limits",
+          "d": "points beyond which something cannot extend"
+        },
+        {
+          "t": "introduce",
+          "d": "help someone become familiar with something new"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Learn the preposition that completes each verb or adjective combination.",
+        "items": [
+          {
+            "s": "Our group consists ____ six regular players.",
+            "a": "of"
+          },
+          {
+            "s": "The new player gradually adapted ____ the team's style.",
+            "a": "to"
+          },
+          {
+            "s": "Everyone benefited ____ the extra training session.",
+            "a": "from"
+          },
+          {
+            "s": "He insisted ____ following the rules of the competition.",
+            "a": "on"
+          },
+          {
+            "s": "The coach prevented arguments ____ making the rules clear.",
+            "a": "by"
+          }
+        ],
+        "extra": [
+          "beneath",
+          "throughout"
+        ]
+      }
     },
     "advanced": {
       "gap": {
         "items": [
           {
-            "s": "The headline 47% ____ a wide gap between the two groups of teenagers.",
-            "a": "hides"
+            "s": "Although their experiences were similar, their opinions differed ____.",
+            "a": "sharply"
           },
           {
-            "s": "Some people assume that friends made online are ____ than friends made at school.",
+            "s": "The two photographs appeared almost ____ until we examined the background.",
+            "a": "identical"
+          },
+          {
+            "s": "The second film was entertaining, but its characters were much ____ and less complex.",
             "a": "shallower"
           },
           {
-            "s": "The survey records that a friendship began, not how ____ it became.",
-            "a": "close"
+            "s": "The teacher ____ the discussion with an unexpected question.",
+            "a": "interrupted"
           },
           {
-            "s": "For many players, the game is the reason to log on, and the ____ is the reason to stay.",
-            "a": "company"
+            "s": "The school's computer system ____ every attempt to log in.",
+            "a": "records"
           },
           {
-            "s": "A team that waits for a beginner is different from one where every mistake is ____.",
+            "s": "The footballer was ____ for deliberately breaking the rules.",
             "a": "punished"
           }
         ],
         "extra": [
-          "equally",
-          "travel"
+          "counted",
+          "surveyed"
         ]
       },
-      "match": [
-        {
-          "t": "headline figures",
-          "d": "the main numbers a report puts first"
-        },
-        {
-          "t": "identical",
-          "d": "exactly the same as something else"
-        },
-        {
-          "t": "tempting",
-          "d": "attractive, so that you want to do it"
-        },
-        {
-          "t": "log on",
-          "d": "start using an online game or system"
-        }
-      ],
+      "match": [],
       "grammar": {
         "kind": "word",
         "items": [
           {
-            "s": "It would be a mistake to make the ____ that online friendships are worse than ones formed in person.",
-            "cue": "ASSUME",
-            "a": "assumption"
+            "s": "The club aims to create an ____ environment in which beginners feel welcome.",
+            "cue": "INCLUDE",
+            "a": "inclusive"
           },
           {
-            "s": "Many ____ start with a shared activity.",
-            "cue": "FRIEND",
-            "a": "friendships"
+            "s": "The two players resolved their ____ without involving the rest of the team.",
+            "cue": "AGREE",
+            "a": "disagreement"
           },
           {
-            "s": "____ in some teams is a real risk.",
-            "cue": "HARASS",
-            "a": "harassment"
+            "s": "The captain's calm response helped reduce the growing ____ between the teams.",
+            "cue": "HOSTILE",
+            "a": "hostility"
           },
           {
-            "s": "There is a ____ to ask whether friendships that start in a game are as good as the ones that start at school.",
-            "cue": "TEMPT",
-            "a": "temptation"
+            "s": "Regular participation in group activities can provide a sense of ____.",
+            "cue": "BELONG",
+            "a": "belonging"
           },
           {
-            "s": "Behind the headline figures, experiences differ ____.",
-            "cue": "SHARP",
-            "a": "sharply"
+            "s": "The researchers questioned the ____ of drawing conclusions from such limited evidence.",
+            "cue": "VALID",
+            "a": "validity"
           }
         ]
       },
       "tfn": [
         {
-          "s": "The Pew survey was published in May 2024.",
+          "s": "The proportion of players making online friends conceals substantial differences associated with how teenagers identify themselves.",
           "a": "T",
-          "why": "The text says: \"The Pew Research Center, which published its survey in May 2024, gives that idea some numbers.\""
+          "why": "The overall figure combines self-described gamers and other players, whose reported experiences differ considerably."
         },
         {
-          "s": "The Pew survey included teenagers from six countries.",
+          "s": "The lower proportion of girls identifying as gamers means that most girls surveyed do not play video games.",
           "a": "F",
-          "why": "The text says the opposite: \"It asked 1,423 teenagers in the United States, aged 13 to 17, about their video-game habits in autumn 2023.\""
+          "why": "Playing games and identifying as a gamer are distinct; around three-quarters of girls play."
         },
         {
-          "s": "In the survey, 62% of boys and 17% of girls call themselves gamers.",
+          "s": "A game can function as an opportunity for social interaction independently of its competitive purpose.",
           "a": "T",
-          "why": "The text says: \"62% of boys call themselves gamers compared with 17% of girls\""
+          "why": "The article distinguishes the activity that brings people together from the company that encourages them to stay."
         },
         {
-          "s": "The survey shows that online friendships are shallower than school friendships.",
+          "s": "The research establishes that friendships originating online are less meaningful than friendships formed in person.",
           "a": "F",
-          "why": "The text says the opposite: \"It would be a mistake to assume that online friendships are shallower, and equally a mistake to assume they are identical to ones formed in person.\""
+          "why": "The survey records how friendships began, not their depth or quality."
         },
         {
-          "s": "Players in the survey said they prefer online friends to school friends.",
+          "s": "Groups that allow players to take regular breaks experience fewer incidents of harassment.",
           "a": "N",
-          "why": "Not stated. This version does not give this information."
+          "why": "The article suggests welcoming behaviour but provides no evidence comparing break policies and harassment rates."
+        }
+      ],
+      "pre": [
+        {
+          "t": "company",
+          "d": "the experience of being with other people"
         },
         {
-          "s": "The writer says the same idea applies to groups outside gaming, such as a drama club.",
-          "a": "T",
-          "why": "The text says: \"The same logic applies beyond games, to a football team, a drama club or a group chat.\""
+          "t": "headline figures",
+          "d": "the main statistics presented to the public"
+        },
+        {
+          "t": "label",
+          "d": "a term used to categorise a person"
+        },
+        {
+          "t": "harassment",
+          "d": "repeated unwanted behaviour that causes distress"
+        },
+        {
+          "t": "offensive",
+          "d": "likely to cause insult or serious upset"
+        },
+        {
+          "t": "assume",
+          "d": "accept something as true without sufficient evidence"
+        },
+        {
+          "t": "logic",
+          "d": "the reasoning that supports an idea or decision"
+        },
+        {
+          "t": "applies",
+          "d": "is relevant or appropriate in a situation"
         }
-      ]
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Advanced prepositional combinations help you express comparisons and evaluate evidence precisely.",
+        "items": [
+          {
+            "s": "The findings are consistent ____ the idea that gaming can be a social activity.",
+            "a": "with"
+          },
+          {
+            "s": "The two groups differ considerably ____ terms of experience.",
+            "a": "in"
+          },
+          {
+            "s": "A friendly atmosphere is conducive ____ cooperation.",
+            "a": "to"
+          },
+          {
+            "s": "We should refrain ____ drawing conclusions about friendship quality.",
+            "a": "from"
+          },
+          {
+            "s": "The success of the group hinges ____ mutual respect.",
+            "a": "on"
+          }
+        ],
+        "extra": [
+          "among",
+          "beneath"
+        ]
+      }
     }
+  },
+  "speak": {
+    "title": "Welcome to the Team",
+    "phrases": [
+      "We're going to create a team where everyone feels welcome.",
+      "If you're new, don't worry about making mistakes.",
+      "We'd like everyone to follow this rule.",
+      "It's important that nobody gets left out.",
+      "If you need a break, that's absolutely fine.",
+      "We've chosen these three rules because ..."
+    ]
   }
 }

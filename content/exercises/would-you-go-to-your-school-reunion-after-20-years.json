@@ -428,27 +428,27 @@
         {
           "s": "Mike's apology ended up adding to the difficulties of the person he was apologising to.",
           "a": "T",
-          "why": "The text says his attempt to clear his conscience \"had inadvertently placed another burden on someone already wronged.\""
+          "why": "Mike recognised that his apology had \"inadvertently placed another burden on someone who had already been wronged\"."
         },
         {
           "s": "According to the article, the most valuable result of a reunion is a renewed friendship.",
           "a": "F",
-          "why": "The text says the most valuable outcome \"may be neither forgiveness nor renewed friendship, but a more generous understanding.\""
+          "why": "The writer suggests that understanding who people have become \"may be more valuable than forgiveness or renewed friendship\"."
         },
         {
           "s": "Mike's old classmates knew about his plan to apologise before the reunion.",
           "a": "N",
-          "why": "Not stated. The text never says who knew about his plan."
+          "why": "The text describes Mike's intention to apologise but does not say whether his classmates knew about it beforehand."
         },
         {
           "s": "The article suggests that classmates can bond as adults partly because they no longer feel pressure to impress each other.",
           "a": "T",
-          "why": "The text says they may find common ground \"now that they no longer need to perform for a teenage audience.\""
+          "why": "Former classmates may discover common ground because \"they no longer need to perform for a teenage audience\"."
         },
         {
           "s": "The article argues that social media gives people a more honest picture of their classmates than a reunion can.",
           "a": "F",
-          "why": "The text says \"an edited feed is not the same as a sustained conversation\" and that a reunion \"offers the possibility of a more honest encounter.\""
+          "why": "Unlike an edited social media feed, a reunion offers \"the possibility of a more honest encounter\"."
         }
       ],
       "pre": [

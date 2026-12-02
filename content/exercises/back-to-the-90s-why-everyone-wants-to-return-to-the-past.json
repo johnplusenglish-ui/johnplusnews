@@ -428,27 +428,27 @@
         {
           "s": "The writer presents the taste for old objects as partly a reaction to digital habits, not only as a fashion cycle.",
           "a": "T",
-          "why": "The text says the interest \"combines that familiar cycle with a sharper reaction against digital convenience.\""
+          "why": "The text says the revival combines a familiar fashion cycle \"with a sharper reaction against digital convenience\"."
         },
         {
           "s": "The writer expects an old camera to fix the way technology competes for our attention.",
           "a": "F",
-          "why": "The text says: \"Choosing an old camera will not solve that problem.\""
+          "why": "The writer explicitly states that \"Choosing an old camera will not solve that problem\"."
         },
         {
           "s": "Most of the people who buy film cameras are under twenty-five.",
           "a": "N",
-          "why": "Not stated. The text gives no ages or figures for buyers."
+          "why": "The text discusses young people's interest in film cameras but gives no specific ages or proportions of buyers."
         },
         {
           "s": "Some of the issues debated today were already being explored in 1990s art.",
           "a": "T",
-          "why": "The text says artists explored questions that \"remain urgent today\" and that some present-day tensions \"were already visible.\""
+          "why": "The text says artists and photographers explored \"questions of class, identity, race and representation that remain urgent today\"."
         },
         {
           "s": "The exhibition treats the 1990s as a period of simple optimism.",
           "a": "F",
-          "why": "The text says it revisits the decade \"as a contested cultural moment\" and complicates the idea of an innocent period."
+          "why": "The exhibition encourages visitors to reconsider the decade \"as a contested cultural moment\" rather than an innocent period."
         }
       ],
       "pre": [

@@ -428,27 +428,27 @@
         {
           "s": "Both the holidaymakers reported from Glencoe and the visitors to Norway are described as being motivated partly by cooler weather.",
           "a": "T",
-          "why": "The Glencoe holidaymakers sought relief from heat, and one in five Norway visitors named cooler weather."
+          "why": "Glencoe holidaymakers were \"seeking relief from heat further south\", while some visitors to Norway \"cited cooler summer weather as a reason for their trip\"."
         },
         {
           "s": "The writer treats a rise in online searches as firm proof that holiday habits have changed.",
           "a": "F",
-          "why": "The text says a spike in searches \"may reflect curiosity rather than a lasting change\"."
+          "why": "The writer says that a rise in searches \"may indicate curiosity without signalling a lasting change in behaviour\"."
         },
         {
           "s": "Most visitors to Lofoten travel there by car.",
           "a": "N",
-          "why": "Not stated. The text mentions congested roads but gives no travel figures."
+          "why": "The text mentions \"congested roads, overflowing parking areas\" but gives no figures for how visitors travel to Lofoten."
         },
         {
           "s": "The writer believes that spreading trips across the year would be enough on its own to solve overcrowding.",
           "a": "F",
-          "why": "The text says this \"requires planning, infrastructure and an honest account of environmental costs\"."
+          "why": "The writer says that spreading trips also \"requires planning, infrastructure and a candid assessment of environmental costs\"."
         },
         {
           "s": "The text suggests that cost could put some travellers off Scandinavia.",
           "a": "T",
-          "why": "The text says \"Scandinavia can also be expensive\" and that decisions depend on affordability."
+          "why": "The writer notes that travel decisions depend partly on affordability and that \"Scandinavia can also be costly\"."
         }
       ],
       "pre": [

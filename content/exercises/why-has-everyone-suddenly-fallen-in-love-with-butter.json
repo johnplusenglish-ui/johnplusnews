@@ -428,27 +428,27 @@
         {
           "s": "The writer suggests that butter's return owes more to food culture than to any change in nutritional guidance.",
           "a": "T",
-          "why": "The text says the enthusiasm \"does not erase those concerns\" but highlights \"the difference between nutritional guidance and food culture\"."
+          "why": "The text says the enthusiasm \"does not erase those concerns\" about saturated fat and distinguishes nutritional guidance from food culture."
         },
         {
           "s": "Most of the customers at Le Butter are tourists.",
           "a": "N",
-          "why": "Not stated. The text mentions tourists stocking up but gives no breakdown of customers."
+          "why": "The text mentions \"tourists stocking up\" but does not establish what proportion of the shop's customers are tourists."
         },
         {
           "s": "The writer treats packaging as irrelevant to the appeal of small luxuries.",
           "a": "F",
-          "why": "The text says social media helps small pleasures catch on \"when producers package them with the visual care\" of jewellery or cosmetics."
+          "why": "Small luxuries become popular when \"producers package them with the visual care ordinarily associated with jewellery\"."
         },
         {
           "s": "Butter's unhealthy reputation in recent decades came from nutritional concerns, not from chefs disliking it.",
           "a": "T",
-          "why": "The text says saturated fat gave butter an unhealthy reputation, while \"Chefs have long valued butter\"."
+          "why": "Concerns about saturated fat harmed butter's reputation, while \"Chefs have long valued butter for its richness and versatility\"."
         },
         {
           "s": "Butter sales in Paris have doubled since the shop opened.",
           "a": "N",
-          "why": "Not stated. The text gives no sales figures."
+          "why": "The text describes butter's popularity and queues outside the shop but gives no sales figures for Paris."
         }
       ],
       "pre": [

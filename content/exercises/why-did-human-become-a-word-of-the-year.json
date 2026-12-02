@@ -5,324 +5,480 @@
       "gap": {
         "items": [
           {
-            "s": "Cambridge chose a word that almost every English ____ already knows.",
-            "a": "learner"
+            "s": "Words like 'mate' and 'cool' are examples of informal ____.",
+            "a": "slang"
           },
           {
-            "s": "Cambridge announced the choice on 18 ____ 2026.",
-            "a": "November"
+            "s": "Art lessons give students opportunities to develop their ____ and produce original work.",
+            "a": "creativity"
           },
           {
-            "s": "Computers can now write stories, answer questions, create pictures and hold ____.",
-            "a": "conversations"
+            "s": "Happiness, sadness and anger are all human ____.",
+            "a": "emotions"
           },
           {
-            "s": "Someone might say that a mistake was a human ____.",
-            "a": "error"
+            "s": "The teacher asked everyone to write a short ____ about their favourite book.",
+            "a": "essay"
           },
           {
-            "s": "A message written by a friend may ____ more because someone took the time to write it.",
-            "a": "matter"
+            "s": "Learning to play an instrument requires time, patience and ____.",
+            "a": "effort"
+          },
+          {
+            "s": "Good comedians often use ____ to make difficult subjects easier to discuss.",
+            "a": "humour"
           }
         ],
         "extra": [
-          "robots",
-          "invent"
+          "conversations",
+          "industries"
         ]
       },
-      "match": [
-        {
-          "t": "slang",
-          "d": "very informal words used by a group of people"
-        },
-        {
-          "t": "creativity",
-          "d": "the ability to make new and original things"
-        },
-        {
-          "t": "emotions",
-          "d": "strong feelings such as joy or anger"
-        },
-        {
-          "t": "personal",
-          "d": "belonging to one person, not to everyone"
-        }
-      ],
+      "match": [],
       "grammar": {
         "kind": "verb",
         "items": [
           {
-            "s": "In 2026, the Cambridge Dictionary ____ a surprising choice.",
-            "cue": "make",
-            "a": "made"
+            "s": "Our teacher ____ us an interesting question yesterday.",
+            "cue": "ask",
+            "a": "asked"
           },
           {
-            "s": "Cambridge ____ the choice on 18 November 2026.",
-            "cue": "announce",
-            "a": "announced"
-          },
-          {
-            "s": "Computers can now ____ stories.",
+            "s": "My friend ____ a short story for the school magazine last week.",
             "cue": "write",
-            "a": "write"
+            "a": "wrote"
           },
           {
-            "s": "These questions ____ more common in classrooms.",
-            "cue": "become",
-            "a": "are becoming"
+            "s": "The school library usually ____ at nine.",
+            "cue": "open",
+            "a": "opens"
           },
           {
-            "s": "Choosing human does not ____ that all AI is bad.",
-            "cue": "mean",
-            "a": "mean"
+            "s": "We ____ a picture of the entire class yesterday.",
+            "cue": "take",
+            "a": "took"
+          },
+          {
+            "s": "Look! Ella ____ a picture on her tablet.",
+            "cue": "draw",
+            "a": "is drawing"
           }
         ]
       },
       "tfn": [
         {
-          "s": "The Word of the Year is a word that most English learners already know.",
+          "s": "Cambridge Dictionary chose a familiar English word in 2026.",
           "a": "T",
-          "why": "The text says: \"It was a word almost every English learner already knows: human.\""
+          "why": "Its Word of the Year was human."
         },
         {
-          "s": "Cambridge said the word became important because of climate change.",
+          "s": "Cambridge announced its choice in October.",
           "a": "F",
-          "why": "The text says: \"The dictionary said the word had become especially important because of the rapid growth of artificial intelligence.\""
+          "why": "The announcement was made on 18 November 2026."
         },
         {
-          "s": "Other dictionaries chose the same word.",
+          "s": "The development of artificial intelligence influenced the choice.",
+          "a": "T",
+          "why": "Cambridge connected the word's importance to the rapid growth of AI."
+        },
+        {
+          "s": "Cambridge considered the word robot before choosing human.",
           "a": "N",
-          "why": "The text does not say which words other dictionaries chose."
+          "why": "The text does not mention the other words Cambridge considered."
         },
         {
-          "s": "Choosing human does not mean that all AI is bad.",
-          "a": "T",
-          "why": "The text says: \"Choosing human as a word of the year does not mean that all AI is bad.\""
-        },
-        {
-          "s": "Machines cannot translate text.",
+          "s": "The article argues that AI has no useful applications.",
           "a": "F",
-          "why": "The text says: \"They can translate text, explain difficult subjects and help people who need extra support.\""
+          "why": "It gives examples of useful applications, including translation and educational support."
         }
-      ]
+      ],
+      "pre": [
+        {
+          "t": "reflect",
+          "d": "show what something is like or represents"
+        },
+        {
+          "t": "announced",
+          "d": "made information publicly known for the first time"
+        },
+        {
+          "t": "rapid",
+          "d": "happening or developing very quickly"
+        },
+        {
+          "t": "artificial intelligence",
+          "d": "computer technology that performs tasks requiring human thinking"
+        },
+        {
+          "t": "familiar",
+          "d": "easy to recognise because you know it"
+        },
+        {
+          "t": "qualities",
+          "d": "features or characteristics that someone or something has"
+        },
+        {
+          "t": "version",
+          "d": "a particular form of something that has changed"
+        },
+        {
+          "t": "imagination",
+          "d": "the ability to invent ideas or mental pictures"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Adjectives such as different and good often need specific prepositions.",
+        "items": [
+          {
+            "s": "This drawing is completely different ____ the original.",
+            "a": "from"
+          },
+          {
+            "s": "She's very good ____ writing short stories.",
+            "a": "at"
+          },
+          {
+            "s": "The students are proud ____ their finished projects.",
+            "a": "of"
+          },
+          {
+            "s": "Our teacher is interested ____ new educational technology.",
+            "a": "in"
+          },
+          {
+            "s": "This dictionary is useful ____ beginner learners.",
+            "a": "for"
+          }
+        ],
+        "extra": [
+          "beneath",
+          "against"
+        ]
+      }
     },
     "intermediate": {
       "gap": {
         "items": [
           {
-            "s": "The winning word was one that even beginner learners are likely to ____.",
-            "a": "recognise"
+            "s": "The artist's signature helped experts establish the ____ of the painting.",
+            "a": "authenticity"
           },
           {
-            "s": "Computer systems can produce convincing text, images and ____.",
-            "a": "voices"
+            "s": "The young actor gave a ____ performance that made the audience believe every word.",
+            "a": "convincing"
           },
           {
-            "s": "A message can feel more meaningful because we know a ____ wrote it.",
-            "a": "friend"
+            "s": "There is an important ____ between memorising information and understanding it.",
+            "a": "distinction"
           },
           {
-            "s": "A teacher may struggle to tell whether work shows a student's ____.",
-            "a": "understanding"
+            "s": "Our history teacher gave us a written ____ to complete by Friday.",
+            "a": "assignment"
           },
           {
-            "s": "AI can support people with ____.",
-            "a": "disabilities"
+            "s": "The computer can perform ____ tasks without getting bored.",
+            "a": "repetitive"
           },
           {
-            "s": "A handwritten card or an honest ____ might feel more special.",
-            "a": "conversation"
+            "s": "The actor practised ____ the character's accent before filming began.",
+            "a": "imitating"
           }
         ],
         "extra": [
-          "invention",
-          "exam"
+          "selection",
+          "fashionable"
         ]
       },
-      "match": [
-        {
-          "t": "authenticity",
-          "d": "the quality of being real and not fake"
-        },
-        {
-          "t": "convincing",
-          "d": "making you believe something is true or real"
-        },
-        {
-          "t": "repetitive",
-          "d": "done again and again in the same way"
-        },
-        {
-          "t": "imitating",
-          "d": "copying"
-        }
-      ],
+      "match": [],
       "grammar": {
         "kind": "verb",
         "items": [
           {
-            "s": "Cambridge ____ its Word of the Year for 2026 on 18 November.",
-            "cue": "announce",
-            "a": "announced"
+            "s": "By the time the competition closed, the students ____ their final drawings.",
+            "cue": "submit",
+            "a": "had submitted"
           },
           {
-            "s": "The word human ____ them describe the difference.",
-            "cue": "help",
-            "a": "helps"
+            "s": "Several new educational tools ____ by the school so far this year.",
+            "cue": "introduce",
+            "a": "have been introduced"
           },
           {
-            "s": "Students can ____ AI to check grammar.",
-            "cue": "use",
-            "a": "use"
+            "s": "At this time tomorrow, our class ____ the advantages of artificial intelligence.",
+            "cue": "discuss",
+            "a": "will be discussing"
           },
           {
-            "s": "Young people ____ these questions regularly.",
-            "cue": "face",
-            "a": "face"
+            "s": "If the instructions had been clearer, we ____ the task correctly.",
+            "cue": "complete",
+            "a": "would have completed|could have completed"
           },
           {
-            "s": "A teacher may ____ to tell whether a piece of work shows understanding.",
-            "cue": "struggle",
-            "a": "struggle"
+            "s": "When the teacher arrived, the students ____ their presentations.",
+            "cue": "prepare",
+            "a": "were preparing"
           }
         ]
       },
       "tfn": [
         {
-          "s": "Beginner learners of English are likely to know the word human.",
+          "s": "Cambridge's choice reflects renewed interest in human creativity and connection.",
           "a": "T",
-          "why": "The text says: \"one that even beginner learners of English are likely to recognise\""
+          "why": "The dictionary connected its decision to discussions about these qualities in the age of AI."
         },
         {
-          "s": "The word human only has a biological meaning.",
+          "s": "The word human refers exclusively to membership of our species.",
           "a": "F",
-          "why": "The text says: \"The word also carries more meaning than simply belonging to our species.\""
+          "why": "It also expresses ideas about emotions, mistakes and personal connection."
         },
         {
-          "s": "AI tools help students in every situation.",
-          "a": "F",
-          "why": "The text says: \"The same tool can help in one situation and create serious problems in another.\""
+          "s": "AI can make it difficult for teachers to assess a student's actual understanding.",
+          "a": "T",
+          "why": "A completed assignment may not demonstrate the student's own knowledge if AI produced it."
         },
         {
-          "s": "Cambridge also named a runner-up word.",
+          "s": "Cambridge consulted secondary school teachers before announcing its choice.",
           "a": "N",
-          "why": "The text does not say whether Cambridge named a runner-up word."
+          "why": "The text does not describe who was consulted during the selection process."
         },
         {
-          "s": "Using technology can still leave someone's work valuable.",
-          "a": "T",
-          "why": "The text says: \"using technology does not automatically make someone's work less valuable\""
+          "s": "The author believes using AI automatically reduces the value of someone's work.",
+          "a": "F",
+          "why": "The article explicitly rejects this assumption."
         }
-      ]
+      ],
+      "pre": [
+        {
+          "t": "debate",
+          "d": "a discussion involving different opinions about a subject"
+        },
+        {
+          "t": "renewed",
+          "d": "made stronger or brought back after a period"
+        },
+        {
+          "t": "appreciation",
+          "d": "recognition of the importance or value of something"
+        },
+        {
+          "t": "generated",
+          "d": "created or produced by a particular process"
+        },
+        {
+          "t": "species",
+          "d": "a group of living things sharing particular characteristics"
+        },
+        {
+          "t": "precisely",
+          "d": "exactly or specifically for the reason mentioned"
+        },
+        {
+          "t": "genuine",
+          "d": "real and sincere rather than artificial or false"
+        },
+        {
+          "t": "unmistakably",
+          "d": "in a way that cannot easily be misunderstood"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Nouns as well as verbs and adjectives can have dependent prepositions.",
+        "items": [
+          {
+            "s": "The students have access ____ several digital learning tools.",
+            "a": "to"
+          },
+          {
+            "s": "Our teacher insists ____ original work.",
+            "a": "on"
+          },
+          {
+            "s": "The project resulted ____ a fascinating classroom discussion.",
+            "a": "in"
+          },
+          {
+            "s": "The new activity is consistent ____ the course objectives.",
+            "a": "with"
+          },
+          {
+            "s": "The exhibition is independent ____ commercial sponsorship.",
+            "a": "of"
+          }
+        ],
+        "extra": [
+          "beneath",
+          "throughout"
+        ]
+      }
     },
     "advanced": {
       "gap": {
         "items": [
           {
-            "s": "Cambridge chose one of the most ____ words in the English language.",
-            "a": "familiar"
+            "s": "Digital filters can ____ the boundary between photography and illustration.",
+            "a": "blur"
           },
           {
-            "s": "In that context, human is not merely a biological ____.",
-            "a": "label"
+            "s": "Some young birds can ____ the calls of other species with surprising accuracy.",
+            "a": "imitate"
           },
           {
-            "s": "Machines can produce increasingly polished ____ without sharing the experiences behind them.",
-            "a": "results"
+            "s": "The educational benefits of the project clearly ____ the minor inconvenience of changing the timetable.",
+            "a": "outweigh"
           },
           {
-            "s": "AI can provide meaningful ____, particularly to people facing barriers.",
-            "a": "assistance"
+            "s": "Presenting every technological development as either good or bad is a ____ approach.",
+            "a": "simplistic"
           },
           {
-            "s": "Writers, musicians and artists have always used technologies to develop their ____.",
-            "a": "ideas"
+            "s": "Giving students control over their own learning can strengthen their sense of ____.",
+            "a": "agency"
           },
           {
-            "s": "Cambridge's choice is therefore both ordinary and ____.",
+            "s": "The exhibition raises deliberately ____ questions that challenge conventional ideas about art.",
             "a": "provocative"
           }
         ],
         "extra": [
-          "ancient",
-          "predictable"
+          "polished",
+          "assistance"
         ]
       },
-      "match": [
-        {
-          "t": "authenticity",
-          "d": "the quality of being real and not fake"
-        },
-        {
-          "t": "blur",
-          "d": "to make the line between two things less clear"
-        },
-        {
-          "t": "agency",
-          "d": "the ability to make your own choices and act on them"
-        },
-        {
-          "t": "simplistic",
-          "d": "too simple, ignoring important details"
-        }
-      ],
+      "match": [],
       "grammar": {
         "kind": "word",
         "items": [
           {
-            "s": "It is an increasingly urgent and ____ significant question.",
-            "cue": "CULTURE",
-            "a": "culturally"
+            "s": "The director deliberately included minor ____ to make the scene feel more natural.",
+            "cue": "PERFECT",
+            "a": "imperfections"
           },
           {
-            "s": "There is a danger in turning the discussion into a ____ battle.",
-            "cue": "SIMPLE",
-            "a": "simplistic"
-          },
-          {
-            "s": "Used thoughtfully, AI may make learning more ____.",
+            "s": "The school is working to improve the ____ of its digital resources.",
             "cue": "ACCESS",
-            "a": "accessible"
+            "a": "accessibility"
           },
           {
-            "s": "Perhaps imperfections, effort and personal history will become more ____.",
-            "cue": "VALUE",
-            "a": "valuable"
+            "s": "The competition rewards originality and ____ rather than technical skill alone.",
+            "cue": "CREATE",
+            "a": "creativity"
           },
           {
-            "s": "Some qualities cannot be ____ by speed or technical polish alone.",
-            "cue": "MEASURE",
-            "a": "measured"
+            "s": "The teacher encouraged greater ____ among quieter members of the group.",
+            "cue": "PARTICIPATE",
+            "a": "participation"
+          },
+          {
+            "s": "The museum questioned the ____ of the painting after discovering unusual materials.",
+            "cue": "AUTHENTIC",
+            "a": "authenticity"
           }
         ]
       },
       "tfn": [
         {
-          "s": "Cambridge chose a very familiar word rather than new slang.",
+          "s": "The increasing capabilities of AI have made the cultural meaning of a familiar word more complex.",
           "a": "T",
-          "why": "The text says: \"Instead of choosing a fresh piece of internet slang, it selected human, one of the most familiar words in the English language.\""
+          "why": "The distinction between human and machine production has become harder to establish."
         },
         {
-          "s": "In the text, human is only a biological label.",
+          "s": "The author treats technical perfection as an essential feature of human expression.",
           "a": "F",
-          "why": "The text says: \"human is not merely a biological label\""
+          "why": "Human expression is associated with emotional honesty, personal experience and even imperfections."
         },
         {
-          "s": "Creators must decide whether efficiency is worth more than personal effort.",
+          "s": "The value of an AI tool may depend on whether it supports or removes opportunities for meaningful human involvement.",
           "a": "T",
-          "why": "The text says: \"creators must decide whether efficiency outweighs the value of personal effort\""
+          "why": "The article distinguishes technology that extends human agency from technology that replaces participation."
         },
         {
-          "s": "Writers have never used technology to develop ideas.",
-          "a": "F",
-          "why": "The text says: \"writers, musicians and artists have always used technologies to develop their ideas\""
-        },
-        {
-          "s": "Cambridge asked students to vote for the word.",
+          "s": "Cambridge's selection was influenced by a formal consultation with professional artists.",
           "a": "N",
-          "why": "The text does not say that Cambridge asked students to vote."
+          "why": "No such consultation is described."
+        },
+        {
+          "s": "The article assumes that technological assistance and authentic human creativity cannot coexist.",
+          "a": "F",
+          "why": "It acknowledges that creative people have always used tools and that AI may support their work."
         }
-      ]
+      ],
+      "pre": [
+        {
+          "t": "urgent",
+          "d": "requiring immediate attention because of its importance"
+        },
+        {
+          "t": "considerable",
+          "d": "large or significant in amount or degree"
+        },
+        {
+          "t": "merely",
+          "d": "only, without anything more important being suggested"
+        },
+        {
+          "t": "polished",
+          "d": "carefully refined to appear professional and accomplished"
+        },
+        {
+          "t": "tensions",
+          "d": "conflicts between competing ideas, demands or interests"
+        },
+        {
+          "t": "barriers",
+          "d": "obstacles that prevent people from achieving something"
+        },
+        {
+          "t": "preserve",
+          "d": "protect something so that it continues to exist"
+        },
+        {
+          "t": "identical",
+          "d": "exactly alike in every relevant detail"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Formal arguments frequently use fixed expressions to establish relationships between ideas.",
+        "items": [
+          {
+            "s": "The distinction is fundamental ____ understanding the ethical debate.",
+            "a": "to"
+          },
+          {
+            "s": "The argument is predicated ____ a narrow definition of creativity.",
+            "a": "on"
+          },
+          {
+            "s": "The proposal is incompatible ____ the school's assessment policy.",
+            "a": "with"
+          },
+          {
+            "s": "The essay is indicative ____ a sophisticated understanding of the subject.",
+            "a": "of"
+          },
+          {
+            "s": "The students are proficient ____ several forms of digital illustration.",
+            "a": "in"
+          }
+        ],
+        "extra": [
+          "beneath",
+          "alongside"
+        ]
+      }
     }
+  },
+  "speak": {
+    "title": "Human or AI?",
+    "phrases": [
+      "Let's discuss whether it matters who created this.",
+      "I'd argue that the personal effort makes it more meaningful.",
+      "If the result is identical, does it really matter?",
+      "We think AI could help without doing everything.",
+      "That's different from asking a computer to create the whole thing.",
+      "Our group's conclusion is that human involvement matters most when ..."
+    ]
   }
 }

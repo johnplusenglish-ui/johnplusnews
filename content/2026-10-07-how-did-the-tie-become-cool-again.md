@@ -1,4 +1,5 @@
 title: How Did the Tie Become Cool Again?
+short-title: The Tie Is Back
 date: 2026-10-07
 summary: One British shirt retailer says its tie sales jumped by 200% this summer, and some writers think young people are leading a return to smarter clothes. The figure comes from one company, so it is a clue, not proof.
 tags: Culture, Young people, Business
@@ -12,6 +13,7 @@ source-2-date: 5 October 2026
 image: images/how-did-the-tie-become-cool-again-2c64d9.jpg
 image-alt: A young man in a black work jacket and blue hoodie straightens a red and navy striped tie, framed from the chin to the belt on a sunny street.
 image-credit-label: AI illustration
+layout: lesson
 ---
 === Core ===
 

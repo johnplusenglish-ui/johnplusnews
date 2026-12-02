@@ -5,321 +5,480 @@
       "gap": {
         "items": [
           {
-            "s": "You can cover a hole with a bright ____.",
+            "s": "Our school organised a practical ____ where we learned to make paper decorations.",
+            "a": "workshop"
+          },
+          {
+            "s": "I covered the hole in my jacket with a colourful ____.",
             "a": "patch"
           },
           {
-            "s": "Hand-stitching means sewing with a needle and ____, with no machine.",
+            "s": "The dressmaker used a ____ to pull the thread through the material.",
+            "a": "needle"
+          },
+          {
+            "s": "We used a long piece of blue ____ to sew the two pieces of fabric together.",
             "a": "thread"
           },
           {
-            "s": "Visible mending means that you don't ____ a repair.",
-            "a": "hide"
+            "s": "Learning to cook and sew gives you useful everyday ____.",
+            "a": "skills"
           },
           {
-            "s": "The goal was to make less textile ____.",
-            "a": "waste"
-          },
-          {
-            "s": "____ means turning something old into something better or more useful.",
-            "a": "upcycling"
+            "s": "The main ____ of our recycling project is to throw away less rubbish.",
+            "a": "goal"
           }
         ],
         "extra": [
           "library",
-          "story"
+          "machine"
         ]
       },
-      "match": [
-        {
-          "t": "workshop",
-          "d": "a short class where people learn by doing"
-        },
-        {
-          "t": "needle",
-          "d": "a thin, pointed tool for sewing"
-        },
-        {
-          "t": "listing",
-          "d": "a short description of an event on a list"
-        },
-        {
-          "t": "textile",
-          "d": "cloth or fabric, such as cotton or wool"
-        }
-      ],
+      "match": [],
       "grammar": {
         "kind": "verb",
         "items": [
           {
-            "s": "The library ____ a workshop for teenagers aged 13 to 18.",
-            "cue": "advertise",
-            "a": "advertised"
+            "s": "My grandmother ____ me how to sew last summer.",
+            "cue": "teach",
+            "a": "taught"
           },
           {
-            "s": "The listing ____ that teenagers would learn three skills.",
-            "cue": "say",
-            "a": "said"
+            "s": "Yesterday, we ____ some old T-shirts to our art class.",
+            "cue": "bring",
+            "a": "brought"
           },
           {
-            "s": "People ____ asked to bring one small item.",
-            "cue": "be",
-            "a": "were"
+            "s": "My sister ____ a new bag from an old jacket last weekend.",
+            "cue": "make",
+            "a": "made"
           },
           {
-            "s": "Which choice ____ more like you?",
-            "cue": "feel",
-            "a": "feels"
+            "s": "Look! Our teacher ____ us how to repair a hole.",
+            "cue": "show",
+            "a": "is showing"
           },
           {
-            "s": "Some people ____ repairs to be invisible.",
-            "cue": "like",
-            "a": "like"
+            "s": "This shop usually ____ clothes made from recycled materials.",
+            "cue": "sell",
+            "a": "sells"
           }
         ]
       },
       "tfn": [
         {
-          "s": "The workshop was meant for young people between 13 and 18.",
+          "s": "The library advertised a workshop for teenagers aged 13 to 18.",
           "a": "T",
-          "why": "The text says: \"advertised a workshop for teenagers aged 13 to 18\""
+          "why": "This is the age range stated in the event listing."
         },
         {
-          "s": "The workshop was listed for 19 May 2026.",
+          "s": "Visible mending means making a repair impossible to see.",
           "a": "F",
-          "why": "The text says the opposite: \"It was listed for 19 April 2026\""
+          "why": "Visible mending makes the repair part of the design."
         },
         {
-          "s": "People were asked to bring one small item that needed repair.",
+          "s": "Teenagers were asked to bring a small item that needed repairing.",
           "a": "T",
-          "why": "The text says: \"People were asked to bring one small item that needed repair, no bigger than a hand.\""
+          "why": "The listing requested an item no bigger than a hand."
         },
         {
-          "s": "The listing says how many people came.",
-          "a": "F",
-          "why": "The text says the opposite: \"It doesn't tell us how many people came\""
-        },
-        {
-          "s": "Lucy Ornelas has taught for ten years.",
+          "s": "Twenty teenagers attended the workshop.",
           "a": "N",
-          "why": "Not stated. This version does not give this information."
+          "why": "The article does not report attendance figures."
+        },
+        {
+          "s": "Everyone prefers repairs that can be seen.",
+          "a": "F",
+          "why": "The text explains that some people prefer invisible repairs."
         }
-      ]
+      ],
+      "pre": [
+        {
+          "t": "advertised",
+          "d": "told the public about an event or service"
+        },
+        {
+          "t": "textile",
+          "d": "material used for making clothes and other objects"
+        },
+        {
+          "t": "visible",
+          "d": "able to be seen by people"
+        },
+        {
+          "t": "mending",
+          "d": "fixing something that has been damaged"
+        },
+        {
+          "t": "upcycling",
+          "d": "turning old things into something more useful"
+        },
+        {
+          "t": "waste",
+          "d": "things that are no longer wanted or used"
+        },
+        {
+          "t": "limited",
+          "d": "only available in a particular small amount"
+        },
+        {
+          "t": "invisible",
+          "d": "impossible or very difficult to see"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Use fixed preposition combinations to describe materials, choices and abilities.",
+        "items": [
+          {
+            "s": "This bag is made ____ cotton.",
+            "a": "of"
+          },
+          {
+            "s": "The colourful patch is different ____ the original material.",
+            "a": "from"
+          },
+          {
+            "s": "My brother is good ____ repairing old clothes.",
+            "a": "at"
+          },
+          {
+            "s": "These scissors are suitable ____ cutting fabric.",
+            "a": "for"
+          },
+          {
+            "s": "I'm pleased ____ the way my design turned out.",
+            "a": "with"
+          }
+        ],
+        "extra": [
+          "among",
+          "throughout"
+        ]
+      }
     },
     "intermediate": {
       "gap": {
         "items": [
           {
-            "s": "Teenagers could bring one textile item that needed ____.",
-            "a": "repair"
+            "s": "The storm caused considerable ____ to the roof of the school sports hall.",
+            "a": "damage"
           },
           {
-            "s": "Participants should bring an item no larger than the ____ of a hand.",
+            "s": "Hold the small stone in the ____ of your hand.",
             "a": "palm"
           },
           {
-            "s": "The stated goals were to ____ clothing and reduce textile waste.",
-            "a": "upcycle"
+            "s": "I have a whole ____ full of clothes that I rarely wear.",
+            "a": "wardrobe"
           },
           {
-            "s": "The listing credited the library's Youth Advisory Board ____, who helped plan programmes.",
-            "a": "interns"
+            "s": "The library offers educational ____ for young people throughout the summer.",
+            "a": "programmes"
           },
           {
-            "s": "A neat ____ stitch means that nothing happened.",
-            "a": "invisible"
+            "s": "The two friends have completely different ____ in music and rarely enjoy the same bands.",
+            "a": "taste"
+          },
+          {
+            "s": "There was a long ____ in the fabric where it had caught on a nail.",
+            "a": "tear"
           }
         ],
         "extra": [
-          "feature",
-          "workshop"
+          "listing",
+          "artist"
         ]
       },
-      "match": [
-        {
-          "t": "essential",
-          "d": "very important and needed"
-        },
-        {
-          "t": "upcycling",
-          "d": "changing an old object into something new or better"
-        },
-        {
-          "t": "textile",
-          "d": "cloth or fabric, such as cotton or wool"
-        },
-        {
-          "t": "visible mending",
-          "d": "a fix that is shown as part of the design"
-        }
-      ],
+      "match": [],
       "grammar": {
         "kind": "verb",
         "items": [
           {
-            "s": "The library ____ a workshop for ages 13 to 18.",
-            "cue": "advertise",
-            "a": "advertised"
-          },
-          {
-            "s": "Lucy Ornelas, a textile artist, ____ to lead the workshop.",
-            "cue": "be",
-            "a": "was"
-          },
-          {
-            "s": "They ____ encouraged to bring one textile item.",
-            "cue": "be",
-            "a": "were"
-          },
-          {
-            "s": "A bright patch ____ that the object has a history.",
-            "cue": "say",
-            "a": "says"
-          },
-          {
-            "s": "Mending ____ damage so that something works again.",
+            "s": "By the time the workshop ended, everyone ____ at least one item.",
             "cue": "repair",
-            "a": "repairs"
+            "a": "had repaired"
+          },
+          {
+            "s": "These bags ____ from old curtains at our workshop next Saturday.",
+            "cue": "make",
+            "a": "will be made"
+          },
+          {
+            "s": "She ____ the same jacket for three years and still wears it regularly.",
+            "cue": "have",
+            "a": "has had"
+          },
+          {
+            "s": "I ____ a patch onto my jeans when the needle broke.",
+            "cue": "sew",
+            "a": "was sewing"
+          },
+          {
+            "s": "If the hole were smaller, I ____ it with a single stitch.",
+            "cue": "hide",
+            "a": "would hide"
           }
         ]
       },
       "tfn": [
         {
-          "s": "The workshop was meant for young people from 13 to 18.",
+          "s": "Lucy Ornelas was scheduled to lead the library workshop.",
           "a": "T",
-          "why": "The text says: \"The San Francisco Public Library advertised a workshop for ages 13 to 18\""
+          "why": "The listing identified her as the textile artist who would lead it."
         },
         {
-          "s": "Participants were asked to bring a large item of clothing.",
+          "s": "Participants were expected to bring several large items of clothing.",
           "a": "F",
-          "why": "The text says the opposite: \"no larger than the palm of a hand\""
+          "why": "They were encouraged to bring one item no larger than the palm of a hand."
         },
         {
-          "s": "Mending can be invisible.",
+          "s": "Upcycling can involve changing the original purpose of an object.",
           "a": "T",
-          "why": "The text says: \"Mending repairs damage so that something works again, and it can be invisible.\""
+          "why": "The article gives the example of transforming a torn T-shirt into a bag."
         },
         {
-          "s": "The listing says how much waste the workshop saved.",
-          "a": "F",
-          "why": "The text says the opposite: \"it tells us what was advertised, not how many people attended, what they thought or how much waste they saved\""
-        },
-        {
-          "s": "Lucy Ornelas has her own clothing shop.",
+          "s": "The workshop participants reported that they preferred visible repairs.",
           "a": "N",
-          "why": "Not stated. This version does not give this information."
+          "why": "The listing provides no information about participants' opinions."
+        },
+        {
+          "s": "The article argues that invisible repairs are always a poor design choice.",
+          "a": "F",
+          "why": "It explicitly states that neither preference is wrong."
         }
-      ]
+      ],
+      "pre": [
+        {
+          "t": "essential",
+          "d": "extremely important or necessary for something"
+        },
+        {
+          "t": "textile",
+          "d": "woven or knitted material used to make things"
+        },
+        {
+          "t": "encouraged",
+          "d": "given support or motivation to do something"
+        },
+        {
+          "t": "credited",
+          "d": "publicly recognised someone's contribution to something"
+        },
+        {
+          "t": "interns",
+          "d": "people gaining practical experience in an organisation"
+        },
+        {
+          "t": "neat",
+          "d": "tidy and done with care"
+        },
+        {
+          "t": "embarrassing",
+          "d": "causing someone to feel uncomfortable or ashamed"
+        },
+        {
+          "t": "feature",
+          "d": "a noticeable or distinctive part of something"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "These combinations are useful when explaining changes, preferences and design decisions.",
+        "items": [
+          {
+            "s": "We transformed an old shirt ____ a shopping bag.",
+            "a": "into"
+          },
+          {
+            "s": "She opted ____ a bright yellow patch.",
+            "a": "for"
+          },
+          {
+            "s": "The design is based ____ a traditional pattern.",
+            "a": "on"
+          },
+          {
+            "s": "My brother specialises ____ making bags from recycled materials.",
+            "a": "in"
+          },
+          {
+            "s": "The new material protects the bag ____ rain.",
+            "a": "from"
+          }
+        ],
+        "extra": [
+          "among",
+          "throughout"
+        ]
+      }
     },
     "advanced": {
       "gap": {
         "items": [
           {
-            "s": "The ____'s assumptions do a lot of work here.",
-            "a": "viewer"
+            "s": "The concert was held in a ____ hall with only fifty seats and very simple decorations.",
+            "a": "modest"
           },
           {
-            "s": "Mending restores ____.",
-            "a": "function"
+            "s": "There was one fundamental ____ in the team's reasoning that made its conclusion unreliable.",
+            "a": "flaw"
           },
           {
-            "s": "Visible mending turns a flaw into a ____.",
-            "a": "decision"
+            "s": "The conservator carefully ____ damaged paintings to their original condition.",
+            "a": "restores"
           },
           {
-            "s": "A person with less money may find that others read the same repair as ____, not as a choice.",
-            "a": "necessity"
+            "s": "The exhibition ____ to visitors who appreciate unusual approaches to design.",
+            "a": "appeals"
           },
           {
-            "s": "But that taste isn't ____.",
+            "s": "We should question the ____ underlying our initial interpretation of the photograph.",
+            "a": "assumptions"
+          },
+          {
+            "s": "The instructor remained ____ throughout the debate and refused to support either side.",
             "a": "neutral"
           }
         ],
         "extra": [
-          "nonprofit",
-          "interns"
+          "noticeable",
+          "damaged"
         ]
       },
-      "match": [
-        {
-          "t": "flaw",
-          "d": "a small fault in something"
-        },
-        {
-          "t": "purpose",
-          "d": "the reason something is made or used"
-        },
-        {
-          "t": "advertised",
-          "d": "announced publicly to attract people"
-        },
-        {
-          "t": "assumptions",
-          "d": "things you believe without checking"
-        }
-      ],
+      "match": [],
       "grammar": {
         "kind": "word",
         "items": [
           {
-            "s": "To one person the patch looks ____.",
+            "s": "The artist's unusual use of recycled materials demonstrated remarkable ____.",
             "cue": "CREATE",
-            "a": "creative"
+            "a": "creativity"
           },
           {
-            "s": "The workshop teaches a ____ skill.",
-            "cue": "PRACTICE",
-            "a": "practical"
+            "s": "The exhibition challenges conventional ideas about the ____ of everyday objects.",
+            "cue": "VALUE",
+            "a": "value"
           },
           {
-            "s": "Repaired clothes are not ____.",
-            "cue": "EMBARRASS",
-            "a": "embarrassing"
+            "s": "The ____ of the original design was central to the restoration process.",
+            "cue": "PRESERVE",
+            "a": "preservation"
           },
           {
-            "s": "A repair can become the most ____ part of a bag.",
-            "cue": "NOTICE",
-            "a": "noticeable"
+            "s": "The two designs are identical in appearance but differ considerably in ____.",
+            "cue": "DURABLE",
+            "a": "durability"
           },
           {
-            "s": "Nor should we assume that ____ clothes are needed to take part.",
-            "cue": "EXPENSE",
-            "a": "expensive"
+            "s": "The project encouraged students to question the apparent ____ of replacing damaged objects.",
+            "cue": "NECESSARY",
+            "a": "necessity"
           }
         ]
       },
       "tfn": [
         {
-          "s": "The workshop was listed for Sunday 19 April 2026.",
+          "s": "Visible mending allows an object to retain its original function while acquiring a new visual identity.",
           "a": "T",
-          "why": "The text says: \"listed a workshop for ages 13 to 18 on Sunday 19 April 2026\""
+          "why": "Unlike some forms of upcycling, visible mending preserves the original purpose while deliberately displaying the repair."
         },
         {
-          "s": "Participants were told to bring any large item.",
+          "s": "The appearance of a repair alone is sufficient to determine why its owner chose it.",
           "a": "F",
-          "why": "The text says the opposite: \"no larger than the palm of a hand\""
+          "why": "The same repair may have different motivations, and observers may interpret it through their own assumptions."
         },
         {
-          "s": "Mending restores function.",
+          "s": "Learning repair techniques does not necessarily remove social judgements associated with wearing repaired clothes.",
           "a": "T",
-          "why": "The text says: \"Mending restores function.\""
+          "why": "The article distinguishes practical skills from the assumptions people make about those who use them."
         },
         {
-          "s": "People read a visible repair in the same way, whoever wears it.",
+          "s": "The library's listing provides evidence that the workshop achieved its environmental objectives.",
           "a": "F",
-          "why": "The text says the opposite: \"When a person who can easily afford new clothes wears a visible repair, it can read as a choice. When a person with less money wears the same repair, others may read it as necessity.\""
+          "why": "The listing states intended objectives but does not measure outcomes."
         },
         {
-          "s": "The workshop was fully booked.",
+          "s": "Teenagers who attended the workshop subsequently became less likely to buy new clothes.",
           "a": "N",
-          "why": "Not stated. This version does not give this information."
+          "why": "There is no follow-up evidence about participants' later behaviour."
+        }
+      ],
+      "pre": [
+        {
+          "t": "occasion",
+          "d": "an event or circumstance providing a particular opportunity"
         },
         {
-          "s": "The listing mentions interns who planned programmes for young people.",
-          "a": "T",
-          "why": "The text says: \"It also mentions the library's Youth Advisory Board interns, who had spent the school year planning programmes for young people.\""
+          "t": "instructor",
+          "d": "someone who teaches a practical subject or skill"
+        },
+        {
+          "t": "nonprofit",
+          "d": "an organisation not established to generate private profit"
+        },
+        {
+          "t": "participants",
+          "d": "people who take part in an activity"
+        },
+        {
+          "t": "unpacking",
+          "d": "examining something carefully to reveal its different meanings"
+        },
+        {
+          "t": "function",
+          "d": "the practical purpose served by something"
+        },
+        {
+          "t": "status",
+          "d": "the importance or position given to something"
+        },
+        {
+          "t": "upcycling",
+          "d": "turning old items into something new and better"
         }
-      ]
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "These fixed combinations are useful when discussing interpretations and social assumptions.",
+        "items": [
+          {
+            "s": "A preference for visible repairs is not indicative ____ someone's circumstances.",
+            "a": "of"
+          },
+          {
+            "s": "Our interpretation is contingent ____ the context.",
+            "a": "on"
+          },
+          {
+            "s": "The designer's approach is conducive ____ creative experimentation.",
+            "a": "to"
+          },
+          {
+            "s": "The same design can be imbued ____ different meanings.",
+            "a": "with"
+          },
+          {
+            "s": "The practical value of an object is distinct ____ its visual appeal.",
+            "a": "from"
+          }
+        ],
+        "extra": [
+          "beneath",
+          "throughout"
+        ]
+      }
     }
+  },
+  "speak": {
+    "title": "Redesign a Damaged Bag",
+    "phrases": [
+      "I'd cover the damaged area with this design.",
+      "The main purpose of the patch is to ...",
+      "I've chosen these colours because ...",
+      "I don't want to hide the repair.",
+      "It's practical, but it's also decorative.",
+      "If I changed one thing about the design, I'd ..."
+    ]
   }
 }

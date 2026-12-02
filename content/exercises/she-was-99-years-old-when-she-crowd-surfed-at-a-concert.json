@@ -428,27 +428,27 @@
         {
           "s": "The basketball clip came before the idea of a Guinness title.",
           "a": "T",
-          "why": "The clip was filmed \"years earlier\"; the Guinness idea came later, when Ross \"came up with\" it."
+          "why": "The text says that \"Years earlier, Ross had filmed Pauline playing basketball with him\", before he proposed attempting a Guinness record."
         },
         {
           "s": "Pauline was already a hundred years old when she crowd-surfed.",
           "a": "F",
-          "why": "She was ninety-nine years and 274 days old; she had celebrated her hundredth birthday by October 2026."
+          "why": "Guinness World Records recorded her age as 99 years and 274 days, and she later \"celebrated her hundredth birthday\"."
         },
         {
           "s": "Pauline wore her T-shirt because Ross asked her to.",
           "a": "N",
-          "why": "The text says what the T-shirt celebrated but not why she chose it."
+          "why": "The text describes what Pauline's shirt celebrated but does not explain why she chose to wear it."
         },
         {
           "s": "The writer suggests that ageing is often described in negative terms.",
           "a": "T",
-          "why": "The text says later life is \"frequently described in terms of decline, dependence and things that can no longer be done\"."
+          "why": "The writer says that later life is \"frequently described in terms of decline, dependence\" and lost abilities."
         },
         {
           "s": "The writer believes the difficulties of ageing should be ignored.",
           "a": "F",
-          "why": "The text says: \"Those realities matter, but they do not account for the whole person.\""
+          "why": "The writer acknowledges the difficulties of ageing by saying \"Those realities matter, but they do not encapsulate the whole person\"."
         }
       ],
       "pre": [

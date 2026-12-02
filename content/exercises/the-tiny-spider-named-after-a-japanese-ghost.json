@@ -383,27 +383,27 @@
         {
           "s": "The writer implies that the spider is harder to identify in the field than in a photograph.",
           "a": "T",
-          "why": "The first paragraph says the outline almost disappears against leaf litter."
+          "why": "The spider's outline is visible in a photograph but becomes \"almost imperceptible\" among leaf litter."
         },
         {
           "s": "The paper shows that Cryptothele is absent from neighbouring countries.",
           "a": "F",
-          "why": "The text says the borders are not the edge of the range; a record only shows where a finding is confirmed."
+          "why": "The writer explains that \"The country's borders do not thereby delimit the spider's range\"."
         },
         {
           "s": "The scientists described the species using only its outward appearance.",
           "a": "F",
-          "why": "They had to look beyond superficial resemblance and document features of its morphology."
+          "why": "The scientists had to \"look beyond that superficial resemblance and document features of its morphology\"."
         },
         {
           "s": "The spider was first spotted by a local farmer.",
           "a": "N",
-          "why": "Not stated. The text does not say who first found it."
+          "why": "The text describes researchers examining collected specimens but does not identify who originally discovered the spider."
         },
         {
           "s": "The passage suggests that a species record and a memorable name serve different purposes.",
           "a": "T",
-          "why": "The final paragraph says the name helps people remember, while the description gives researchers something to check."
+          "why": "The name \"helps people remember which spider they read about\", while the scientific description provides information that researchers can check."
         }
       ],
       "pre": [

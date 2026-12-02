@@ -371,27 +371,27 @@
         {
           "s": "The writer assumes that everyone who knows the song will connect it with CPR.",
           "a": "F",
-          "why": "Paragraph 3 says a listener can recognise the record and still be unsure what to learn."
+          "why": "The text says recognition of the record \"is no guarantee that a listener will grasp\" the intended message."
         },
         {
           "s": "The writer sees the tempo, rather than the chorus, as what matters for this purpose.",
           "a": "T",
-          "why": "Paragraph 1 says the important thing to retrieve from memory is the tempo."
+          "why": "The writer identifies the important information as \"the tempo\" and describes the song as a mnemonic for \"the compression rate\"."
         },
         {
           "s": "Thousands of people have signed up for CPR training since the campaign began.",
           "a": "N",
-          "why": "Not stated. The text gives no figures for training."
+          "why": "The text mentions training and guidance but gives no figures for training registrations."
         },
         {
           "s": "The writer argues that counting how many people recognise the song is a reliable way to measure how many learnt CPR.",
           "a": "F",
-          "why": "Paragraph 4 says it would tell you very little."
+          "why": "Counting song recognition would \"tell you very little about how many followed the link\" to learn CPR."
         },
         {
           "s": "The final paragraph implies that a memorable hook is only the start of effective teaching.",
           "a": "T",
-          "why": "It says whether the hook helps people act depends on what they learn afterwards."
+          "why": "The writer describes a memorable association as \"an entry point\" and says its usefulness depends on what learners subsequently learn."
         }
       ],
       "pre": [

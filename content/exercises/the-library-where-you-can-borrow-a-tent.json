@@ -428,27 +428,27 @@
         {
           "s": "The writer implies that having a park nearby does not guarantee everyone can enjoy the outdoors.",
           "a": "T",
-          "why": "Access is often discussed \"as though the presence of a park or trail were sufficient. In practice,\" enjoying the outdoors can require money, transport and time."
+          "why": "The text explains that enjoying the outdoors \"can require money, transport, time, appropriate clothing\" as well as a sense of belonging."
         },
         {
           "s": "The writer is certain that lending equipment will reduce what individuals buy.",
           "a": "F",
-          "why": "The text says borrowing \"can cut down on individual purchases\" but owning fewer objects is useful \"only if\" the system is accessible, maintained and well used."
+          "why": "The writer says that \"borrowing shared equipment may curb individual purchases\", presenting this as a possibility rather than a certainty."
         },
         {
           "s": "Local residents have criticised the library's opening hours.",
           "a": "N",
-          "why": "Not stated. The text never mentions opening hours or any criticism."
+          "why": "The text describes the library's facilities and visitors' experiences but does not mention opening hours or criticism of them."
         },
         {
           "s": "The library's long-term success partly depends on people coming back to use it.",
           "a": "T",
-          "why": "Success depends on \"whether residents continue to return and discover practical value in the service.\""
+          "why": "The library's success depends on \"whether residents continue to return and find tangible value in the service\"."
         },
         {
           "s": "The writer regards the tent itself as the library's greatest innovation.",
           "a": "F",
-          "why": "The text says the central innovation \"is not the tent itself but the removal of a threshold.\""
+          "why": "The writer states that \"the central innovation is the removal of a threshold\" rather than the tent itself."
         }
       ],
       "pre": [

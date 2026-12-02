@@ -428,27 +428,27 @@
         {
           "s": "The writer treats photographs taken in ideal conditions as a poor basis for judging a real wedding.",
           "a": "T",
-          "why": "The text says a hall \"is sold through photographs taken in ideal conditions, and photographs are precisely what a real wedding cannot be judged by.\""
+          "why": "The text says \"photographs are precisely what a real wedding cannot be judged by\"."
         },
         {
           "s": "The writer says critics see the issue mainly as a matter of etiquette.",
           "a": "F",
-          "why": "The text says discretion is \"less a question of etiquette than of consent.\""
+          "why": "Critics regard discretion as \"less a question of etiquette than of consent\"."
         },
         {
           "s": "Most couples who made undercover tours later chose a different venue.",
           "a": "N",
-          "why": "The text does not say what couples decided afterwards."
+          "why": "The text explains why couples inspect venues but does not say which venues they eventually choose."
         },
         {
           "s": "The writer suggests that harmless intentions do not settle the question of consent.",
           "a": "T",
-          "why": "The text says the visitors have not secured consent \"however harmless their intentions may appear.\""
+          "why": "The visitors have not secured consent, \"however harmless their intentions may appear\"."
         },
         {
           "s": "The writer thinks thorough research can remove all uncertainty about a venue.",
           "a": "F",
-          "why": "The text says no venue can guarantee the atmosphere, and research \"cannot establish how an evening will feel.\""
+          "why": "The text says research \"cannot establish how an evening will feel\"."
         }
       ],
       "pre": [

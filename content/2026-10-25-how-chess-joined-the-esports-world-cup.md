@@ -1,4 +1,5 @@
 title: How Chess Joined the Esports World Cup
+short-title: Chess Meets Esports
 date: 2026-10-25
 summary: A quiet board game was played on a big esports stage, with a clock, a crowd and commentators. What does it take to make a game exciting for people who barely understand it?
 tags: Games, Sport
@@ -12,6 +13,7 @@ source: FIDE, Magnus Carlsen wins first ever edition of Chess Esports World Cup 
 source-date: 2 August 2025
 source-2: Chess.com, Colin McGourty, 2025 Esports World Cup report | https://www.chess.com/news/view/2025-esports-world-cup-day-4
 source-2-date: updated 2 August 2025
+layout: lesson
 ---
 === Core ===
 

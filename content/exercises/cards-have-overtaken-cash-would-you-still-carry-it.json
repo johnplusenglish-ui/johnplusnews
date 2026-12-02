@@ -375,27 +375,27 @@
         {
           "s": "The 44% cash figure says nothing, on its own, about how much money was paid in cash.",
           "a": "T",
-          "why": "Paragraph 2 says the denominator is the number of transactions, not the value of spending."
+          "why": "The text explains that the figure \"does not represent the total value of spending\"."
         },
         {
           "s": "The 62% figure shows that most respondents would choose cash in a shop.",
           "a": "F",
-          "why": "Paragraph 3 says 62% valued having the option, while only 22% preferred cash."
+          "why": "The 62% figure concerns having the option to use cash, whereas \"22% chose cash\" as their preferred payment method."
         },
         {
           "s": "The survey was carried out by telephone.",
           "a": "N",
-          "why": "Not stated. The text does not say how people were asked."
+          "why": "The text reports respondents' payment preferences but does not explain how the survey was conducted."
         },
         {
           "s": "The writer thinks the narrow lead shows that cash should be phased out.",
           "a": "F",
-          "why": "Paragraph 5 says the lead shows only the ranking and that removing a method is a separate question."
+          "why": "The writer says the narrow lead does not itself \"make a case for removing any option\"."
         },
         {
           "s": "The writer suggests the two survey results do not contradict each other.",
           "a": "T",
-          "why": "Paragraph 3 says the answers can coexist."
+          "why": "The writer explicitly states that \"The answers can coexist\"."
         }
       ],
       "pre": [

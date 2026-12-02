@@ -5,316 +5,480 @@
       "gap": {
         "items": [
           {
-            "s": "People threw popcorn, toilet paper and ____.",
-            "a": "flour"
+            "s": "The ____ laughed loudly when the actor told a funny joke.",
+            "a": "audience"
           },
           {
-            "s": "The cinema ____ the film and called security.",
-            "a": "stopped"
+            "s": "My favourite ____ in the film is the one where the dog escapes.",
+            "a": "scene"
           },
           {
-            "s": "For them, it was a ____ that everyone shared.",
-            "a": "joke"
+            "s": "The restaurant ____ spoke to the customers about the problem.",
+            "a": "manager"
           },
           {
-            "s": "The head of the company said most of the fun is ____.",
-            "a": "friendly"
+            "s": "The cinema hired extra ____ to check tickets and show people to their seats.",
+            "a": "staff"
           },
           {
-            "s": "Not every film showing was ____.",
-            "a": "noisy"
+            "s": "We read a review by a film ____ before choosing what to watch.",
+            "a": "critic"
+          },
+          {
+            "s": "Wearing brightly coloured trainers became a popular ____ at our school.",
+            "a": "trend"
           }
         ],
         "extra": [
-          "buying",
-          "laughing"
+          "trailers",
+          "costumes"
         ]
       },
-      "match": [
-        {
-          "t": "reactions",
-          "d": "the way people feel and behave when something happens"
-        },
-        {
-          "t": "audience",
-          "d": "the people who watch a film, play or show"
-        },
-        {
-          "t": "security",
-          "d": "people whose job is to keep a place safe and calm"
-        },
-        {
-          "t": "trend",
-          "d": "something that many people start to do at the same time"
-        }
-      ],
+      "match": [],
       "grammar": {
         "kind": "verb",
         "items": [
           {
-            "s": "A Minecraft Movie ____ out in April 2025.",
-            "cue": "come",
-            "a": "came"
-          },
-          {
-            "s": "Some people in the audience ____ and shouted the line together.",
+            "s": "The supporters ____ loudly when their team scored yesterday.",
             "cue": "cheer",
             "a": "cheered"
           },
           {
-            "s": "After the problems, his cinemas ____ more staff and left more time between films.",
-            "cue": "use",
-            "a": "used"
+            "s": "We ____ the new film at the cinema last weekend.",
+            "cue": "see",
+            "a": "saw"
           },
           {
-            "s": "There is a line, and ____ drinks at the screen crosses it.",
-            "cue": "throw",
-            "a": "throwing"
+            "s": "My local cinema usually ____ three different films on Saturdays.",
+            "cue": "show",
+            "a": "shows"
           },
           {
-            "s": "People who were not part of the fun ____ their money back.",
-            "cue": "get",
-            "a": "got"
+            "s": "The children ____ their costumes for the school play yesterday.",
+            "cue": "bring",
+            "a": "brought"
+          },
+          {
+            "s": "Be quiet! The film ____ now.",
+            "cue": "start",
+            "a": "is starting"
           }
         ]
       },
       "tfn": [
         {
-          "s": "In one cinema in Victoria, people threw popcorn.",
+          "s": "Some Minecraft fans shouted a line from the film together.",
           "a": "T",
-          "why": "The text says: \"people threw popcorn, toilet paper and flour\""
+          "why": "They shouted the words \"chicken jockey\" when the scene arrived."
         },
         {
-          "s": "The manager let the film continue.",
+          "s": "The manager at the cinema in Victoria allowed the film to continue without interruption.",
           "a": "F",
-          "why": "The text says the opposite: \"The manager stopped the film and security was called.\""
+          "why": "The manager stopped the film."
         },
         {
-          "s": "Every cinema in Australia took the film off its screens.",
+          "s": "Benjamin Zeccola's cinemas allowed additional time for cleaning.",
+          "a": "T",
+          "why": "They left more time between films to clean up."
+        },
+        {
+          "s": "The cinema in Victoria changed its ticket prices after the incident.",
           "a": "N",
-          "why": "Not stated. The text does not say whether other cinemas in Australia stopped showing the film."
+          "why": "The text does not mention changes to ticket prices."
         },
         {
-          "s": "Some people received a refund.",
-          "a": "T",
-          "why": "The text says: \"People who were not part of the fun got their money back.\""
-        },
-        {
-          "s": "All the experts said the loud showings were fun for everyone.",
+          "s": "Every screening of A Minecraft Movie was noisy.",
           "a": "F",
-          "why": "The text says the opposite: \"it is not fun for people who do not know the joke\""
+          "why": "The article explicitly says that not every showing was noisy."
         }
-      ]
+      ],
+      "pre": [
+        {
+          "t": "unusual",
+          "d": "different from what normally happens"
+        },
+        {
+          "t": "came out",
+          "d": "became available for people to watch"
+        },
+        {
+          "t": "friendly",
+          "d": "kind and pleasant to other people"
+        },
+        {
+          "t": "security",
+          "d": "people responsible for keeping a place safe"
+        },
+        {
+          "t": "joins in",
+          "d": "takes part in an activity with others"
+        },
+        {
+          "t": "crosses it",
+          "d": "goes beyond what is considered acceptable"
+        },
+        {
+          "t": "reactions",
+          "d": "the ways people respond to something"
+        },
+        {
+          "t": "showing",
+          "d": "an occasion when a film is played"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Some common expressions about rules and behaviour need a particular preposition.",
+        "items": [
+          {
+            "s": "The students listened ____ the teacher's instructions.",
+            "a": "to"
+          },
+          {
+            "s": "The audience laughed ____ the actor's joke.",
+            "a": "at"
+          },
+          {
+            "s": "Everyone agreed ____ the new cinema rules.",
+            "a": "on"
+          },
+          {
+            "s": "Please wait ____ the film to finish before talking.",
+            "a": "for"
+          },
+          {
+            "s": "The students were excited ____ the school film festival.",
+            "a": "about"
+          }
+        ],
+        "extra": [
+          "beneath",
+          "during"
+        ]
+      }
     },
     "intermediate": {
       "gap": {
         "items": [
           {
-            "s": "Many people knew a line from one scene and shouted it ____.",
-            "a": "together"
+            "s": "Everyone was running in different directions, and the hall was in complete ____.",
+            "a": "chaos"
           },
           {
-            "s": "People threw popcorn, toilet paper, flour and even a ____ for 3D glasses.",
-            "a": "bin"
-          },
-          {
-            "s": "The manager stopped the film and security was ____.",
-            "a": "called"
-          },
-          {
-            "s": "People who had not taken part were given ____ and free tickets.",
+            "s": "The cinema offered ____ to customers whose film had been cancelled.",
             "a": "refunds"
           },
           {
-            "s": "There is a line that can be ____.",
-            "a": "crossed"
+            "s": "The school encourages active ____ in debates rather than silent observation.",
+            "a": "participation"
+          },
+          {
+            "s": "There are three scheduled ____ of the documentary at the festival.",
+            "a": "screenings"
+          },
+          {
+            "s": "The students were on ____ in the library during the lunch break.",
+            "a": "duty"
+          },
+          {
+            "s": "The head teacher praised the respectful ____ of the audience throughout the performance.",
+            "a": "behaviour"
           }
         ],
         "extra": [
-          "closed",
-          "finished"
+          "trailers",
+          "subtitles"
         ]
       },
-      "match": [
-        {
-          "t": "disruptive",
-          "d": "causing trouble that stops something from running normally"
-        },
-        {
-          "t": "communal",
-          "d": "shared by everyone in a group"
-        },
-        {
-          "t": "generalise",
-          "d": "say that something is true of everyone because it is true of some"
-        },
-        {
-          "t": "exaggerated",
-          "d": "made to seem bigger or more serious than it is"
-        }
-      ],
+      "match": [],
       "grammar": {
         "kind": "verb",
         "items": [
           {
-            "s": "In April 2025, Australian cinemas ____ something unusual.",
-            "cue": "report",
-            "a": "reported"
+            "s": "By the time the doors opened, the cinema staff ____ the previous session's mess.",
+            "cue": "clear",
+            "a": "had cleared"
           },
           {
-            "s": "Tahlia Gass ____ she had never seen anything like it.",
-            "cue": "say",
-            "a": "said"
+            "s": "Since the beginning of term, our film club ____ four special screenings.",
+            "cue": "hold",
+            "a": "has held"
           },
           {
-            "s": "Two boys were ____ to stop or be removed.",
-            "cue": "tell",
-            "a": "told"
+            "s": "While the audience ____ for the film to begin, the manager made an announcement.",
+            "cue": "wait",
+            "a": "was waiting|were waiting"
           },
           {
-            "s": "His company ____ extra staff on duty and added time between sessions for cleaning.",
-            "cue": "put",
-            "a": "put"
+            "s": "The new cinema rules ____ on the entrance last week.",
+            "cue": "display",
+            "a": "were displayed"
           },
           {
-            "s": "He also noted that some parents had been ____ off guard early in the film's run.",
-            "cue": "catch",
-            "a": "caught"
+            "s": "If everyone followed the rules, we ____ fewer interruptions during the film.",
+            "cue": "have",
+            "a": "would have"
           }
         ]
       },
       "tfn": [
         {
-          "s": "A manager stopped the film in Forest Hill.",
+          "s": "The reports describe both enjoyable and problematic audience behaviour.",
           "a": "T",
-          "why": "The text says: \"The manager stopped the film and security was called\""
+          "why": "The screenings ranged from friendly participation to disruptive incidents."
         },
         {
-          "s": "Zeccola described the trend as unpleasant.",
+          "s": "Zeccola regarded throwing drinks at the screen as acceptable participation.",
           "a": "F",
-          "why": "The text says the opposite: \"mostly fun and communal, with the whole room joining in\""
+          "why": "He identified that behaviour as crossing an acceptable boundary."
         },
         {
-          "s": "The cinema in Forest Hill closed for a month afterwards.",
+          "s": "At least one person interviewed suggested that social media influenced the trend.",
+          "a": "T",
+          "why": "Luke Goodsell and Jamie Tram both discussed the influence of social media."
+        },
+        {
+          "s": "Palace Cinemas received more than a thousand complaints about the film.",
           "a": "N",
-          "why": "Not stated. The text does not say whether the Forest Hill cinema closed."
+          "why": "No total number of complaints is provided."
         },
         {
-          "s": "Luke Goodsell thinks social media may be making the trend look bigger than it is.",
-          "a": "T",
-          "why": "The text says: \"social media is fuelling the trend and that it may be exaggerated online\""
-        },
-        {
-          "s": "The reports say all fans of the film behaved badly.",
+          "s": "The article suggests that all Minecraft fans behaved disruptively.",
           "a": "F",
-          "why": "The text says the opposite: \"They do not suggest that all fans of the film behave in the same way\""
+          "why": "It specifically warns against generalising about all fans."
         }
-      ]
+      ],
+      "pre": [
+        {
+          "t": "cinema-goer",
+          "d": "a person who visits cinemas to watch films"
+        },
+        {
+          "t": "communal",
+          "d": "shared or experienced by a group of people"
+        },
+        {
+          "t": "caught off guard",
+          "d": "surprised by something they were not expecting"
+        },
+        {
+          "t": "in on the joke",
+          "d": "aware of the reason something is funny"
+        },
+        {
+          "t": "fuelling",
+          "d": "making a situation or activity grow stronger"
+        },
+        {
+          "t": "exaggerated",
+          "d": "presented as greater or more serious than reality"
+        },
+        {
+          "t": "generalise",
+          "d": "make a broad statement based on limited examples"
+        },
+        {
+          "t": "disruptive",
+          "d": "interrupting an activity and causing problems for others"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Verbs connected with permission, responsibility and rules frequently take fixed prepositions.",
+        "items": [
+          {
+            "s": "The cinema apologised ____ the unexpected interruption.",
+            "a": "for"
+          },
+          {
+            "s": "The rules apply ____ everyone attending the screening.",
+            "a": "to"
+          },
+          {
+            "s": "Staff prevented visitors ____ entering before the doors officially opened.",
+            "a": "from"
+          },
+          {
+            "s": "All audience members must comply ____ the cinema's safety instructions.",
+            "a": "with"
+          },
+          {
+            "s": "The success of the event depends ____ everyone respecting the rules.",
+            "a": "on"
+          }
+        ],
+        "extra": [
+          "beneath",
+          "throughout"
+        ]
+      }
     },
     "advanced": {
       "gap": {
         "items": [
           {
-            "s": "Audiences who had come to watch were joined by audiences who had come to ____ along.",
-            "a": "shout"
+            "s": "The unexpected announcement was the ____ for a lengthy debate among the students.",
+            "a": "trigger"
           },
           {
-            "s": "The manager stopped the film and called ____.",
-            "a": "security"
+            "s": "The photographer obtained everyone's ____ before publishing their pictures.",
+            "a": "consent"
           },
           {
-            "s": "Viewers who had not taken part were offered refunds and ____ tickets.",
-            "a": "complimentary"
+            "s": "The disagreement reflected a fundamental ____ of values between the two groups.",
+            "a": "clash"
           },
           {
-            "s": "A ticket does not usually say which kind of ____ you have bought.",
-            "a": "evening"
+            "s": "The school sent an email explaining its ____ to the complaints.",
+            "a": "response"
           },
           {
-            "s": "For others, a film is a story that needs ____.",
-            "a": "silence"
+            "s": "The performance exceeded the audience's ____ and received a standing ovation.",
+            "a": "expectations"
+          },
+          {
+            "s": "The organisers recorded several minor ____ involving people entering restricted areas.",
+            "a": "incidents"
           }
         ],
         "extra": [
-          "quiet",
-          "popcorn"
+          "subtitles",
+          "costumes"
         ]
       },
-      "match": [
-        {
-          "t": "complimentary",
-          "d": "given free of charge"
-        },
-        {
-          "t": "communal",
-          "d": "shared by everyone in a group"
-        },
-        {
-          "t": "innocent",
-          "d": "not meant to cause any harm"
-        },
-        {
-          "t": "consent",
-          "d": "agreement to something, given freely"
-        }
-      ],
+      "match": [],
       "grammar": {
         "kind": "word",
         "items": [
           {
-            "s": "The chief executive took a ____ view.",
-            "cue": "BALANCE",
-            "a": "balanced"
+            "s": "Repeated ____ during the performance made it difficult for the actors to concentrate.",
+            "cue": "DISRUPT",
+            "a": "disruption"
           },
           {
-            "s": "Treating one cinema's mess as evidence about all fans of the film would be ____.",
-            "cue": "FAIR",
-            "a": "unfair"
+            "s": "The committee questioned the ____ of imposing identical rules on two very different events.",
+            "cue": "APPROPRIATE",
+            "a": "appropriateness"
           },
           {
-            "s": "His company's response was ____: extra staff, and more time between sessions for cleaning.",
-            "cue": "PRACTICE",
-            "a": "practical"
+            "s": "The audience appreciated the ____ of the instructions provided before the screening.",
+            "cue": "CLEAR",
+            "a": "clarity"
           },
           {
-            "s": "What the story offers is a clash of reasonable ____.",
-            "cue": "EXPECT",
-            "a": "expectations"
+            "s": "The organisers emphasised the importance of mutual ____ among audience members.",
+            "cue": "CONSIDER",
+            "a": "consideration"
           },
           {
-            "s": "A solution that depends less on rules than on ____ and consent.",
-            "cue": "INFORM",
-            "a": "information"
+            "s": "The survey revealed considerable ____ about what counts as acceptable audience behaviour.",
+            "cue": "AGREE",
+            "a": "disagreement"
           }
         ]
       },
       "tfn": [
         {
-          "s": "The manager at the Forest Hill cinema stopped the film.",
+          "s": "The conflict partly arises because different viewers bring incompatible assumptions about the experience they have paid for.",
           "a": "T",
-          "why": "The text says: \"The manager stopped the film and called security\""
+          "why": "Some expect quiet viewing, while others expect communal participation."
         },
         {
-          "s": "Zeccola described the trend as entirely harmful.",
+          "s": "Zeccola's position requires cinemas to reject all forms of audible audience participation.",
           "a": "F",
-          "why": "The text says the opposite: \"He described the trend as mostly fun and communal\""
+          "why": "He distinguishes largely innocent cheering from behaviour that causes disruption or damage."
         },
         {
-          "s": "The cinema in Forest Hill closed for repairs.",
+          "s": "Clear advance information could reduce conflict without requiring every screening to follow identical rules.",
+          "a": "T",
+          "why": "The article proposes separately labelled quiet and participation sessions."
+        },
+        {
+          "s": "Separate participation screenings would generate higher attendance than conventional screenings.",
           "a": "N",
-          "why": "Not stated. The text does not say whether the Forest Hill cinema closed."
+          "why": "The proposed arrangement is not accompanied by comparative attendance data."
         },
         {
-          "s": "Zeccola said the trend brought more young people into cinemas.",
-          "a": "T",
-          "why": "The text says: \"said that it brought more young people into cinemas\""
-        },
-        {
-          "s": "The text says cheering is the same as throwing things.",
+          "s": "Reports of individual incidents provide a reliable basis for establishing the behaviour of Minecraft audiences generally.",
           "a": "F",
-          "why": "The text says the opposite: \"cheering is not the same as throwing things\""
+          "why": "The article warns that individual reports cannot establish how typical such incidents are."
         }
-      ]
+      ],
+      "pre": [
+        {
+          "t": "in advance",
+          "d": "before a particular event or action takes place"
+        },
+        {
+          "t": "disrupted",
+          "d": "interrupted in a way that prevented normal activity"
+        },
+        {
+          "t": "complimentary",
+          "d": "provided free of charge as a courtesy"
+        },
+        {
+          "t": "balanced view",
+          "d": "an opinion that fairly considers different perspectives"
+        },
+        {
+          "t": "communal",
+          "d": "involving or shared by members of a group"
+        },
+        {
+          "t": "largely innocent",
+          "d": "mostly harmless and without harmful intentions"
+        },
+        {
+          "t": "typical",
+          "d": "representative of what normally happens in similar situations"
+        },
+        {
+          "t": "guarantee",
+          "d": "ensure that a particular outcome will definitely occur"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Precise adjective and noun collocations help you discuss obligations, boundaries and acceptable conduct.",
+        "items": [
+          {
+            "s": "Attendance at the special screening is contingent ____ acceptance of its rules.",
+            "a": "on"
+          },
+          {
+            "s": "Deliberately interrupting the performance is tantamount ____ disregarding the other viewers.",
+            "a": "to"
+          },
+          {
+            "s": "The proposed arrangements are incompatible ____ the requirements of a quiet screening.",
+            "a": "with"
+          },
+          {
+            "s": "The guidelines are intended to deter viewers ____ filming other audience members.",
+            "a": "from"
+          },
+          {
+            "s": "The organisers must be mindful ____ the needs of quieter viewers.",
+            "a": "of"
+          }
+        ],
+        "extra": [
+          "beneath",
+          "throughout"
+        ]
+      }
     }
+  },
+  "speak": {
+    "title": "Design Two Cinema Experiences",
+    "phrases": [
+      "We're advertising this as a quiet screening.",
+      "You're welcome to cheer during the participation session.",
+      "We'd allow people to join in, provided that they respect others.",
+      "Let's make the rules about phones absolutely clear.",
+      "That seems fair to both types of audience.",
+      "Would someone reading our listing know what to expect?"
+    ]
   }
 }

@@ -5,324 +5,480 @@
       "gap": {
         "items": [
           {
-            "s": "Researchers grew potato plants in a material designed to be similar to ____ found on the Moon.",
-            "a": "soil"
+            "s": "Before travelling into space, ____ complete years of specialist training.",
+            "a": "astronauts"
           },
           {
-            "s": "Astronauts would need ____, and sending every meal from Earth would be expensive.",
-            "a": "food"
+            "s": "The students carried out a scientific ____ to see how light affects plant growth.",
+            "a": "experiment"
           },
           {
-            "s": "With 30% ____ in the mixture, the plants grew about as well as in Earth soil.",
+            "s": "We put our vegetable peelings into a special bin to make ____ for the garden.",
             "a": "compost"
           },
           {
-            "s": "The experiment took place in a ____ on Earth.",
+            "s": "Plants absorb essential ____ such as nitrogen through their underground systems.",
+            "a": "nutrients"
+          },
+          {
+            "s": "The gardener grows tomatoes in a ____ to keep them warm during colder months.",
             "a": "greenhouse"
           },
           {
-            "s": "The potatoes were able to complete their life ____.",
-            "a": "cycle"
+            "s": "Special equipment protects space travellers from dangerous levels of ____.",
+            "a": "radiation"
           }
         ],
         "extra": [
-          "rocket",
-          "desert"
+          "earthworms",
+          "journeys"
         ]
       },
-      "match": [
-        {
-          "t": "regolith",
-          "d": "the loose, rocky material that covers the Moon"
-        },
-        {
-          "t": "vermicompost",
-          "d": "compost made with the help of worms"
-        },
-        {
-          "t": "nutrients",
-          "d": "substances that plants need in order to grow"
-        },
-        {
-          "t": "radiation",
-          "d": "dangerous energy that comes from space"
-        }
-      ],
+      "match": [],
       "grammar": {
         "kind": "verb",
         "items": [
           {
-            "s": "In November 2026, scientists ____ an exciting experiment.",
-            "cue": "report",
-            "a": "reported"
-          },
-          {
-            "s": "At first, the potatoes ____ to grow.",
-            "cue": "struggle",
-            "a": "struggled"
-          },
-          {
-            "s": "Then the researchers ____ in vermicompost.",
-            "cue": "mix",
-            "a": "mixed"
-          },
-          {
-            "s": "The result ____ reported in a scientific paper.",
-            "cue": "be",
-            "a": "was"
-          },
-          {
-            "s": "Plants in the Moon-like material without enough extra organic matter ____ badly.",
+            "s": "Our class ____ potatoes in the school garden last spring.",
             "cue": "grow",
             "a": "grew"
+          },
+          {
+            "s": "Yesterday, we ____ the seeds into small pots.",
+            "cue": "put",
+            "a": "put"
+          },
+          {
+            "s": "My teacher usually ____ the plants before the lesson.",
+            "cue": "water",
+            "a": "waters"
+          },
+          {
+            "s": "Last week, the gardening club ____ its first vegetables.",
+            "cue": "sell",
+            "a": "sold"
+          },
+          {
+            "s": "Look! The students ____ the soil with their hands.",
+            "cue": "mix",
+            "a": "are mixing"
           }
         ]
       },
       "tfn": [
         {
-          "s": "The potatoes were grown in real soil from the Moon.",
-          "a": "F",
-          "why": "The text says: \"It was not real soil brought back from space.\""
-        },
-        {
-          "s": "Thirty per cent compost helped the plants grow about as well as in Earth soil.",
+          "s": "The researchers used material designed to resemble soil on the Moon.",
           "a": "T",
-          "why": "The text says: \"When the mixture contained 30% compost, the plants grew about as well as potatoes grown in ordinary Earth soil under the same conditions.\""
+          "why": "The experiment used artificial versions of lunar material."
         },
         {
-          "s": "The experiment took place on the Moon.",
+          "s": "The potatoes were grown on the Moon.",
           "a": "F",
-          "why": "The text says: \"The experiment took place in a greenhouse on Earth, using pretend Moon soil.\""
+          "why": "They were grown in a greenhouse on Earth."
         },
         {
-          "s": "The potatoes tasted better than normal potatoes.",
+          "s": "The plants grew successfully when the mixture contained thirty per cent compost.",
+          "a": "T",
+          "why": "They grew about as well as potatoes grown in ordinary Earth soil."
+        },
+        {
+          "s": "The researchers cooked the potatoes after the experiment.",
           "a": "N",
-          "why": "The text does not say how the potatoes tasted."
+          "why": "The text does not describe what happened to the harvested potatoes."
         },
         {
-          "s": "The potatoes produced new potatoes.",
-          "a": "T",
-          "why": "The text says: \"The potatoes were able to complete their life cycle and produce new potatoes.\""
+          "s": "A real Moon farm would not require any special buildings.",
+          "a": "F",
+          "why": "The article explains that special buildings and other systems would be necessary."
         }
-      ]
+      ],
+      "pre": [
+        {
+          "t": "regolith",
+          "d": "loose rocky material covering the surface of the Moon"
+        },
+        {
+          "t": "controlled conditions",
+          "d": "surroundings carefully managed during a scientific test"
+        },
+        {
+          "t": "struggled",
+          "d": "found it difficult to do something successfully"
+        },
+        {
+          "t": "contained",
+          "d": "had something inside or as a component"
+        },
+        {
+          "t": "organic matter",
+          "d": "material that comes from plants or living organisms"
+        },
+        {
+          "t": "roots",
+          "d": "parts of plants that normally grow underground"
+        },
+        {
+          "t": "life cycle",
+          "d": "the stages through which a living thing develops"
+        },
+        {
+          "t": "lunar",
+          "d": "connected with or relating to the Moon"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Prepositions help describe what plants need and how things are connected.",
+        "items": [
+          {
+            "s": "Healthy plant growth depends ____ suitable temperatures.",
+            "a": "on"
+          },
+          {
+            "s": "Our class is interested ____ growing vegetables.",
+            "a": "in"
+          },
+          {
+            "s": "Carrots are a good source ____ vitamin A.",
+            "a": "of"
+          },
+          {
+            "s": "This soil is suitable ____ growing tomatoes.",
+            "a": "for"
+          },
+          {
+            "s": "These plants are different ____ the ones in our garden.",
+            "a": "from"
+          }
+        ],
+        "extra": [
+          "beneath",
+          "against"
+        ]
+      }
     },
     "intermediate": {
       "gap": {
         "items": [
           {
-            "s": "A simulant is an Earth-made ____ designed to share some of the Moon's properties.",
+            "s": "The school garden produces several different ____ throughout the year, including beans and carrots.",
+            "a": "crops"
+          },
+          {
+            "s": "The laboratory uses a harmless ____ instead of the original chemical.",
             "a": "substitute"
           },
           {
-            "s": "The compost is made when earthworms break down ____ matter.",
-            "a": "organic"
+            "s": "Seeds need ____ moisture to begin growing.",
+            "a": "sufficient"
           },
           {
-            "s": "Without enough compost, the potatoes produced fewer ____.",
+            "s": "The researchers repeated the experiment under ____ conditions so that the results could be compared.",
+            "a": "comparable"
+          },
+          {
+            "s": "Potatoes are examples of underground storage structures called ____.",
             "a": "tubers"
           },
           {
-            "s": "With 30% vermicompost, the plants did about as well as potatoes in ordinary Earth ____.",
-            "a": "soil"
-          },
-          {
-            "s": "The experiment took place where temperature, light and water could be ____.",
-            "a": "controlled"
-          },
-          {
-            "s": "A lunar greenhouse would need protection from ____.",
-            "a": "radiation"
+            "s": "The new irrigation system distributes water more ____ and reduces unnecessary waste.",
+            "a": "efficiently"
           }
         ],
         "extra": [
-          "oxygen",
-          "magnets"
+          "genuine",
+          "supplies"
         ]
       },
-      "match": [
-        {
-          "t": "simulant",
-          "d": "a man-made copy of a natural material"
-        },
-        {
-          "t": "tubers",
-          "d": "the underground parts of a potato plant that we eat"
-        },
-        {
-          "t": "encouraging",
-          "d": "giving hope that something will work"
-        },
-        {
-          "t": "genuine",
-          "d": "real, not a copy"
-        }
-      ],
+      "match": [],
       "grammar": {
         "kind": "verb",
         "items": [
           {
-            "s": "Researchers at Oregon State University ____ encouraging progress.",
-            "cue": "report",
-            "a": "reported"
+            "s": "By the time the experiment began, the students ____ the necessary equipment.",
+            "cue": "assemble",
+            "a": "had assembled"
           },
           {
-            "s": "The scientists ____ potato plants in these materials.",
+            "s": "So far this term, three different growing methods ____ by the class.",
+            "cue": "test",
+            "a": "have been tested"
+          },
+          {
+            "s": "At ten tomorrow morning, our science group ____ the temperature of the soil.",
+            "cue": "measure",
+            "a": "will be measuring"
+          },
+          {
+            "s": "If the plants had received more sunlight, they ____ taller.",
             "cue": "grow",
-            "a": "grew"
+            "a": "would have grown|might have grown|could have grown"
           },
           {
-            "s": "The study ____ several types of lunar regolith simulant.",
-            "cue": "use",
-            "a": "used"
-          },
-          {
-            "s": "Moon-like regolith ____ many of those advantages.",
-            "cue": "lack",
-            "a": "lacks"
-          },
-          {
-            "s": "These potatoes ____ not grown on the Moon.",
-            "cue": "be",
-            "a": "were"
+            "s": "When I visited the greenhouse, the students ____ their observations.",
+            "cue": "record",
+            "a": "were recording"
           }
         ]
       },
       "tfn": [
         {
-          "s": "The researchers used real lunar soil.",
-          "a": "F",
-          "why": "The text says: \"the researchers did not use genuine lunar soil\""
-        },
-        {
-          "s": "Lower amounts of vermicompost helped the plants only partly.",
+          "s": "The researchers investigated different quantities of vermicompost.",
           "a": "T",
-          "why": "The text says: \"Lower amounts provided only partial improvement.\""
+          "why": "They added varying amounts of compost to the artificial lunar material."
         },
         {
-          "s": "The study was published in December.",
+          "s": "A simulant must contain actual material collected from the Moon.",
           "a": "F",
-          "why": "The text says: \"published in npj Microgravity on 19 November\""
+          "why": "The simulants were manufactured on Earth to resemble lunar material."
         },
         {
-          "s": "The scientists will test other vegetables next year.",
+          "s": "Producing edible potatoes was more significant than simply producing leaves.",
+          "a": "T",
+          "why": "The study demonstrated that the plants could complete their life cycle and produce food."
+        },
+        {
+          "s": "The researchers used twenty greenhouse containers for each soil mixture.",
           "a": "N",
-          "why": "The text does not say which vegetables the scientists will test next."
+          "why": "The number of containers used is not provided."
         },
         {
-          "s": "The plants were able to complete their life cycle.",
-          "a": "T",
-          "why": "The text says: \"plants could complete their life cycle and produce potatoes\""
+          "s": "The experiment reproduced all the environmental conditions astronauts would experience on the Moon.",
+          "a": "F",
+          "why": "It took place under controlled conditions in a greenhouse on Earth."
         }
-      ]
+      ],
+      "pre": [
+        {
+          "t": "regolith",
+          "d": "loose mineral and rock material covering the Moon"
+        },
+        {
+          "t": "simulant",
+          "d": "an artificial material designed to resemble another substance"
+        },
+        {
+          "t": "properties",
+          "d": "particular physical or chemical characteristics of a substance"
+        },
+        {
+          "t": "vermicompost",
+          "d": "material produced when earthworms process natural waste"
+        },
+        {
+          "t": "break down",
+          "d": "change complex material into simpler substances"
+        },
+        {
+          "t": "biological activity",
+          "d": "processes carried out by living organisms"
+        },
+        {
+          "t": "breathable atmosphere",
+          "d": "surrounding gases containing enough oxygen to support breathing"
+        },
+        {
+          "t": "space missions",
+          "d": "planned journeys or operations carried out beyond Earth"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Scientific explanations frequently use verbs and nouns with fixed dependent prepositions.",
+        "items": [
+          {
+            "s": "The greenhouse provides protection ____ extreme temperatures.",
+            "a": "against"
+          },
+          {
+            "s": "The researchers contributed ____ a better understanding of plant growth.",
+            "a": "to"
+          },
+          {
+            "s": "The success of the experiment relies ____ accurate measurements.",
+            "a": "on"
+          },
+          {
+            "s": "The new soil mixture resulted ____ healthier plants.",
+            "a": "in"
+          },
+          {
+            "s": "The equipment is compatible ____ the laboratory's existing system.",
+            "a": "with"
+          }
+        ],
+        "extra": [
+          "beneath",
+          "throughout"
+        ]
+      }
     },
     "advanced": {
       "gap": {
         "items": [
           {
-            "s": "Local food production is an attractive long-term ____.",
-            "a": "goal"
+            "s": "Transporting all the scientific equipment to the remote research station presented considerable ____ difficulties.",
+            "a": "logistical"
           },
           {
-            "s": "A simulant is an Earth-made material designed to ____ different types of lunar surface deposits.",
-            "a": "resemble"
+            "s": "The researchers compared samples of lunar material with ____ soil collected on Earth.",
+            "a": "terrestrial"
           },
           {
-            "s": "Plants raised in largely unamended simulant were ____.",
+            "s": "Insufficient sunlight left the plants noticeably ____ and unable to reach their normal height.",
             "a": "stunted"
           },
           {
-            "s": "Compost may also help ____ plants from potentially harmful components.",
-            "a": "protect"
+            "s": "The introduction of more effective growing methods significantly increased agricultural ____.",
+            "a": "yields"
           },
           {
-            "s": "Real regolith is not ____ to the simulants used in research.",
-            "a": "identical"
+            "s": "The engineering team must determine whether the proposed system is technically ____ before constructing it.",
+            "a": "feasible"
           },
           {
-            "s": "Water, lighting, energy and the safe ____ of waste would all need to be managed.",
-            "a": "recycling"
+            "s": "There is a substantial ____ between theoretical knowledge and practical competence.",
+            "a": "gulf"
           }
         ],
         "extra": [
-          "scarcity",
-          "extract"
+          "nutritional",
+          "inhabitants"
         ]
       },
-      "match": [
-        {
-          "t": "feasible",
-          "d": "possible to do"
-        },
-        {
-          "t": "substrate",
-          "d": "the material that a plant grows in"
-        },
-        {
-          "t": "unamended",
-          "d": "not changed or improved by adding anything"
-        },
-        {
-          "t": "sustainable",
-          "d": "able to continue without using up resources"
-        }
-      ],
+      "match": [],
       "grammar": {
         "kind": "word",
         "items": [
           {
-            "s": "Delivering every meal from Earth would require enormous ____ effort.",
-            "cue": "LOGISTICS",
-            "a": "logistical"
+            "s": "The project aims to improve the long-term ____ of agricultural practices.",
+            "cue": "SUSTAIN",
+            "a": "sustainability"
           },
           {
-            "s": "Crews might build a more sustainable ____ system.",
-            "cue": "AGRICULTURE",
-            "a": "agricultural"
-          },
-          {
-            "s": "The potatoes achieved growth and yields ____ with those in ordinary Earth soil.",
+            "s": "The researchers conducted a detailed ____ of the different mineral samples.",
             "cue": "COMPARE",
-            "a": "comparable"
+            "a": "comparison"
           },
           {
-            "s": "The ____ between the growing mixtures was striking.",
-            "cue": "DIFFERENT",
-            "a": "difference"
+            "s": "The experiment requires precise measurements of the chemical ____ of the soil.",
+            "cue": "COMPOSE",
+            "a": "composition"
           },
           {
-            "s": "There is a ____ gulf between success in a greenhouse and reliable farming on the Moon.",
-            "cue": "SUBSTANCE",
-            "a": "substantial"
+            "s": "Regular access to water is essential for the ____ of most living organisms.",
+            "cue": "SURVIVE",
+            "a": "survival"
+          },
+          {
+            "s": "The successful ____ of vegetables in difficult environments could transform future space exploration.",
+            "cue": "CULTIVATE",
+            "a": "cultivation"
           }
         ]
       },
       "tfn": [
         {
-          "s": "The experiments used real lunar soil.",
-          "a": "F",
-          "why": "The text says: \"using simulated rather than real lunar soil\""
-        },
-        {
-          "s": "With 30% compost, the potatoes did about as well as those in Earth soil.",
+          "s": "The study offers evidence for one component of a future agricultural system rather than demonstrating a complete working system.",
           "a": "T",
-          "why": "The text says: \"When the mixture contained 30% compost, however, the potatoes achieved growth and yields comparable with those cultivated in ordinary Earth soil under similar conditions.\""
+          "why": "The findings identify a promising growing material but leave numerous engineering and environmental challenges unresolved."
         },
         {
-          "s": "Adding small amounts of vermicompost completely solved the problem.",
+          "s": "The results justify assuming that small additions of organic material will reliably produce normal potato harvests.",
           "a": "F",
-          "why": "The text says: \"adding modest amounts of vermicompost improved their performance only partly\""
+          "why": "Modest quantities produced only partial improvements, whereas the thirty per cent mixture performed much better."
         },
         {
-          "s": "The text says the potatoes were tested for toxins.",
+          "s": "The proposed use of recycled organic waste could reduce dependence on materials transported from Earth.",
+          "a": "T",
+          "why": "Locally available minerals could potentially be improved using processed biological matter."
+        },
+        {
+          "s": "The researchers have calculated the precise quantity of compost needed to feed the inhabitants of a permanent lunar settlement.",
           "a": "N",
-          "why": "The text does not say that the potatoes were tested for toxins."
+          "why": "The article does not provide calculations of the materials required for a settlement."
         },
         {
-          "s": "Real regolith is the same as the simulants.",
+          "s": "The author regards successful plant growth in controlled terrestrial conditions as sufficient grounds for depending on lunar agriculture.",
           "a": "F",
-          "why": "The text says: \"Real regolith is not identical to the simulants used in research\""
+          "why": "Further research is necessary to demonstrate consistent production at useful scales under relevant conditions."
         }
-      ]
+      ],
+      "pre": [
+        {
+          "t": "settlement",
+          "d": "a place where people establish a permanent community"
+        },
+        {
+          "t": "regolith",
+          "d": "loose mineral material covering a solid planetary surface"
+        },
+        {
+          "t": "deposits",
+          "d": "accumulations of material formed or left in particular locations"
+        },
+        {
+          "t": "unamended",
+          "d": "not altered through the addition of other materials"
+        },
+        {
+          "t": "substrate",
+          "d": "the material in which an organism grows"
+        },
+        {
+          "t": "components",
+          "d": "individual substances or parts forming a larger whole"
+        },
+        {
+          "t": "obstacles",
+          "d": "difficulties that prevent or delay the achievement of something"
+        },
+        {
+          "t": "plausible",
+          "d": "reasonable enough to be considered possible or credible"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Advanced scientific writing uses fixed collocations to express conditions, limitations and relationships.",
+        "items": [
+          {
+            "s": "Successful cultivation is contingent ____ maintaining suitable environmental conditions.",
+            "a": "on"
+          },
+          {
+            "s": "The development of reliable lunar agriculture is fraught ____ technical challenges.",
+            "a": "with"
+          },
+          {
+            "s": "The experimental material is not conducive ____ healthy root development.",
+            "a": "to"
+          },
+          {
+            "s": "The artificial soil is largely devoid ____ biological activity.",
+            "a": "of"
+          },
+          {
+            "s": "The engineering team is well versed ____ environmental control systems.",
+            "a": "in"
+          }
+        ],
+        "extra": [
+          "alongside",
+          "beneath"
+        ]
+      }
     }
+  },
+  "speak": {
+    "title": "Feed a Moon Base",
+    "phrases": [
+      "Let's choose three plants that would provide different nutrients.",
+      "I'd prioritise potatoes because they're a useful source of energy.",
+      "We'd also need something that grows relatively quickly.",
+      "That's a good choice, but how much water would it need?",
+      "One problem we'd still have to overcome is ...",
+      "We've chosen these three plants because ..."
+    ]
   }
 }

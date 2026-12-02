@@ -1,4 +1,5 @@
 title: Can Dogs Smell When People Are Stressed?
+short-title: Dogs and Stress
 date: 2026-10-25
 summary: Researchers tested whether the smell of a stressed person changes how dogs behave. The result is interesting, but it is smaller than the headlines might suggest.
 tags: Science, Environment
@@ -12,6 +13,7 @@ source-2-date: July 2024
 image: images/can-dogs-smell-when-people-are-stressed-d7baab.jpg
 image-alt: A worried young person at a desk with a pile of papers, and a beagle beside the chair looking up at them.
 image-credit-label: AI illustration
+layout: lesson
 ---
 === Core ===
 

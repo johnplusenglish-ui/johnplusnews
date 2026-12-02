@@ -1,328 +1,472 @@
 {
- "slug": "would-you-swap-an-evening-online-for-a-board-game",
- "levels": {
-  "core": {
-   "gap": {
-    "items": [
-     {
-      "s": "In three months, Asmodee's board game sales grew by 18.4 per ____.",
-      "a": "cent"
-     },
-     {
-      "s": "Its boss told the news ____ Reuters that demand is strong.",
-      "a": "agency"
-     },
-     {
-      "s": "The survey was made with a research company called ____.",
-      "a": "Kantar"
-     },
-     {
-      "s": "A parent might buy a game for the whole ____.",
-      "a": "family"
-     },
-     {
-      "s": "It is wise to take the company's figures with a pinch of ____.",
-      "a": "salt"
-     }
-    ],
-    "extra": [
-     "sugar",
-     "team"
-    ]
-   },
-   "match": [
-    {
-     "t": "demand",
-     "d": "how much people want to buy something"
+  "slug": "would-you-swap-an-evening-online-for-a-board-game",
+  "levels": {
+    "core": {
+      "gap": {
+        "items": [
+          {
+            "s": "There's so much ____ for the new game that the shop keeps running out.",
+            "a": "demand"
+          },
+          {
+            "s": "Our class completed a ____ about favourite indoor activities.",
+            "a": "survey"
+          },
+          {
+            "s": "The sales ____ showed an increase from 200 games to 350.",
+            "a": "figures"
+          },
+          {
+            "s": "Read the ____ carefully so you know which moves are allowed.",
+            "a": "rules"
+          },
+          {
+            "s": "The museum welcomed thousands of ____ during the school holidays.",
+            "a": "visitors"
+          }
+        ],
+        "extra": [
+          "strangers",
+          "experiences"
+        ]
+      },
+      "match": [],
+      "grammar": {
+        "kind": "verb",
+        "items": [
+          {
+            "s": "We ____ a new board game last Saturday.",
+            "cue": "buy",
+            "a": "bought"
+          },
+          {
+            "s": "My cousin usually ____ the first round.",
+            "cue": "win",
+            "a": "wins"
+          },
+          {
+            "s": "Yesterday I ____ my friends how to play chess.",
+            "cue": "teach",
+            "a": "taught"
+          },
+          {
+            "s": "Last night everyone ____ around the kitchen table.",
+            "cue": "sit",
+            "a": "sat"
+          },
+          {
+            "s": "My brother ____ his turn because he was talking.",
+            "cue": "miss",
+            "a": "missed"
+          }
+        ]
+      },
+      "tfn": [
+        {
+          "s": "Asmodee sells both board games and trading card games.",
+          "a": "T",
+          "why": "The company sells both types of games."
+        },
+        {
+          "s": "Board game sales grew faster than trading card sales.",
+          "a": "F",
+          "why": "Trading card sales grew by 51.6 per cent, compared with 18.4 per cent for board games."
+        },
+        {
+          "s": "The survey involved a games company.",
+          "a": "T",
+          "why": "Asmodee helped produce the survey."
+        },
+        {
+          "s": "Ticket to Ride is Thomas Koegler's favourite board game.",
+          "a": "N",
+          "why": "His personal favourite is not mentioned."
+        },
+        {
+          "s": "Sales figures tell us exactly how often teenagers play board games.",
+          "a": "F",
+          "why": "Sales figures do not show how often games are played."
+        }
+      ],
+      "pre": [
+        {
+          "t": "log on",
+          "d": "connect to a computer system or online service"
+        },
+        {
+          "t": "set up",
+          "d": "prepare something so that it is ready to use"
+        },
+        {
+          "t": "trading card games",
+          "d": "games played using special cards that people collect"
+        },
+        {
+          "t": "in person",
+          "d": "physically present rather than communicating through technology"
+        },
+        {
+          "t": "period",
+          "d": "a particular length of time"
+        },
+        {
+          "t": "independent",
+          "d": "not controlled or influenced by another organisation"
+        },
+        {
+          "t": "break the ice",
+          "d": "make people feel more comfortable with each other"
+        },
+        {
+          "t": "a far cry from",
+          "d": "very different from something else"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Some everyday verbs need a preposition before the next noun.",
+        "items": [
+          {
+            "s": "We finally agreed ____ a date for our games night.",
+            "a": "on"
+          },
+          {
+            "s": "This box belongs ____ my older brother.",
+            "a": "to"
+          },
+          {
+            "s": "I'm not afraid ____ losing the game.",
+            "a": "of"
+          },
+          {
+            "s": "The players waited ____ their turn.",
+            "a": "for"
+          },
+          {
+            "s": "She's excellent ____ explaining complicated rules.",
+            "a": "at"
+          }
+        ],
+        "extra": [
+          "under",
+          "between"
+        ]
+      }
     },
-    {
-     "t": "figures",
-     "d": "numbers that give facts or amounts"
+    "intermediate": {
+      "gap": {
+        "items": [
+          {
+            "s": "The organisers recorded the highest ____ ever, with over 800 people coming.",
+            "a": "attendance"
+          },
+          {
+            "s": "The teacher praised the team's respectful ____ towards their opponents.",
+            "a": "behaviour"
+          },
+          {
+            "s": "The detective discovered a tiny ____ that helped her solve the mystery.",
+            "a": "clue"
+          },
+          {
+            "s": "The school collected statistics for the final ____ of the year, covering October to December.",
+            "a": "quarter"
+          },
+          {
+            "s": "Several major book ____ attended the fair to promote their latest titles.",
+            "a": "publishers"
+          }
+        ],
+        "extra": [
+          "opinions",
+          "results"
+        ]
+      },
+      "match": [],
+      "grammar": {
+        "kind": "verb",
+        "items": [
+          {
+            "s": "By the time everyone arrived, we ____ the board and all the pieces.",
+            "cue": "arrange",
+            "a": "had arranged"
+          },
+          {
+            "s": "At eight o'clock last night, we ____ a particularly difficult card game.",
+            "cue": "play",
+            "a": "were playing"
+          },
+          {
+            "s": "The new edition of the game ____ last November.",
+            "cue": "release",
+            "a": "was released"
+          },
+          {
+            "s": "If the instructions were clearer, more beginners ____ the game.",
+            "cue": "enjoy",
+            "a": "would enjoy"
+          },
+          {
+            "s": "My friends ____ three different games since they arrived.",
+            "cue": "try",
+            "a": "have tried"
+          }
+        ]
+      },
+      "tfn": [
+        {
+          "s": "Asmodee distributes card games created by other companies.",
+          "a": "T",
+          "why": "It distributes games from other publishers."
+        },
+        {
+          "s": "The survey measured how much time young people actually spent offline.",
+          "a": "F",
+          "why": "It measured their opinions rather than their behaviour."
+        },
+        {
+          "s": "The first day of Spellenspektakel sold out.",
+          "a": "T",
+          "why": "The text explicitly states that no more tickets were available for the first day."
+        },
+        {
+          "s": "Most visitors to Spellenspektakel arrived by train.",
+          "a": "N",
+          "why": "The text gives no information about visitors' transport."
+        },
+        {
+          "s": "The author believes that playing board games and using screens are mutually exclusive.",
+          "a": "F",
+          "why": "The author suggests that many people probably do both."
+        }
+      ],
+      "pre": [
+        {
+          "t": "holding up",
+          "d": "remaining strong despite possible difficulties or changes"
+        },
+        {
+          "t": "appealing",
+          "d": "attractive or interesting enough to make people interested"
+        },
+        {
+          "t": "upbeat",
+          "d": "positive and optimistic about a particular situation"
+        },
+        {
+          "t": "barometer",
+          "d": "something used to measure changes in attitudes or conditions"
+        },
+        {
+          "t": "compiled",
+          "d": "collected and organised information from different sources"
+        },
+        {
+          "t": "commercial",
+          "d": "connected with business and the selling of products"
+        },
+        {
+          "t": "bluff",
+          "d": "pretend to be in a stronger position than reality"
+        },
+        {
+          "t": "lose gracefully",
+          "d": "accept defeat without becoming angry or unpleasant"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Pay attention to the prepositions that connect verbs with their objects.",
+        "items": [
+          {
+            "s": "Our games club appeals ____ students of all ages.",
+            "a": "to"
+          },
+          {
+            "s": "Some players struggle to concentrate ____ the game.",
+            "a": "on"
+          },
+          {
+            "s": "Everyone benefited ____ having a practice round.",
+            "a": "from"
+          },
+          {
+            "s": "The group succeeded ____ completing the challenge together.",
+            "a": "in"
+          },
+          {
+            "s": "The tournament is divided ____ three separate stages.",
+            "a": "into"
+          }
+        ],
+        "extra": [
+          "beneath",
+          "beside"
+        ]
+      }
     },
-    {
-     "t": "independent",
-     "d": "not connected to a company that has something to sell"
-    },
-    {
-     "t": "digital",
-     "d": "on a screen or a computer"
+    "advanced": {
+      "gap": {
+        "items": [
+          {
+            "s": "The publishing group's expansion involved several ____ of smaller companies.",
+            "a": "acquisitions"
+          },
+          {
+            "s": "Online usernames can provide a degree of ____ that face-to-face conversations cannot.",
+            "a": "anonymity"
+          },
+          {
+            "s": "Rare first editions are particularly sought after by book ____.",
+            "a": "collectors"
+          },
+          {
+            "s": "She stored her trading cards in a protective ____ with transparent plastic sleeves.",
+            "a": "binder"
+          },
+          {
+            "s": "The investigators needed concrete ____ to substantiate their claims.",
+            "a": "evidence"
+          }
+        ],
+        "extra": [
+          "opinion",
+          "category"
+        ]
+      },
+      "match": [],
+      "grammar": {
+        "kind": "word",
+        "items": [
+          {
+            "s": "The game requires careful planning and a willingness to make ____.",
+            "cue": "COMPROMISE",
+            "a": "compromises"
+          },
+          {
+            "s": "The team questioned the ____ of the survey's conclusions.",
+            "cue": "RELIABLE",
+            "a": "reliability"
+          },
+          {
+            "s": "The instructions were unnecessarily complicated and almost ____ to beginners.",
+            "cue": "COMPREHEND",
+            "a": "incomprehensible"
+          },
+          {
+            "s": "The tournament encouraged friendly ____ between schools.",
+            "cue": "COMPETE",
+            "a": "competition"
+          },
+          {
+            "s": "The researcher's ____ of the data differed considerably from that of her colleague.",
+            "cue": "INTERPRET",
+            "a": "interpretation"
+          }
+        ]
+      },
+      "tfn": [
+        {
+          "s": "The company's overall sales growth cannot necessarily be attributed entirely to increased demand for its existing products.",
+          "a": "T",
+          "why": "Acquisitions contributed to the growth in total net sales."
+        },
+        {
+          "s": "The commercial involvement in the survey makes its findings automatically false.",
+          "a": "F",
+          "why": "The article recommends caution rather than outright rejection."
+        },
+        {
+          "s": "Purchasing trading cards is not necessarily evidence of participation in a social activity.",
+          "a": "T",
+          "why": "Collectors may purchase cards without ever playing with them."
+        },
+        {
+          "s": "The survey deliberately excluded respondents who had never purchased a tabletop game.",
+          "a": "N",
+          "why": "The article does not explain the survey's selection criteria."
+        },
+        {
+          "s": "The author regards rising tabletop sales as sufficient evidence of declining screen time.",
+          "a": "F",
+          "why": "The article explicitly distinguishes purchasing behaviour from screen use."
+        }
+      ],
+      "pre": [
+        {
+          "t": "holding firm",
+          "d": "remaining strong without showing signs of decline"
+        },
+        {
+          "t": "cited",
+          "d": "referred to something as evidence supporting an argument"
+        },
+        {
+          "t": "compiled",
+          "d": "assembled information into an organised collection"
+        },
+        {
+          "t": "settled",
+          "d": "established beyond significant disagreement or uncertainty"
+        },
+        {
+          "t": "commercial research",
+          "d": "investigations conducted in connection with business interests"
+        },
+        {
+          "t": "escape routes",
+          "d": "ways of avoiding uncomfortable situations or interactions"
+        },
+        {
+          "t": "bargain",
+          "d": "negotiate in order to reach an acceptable agreement"
+        },
+        {
+          "t": "The jury is still out",
+          "d": "a definite conclusion has not yet been reached"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Learn formal expressions used to evaluate claims and draw conclusions.",
+        "items": [
+          {
+            "s": "The findings are not necessarily indicative ____ a wider social trend.",
+            "a": "of"
+          },
+          {
+            "s": "The results are susceptible ____ several different interpretations.",
+            "a": "to"
+          },
+          {
+            "s": "The conclusion rests ____ a questionable assumption.",
+            "a": "on"
+          },
+          {
+            "s": "The apparent contradiction is at odds ____ the original hypothesis.",
+            "a": "with"
+          },
+          {
+            "s": "The researchers refrained ____ making sweeping generalisations.",
+            "a": "from"
+          }
+        ],
+        "extra": [
+          "among",
+          "beneath"
+        ]
+      }
     }
-   ],
-   "grammar": {
-    "kind": "verb",
-    "items": [
-     {
-      "s": "On 13 November 2026, its boss ____ the news agency Reuters that demand is strong.",
-      "cue": "tell",
-      "a": "told"
-     },
-     {
-      "s": "In the three months from July to September 2026, its board game sales ____ by 18.4 per cent.",
-      "cue": "grow",
-      "a": "grew"
-     },
-     {
-      "s": "The survey ____ that 74 per cent of young people think real-life experiences matter more.",
-      "cue": "find",
-      "a": "found"
-     },
-     {
-      "s": "Mr Koegler ____ game nights to stay popular on Saturdays.",
-      "cue": "expect",
-      "a": "expects"
-     },
-     {
-      "s": "A big games event in the Netherlands also ____ 33,000 visitors.",
-      "cue": "have",
-      "a": "had"
-     }
-    ]
-   },
-   "tfn": [
-    {
-     "s": "Asmodee sells trading card games.",
-     "a": "T",
-     "why": "The text says: \"It also sells trading card games\""
-    },
-    {
-     "s": "The sales figures come from an independent study.",
-     "a": "F",
-     "why": "The text says: \"These are the company's own figures\""
-    },
-    {
-     "s": "Trading card sales grew faster than board game sales.",
-     "a": "T",
-     "why": "The text says: \"its board game sales grew by 18.4 per cent, and its trading card sales grew by 51.6 per cent\""
-    },
-    {
-     "s": "Most teenagers now prefer board games to phones.",
-     "a": "N",
-     "why": "The text does not say how many teenagers prefer board games to phones."
-    },
-    {
-     "s": "A games event in the Netherlands had 33,000 visitors.",
-     "a": "T",
-     "why": "The text says: \"A big games event in the Netherlands also had 33,000 visitors on 7 and 8 November\""
-    }
-   ]
   },
-  "intermediate": {
-   "gap": {
-    "items": [
-     {
-      "s": "Chief executive Thomas Koegler gave an ____ to Reuters on 13 November 2026.",
-      "a": "interview"
-     },
-     {
-      "s": "The 74 per cent figure measures opinions rather than ____.",
-      "a": "behaviour"
-     },
-     {
-      "s": "Attendance is ____ at trade shows such as Spiel Essen and Gen Con, he said.",
-      "a": "rising"
-     },
-     {
-      "s": "The first day of the Dutch event sold ____.",
-      "a": "out"
-     },
-     {
-      "s": "A rise in sales is a clue, not ____, that teenagers are swapping screens for tabletops.",
-      "a": "proof"
-     },
-     {
-      "s": "It is hard to hide ____ a phone when you play a game around a table.",
-      "a": "behind"
-     }
-    ],
-    "extra": [
-     "habit",
-     "ticket"
+  "speak": {
+    "title": "Sell Your Game",
+    "phrases": [
+      "The best thing about this game is that ...",
+      "You don't need any experience to get started.",
+      "It's much more entertaining than sitting in front of a screen.",
+      "What happens if someone doesn't understand the rules?",
+      "You've almost convinced me, but I'm wondering whether ...",
+      "I'd definitely give it a go because ..."
     ]
-   },
-   "match": [
-    {
-     "t": "upbeat",
-     "d": "cheerful and positive about how things will go"
-    },
-    {
-     "t": "barometer",
-     "d": "a regular survey that measures opinions or trends"
-    },
-    {
-     "t": "commercial",
-     "d": "connected with making money by selling things"
-    },
-    {
-     "t": "bluff",
-     "d": "to pretend you have something you do not have, to trick other players"
-    }
-   ],
-   "grammar": {
-    "kind": "verb",
-    "items": [
-     {
-      "s": "Mr Koegler ____ that board games have gained popularity among 16 to 25 year olds.",
-      "cue": "say",
-      "a": "said"
-     },
-     {
-      "s": "Asmodee's board game sales ____ by 18.4 per cent in the quarter.",
-      "cue": "rise",
-      "a": "rose"
-     },
-     {
-      "s": "The Dutch event Spellenspektakel ____ 33,000 visitors at its 2026 edition.",
-      "cue": "report",
-      "a": "reported"
-     },
-     {
-      "s": "He ____ to a barometer compiled by Asmodee and Kantar.",
-      "cue": "point",
-      "a": "pointed"
-     },
-     {
-      "s": "Sales figures show how many games ____ sold.",
-      "cue": "be",
-      "a": "were"
-     }
-    ]
-   },
-   "tfn": [
-    {
-     "s": "Asmodee also distributes Pokémon trading card games.",
-     "a": "T",
-     "why": "The text says: \"It also distributes trading card games made by other publishers, including Pokémon, Magic: The Gathering and One Piece\""
-    },
-    {
-     "s": "The 74 per cent figure comes from an independent social science study.",
-     "a": "F",
-     "why": "The text says: \"this is commercial research, not an independent social science study\""
-    },
-    {
-     "s": "Sales figures show exactly how much time teenagers spend on screens.",
-     "a": "F",
-     "why": "The text says: \"Sales figures show how many games were sold, but not who is playing them or how much time those people spend on screens\""
-    },
-    {
-     "s": "Spellenspektakel had 33,000 visitors in 2026.",
-     "a": "T",
-     "why": "The text says: \"reported 33,000 visitors at its 2026 edition on 7 and 8 November\""
-    },
-    {
-     "s": "Asmodee sold more games in Europe than in any other part of the world.",
-     "a": "N",
-     "why": "The text does not say where in the world Asmodee sells most of its games."
-    }
-   ]
-  },
-  "advanced": {
-   "gap": {
-    "items": [
-     {
-      "s": "The Netherlands' largest board game event reported 33,000 ____ on 7 and 8 November.",
-      "a": "visitors"
-     },
-     {
-      "s": "The chief executive argued that ____ for board games was holding firm.",
-      "a": "demand"
-     },
-     {
-      "s": "Mr Koegler cited a ____ compiled by Asmodee and the research company Kantar.",
-      "a": "barometer"
-     },
-     {
-      "s": "A rise in sales does not show who ____ the boxes after they were bought.",
-      "a": "opened"
-     },
-     {
-      "s": "Playing a board game removes many of the escape ____ that a screen offers.",
-      "a": "routes"
-     },
-     {
-      "s": "A survey question about what matters more is a statement of ____.",
-      "a": "opinion"
-     }
-    ],
-    "extra": [
-     "profit",
-     "rumour"
-    ]
-   },
-   "match": [
-    {
-     "t": "acquisitions",
-     "d": "businesses that a company has bought"
-    },
-    {
-     "t": "anonymity",
-     "d": "the state of other people not knowing who you are"
-    },
-    {
-     "t": "gracefully",
-     "d": "in a calm and polite way, even when things go badly"
-    },
-    {
-     "t": "settled",
-     "d": "finally decided and no longer open to doubt"
-    }
-   ],
-   "grammar": {
-    "kind": "word",
-    "items": [
-     {
-      "s": "Online games can offer an ____ that board games cannot.",
-      "cue": "ANONYMOUS",
-      "a": "anonymity"
-     },
-     {
-      "s": "The most ____ reading of the evidence is a modest one.",
-      "cue": "SENSE",
-      "a": "sensible"
-     },
-     {
-      "s": "Board games have gained ____ among 16 to 25 year olds.",
-      "cue": "POPULAR",
-      "a": "popularity"
-     },
-     {
-      "s": "Sales data raise their own ____.",
-      "cue": "DIFFICULT",
-      "a": "difficulties"
-     },
-     {
-      "s": "Part of the growth came from ____.",
-      "cue": "ACQUIRE",
-      "a": "acquisitions"
-     }
-    ]
-   },
-   "tfn": [
-    {
-     "s": "Asmodee distributes trading card games from other publishers.",
-     "a": "T",
-     "why": "The text says: \"it distributes trading card games from other publishers\""
-    },
-    {
-     "s": "The 74 per cent figure comes from an independent social science study.",
-     "a": "F",
-     "why": "The text says: \"not from an independent social science study\""
-    },
-    {
-     "s": "Total net sales rose by 36.8 per cent in the quarter.",
-     "a": "T",
-     "why": "The text says: \"total net sales climbed by 36.8 per cent\""
-    },
-    {
-     "s": "A rise in sales shows that teenagers' screen time fell.",
-     "a": "F",
-     "why": "The text says: \"not who opened them, how often they were played or whether anyone's screen time fell as a result\""
-    },
-    {
-     "s": "Gen Con was the biggest games event of 2026.",
-     "a": "N",
-     "why": "The text does not say how big Gen Con was in 2026."
-    }
-   ]
   }
- }
 }

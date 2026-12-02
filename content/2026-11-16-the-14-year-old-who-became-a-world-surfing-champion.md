@@ -1,4 +1,5 @@
 title: The 14-Year-Old Who Became a World Surfing Champion
+short-title: Surfing's Teenage Champion
 date: 2026-11-16
 summary: Leihani Zoric turned fourteen just days before she beat some of the best adult surfers in the world. What does her win say about talent, pressure and growing up in the spotlight?
 tags: Sport, Young people, Lifestyle
@@ -12,6 +13,7 @@ source-2-date: 16 November 2026
 image: images/the-14-year-old-who-became-a-world-surfing-champion-6a9b44.jpg
 image-alt: A surfer in a red jersey turns hard at the top of a turquoise wave, throwing a wide fan of white spray, with her face turned away.
 image-credit-label: AI illustration
+layout: lesson
 ---
 === Core ===
 

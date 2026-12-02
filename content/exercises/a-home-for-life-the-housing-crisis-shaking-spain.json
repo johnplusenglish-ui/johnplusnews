@@ -428,27 +428,27 @@
         {
           "s": "Abascal died fewer than three weeks after the eviction.",
           "a": "T",
-          "why": "The eviction took place on 23 September and she died on 7 October, a gap of two weeks."
+          "why": "The eviction took place on 23 September and \"Abascal died on 7 October\", exactly two weeks later."
         },
         {
           "s": "The text treats the claim that the eviction killed her as proven.",
           "a": "F",
-          "why": "It says that attributing her death to the eviction \"would go beyond the available medical evidence\"."
+          "why": "The text says that attributing her death directly to the eviction \"would go beyond the available medical evidence\"."
         },
         {
           "s": "The campaigners received legal help from a tenants' union.",
           "a": "N",
-          "why": "The text does not say who, if anyone, helped them legally."
+          "why": "The text describes the campaigners' opposition to the eviction but does not say whether they received legal help."
         },
         {
           "s": "The writer suggests that holiday lets are not the only reason for the shortage of long-term rentals.",
           "a": "T",
-          "why": "The text names demand, limited supply and investor interest too, and says the impact of holiday lets \"varies by location\"."
+          "why": "Besides holiday accommodation, the text identifies rising demand \"amid limited supply, tourism and investor interest\"."
         },
         {
           "s": "Tenant organisations and property owners both urge tighter regulation.",
           "a": "F",
-          "why": "Tenant groups want stronger regulation, but owners warn that \"excessive restrictions\" may reduce the incentive to rent."
+          "why": "Tenant organisations want stronger regulation, while property owners warn that \"excessive restrictions may reduce the incentive to rent homes\"."
         }
       ],
       "pre": [

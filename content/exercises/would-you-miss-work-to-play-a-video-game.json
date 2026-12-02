@@ -428,27 +428,27 @@
         {
           "s": "The writer suggests that the urge to play on day one is partly driven by marketing.",
           "a": "T",
-          "why": "The text says the pressure to participate immediately is \"amplified by social media and marketing\"."
+          "why": "The pressure to participate immediately is described as being \"amplified by social media and marketing\"."
         },
         {
           "s": "Omdia's forecast covered the same period as Rockstar's first-day estimate.",
           "a": "F",
-          "why": "Rockstar's figure was for the first day; Omdia's forecast ran \"by the end of the year\"."
+          "why": "Rockstar's estimate covered the first day, whereas Omdia's forecast covered sales \"by the end of the year\"."
         },
         {
           "s": "Most employers approved the leave requests made for launch day.",
           "a": "N",
-          "why": "The text reports a rise in requests but does not say how many were approved."
+          "why": "The text reports a \"32% increase in leave requests worldwide\" but does not say how many were approved."
         },
         {
           "s": "The article presents society's judgement of hobbies as inconsistent.",
           "a": "T",
-          "why": "The text says such judgements depend on cultural expectations, \"not on a consistent measure\"."
+          "why": "The writer says judgements about hobbies \"depend heavily on cultural expectations rather than any consistent measure\"."
         },
         {
           "s": "According to the writer, a pastime needs to be useful to be worthwhile.",
           "a": "F",
-          "why": "The text says: \"Leisure need not be productive to have value\""
+          "why": "The writer explicitly states that \"Leisure need not be productive to have value\"."
         }
       ],
       "pre": [

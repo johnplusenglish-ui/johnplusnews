@@ -5,321 +5,480 @@
       "gap": {
         "items": [
           {
-            "s": "A ____ box is a closed box with a toy you can't see.",
-            "a": "blind"
+            "s": "The cartoon's main ____ is a friendly purple monster.",
+            "a": "character"
           },
           {
-            "s": "Labubu first appeared in three ____ books in 2015.",
-            "a": "picture"
+            "s": "My aunt is an ____ who paints pictures of animals.",
+            "a": "artist"
           },
           {
-            "s": "AP said that many ____ bought the toys for themselves.",
-            "a": "adults"
+            "s": "Finding a birthday card inside my schoolbag was a lovely ____.",
+            "a": "surprise"
           },
           {
-            "s": "A surprise can be fun, but it can also be ____.",
-            "a": "disappointing"
+            "s": "The toy shop's ____ tells the staff what to do each morning.",
+            "a": "manager"
           },
           {
-            "s": "In the UK, the company stopped some ____ for a time.",
-            "a": "sales"
+            "s": "The artist created a new ____ for the school logo.",
+            "a": "design"
+          },
+          {
+            "s": "The children made small clay ____ of their favourite animals.",
+            "a": "figures"
           }
         ],
         "extra": [
-          "version",
-          "symbol"
+          "collection",
+          "shelves"
         ]
       },
-      "match": [
-        {
-          "t": "collectible",
-          "d": "an object that people try to get as a hobby"
-        },
-        {
-          "t": "backpacks",
-          "d": "bags that you carry on your shoulders"
-        },
-        {
-          "t": "plush",
-          "d": "soft, with a fabric covering, like a stuffed toy"
-        },
-        {
-          "t": "disappointing",
-          "d": "not as good as you hoped"
-        }
-      ],
+      "match": [],
       "grammar": {
         "kind": "verb",
         "items": [
           {
-            "s": "In June 2025, the news agency Associated Press ____ about Labubu.",
-            "cue": "write",
-            "a": "wrote"
+            "s": "My cousin ____ a picture of a dragon yesterday.",
+            "cue": "draw",
+            "a": "drew"
           },
           {
-            "s": "The three books ____ drawn by the artist Kasing Lung.",
-            "cue": "be",
-            "a": "were"
+            "s": "The exhibition ____ at ten yesterday morning.",
+            "cue": "begin",
+            "a": "began"
           },
           {
-            "s": "In 2019, Lung ____ a deal with a Chinese company.",
-            "cue": "make",
-            "a": "made"
+            "s": "We ____ our old board games to the school club last week.",
+            "cue": "give",
+            "a": "gave"
           },
           {
-            "s": "You buy it without ____ which version of a toy is inside.",
-            "cue": "know",
-            "a": "knowing"
+            "s": "My friend usually ____ colourful badges on her backpack.",
+            "cue": "wear",
+            "a": "wears"
           },
           {
-            "s": "A Pop Mart manager ____ the toy a \"collectible and style symbol\".",
-            "cue": "call",
-            "a": "called"
+            "s": "Yesterday, the children ____ a hidden message inside the box.",
+            "cue": "find",
+            "a": "found"
           }
         ]
       },
       "tfn": [
         {
-          "s": "Labubu began in picture books in 2015.",
+          "s": "Labubu first appeared in picture books.",
           "a": "T",
-          "why": "The text says: \"Labubu began as a character in three picture books in 2015.\""
+          "why": "The character began in three picture books in 2015."
         },
         {
-          "s": "Pop Mart began selling plush toys on key rings in 2015.",
+          "s": "Pop Mart began selling Labubu plush toys on key rings in 2015.",
           "a": "F",
-          "why": "The text says the opposite: \"Then, in 2023, Pop Mart began selling Labubu plush toys on key rings\""
+          "why": "The company began selling these toys in 2023."
         },
         {
-          "s": "AP says many of the buyers were adults.",
+          "s": "Many adults bought Labubu toys for themselves.",
           "a": "T",
-          "why": "The text says: \"AP also said that many buyers were adults\""
+          "why": "AP reported that many buyers were adults buying the toys for themselves."
         },
         {
-          "s": "The text says it is a report about what teenagers buy today.",
-          "a": "F",
-          "why": "The text says the opposite: \"It isn't a report about what teenagers buy today\""
-        },
-        {
-          "s": "Kasing Lung also made a cartoon about Labubu.",
+          "s": "The most popular Labubu figure in Britain was blue.",
           "a": "N",
-          "why": "Not stated. The text does not say whether Lung made a cartoon."
+          "why": "The article does not identify the most popular colour."
+        },
+        {
+          "s": "The article says that opening a blind box is always enjoyable.",
+          "a": "F",
+          "why": "It explains that the surprise can also be disappointing."
         }
-      ]
+      ],
+      "pre": [
+        {
+          "t": "blind box",
+          "d": "a package whose exact contents are unknown"
+        },
+        {
+          "t": "pointed",
+          "d": "having a thin or sharp end"
+        },
+        {
+          "t": "plush toys",
+          "d": "soft objects made from fabric and filling"
+        },
+        {
+          "t": "key rings",
+          "d": "small holders used to keep keys together"
+        },
+        {
+          "t": "clipped",
+          "d": "attached something using a small fastening device"
+        },
+        {
+          "t": "collectible",
+          "d": "something people enjoy gathering as a hobby"
+        },
+        {
+          "t": "symbol",
+          "d": "something that represents an idea or quality"
+        },
+        {
+          "t": "disappointing",
+          "d": "not as good as someone had hoped"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Learn which prepositions normally follow words describing feelings and preferences.",
+        "items": [
+          {
+            "s": "My sister is keen ____ collecting postcards.",
+            "a": "on"
+          },
+          {
+            "s": "I'm really fond ____ colourful illustrations.",
+            "a": "of"
+          },
+          {
+            "s": "The children were pleased ____ their finished drawings.",
+            "a": "with"
+          },
+          {
+            "s": "My brother is interested ____ making models.",
+            "a": "in"
+          },
+          {
+            "s": "This activity is suitable ____ younger students.",
+            "a": "for"
+          }
+        ],
+        "extra": [
+          "beneath",
+          "throughout"
+        ]
+      }
     },
     "intermediate": {
       "gap": {
         "items": [
           {
-            "s": "One box is ____, and the toy could be any one of several versions.",
-            "a": "sealed"
-          },
-          {
-            "s": "Some people feel a small ____ at the second box.",
+            "s": "There was a sudden ____ of excitement as the magician opened the mysterious envelope.",
             "a": "thrill"
           },
           {
-            "s": "Resellers charged high ____.",
-            "a": "markups"
-          },
-          {
-            "s": "A ____ disappoints because the surprise failed.",
+            "s": "The teacher discovered a ____ of the same photograph in the folder.",
             "a": "duplicate"
           },
           {
-            "s": "Pop Mart ____ suspended its in-store sales in the UK.",
-            "a": "temporarily"
+            "s": "The museum displays a special illustrated ____ of the famous novel.",
+            "a": "edition"
+          },
+          {
+            "s": "The two collectors arranged a ____ so that each could get a different badge.",
+            "a": "swap"
+          },
+          {
+            "s": "Millions of online ____ watch the artist's drawing tutorials.",
+            "a": "followers"
+          },
+          {
+            "s": "The sentimental ____ of the handmade card was greater than its practical usefulness.",
+            "a": "value"
           }
         ],
         "extra": [
-          "swap",
-          "annoyed"
+          "handbags",
+          "suppliers"
         ]
       },
-      "match": [
-        {
-          "t": "resellers",
-          "d": "people who buy things in order to sell them again for more"
-        },
-        {
-          "t": "limited editions",
-          "d": "versions made only in small numbers"
-        },
-        {
-          "t": "celebrities",
-          "d": "people who are famous, such as singers and actors"
-        },
-        {
-          "t": "attached",
-          "d": "fixed or joined to something"
-        }
-      ],
+      "match": [],
       "grammar": {
         "kind": "verb",
         "items": [
           {
-            "s": "The character first ____ in 2015 in three picture books.",
-            "cue": "appear",
-            "a": "appeared"
+            "s": "By the time the exhibition opened, the artist ____ twenty new characters.",
+            "cue": "design",
+            "a": "had designed"
           },
           {
-            "s": "Celebrities were ____ with them.",
-            "cue": "photograph",
-            "a": "photographed"
+            "s": "More than a hundred drawings ____ to the competition so far.",
+            "cue": "submit",
+            "a": "have been submitted"
           },
           {
-            "s": "In 2023, Pop Mart ____ selling Labubu plush toys on key rings.",
-            "cue": "start",
-            "a": "started"
+            "s": "When the teacher arrived, the students ____ continuously on their models for an hour.",
+            "cue": "work",
+            "a": "had been working"
           },
           {
-            "s": "Collecting can be a pleasure, but you don't ____ a particular item to belong.",
-            "cue": "need",
-            "a": "need"
+            "s": "The winning designs ____ at the school festival next week.",
+            "cue": "display",
+            "a": "will be displayed"
           },
           {
-            "s": "AP ____ that many buyers were adults.",
-            "cue": "note",
-            "a": "noted"
+            "s": "My friend ____ six different animal characters since joining the art club.",
+            "cue": "create",
+            "a": "has created"
           }
         ]
       },
       "tfn": [
         {
-          "s": "The Associated Press story was published in June 2025.",
+          "s": "Labubu first appeared in a series of picture books.",
           "a": "T",
-          "why": "The text says: \"In June 2025, the Associated Press published a story about the most famous example of the moment, Labubu.\""
+          "why": "The text states that the character appeared in three picture books in 2015."
         },
         {
-          "s": "Labubu first appeared as a plush toy on a key ring.",
+          "s": "AP reported that only children were interested in Labubu toys.",
           "a": "F",
-          "why": "The text says the opposite: \"The character first appeared in 2015 in three picture books by the artist Kasing Lung\""
+          "why": "Many of the buyers were adults."
         },
         {
-          "s": "Most Labubu products cost between $20 and $300 in 2025.",
+          "s": "Pop Mart temporarily stopped certain types of sales in the UK.",
           "a": "T",
-          "why": "The text says: \"AP said most products cost between $20 and $300 in 2025, and limited editions cost more.\""
+          "why": "Its in-store and blind-box machine sales were temporarily suspended."
         },
         {
-          "s": "AP's story shows what teenagers in your country buy now.",
-          "a": "F",
-          "why": "The text says the opposite: \"it doesn't tell us what teenagers in your country buy now\""
-        },
-        {
-          "s": "Pop Mart makes the toys in one factory in China.",
+          "s": "Most people who received duplicate toys exchanged them with friends.",
           "a": "N",
-          "why": "Not stated. This version does not give this information."
+          "why": "Swapping is suggested as a possibility, but no figures are provided."
+        },
+        {
+          "s": "The article suggests that owning a popular collectible is necessary to fit in.",
+          "a": "F",
+          "why": "It explicitly states that a particular item is not necessary for belonging."
         }
-      ]
+      ],
+      "pre": [
+        {
+          "t": "sealed",
+          "d": "closed securely so the contents cannot be accessed"
+        },
+        {
+          "t": "celebrities",
+          "d": "people who are widely known by the public"
+        },
+        {
+          "t": "attached",
+          "d": "fastened one thing to another thing"
+        },
+        {
+          "t": "limited editions",
+          "d": "products made in deliberately restricted quantities"
+        },
+        {
+          "t": "temporarily",
+          "d": "for a short or limited period"
+        },
+        {
+          "t": "suspended",
+          "d": "stopped an activity for a period of time"
+        },
+        {
+          "t": "resellers",
+          "d": "people who sell goods they previously obtained"
+        },
+        {
+          "t": "markups",
+          "d": "amounts added to the original selling price"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Notice the fixed prepositions used when comparing objects and describing preferences.",
+        "items": [
+          {
+            "s": "I prefer the original design ____ the newer version.",
+            "a": "to"
+          },
+          {
+            "s": "The two characters differ ____ each other in appearance.",
+            "a": "from"
+          },
+          {
+            "s": "The students succeeded ____ creating an original character.",
+            "a": "in"
+          },
+          {
+            "s": "The finished collection consists ____ eight illustrations.",
+            "a": "of"
+          },
+          {
+            "s": "The artists experimented ____ different materials.",
+            "a": "with"
+          }
+        ],
+        "extra": [
+          "beneath",
+          "throughout"
+        ]
+      }
     },
     "advanced": {
       "gap": {
         "items": [
           {
-            "s": "For other buyers the unknown is just an ____.",
+            "s": "The designer's ____ sense of humour is evident in the deliberately unusual shapes of her characters.",
+            "a": "quirky"
+          },
+          {
+            "s": "The gallery's minimalist ____ relies on simple shapes and neutral colours.",
+            "a": "aesthetic"
+          },
+          {
+            "s": "A lack of suitable equipment proved to be a significant ____ to completing the project.",
             "a": "obstacle"
           },
           {
-            "s": "It is play, fashion and ____ in one small object.",
-            "a": "identity"
-          },
-          {
-            "s": "There were long lines when demand was higher than ____.",
-            "a": "supply"
-          },
-          {
-            "s": "In late May 2025, Pop Mart temporarily ____ its in-store and blind-box machine sales there.",
-            "a": "suspended"
-          },
-          {
-            "s": "For some buyers, the moment of opening is the real product, and the toy is almost a ____.",
+            "s": "The unexpected opportunity to meet the illustrator was an added ____.",
             "a": "bonus"
+          },
+          {
+            "s": "The printer accidentally produced a ____ of the same page.",
+            "a": "duplicate"
+          },
+          {
+            "s": "The school's supply of art materials was insufficient to meet the growing ____.",
+            "a": "demand"
           }
         ],
         "extra": [
-          "executive",
-          "format"
+          "conventional",
+          "identity"
         ]
       },
-      "match": [
-        {
-          "t": "aesthetic",
-          "d": "the particular style or look of something"
-        },
-        {
-          "t": "markups",
-          "d": "extra amounts added to a price to make a profit"
-        },
-        {
-          "t": "executive",
-          "d": "a senior person in a company"
-        },
-        {
-          "t": "quirky",
-          "d": "unusual in an interesting or attractive way"
-        }
-      ],
+      "match": [],
       "grammar": {
         "kind": "word",
         "items": [
           {
-            "s": "The ____ of the opening is the thing some buyers are paying for.",
-            "cue": "PLEASE",
-            "a": "pleasure"
+            "s": "The competition rewards the ____ of a design rather than its popularity.",
+            "cue": "ORIGIN",
+            "a": "originality"
           },
           {
-            "s": "A seller can benefit when ____ buy again to complete a set.",
-            "cue": "COLLECT",
-            "a": "collectors"
+            "s": "The characters were so similar that they were almost ____ from one another.",
+            "cue": "DISTINGUISH",
+            "a": "indistinguishable"
           },
           {
-            "s": "The format can be fun and ____ at the same time.",
-            "cue": "PROFIT",
-            "a": "profitable"
+            "s": "The club encourages the active ____ of students with different interests.",
+            "cue": "PARTICIPATE",
+            "a": "participation"
           },
           {
-            "s": "AP's account of the buyers is more ____ than the celebrity details.",
-            "cue": "INTEREST",
-            "a": "interesting"
+            "s": "The judges praised the artist's ____ use of everyday materials.",
+            "cue": "INVENT",
+            "a": "inventive"
           },
           {
-            "s": "That does not tell us how every ____ feels about the deal.",
-            "cue": "CUSTOM",
-            "a": "customer"
+            "s": "The deliberately confusing instructions created unnecessary ____ among participants.",
+            "cue": "FRUSTRATE",
+            "a": "frustration"
           }
         ]
       },
       "tfn": [
         {
-          "s": "AP published its story about Labubu in June 2025.",
+          "s": "For some blind box buyers, uncertainty is part of the attraction rather than a disadvantage.",
           "a": "T",
-          "why": "The text says: \"In June 2025, the Associated Press published a story about the best-known example, Labubu.\""
+          "why": "The opening experience is presented as something buyers may value in itself."
         },
         {
-          "s": "The deal between Lung and Pop Mart was signed in 2023.",
+          "s": "The popularity of Labubu can be explained entirely by its function as a children's toy.",
           "a": "F",
-          "why": "The text says the opposite: \"In 2019 he signed a deal with the Chinese company Pop Mart\""
+          "why": "The article also identifies fashion, identity and adult collecting as important factors."
         },
         {
-          "s": "According to AP, at least one fight happened at a shopping centre in the UK.",
+          "s": "The blind box format can create an incentive for sellers to encourage repeated purchases.",
           "a": "T",
-          "why": "The text says: \"according to AP, at least one fight at a shopping centre in the UK\""
+          "why": "Collectors may acquire several boxes in their efforts to complete a set."
         },
         {
-          "s": "The information in the story comes mainly from teenagers.",
-          "a": "F",
-          "why": "The text says the opposite: \"its information comes from the company, its customers and market research on adult buyers, not from teenagers\""
-        },
-        {
-          "s": "Labubu is more popular than any other toy.",
+          "s": "Buyers who knew the exact contents in advance reported greater long-term satisfaction in follow-up interviews.",
           "a": "N",
-          "why": "Not stated. This version does not give this information."
+          "why": "The article provides no comparative follow-up research on satisfaction."
         },
         {
-          "s": "The blind-box format can be enjoyable and also make money for sellers.",
-          "a": "T",
-          "why": "The text says: \"The format can be fun and profitable at the same time.\""
+          "s": "The reported popularity of Labubu establishes that teenagers everywhere consider the toys desirable.",
+          "a": "F",
+          "why": "The evidence concerns a particular product and includes research on adult rather than teenage buyers."
         }
-      ]
+      ],
+      "pre": [
+        {
+          "t": "mythology",
+          "d": "traditional stories associated with a particular culture"
+        },
+        {
+          "t": "executive",
+          "d": "someone with an important management position"
+        },
+        {
+          "t": "collectible",
+          "d": "an object valued by people who gather similar items"
+        },
+        {
+          "t": "identity",
+          "d": "the qualities that shape someone's sense of self"
+        },
+        {
+          "t": "supply",
+          "d": "the quantity of goods available for people"
+        },
+        {
+          "t": "suspended",
+          "d": "temporarily stopped an activity or official process"
+        },
+        {
+          "t": "markups",
+          "d": "increases added to the original selling price"
+        },
+        {
+          "t": "profitable",
+          "d": "generating more income than the cost of operating"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Advanced collocations with prepositions can express equivalence, motivation and judgement.",
+        "items": [
+          {
+            "s": "Treating popularity as proof of quality is tantamount ____ ignoring individual preferences.",
+            "a": "to"
+          },
+          {
+            "s": "The design is devoid ____ unnecessary decorative features.",
+            "a": "of"
+          },
+          {
+            "s": "The success of the project hinges ____ its accessibility to beginners.",
+            "a": "on"
+          },
+          {
+            "s": "The artist imbued each character ____ a distinctive personality.",
+            "a": "with"
+          },
+          {
+            "s": "The students took considerable pride ____ their original illustrations.",
+            "a": "in"
+          }
+        ],
+        "extra": [
+          "beneath",
+          "throughout"
+        ]
+      }
     }
+  },
+  "speak": {
+    "title": "Invent a Collectible",
+    "phrases": [
+      "Our character's most distinctive feature is ...",
+      "We've given it this appearance because ...",
+      "Everyone would know exactly what it looks like beforehand.",
+      "You could take part by creating your own version.",
+      "We'd make it appealing through its personality and design.",
+      "You wouldn't need to buy anything to be included."
+    ]
   }
 }

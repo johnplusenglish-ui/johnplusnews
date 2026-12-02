@@ -428,27 +428,27 @@
         {
           "s": "The writer implies that the couple could have chosen easier ways of returning the wallet.",
           "a": "T",
-          "why": "The text says they could have left it with a police station or a bar but chose the \"most laborious route\"."
+          "why": "The couple could have left the wallet at a police station or bar but \"chose the most laborious route available\"."
         },
         {
           "s": "Kelsey grasped the full extent of the couple's effort as soon as he saw them.",
           "a": "F",
-          "why": "The text says comprehension \"arrived with the morning\", after he had gone back to sleep."
+          "why": "The text says \"Realisation dawned in the morning\", after Kelsey had thanked the couple and gone back to sleep."
         },
         {
           "s": "Kelsey has repeated this story in public talks.",
           "a": "N",
-          "why": "Not stated. The text only mentions a newspaper series."
+          "why": "The text mentions Kelsey's contribution to a newspaper series but says nothing about public talks."
         },
         {
           "s": "The writer sees Kelsey's policy as both emotionally appealing and useful.",
           "a": "T",
-          "why": "The text calls it \"a sentimental idea that happens also to be a practical one\"."
+          "why": "The writer calls it \"a sentimental idea that happens also to be a practical one\"."
         },
         {
           "s": "The writer believes the story shows that most people are generous.",
           "a": "F",
-          "why": "The text says one recollection \"is not evidence about human nature\"."
+          "why": "The writer explicitly states that a single recollection \"is no reliable indication of human nature\"."
         }
       ],
       "pre": [

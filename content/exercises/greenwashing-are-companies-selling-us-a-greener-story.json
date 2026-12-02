@@ -428,27 +428,27 @@
         {
           "s": "A company could be criticised for an advert in which every individual statement is true.",
           "a": "T",
-          "why": "The text says each statement can be true while \"the overall impression remains flattering, selective and misleading\"."
+          "why": "Individual statements can be true while \"the overall impression remains flattering, selective and misleading\"."
         },
         {
           "s": "The writer believes offsetting schemes never fund useful work.",
           "a": "F",
-          "why": "The text says: \"An offset scheme may fund useful work\"."
+          "why": "The text explicitly states that \"An offset scheme may fund useful work\"."
         },
         {
           "s": "The airlines appealed against the rulings of the Advertising Standards Authority.",
           "a": "N",
-          "why": "Not stated. The text does not say how the airlines responded."
+          "why": "The text describes the regulator's rulings but does not say how the airlines responded."
         },
         {
           "s": "The writer argues that simplifying environmental information is dishonest in every case.",
           "a": "F",
-          "why": "The text says: \"Simplification is not dishonest in itself\"."
+          "why": "The text explicitly states that \"Simplification is not dishonest in itself\"."
         },
         {
           "s": "Judging a product only by the emissions from making it could give a misleading picture.",
           "a": "T",
-          "why": "The text says a reusable product may have \"a higher manufacturing footprint but a lower impact over time\"."
+          "why": "A reusable product may have \"a higher manufacturing footprint but a lower impact over time\"."
         }
       ],
       "pre": [

@@ -428,27 +428,27 @@
         {
           "s": "Someone who read a few pages of one book last year could count in Pew's figure without being counted in the daily-reading figure.",
           "a": "T",
-          "why": "Pew counts adults who read \"at least some of a book\" in a year; the study counts reading on an average day."
+          "why": "Pew counts people who read \"at least some of a book\" during the year, whereas the other survey measures reading on a particular day."
         },
         {
           "s": "The writer regards audiobooks as a poorer way to read than print.",
           "a": "F",
-          "why": "The text warns against \"dismissing audiobooks and digital formats as inferior\"."
+          "why": "The writer warns against \"dismissing audiobooks and digital formats as inferior\"."
         },
         {
           "s": "Alderman's programme asks participants to keep a reading diary.",
           "a": "N",
-          "why": "Not stated. The text only mentions progressively longer sessions."
+          "why": "Alderman's programme involves \"progressively longer sessions\" but makes no mention of a reading diary."
         },
         {
           "s": "The writer implies that difficulty concentrating does not necessarily show a personal failing.",
           "a": "T",
-          "why": "The text says someone who struggles is \"not necessarily lazy or incapable\"."
+          "why": "The text says it would be \"wide of the mark to equate difficulty concentrating with laziness or incapacity\"."
         },
         {
           "s": "The writer argues that smartphones are the only pressure on reading.",
           "a": "F",
-          "why": "The text says blaming digital technology for everything \"glosses over other pressures\"."
+          "why": "The writer warns that blaming digital technology for everything \"can gloss over other pressures\", including exhaustion and limited access to books."
         }
       ],
       "pre": [

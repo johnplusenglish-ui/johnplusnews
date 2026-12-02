@@ -428,27 +428,27 @@
         {
           "s": "The writer suggests that mental work can be undervalued because its effort is hard to see.",
           "a": "T",
-          "why": "Employers judge effort by \"visible hours\", while cognitive work \"is harder to observe\" and can be \"brushed aside as routine\"."
+          "why": "Employers often judge effort by visible results, while cognitive work \"is harder to observe\"."
         },
         {
           "s": "The writer treats the small sample as a reason to trust the study's conclusions more.",
           "a": "F",
-          "why": "The text says \"The small sample also limits how broadly its conclusions can be applied.\""
+          "why": "The small sample \"limits how far its conclusions can be generalised\"."
         },
         {
           "s": "The participants in the study all worked in offices.",
           "a": "N",
-          "why": "The text gives the number of participants but not their jobs."
+          "why": "The text gives the number of participants and describes their tasks but does not identify their occupations."
         },
         {
           "s": "The writer accepts that mental fatigue is real but warns against blaming it for every case of exhaustion.",
           "a": "T",
-          "why": "The study's findings are taken seriously, yet \"It would be a mistake\" to attribute persistent exhaustion automatically to cognitive fatigue."
+          "why": "The writer recognises mental fatigue but says it would be a mistake \"to attribute persistent exhaustion automatically to cognitive fatigue\"."
         },
         {
           "s": "The writer sees the popular fuel metaphor and the study's conclusions as describing the same thing.",
           "a": "F",
-          "why": "The study is \"more nuanced\" than the metaphor and concerns \"not a simple depletion\" of energy."
+          "why": "The research concerns mental exertion and choices, \"not a simple depletion of a fixed daily energy supply\"."
         }
       ],
       "pre": [

@@ -428,27 +428,27 @@
         {
           "s": "The writer suggests an identical restriction can be experienced as either protection or exclusion.",
           "a": "T",
-          "why": "The text says restrictions may be \"ecologically indispensable\" yet can function \"as a mechanism for discouraging ordinary visitors\"."
+          "why": "Restrictions may be \"ecologically indispensable\" while also functioning \"as a mechanism for discouraging ordinary visitors\"."
         },
         {
           "s": "The text claims that earlier generations made money from the landscapes they preserved.",
           "a": "F",
-          "why": "The text says they \"preserved or shared them rather than cashing in\"."
+          "why": "The text says earlier generations \"preserved or shared them rather than cashing in\"."
         },
         {
           "s": "Residents were consulted before the plans were drawn up.",
           "a": "N",
-          "why": "Not stated. The text asks \"who is consulted beforehand\" but does not say whether anyone was."
+          "why": "The text raises the question of \"who is consulted beforehand\" without confirming whether residents were consulted."
         },
         {
           "s": "The writer regards the protests as weak evidence about whether a coastal economy serves local people.",
           "a": "F",
-          "why": "The text says: \"the protests themselves may be the most useful evidence available.\""
+          "why": "The text says \"the protests themselves may be the most useful evidence available\"."
         },
         {
           "s": "A fixed fee is likely to be felt more heavily by regular local visitors than by one-off visitors.",
           "a": "T",
-          "why": "The text says a fee seems small to someone visiting once, but a local family going back all summer \"may see a very different cost\"."
+          "why": "Unlike someone visiting once, a local family \"may be faced with a considerably greater expense\"."
         }
       ],
       "pre": [

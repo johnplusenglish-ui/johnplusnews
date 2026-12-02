@@ -5,316 +5,480 @@
       "gap": {
         "items": [
           {
-            "s": "A song and a ____ are two different things.",
+            "s": "The band's latest ____ contains twelve new songs.",
+            "a": "album"
+          },
+          {
+            "s": "The audience stood up and clapped after the dancers' excellent ____.",
+            "a": "performance"
+          },
+          {
+            "s": "Our teacher asked us to make an audio ____ of our conversation.",
             "a": "recording"
           },
           {
-            "s": "In many music deals, the company that pays for the recording ____ it.",
-            "a": "owns"
+            "s": "The musicians visited fifteen cities during their summer ____.",
+            "a": "tour"
           },
           {
-            "s": "She now has the ____ recordings of her first six albums.",
-            "a": "original"
+            "s": "There are two different ____ of this film, with different endings.",
+            "a": "versions"
           },
           {
-            "s": "She wanted to own her music completely, with no ____ attached.",
-            "a": "strings"
-          },
-          {
-            "s": "Nobody said how much she ____.",
-            "a": "paid"
+            "s": "The director has complete ____ over how the film is edited.",
+            "a": "control"
           }
         ],
         "extra": [
-          "famous",
-          "tour"
+          "instrument",
+          "audience"
         ]
       },
-      "match": [
-        {
-          "t": "puzzle",
-          "d": "a problem that is hard to understand or explain"
-        },
-        {
-          "t": "original",
-          "d": "the first one, not a copy or a new version"
-        },
-        {
-          "t": "strings attached",
-          "d": "conditions that limit what you are free to do"
-        },
-        {
-          "t": "unreleased",
-          "d": "not yet shared with the public"
-        }
-      ],
+      "match": [],
       "grammar": {
         "kind": "verb",
         "items": [
           {
-            "s": "On 30 May 2025, Swift ____ her fans that she had bought the recordings.",
-            "cue": "tell",
-            "a": "told"
+            "s": "Our music teacher ____ a song for the school concert last year.",
+            "cue": "write",
+            "a": "wrote"
           },
           {
-            "s": "She ____ them from a company called Shamrock Capital.",
+            "s": "The choir ____ beautifully at yesterday's event.",
+            "cue": "sing",
+            "a": "sang"
+          },
+          {
+            "s": "My brother ____ a guitar last Saturday.",
             "cue": "buy",
             "a": "bought"
           },
           {
-            "s": "Swift had already ____ new versions of four of those albums.",
-            "cue": "make",
-            "a": "made"
-          },
-          {
-            "s": "Wanting control does not ____ refusing help.",
-            "cue": "mean",
-            "a": "mean"
-          },
-          {
-            "s": "Over the years, the recordings had been ____ from one company to another.",
+            "s": "The school ____ old books at last month's festival.",
             "cue": "sell",
             "a": "sold"
+          },
+          {
+            "s": "Yesterday, our group ____ a short video about recycling.",
+            "cue": "make",
+            "a": "made"
           }
         ]
       },
       "tfn": [
         {
-          "s": "Swift bought the recordings of her first six albums.",
-          "a": "T",
-          "why": "The text says: \"she had bought the original recordings of her first six albums\""
-        },
-        {
-          "s": "Swift bought the recordings from her own family.",
+          "s": "A song and a recording of that song are exactly the same thing.",
           "a": "F",
-          "why": "The text says the opposite: \"She bought them from a company called Shamrock Capital.\""
+          "why": "The text explains the difference between the song and a saved performance."
         },
         {
-          "s": "Swift paid more than 100 million dollars for the recordings.",
+          "s": "Swift announced that she had bought her original recordings on 30 May 2025.",
+          "a": "T",
+          "why": "This is the date given in the text."
+        },
+        {
+          "s": "Swift bought the recordings of her first ten albums.",
+          "a": "F",
+          "why": "She bought the original recordings of her first six albums."
+        },
+        {
+          "s": "Swift celebrated the agreement with a private concert.",
           "a": "N",
-          "why": "Not stated. The text says nobody said how much she paid."
+          "why": "The text does not mention a celebration or concert."
         },
         {
-          "s": "Four of the albums already had new versions.",
+          "s": "Swift thanked both her fans and Shamrock Capital.",
           "a": "T",
-          "why": "The text says: \"Swift had already made new versions of four of those albums.\""
+          "why": "She expressed thanks to both in her letter."
+        }
+      ],
+      "pre": [
+        {
+          "t": "owning",
+          "d": "having something that legally belongs to you"
         },
         {
-          "s": "Swift did not thank her fans in her letter.",
-          "a": "F",
-          "why": "The text says the opposite: \"She thanked her fans for supporting her new versions and her tour.\""
+          "t": "original",
+          "d": "the first one that was ever made"
+        },
+        {
+          "t": "released",
+          "d": "made available for people to listen to"
+        },
+        {
+          "t": "completely",
+          "d": "fully and without leaving anything out"
+        },
+        {
+          "t": "no strings attached",
+          "d": "without any hidden conditions or extra demands"
+        },
+        {
+          "t": "unreleased",
+          "d": "not yet made available to the public"
+        },
+        {
+          "t": "supporting",
+          "d": "helping someone or encouraging their work"
+        },
+        {
+          "t": "fairly",
+          "d": "in a reasonable and honest way"
         }
-      ]
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Some common verbs and adjectives need specific prepositions after them.",
+        "items": [
+          {
+            "s": "This guitar belongs ____ my brother.",
+            "a": "to"
+          },
+          {
+            "s": "The musicians are proud ____ their latest song.",
+            "a": "of"
+          },
+          {
+            "s": "I'm quite interested ____ making short films.",
+            "a": "in"
+          },
+          {
+            "s": "Our group agreed ____ the name of the song.",
+            "a": "on"
+          },
+          {
+            "s": "We thanked our teacher ____ helping us.",
+            "a": "for"
+          }
+        ],
+        "extra": [
+          "beneath",
+          "against"
+        ]
+      }
     },
     "intermediate": {
       "gap": {
         "items": [
           {
-            "s": "A ____ is a particular performance of a song that has been saved.",
-            "a": "recording"
+            "s": "The young musician read every condition in the ____ before signing it.",
+            "a": "contract"
           },
           {
-            "s": "The seller was Shamrock Capital, and the ____ was not disclosed.",
-            "a": "price"
+            "s": "The band's ____ album was its very first collection of songs.",
+            "a": "debut"
           },
           {
-            "s": "The recordings had ____ hands before.",
-            "a": "changed"
+            "s": "The director gave the actors complete creative ____ to improvise.",
+            "a": "freedom"
           },
           {
-            "s": "She wanted to own her music ____, with no strings attached.",
-            "a": "outright"
+            "s": "The journalist gave a detailed ____ of what happened backstage.",
+            "a": "account"
           },
           {
-            "s": "It is one musician's account of her own ____, not a rule about every artist.",
-            "a": "experience"
+            "s": "The singer signed an agreement with a record ____ that specialises in jazz.",
+            "a": "label"
+          },
+          {
+            "s": "The film's official ____ has been postponed until next spring.",
+            "a": "release"
           }
         ],
         "extra": [
-          "puzzle",
-          "creative"
+          "photography",
+          "instrument"
         ]
       },
-      "match": [
-        {
-          "t": "outright",
-          "d": "completely, not partly or with conditions"
-        },
-        {
-          "t": "strings attached",
-          "d": "conditions that limit what you are free to do"
-        },
-        {
-          "t": "re-recorded",
-          "d": "performed and saved again"
-        },
-        {
-          "t": "terms",
-          "d": "the conditions of an agreement"
-        }
-      ],
+      "match": [],
       "grammar": {
         "kind": "verb",
         "items": [
           {
-            "s": "Swift ____ in a letter to her fans that she had bought the recordings.",
+            "s": "By the time the concert started, the technicians ____ all the microphones.",
+            "cue": "check",
+            "a": "had checked"
+          },
+          {
+            "s": "The school's music video ____ more than a thousand times since Monday.",
+            "cue": "view",
+            "a": "has been viewed"
+          },
+          {
+            "s": "When I arrived yesterday, the musicians ____ for an hour and were still practising.",
+            "cue": "rehearse",
+            "a": "had been rehearsing"
+          },
+          {
+            "s": "The winners ____ at next Friday's ceremony.",
             "cue": "announce",
-            "a": "announced"
+            "a": "will be announced"
           },
           {
-            "s": "In 2019, Ithaca Holdings ____ the label that held the recordings.",
-            "cue": "buy",
-            "a": "bought"
-          },
-          {
-            "s": "In 2020, the recordings ____ sold on to Shamrock Capital.",
-            "cue": "be",
-            "a": "were"
-          },
-          {
-            "s": "Swift had already ____ new recordings of four of the six albums.",
-            "cue": "release",
-            "a": "released"
-          },
-          {
-            "s": "Wanting control ____ not the same as refusing help.",
-            "cue": "be",
-            "a": "is"
+            "s": "Our group ____ three short films so far this term.",
+            "cue": "complete",
+            "a": "has completed"
           }
         ]
       },
       "tfn": [
         {
-          "s": "The recordings were sold to Shamrock Capital in 2020.",
-          "a": "T",
-          "why": "The text says: \"in 2020 they were sold on to Shamrock Capital\""
-        },
-        {
-          "s": "The price of the deal was announced in the letter.",
+          "s": "Shamrock Capital was the first company ever to own Swift's original recordings.",
           "a": "F",
-          "why": "The text says the opposite: \"The price was not disclosed.\""
+          "why": "The recordings had previously changed hands before Shamrock acquired them."
         },
         {
-          "s": "Swift plans to re-record her debut album next year.",
+          "s": "The exact price of the recordings was not revealed.",
+          "a": "T",
+          "why": "The article states that the price was not disclosed."
+        },
+        {
+          "s": "By May 2025, four of the six albums had new recordings.",
+          "a": "T",
+          "why": "Swift had already released four albums under the Taylor's Version title."
+        },
+        {
+          "s": "Swift consulted other musicians before agreeing to purchase the recordings.",
           "a": "N",
-          "why": "Not stated. This version does not give this information."
+          "why": "The text does not explain who advised her."
         },
         {
-          "s": "By May 2025, Swift had released new recordings of four of the six albums.",
-          "a": "T",
-          "why": "The text says: \"Swift had already released new recordings of four of the six albums\""
-        },
-        {
-          "s": "This story shows how every artist's contract works.",
+          "s": "The article claims that every musician has the same type of contract.",
           "a": "F",
-          "why": "The text says the opposite: \"not a rule about every artist's contract\""
+          "why": "It presents Swift's experience as an individual case."
         }
-      ]
+      ],
+      "pre": [
+        {
+          "t": "particular",
+          "d": "referring to one specific thing rather than others"
+        },
+        {
+          "t": "disclosed",
+          "d": "made previously private information known to others"
+        },
+        {
+          "t": "changed hands",
+          "d": "passed from one owner to another"
+        },
+        {
+          "t": "original",
+          "d": "existing before any later copies or versions"
+        },
+        {
+          "t": "outright",
+          "d": "completely and without any remaining restrictions"
+        },
+        {
+          "t": "no strings attached",
+          "d": "without hidden conditions or additional obligations"
+        },
+        {
+          "t": "unreleased",
+          "d": "not yet made publicly available to people"
+        },
+        {
+          "t": "terms",
+          "d": "conditions under which an agreement is made"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Learn the prepositions commonly used with nouns and verbs about ownership.",
+        "items": [
+          {
+            "s": "The director insisted ____ choosing the final title.",
+            "a": "on"
+          },
+          {
+            "s": "Every member contributed ____ the success of the concert.",
+            "a": "to"
+          },
+          {
+            "s": "The students objected to being excluded ____ the discussion.",
+            "a": "from"
+          },
+          {
+            "s": "Our group apologised ____ forgetting to credit the photographer.",
+            "a": "for"
+          },
+          {
+            "s": "The singer specialises ____ performing traditional folk songs.",
+            "a": "in"
+          }
+        ],
+        "extra": [
+          "beneath",
+          "throughout"
+        ]
+      }
     },
     "advanced": {
       "gap": {
         "items": [
           {
-            "s": "A ____ is one captured performance of a song.",
-            "a": "recording"
+            "s": "The school recently ____ a collection of rare musical instruments from another institution.",
+            "a": "acquired"
           },
           {
-            "s": "Shamrock had been the first to offer her the chance to buy her music ____.",
-            "a": "outright"
-          },
-          {
-            "s": "The price was not ____.",
+            "s": "The names of the competition judges were not ____ until the event had finished.",
             "a": "disclosed"
           },
           {
-            "s": "Credit helps, but it is not the same as ____.",
-            "a": "control"
+            "s": "The students are ____ for greater involvement in decisions about their school magazine.",
+            "a": "negotiating"
           },
           {
-            "s": "Decisions about her earliest albums belonged to ____ rather than to the person who made them.",
-            "a": "businesses"
+            "s": "The photographer ____ the exact moment the runner crossed the finish line.",
+            "a": "captured"
+          },
+          {
+            "s": "The organisers ____ the unexpected cancellation calmly and professionally.",
+            "a": "handled"
+          },
+          {
+            "s": "The band ____ its eagerly awaited single yesterday, making it available to listeners for the first time.",
+            "a": "released"
           }
         ],
         "extra": [
-          "tour",
-          "photography"
+          "assembled",
+          "withdrew"
         ]
       },
-      "match": [
-        {
-          "t": "acquired",
-          "d": "got something, often by buying it"
-        },
-        {
-          "t": "outright",
-          "d": "completely, not partly or with conditions"
-        },
-        {
-          "t": "disclosed",
-          "d": "made known to the public"
-        },
-        {
-          "t": "negotiating",
-          "d": "talking in order to agree on conditions"
-        }
-      ],
+      "match": [],
       "grammar": {
         "kind": "word",
         "items": [
           {
-            "s": "She wanted full creative ____ over her work.",
-            "cue": "FREE",
-            "a": "freedom"
-          },
-          {
-            "s": "She said she was glad that more artists are now negotiating for ____ of their recordings.",
-            "cue": "OWN",
-            "a": "ownership"
-          },
-          {
-            "s": "When something you made becomes ____, who should decide how it is used?",
-            "cue": "VALUE",
-            "a": "valuable"
-          },
-          {
-            "s": "The details of her early ____ are not part of the announcement.",
+            "s": "There was considerable ____ about how the group should divide its creative responsibilities.",
             "cue": "AGREE",
-            "a": "agreements"
+            "a": "disagreement"
           },
           {
-            "s": "The small print of a first agreement deserves ____.",
-            "cue": "ATTEND",
-            "a": "attention"
+            "s": "The project gave students an opportunity to develop their artistic ____.",
+            "cue": "EXPRESS",
+            "a": "expression"
+          },
+          {
+            "s": "The committee questioned the ____ of excluding some contributors from the credits.",
+            "cue": "FAIR",
+            "a": "fairness"
+          },
+          {
+            "s": "Both parties reached a ____ acceptable solution to the problem.",
+            "cue": "MUTUAL",
+            "a": "mutually"
+          },
+          {
+            "s": "The director's ____ approach encouraged everyone to contribute original ideas.",
+            "cue": "COLLABORATE",
+            "a": "collaborative"
           }
         ]
       },
       "tfn": [
         {
-          "s": "Swift said that Shamrock was the first to offer her the chance to buy her music outright.",
+          "s": "Swift's experience illustrates how creative authorship and ownership of a recorded performance can be separate.",
           "a": "T",
-          "why": "The text says: \"had been the first to offer her the chance to buy her music outright\""
+          "why": "Other companies owned the recordings even though she had written and performed the songs."
         },
         {
-          "s": "The price of the deal was announced.",
+          "s": "Producing new recordings required Swift to purchase the original recordings first.",
           "a": "F",
-          "why": "The text says the opposite: \"The price was not disclosed.\""
+          "why": "She had already released several new recordings before acquiring the originals."
         },
         {
-          "s": "Swift plans to re-record Reputation next year.",
+          "s": "Being publicly acknowledged as a contributor does not necessarily give someone authority over future decisions.",
+          "a": "T",
+          "why": "The article distinguishes receiving credit from exercising control."
+        },
+        {
+          "s": "Swift's earliest agreements prevented her from approving the artwork on her original albums.",
           "a": "N",
-          "why": "Not stated. This version does not give this information."
+          "why": "The specific conditions of those early agreements are not provided."
         },
         {
-          "s": "By May 2025, four of the six albums had been re-recorded.",
-          "a": "T",
-          "why": "The text says: \"By May 2025 she had released new recordings of four of the six albums\""
-        },
-        {
-          "s": "Swift said she does not own her music videos.",
+          "s": "The article argues that accepting assistance from a creative partner is always a mistake.",
           "a": "F",
-          "why": "The text says the opposite: \"she now owns her music videos, concert films, album art, photography and unreleased songs\""
+          "why": "It recognises the resources and opportunities that a partner may provide."
         }
-      ]
+      ],
+      "pre": [
+        {
+          "t": "assume",
+          "d": "accept something as true without checking it"
+        },
+        {
+          "t": "outright",
+          "d": "completely and without any remaining conditions"
+        },
+        {
+          "t": "under way",
+          "d": "already started and currently in progress"
+        },
+        {
+          "t": "debut",
+          "d": "the first public appearance or artistic release"
+        },
+        {
+          "t": "no strings attached",
+          "d": "without hidden restrictions or additional obligations"
+        },
+        {
+          "t": "ownership",
+          "d": "the state of legally possessing something"
+        },
+        {
+          "t": "small print",
+          "d": "less prominent but important details of an agreement"
+        },
+        {
+          "t": "have no say",
+          "d": "have no influence over a particular decision"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Formal expressions about rights and responsibilities often use fixed prepositions.",
+        "items": [
+          {
+            "s": "Every contributor is entitled ____ appropriate recognition.",
+            "a": "to"
+          },
+          {
+            "s": "The final decision rests ____ the elected committee.",
+            "a": "with"
+          },
+          {
+            "s": "The group was deprived ____ the opportunity to approve the changes.",
+            "a": "of"
+          },
+          {
+            "s": "The organisers acted ____ accordance with the agreed rules.",
+            "a": "in"
+          },
+          {
+            "s": "The team refrained ____ making changes without consulting the others.",
+            "a": "from"
+          }
+        ],
+        "extra": [
+          "beneath",
+          "among"
+        ]
+      }
     }
+  },
+  "speak": {
+    "title": "Share Creative Control",
+    "phrases": [
+      "I'd give everyone a say in the overall sound.",
+      "One person could be responsible for the artwork.",
+      "We'd need everyone's agreement before using the song in an advert.",
+      "I don't think every small decision requires a vote.",
+      "How should we make sure everyone gets credit?",
+      "We've agreed that the fairest arrangement would be ..."
+    ]
   }
 }

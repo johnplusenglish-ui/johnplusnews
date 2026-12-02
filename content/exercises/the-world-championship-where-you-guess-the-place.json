@@ -5,316 +5,480 @@
       "gap": {
         "items": [
           {
-            "s": "They know special things about each country, like the shape of a road ____.",
-            "a": "post"
+            "s": "The detective looked for ____ that might explain the mystery.",
+            "a": "clues"
           },
           {
-            "s": "You look for clues, and then you click on a ____ to guess the place.",
-            "a": "map"
-          },
-          {
-            "s": "The best 24 players met in Berlin for the world ____.",
+            "s": "Our basketball team reached the national ____ for the first time.",
             "a": "championship"
           },
           {
-            "s": "Players look at road signs and the ____ on them.",
-            "a": "writing"
+            "s": "You need ____ before you can be sure that something is true.",
+            "a": "proof"
           },
           {
-            "s": "A picture can give you clues, but a clue is not ____.",
-            "a": "proof"
+            "s": "Thousands of ____ sang their team's song from the stands.",
+            "a": "fans"
+          },
+          {
+            "s": "Each ____ of the quiz contains ten questions.",
+            "a": "round"
+          },
+          {
+            "s": "There are no street names on this ____, so it's difficult to find the station.",
+            "a": "map"
           }
         ],
         "extra": [
-          "mountain",
-          "Spain"
+          "trophies",
+          "flags"
         ]
       },
-      "match": [
-        {
-          "t": "clues",
-          "d": "small pieces of information that help you find an answer"
-        },
-        {
-          "t": "zoom",
-          "d": "to make a picture look closer"
-        },
-        {
-          "t": "likely",
-          "d": "probably true or probably going to happen"
-        },
-        {
-          "t": "guess",
-          "d": "to give an answer when you are not sure"
-        }
-      ],
+      "match": [],
       "grammar": {
         "kind": "verb",
         "items": [
           {
-            "s": "The game ____ you a picture taken on a street.",
-            "cue": "show",
-            "a": "shows"
+            "s": "Our team ____ the final last Saturday.",
+            "cue": "win",
+            "a": "won"
           },
           {
-            "s": "Debre ____ back and won 3-2.",
-            "cue": "come",
-            "a": "came"
+            "s": "Yesterday, I ____ a picture of a strange building.",
+            "cue": "see",
+            "a": "saw"
           },
           {
-            "s": "Blinky ____ 2-0 early in the final.",
-            "cue": "lead",
-            "a": "led"
+            "s": "This type of tree ____ well in warm countries.",
+            "cue": "grow",
+            "a": "grows"
           },
           {
-            "s": "In the last round, Debre ____ a brave guess.",
-            "cue": "make",
-            "a": "made"
+            "s": "At the moment, the players ____ at the same photograph.",
+            "cue": "look",
+            "a": "are looking"
           },
           {
-            "s": "The matches were also ____ live online.",
-            "cue": "show",
-            "a": "shown"
+            "s": "My friend ____ the correct answer in yesterday's quiz.",
+            "cue": "choose",
+            "a": "chose"
           }
         ]
       },
       "tfn": [
         {
-          "s": "The best players in the world met in Berlin.",
+          "s": "GeoGuessr players use street pictures to identify places.",
           "a": "T",
-          "why": "The text says: \"met in Berlin, Germany, for the world championship\""
+          "why": "They study pictures and choose locations on a map."
         },
         {
-          "s": "Only 24 fans turned up to watch.",
+          "s": "The 2026 world championship took place in France.",
           "a": "F",
-          "why": "The text says the opposite: \"About 2,000 fans came to watch\""
+          "why": "It took place in Berlin, Germany."
         },
         {
-          "s": "The competition had a prize of 100,000 euros.",
+          "s": "Debre won the final after losing the first two games.",
+          "a": "T",
+          "why": "Blinky led 2-0, but Debre won 3-2."
+        },
+        {
+          "s": "Debre had been playing GeoGuessr for five years before the final.",
           "a": "N",
-          "why": "Not stated. The text does not say what prize the winner received."
+          "why": "The text does not say when he started playing."
         },
         {
-          "s": "Debre won the final 3-2.",
-          "a": "T",
-          "why": "The text says: \"Debre came back and won 3-2\""
-        },
-        {
-          "s": "Blinky guessed Namibia in the last round.",
+          "s": "Players could zoom in on the picture during the last round.",
           "a": "F",
-          "why": "The text says the opposite: \"Blinky chose Argentina\""
+          "why": "They could not move, turn or zoom."
         }
-      ]
+      ],
+      "pre": [
+        {
+          "t": "road signs",
+          "d": "notices that give information to people using roads"
+        },
+        {
+          "t": "live",
+          "d": "shown at the same time as something happens"
+        },
+        {
+          "t": "final",
+          "d": "the last match that decides the overall winner"
+        },
+        {
+          "t": "led",
+          "d": "was ahead of the other player or team"
+        },
+        {
+          "t": "zoom",
+          "d": "make something in an image appear closer"
+        },
+        {
+          "t": "brave",
+          "d": "willing to do something difficult or risky"
+        },
+        {
+          "t": "likely",
+          "d": "expected to happen or be true"
+        },
+        {
+          "t": "ordinary",
+          "d": "normal and not particularly special or unusual"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Different verbs need different prepositions, especially when talking about games and competitions.",
+        "items": [
+          {
+            "s": "The players are looking ____ clues in the photograph.",
+            "a": "for"
+          },
+          {
+            "s": "Our school team competed ____ the team from the next town.",
+            "a": "against"
+          },
+          {
+            "s": "This unusual plant comes ____ a tropical country.",
+            "a": "from"
+          },
+          {
+            "s": "My class took part ____ a geography competition.",
+            "a": "in"
+          },
+          {
+            "s": "The children laughed ____ the funny picture.",
+            "a": "at"
+          }
+        ],
+        "extra": [
+          "beneath",
+          "during"
+        ]
+      }
     },
     "intermediate": {
       "gap": {
         "items": [
           {
-            "s": "In some games, players can only turn and ____.",
-            "a": "zoom"
+            "s": "Without enough information, the team had to accept a degree of ____.",
+            "a": "uncertainty"
           },
           {
-            "s": "Each guess has a 60-second ____.",
-            "a": "limit"
+            "s": "The television producer checked that the ____ could receive the signal clearly.",
+            "a": "antenna"
           },
           {
-            "s": "Some players even recognise features of the camera ____.",
-            "a": "car"
+            "s": "The photographs show several mountain ____ of the country.",
+            "a": "regions"
           },
           {
-            "s": "The final was between Debre from Hungary and Blinky from France, the 2024 ____.",
-            "a": "champion"
+            "s": "The exhibition includes examples of ancient writing in different ____.",
+            "a": "scripts"
           },
           {
-            "s": "A landscape does not ____ a country.",
-            "a": "prove"
+            "s": "The photographer captured a dramatic ____ of mountains, forests and lakes.",
+            "a": "landscape"
+          },
+          {
+            "s": "The short ____ underneath each photograph explain what it shows.",
+            "a": "captions"
           }
         ],
         "extra": [
-          "stadium",
-          "price"
+          "tournaments",
+          "spectators"
         ]
       },
-      "match": [
-        {
-          "t": "streamed",
-          "d": "sent live over the internet so that people can watch"
-        },
-        {
-          "t": "scripts",
-          "d": "sets of letters or signs that are used for writing a language"
-        },
-        {
-          "t": "decisive",
-          "d": "deciding who wins or what happens in the end"
-        },
-        {
-          "t": "uncertainty",
-          "d": "the state of not being sure"
-        }
-      ],
+      "match": [],
       "grammar": {
         "kind": "verb",
         "items": [
           {
-            "s": "Blinky ____ 2-0, but Debre won the next three games.",
-            "cue": "lead",
-            "a": "led"
+            "s": "By the time the timer sounded, both players ____ their guesses.",
+            "cue": "submit",
+            "a": "had submitted"
           },
           {
-            "s": "Debre won the next three games and ____ the match 3-2.",
-            "cue": "take",
-            "a": "took"
+            "s": "Since joining the geography club, she ____ a great deal about different countries.",
+            "cue": "learn",
+            "a": "has learnt|has learned"
           },
           {
-            "s": "In the decisive round, Debre picked northern Namibia and Blinky ____ Argentina.",
-            "cue": "guess",
-            "a": "guessed"
+            "s": "While the audience ____ for the final score, the players shook hands.",
+            "cue": "wait",
+            "a": "was waiting|were waiting"
           },
           {
-            "s": "A plant or a building may ____ in many places.",
-            "cue": "appear",
-            "a": "appear"
+            "s": "The school quiz ____ live online last Friday.",
+            "cue": "stream",
+            "a": "was streamed"
           },
           {
-            "s": "The matches ____ best-of-five.",
-            "cue": "be",
-            "a": "were"
+            "s": "If we had more time, we ____ the smaller details in the photograph.",
+            "cue": "examine",
+            "a": "could examine|would examine"
           }
         ]
       },
       "tfn": [
         {
-          "s": "The competition was part of a festival called GeoFest.",
+          "s": "Players were given different levels of freedom to explore images in different games.",
           "a": "T",
-          "why": "The text says: \"as part of a four-day fan festival called GeoFest\""
+          "why": "Some games allowed movement, while others restricted or completely prevented it."
         },
         {
-          "s": "Every game was played with exactly the same rules.",
+          "s": "Every clue that players use is equally reliable.",
           "a": "F",
-          "why": "The text says the opposite: \"with different rules in different games\""
+          "why": "The text distinguishes reliable clues from weaker ones."
         },
         {
-          "s": "The championship will be held in Berlin again next year.",
+          "s": "Every match at the championship was available to watch online.",
+          "a": "T",
+          "why": "The organisers said every match was streamed live."
+        },
+        {
+          "s": "The championship attracted more online viewers than the previous year's event.",
           "a": "N",
-          "why": "Not stated. The text does not say where the next championship will be held."
+          "why": "No comparative online viewing figures are given."
         },
         {
-          "s": "Debre won the final 3-2.",
-          "a": "T",
-          "why": "The text says: \"took the match 3-2\""
-        },
-        {
-          "s": "The text says that a landscape proves a country.",
+          "s": "Debre correctly identified a location in Argentina during the decisive round.",
           "a": "F",
-          "why": "The text says the opposite: \"a landscape does not prove a country\""
+          "why": "Debre guessed northern Namibia. Blinky chose Argentina."
         }
-      ]
+      ],
+      "pre": [
+        {
+          "t": "organisers",
+          "d": "people responsible for planning and managing an event"
+        },
+        {
+          "t": "streamed live",
+          "d": "broadcast online while an event is happening"
+        },
+        {
+          "t": "arena",
+          "d": "a large venue for sports or entertainment"
+        },
+        {
+          "t": "best-of-five",
+          "d": "a competition won by winning three of five games"
+        },
+        {
+          "t": "reliable",
+          "d": "able to be trusted or depended upon"
+        },
+        {
+          "t": "decisive",
+          "d": "determining the final result of something"
+        },
+        {
+          "t": "bold",
+          "d": "showing confidence and a willingness to take risks"
+        },
+        {
+          "t": "weigh their clues",
+          "d": "carefully consider the importance of different pieces of information"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Adjectives and verbs used to express judgement often take a particular preposition.",
+        "items": [
+          {
+            "s": "The players relied ____ details in the photograph.",
+            "a": "on"
+          },
+          {
+            "s": "The two contestants argued ____ the location of the photograph.",
+            "a": "about"
+          },
+          {
+            "s": "She is familiar ____ the writing system used in the region.",
+            "a": "with"
+          },
+          {
+            "s": "The team was capable ____ identifying the country within seconds.",
+            "a": "of"
+          },
+          {
+            "s": "The photographer apologised ____ interrupting the competition.",
+            "a": "for"
+          }
+        ],
+        "extra": [
+          "beneath",
+          "throughout"
+        ]
+      }
     },
     "advanced": {
       "gap": {
         "items": [
           {
-            "s": "In one game, players see one image and cannot move, turn or ____ at all.",
-            "a": "zoom"
+            "s": "The committee warned against making an ____ based on a single observation.",
+            "a": "assumption"
           },
           {
-            "s": "The final shows how that works under ____.",
+            "s": "The historian presented convincing ____ to support her interpretation of the document.",
+            "a": "evidence"
+          },
+          {
+            "s": "The weather forecast expresses its predictions as ____ rather than guarantees.",
+            "a": "probabilities"
+          },
+          {
+            "s": "The medical article advises ____ when interpreting the preliminary results.",
+            "a": "caution"
+          },
+          {
+            "s": "The team experienced enormous ____ to perform well in front of the crowd.",
             "a": "pressure"
           },
           {
-            "s": "Good players ____ evidence against assumption.",
-            "a": "weigh"
-          },
-          {
-            "s": "Ordinary details become ____ to the people who live with them every day.",
-            "a": "invisible"
-          },
-          {
-            "s": "Geography helps, but so does noticing what other people ____.",
-            "a": "overlook"
+            "s": "The form asks applicants to provide their date of birth and ____.",
+            "a": "nationality"
           }
         ],
         "extra": [
-          "maps",
-          "prizes"
+          "coordinates",
+          "spectators"
         ]
       },
-      "match": [
-        {
-          "t": "hedge",
-          "d": "a guess placed to be reasonably close to several possible answers"
-        },
-        {
-          "t": "assumption",
-          "d": "something that you accept as true without proof"
-        },
-        {
-          "t": "streamed",
-          "d": "sent live over the internet so that people can watch"
-        },
-        {
-          "t": "probabilities",
-          "d": "how likely different things are to happen"
-        }
-      ],
+      "match": [],
       "grammar": {
         "kind": "word",
         "items": [
           {
-            "s": "The game rewards probabilities, not ____.",
+            "s": "The ____ of the two landscapes makes them difficult to distinguish.",
+            "cue": "SIMILAR",
+            "a": "similarity"
+          },
+          {
+            "s": "The judges questioned the ____ of the information supplied by the contestants.",
+            "cue": "RELIABLE",
+            "a": "reliability"
+          },
+          {
+            "s": "Her ____ of a tiny architectural detail helped her solve the puzzle.",
+            "cue": "OBSERVE",
+            "a": "observation"
+          },
+          {
+            "s": "The team gave a surprisingly ____ explanation for its choice of location.",
+            "cue": "CONVINCE",
+            "a": "convincing"
+          },
+          {
+            "s": "Despite considerable ____, the contestants had to make a decision.",
             "cue": "CERTAIN",
-            "a": "certainties"
-          },
-          {
-            "s": "A landscape or a building does not prove a ____.",
-            "cue": "NATION",
-            "a": "nationality"
-          },
-          {
-            "s": "A lucky guess is not the same as a good ____.",
-            "cue": "EXPLAIN",
-            "a": "explanation"
-          },
-          {
-            "s": "The clues include plants, buildings, telephone codes and ____ features.",
-            "cue": "REGION",
-            "a": "regional"
-          },
-          {
-            "s": "In the ____ fifth game they see a single image.",
-            "cue": "DECIDE",
-            "a": "decisive"
+            "a": "uncertainty"
           }
         ]
       },
       "tfn": [
         {
-          "s": "The 2026 championship was held in Berlin.",
+          "s": "An effective hedge guess may be strategically sensible even if it is not precisely correct.",
           "a": "T",
-          "why": "The text says: \"The 2026 world championship was held in Berlin\""
+          "why": "A hedge aims to remain reasonably close to several possible answers."
         },
         {
-          "s": "The rules were the same in every game.",
+          "s": "The championship rewards recognition of geographical features alone, without requiring players to manage uncertainty.",
           "a": "F",
-          "why": "The text says the opposite: \"the rules changed from game to game\""
+          "why": "The text emphasises weighing evidence and choosing guesses that minimise the consequences of being wrong."
         },
         {
-          "s": "The next world championship will be held in Asia.",
+          "s": "Living somewhere for a long time can make certain features of that environment less noticeable.",
+          "a": "T",
+          "why": "Familiar roadside and architectural details can become effectively invisible to residents."
+        },
+        {
+          "s": "Debre deliberately changed his training routine after his defeat in the previous year's final.",
           "a": "N",
-          "why": "Not stated. The text does not say where the next championship will be held."
+          "why": "His previous defeat is mentioned, but changes to his preparation are not discussed."
         },
         {
-          "s": "Blinky led 2-0 in the final.",
-          "a": "T",
-          "why": "The text says: \"Blinky led 2-0, but Debre won the next three games\""
-        },
-        {
-          "s": "The text says a landscape proves which country a place is in.",
+          "s": "A correct guess necessarily demonstrates a stronger understanding of the evidence than an incorrect one.",
           "a": "F",
-          "why": "The text says the opposite: \"A landscape or a building does not prove a nationality\""
+          "why": "The article distinguishes a lucky guess from a well-reasoned explanation."
         }
-      ]
+      ],
+      "pre": [
+        {
+          "t": "overlook",
+          "d": "fail to notice or consider something important"
+        },
+        {
+          "t": "roadside",
+          "d": "the area immediately beside a road"
+        },
+        {
+          "t": "regional features",
+          "d": "characteristics associated with a particular geographical area"
+        },
+        {
+          "t": "decisive",
+          "d": "having a determining influence on the final outcome"
+        },
+        {
+          "t": "hedge",
+          "d": "a choice designed to reduce the consequences of uncertainty"
+        },
+        {
+          "t": "weigh",
+          "d": "carefully assess the relative importance of different factors"
+        },
+        {
+          "t": "certainties",
+          "d": "things that are known or believed without doubt"
+        },
+        {
+          "t": "invisible",
+          "d": "unable to be seen or no longer noticed"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Use precise prepositional collocations when evaluating evidence and drawing conclusions.",
+        "items": [
+          {
+            "s": "The first interpretation is consistent ____ the available evidence.",
+            "a": "with"
+          },
+          {
+            "s": "A familiar landscape is not necessarily indicative ____ a particular nationality.",
+            "a": "of"
+          },
+          {
+            "s": "The contestant refrained ____ making an immediate guess.",
+            "a": "from"
+          },
+          {
+            "s": "The accuracy of the prediction hinges ____ the reliability of the clues.",
+            "a": "on"
+          },
+          {
+            "s": "The proposed answer is open ____ several interpretations.",
+            "a": "to"
+          }
+        ],
+        "extra": [
+          "beneath",
+          "throughout"
+        ]
+      }
     }
+  },
+  "speak": {
+    "title": "The Three-Clue Challenge",
+    "phrases": [
+      "Our first clue is the writing on the sign.",
+      "I'd tentatively guess that it's somewhere in ...",
+      "That detail could point to several different places.",
+      "I don't think the dog tells us much.",
+      "What's your strongest piece of evidence?",
+      "We're not completely certain, but our reasoning is ..."
+    ]
   }
 }

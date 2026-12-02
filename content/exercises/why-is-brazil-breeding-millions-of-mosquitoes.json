@@ -428,27 +428,27 @@
         {
           "s": "The writer implies that insecticide has one advantage over the Wolbachia approach.",
           "a": "T",
-          "why": "The text says spraying \"at least offers visible, immediate reassurance\"."
+          "why": "The text says spraying \"at least offers visible, immediate reassurance\" while population replacement requires patience."
         },
         {
           "s": "The writer suggests that the Wolbachia approach removes the need for other disease-control measures.",
           "a": "F",
-          "why": "The text says even successful programmes \"must coexist with surveillance, treatment, sanitation\" and the removal of breeding sites."
+          "why": "Even successful programmes \"must operate alongside surveillance, treatment, sanitation and the removal of breeding sites\"."
         },
         {
           "s": "Residents were consulted before the Curitiba facility was built.",
           "a": "N",
-          "why": "The text says consultation is needed but does not say whether it happened."
+          "why": "The text calls for \"genuine community consultation\" but does not say whether residents were consulted before construction."
         },
         {
           "s": "According to the writer, consent works differently for a medical treatment than for a mosquito release.",
           "a": "T",
-          "why": "An individual may decline treatment, but nobody can opt out of the mosquitoes in their own street."
+          "why": "Individuals can decline medical treatment, but \"nobody can opt out of the mosquitoes in their own street\"."
         },
         {
           "s": "The writer treats the size of the Curitiba plant as a sign that a single release would be enough.",
           "a": "F",
-          "why": "The text says a facility of this size admits the method only works \"as a sustained operation, not as a one-off intervention\"."
+          "why": "The facility's size reflects the fact that \"the method only works as a sustained operation\"."
         }
       ],
       "pre": [

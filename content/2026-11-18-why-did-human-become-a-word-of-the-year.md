@@ -1,4 +1,5 @@
 title: Why Did "Human" Become a Word of the Year?
+short-title: What Makes Us Human
 date: 2026-11-18
 summary: Cambridge Dictionary picked one of the simplest words in English as its 2026 Word of the Year. Its reason is AI, and how hard it is getting to tell what people made and what machines made.
 tags: Language, Technology, Culture
@@ -12,6 +13,7 @@ source-2-date: 18 November 2026
 image: images/why-did-human-become-a-word-of-the-year-3f3608.jpg
 image-alt: A close-up of a dictionary page with the bold word human in sharp focus and a fingertip resting just below it, a blue ribbon bookmark across the corner.
 image-credit-label: AI illustration
+layout: lesson
 ---
 === Core ===
 

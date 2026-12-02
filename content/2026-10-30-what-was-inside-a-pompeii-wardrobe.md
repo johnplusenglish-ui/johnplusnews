@@ -1,4 +1,5 @@
 title: What Was Inside a Pompeii Wardrobe?
+short-title: The Pompeii Cupboard
 date: 2026-10-30
 summary: Archaeologists opened a wooden cupboard in Pompeii and found make-up tools, coins and a child's necklace. What can small everyday objects tell us about people who lived 2,000 years ago?
 tags: History, Culture, Society
@@ -12,6 +13,7 @@ source-2-date: 30 October 2026
 image: images/what-was-inside-a-pompeii-wardrobe-a1cdd6.jpg
 image-alt: Sun-browned hands hold a small green glass bottle half covered in soil, with a soft brush beside it, against a red wall and a blue sky.
 image-credit-label: AI illustration
+layout: lesson
 ---
 === Core ===
 

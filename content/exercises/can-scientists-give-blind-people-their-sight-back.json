@@ -428,27 +428,27 @@
         {
           "s": "Everyone whose light sensitivity increased also reached the level the study counted as a clinically meaningful improvement.",
           "a": "F",
-          "why": "Seven participants had increased sensitivity, but only six met the study's level."
+          "why": "Seven participants experienced increased sensitivity, but \"only six met the study's threshold for a clinically meaningful improvement\"."
         },
         {
           "s": "The optogenetic approach could in principle help people whose severe sight loss has different genetic causes.",
           "a": "T",
-          "why": "The text says several causes of severe retinal degeneration \"might be addressed through the same general mechanism\"."
+          "why": "The text says several causes of retinal degeneration \"might be addressed through the same general mechanism\"."
         },
         {
           "s": "Participants practised with the goggles at home during the study.",
           "a": "N",
-          "why": "Not stated. The text does not say where participants used the goggles."
+          "why": "The text says \"greater familiarity with the equipment appeared to help\" but does not say where participants practised."
         },
         {
           "s": "The gene therapy was injected into each participant's better-seeing eye.",
           "a": "F",
-          "why": "The text says it went into \"the worse-seeing eye of each participant\"."
+          "why": "The treatment was injected into the eye with worse sight, not the one with better sight."
         },
         {
           "s": "The treatment worked on cells that were still present after the photoreceptors had stopped working.",
           "a": "T",
-          "why": "The photoreceptors may no longer function, yet other retinal cells remain relatively intact and are modified."
+          "why": "The text explains that other retinal cells \"can remain relatively intact\" when photoreceptors no longer function."
         }
       ],
       "pre": [

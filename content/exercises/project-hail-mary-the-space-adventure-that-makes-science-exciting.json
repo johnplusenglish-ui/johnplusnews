@@ -428,27 +428,27 @@
         {
           "s": "Critics agreed with one another about the film's tone.",
           "a": "F",
-          "why": "The text says admirers \"celebrated its warmth\" while \"detractors found the tonal shifts distracting\"."
+          "why": "Some critics praised the film's warmth and humour, whereas its \"detractors found the tonal shifts distracting\"."
         },
         {
           "s": "Grace could succeed using only his own knowledge.",
           "a": "F",
-          "why": "The text calls him \"dependent on knowledge he cannot possess alone\"."
+          "why": "The writer describes Grace as \"dependent on knowledge he cannot possess alone\"."
         },
         {
           "s": "The novel's scientific explanations were shortened for the film.",
           "a": "T",
-          "why": "The text says adapting meant \"boiling down lengthy scientific explanations into visual sequences\"."
+          "why": "The text says adapting the novel involved \"condensing lengthy scientific explanations into visual sequences\"."
         },
         {
           "s": "Andy Weir helped the directors adapt his novel.",
           "a": "N",
-          "why": "Not stated. The text does not say whether Weir took part in the adaptation."
+          "why": "The text discusses Weir's novel and the directors' adaptation but does not establish whether he helped them adapt it."
         },
         {
           "s": "The film takes more care over some scientific details than over others.",
           "a": "T",
-          "why": "The text calls it \"scientifically conscientious about some details, gloriously implausible about the threat\"."
+          "why": "The writer describes the film as \"meticulous over some scientific details and gloriously implausible about the threat\"."
         }
       ],
       "pre": [

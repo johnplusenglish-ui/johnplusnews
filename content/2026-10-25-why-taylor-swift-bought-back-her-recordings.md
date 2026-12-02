@@ -1,4 +1,5 @@
 title: Why Taylor Swift Bought Back Her Recordings
+short-title: Owning Your Music
 date: 2026-10-25
 summary: A famous singer announced that she had bought the original recordings of her first six albums. How can you make something and still not own it?
 tags: Music, Society
@@ -12,6 +13,7 @@ source: Taylor Swift, letter to fans | https://www.taylorswift.com/read-my-lette
 source-date: 30 May 2025
 source-2: Music Business Worldwide, report on the purchase | https://www.musicbusinessworldwide.com/taylor-swift-buys-back-master-rights-to-first-six-albums-from-shamrock-capital
 source-2-date: 30 May 2025
+layout: lesson
 ---
 === Core ===
 

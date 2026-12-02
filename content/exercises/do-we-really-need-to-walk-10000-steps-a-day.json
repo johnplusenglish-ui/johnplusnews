@@ -428,27 +428,27 @@
         {
           "s": "The review found that the benefits stopped completely after 7,000 steps.",
           "a": "F",
-          "why": "The text reports \"diminishing returns beyond roughly 5,000 to 7,000 steps\", which is not the same as no benefit."
+          "why": "The text reports \"diminishing returns beyond roughly 5,000 to 7,000 steps\", not a complete end to the benefits."
         },
         {
           "s": "Someone who is already active might gain from movement that a step target does not capture.",
           "a": "T",
-          "why": "The text says \"for somebody already active, further movement may offer benefits not captured by a universal daily rule.\""
+          "why": "The text says \"further movement may offer benefits a universal daily rule fails to capture\"."
         },
         {
           "s": "The 47% figure compares people with two different daily step counts.",
           "a": "T",
-          "why": "The text says it compares 7,000 steps with 2,000."
+          "why": "The figure comes from a comparison of \"7,000 steps, compared with 2,000\"."
         },
         {
           "s": "The authors recommend replacing step targets with activity minutes.",
           "a": "N",
-          "why": "Not stated. The text does not say whether the authors suggest activity minutes instead of steps."
+          "why": "The text encourages \"a more flexible view of exercise\" but does not say the authors recommend measuring activity in minutes."
         },
         {
           "s": "Fewer than half of the 57 studies contributed to specific meta-analyses.",
           "a": "F",
-          "why": "The text says 31 of the 57 contributed, which is more than half."
+          "why": "The review included \"57 studies, with 31 contributing\" to specific statistical analyses, which is more than half."
         }
       ],
       "pre": [

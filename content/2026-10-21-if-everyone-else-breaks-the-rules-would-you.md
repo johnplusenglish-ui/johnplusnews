@@ -1,4 +1,5 @@
 title: If Everyone Else Breaks the Rules, Would You?
+short-title: Breaking the Rules
 date: 2026-10-21
 summary: A study found that seeing someone break a rule badly can make other people break it too, and sometimes go even further. Does that mean bad behaviour spreads like a cold?
 tags: Psychology, Society, Young people
@@ -12,6 +13,7 @@ source-2-date: 21 October 2026
 image: images/if-everyone-else-breaks-the-rules-would-you-7ca07f.jpg
 image-alt: Seen from above, a line of people queue at an ice-cream kiosk in bright sun, their long shadows on the paving, while a man in a red track top walks past them to the front.
 image-credit-label: AI illustration
+layout: lesson
 ---
 === Core ===
 

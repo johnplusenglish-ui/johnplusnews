@@ -5,316 +5,468 @@
       "gap": {
         "items": [
           {
-            "s": "The experts who write dictionaries are called ____.",
-            "a": "lexicographers"
+            "s": "The museum invited several language ____ to answer questions about the history of English.",
+            "a": "experts"
           },
           {
-            "s": "When they decide that a word has ____ power, they can add it.",
-            "a": "staying"
+            "s": "Before accepting the claim, our teacher asked us to provide some ____ to prove it.",
+            "a": "evidence"
           },
           {
-            "s": "\"Delulu\" is a playful, ____ word.",
-            "a": "informal"
+            "s": "Every word in the dictionary has its own page or section, and these are called dictionary ____.",
+            "a": "entries"
           },
           {
-            "s": "Many slang words are popular for a short time and then ____.",
-            "a": "disappear"
+            "s": "Expressions like 'mate' and 'cool' are examples of informal ____.",
+            "a": "slang"
           },
           {
-            "s": "A dictionary is a ____ of how people use words.",
+            "s": "The librarian keeps a written ____ of every book borrowed throughout the year.",
             "a": "record"
           }
         ],
         "extra": [
-          "fashion",
-          "rules"
+          "newspapers",
+          "interview"
         ]
       },
-      "match": [
-        {
-          "t": "lexicographers",
-          "d": "people who write or edit dictionaries"
-        },
-        {
-          "t": "slang",
-          "d": "very casual words that are popular with a certain group"
-        },
-        {
-          "t": "evidence",
-          "d": "facts that help you decide whether something is true"
-        },
-        {
-          "t": "informal",
-          "d": "used with friends, not in careful writing or speech"
-        }
-      ],
+      "match": [],
       "grammar": {
         "kind": "verb",
         "items": [
           {
-            "s": "In August 2025, the Cambridge Dictionary ____ some new words from the internet.",
-            "cue": "add",
-            "a": "added"
+            "s": "Our teacher ____ the meaning of an unusual word yesterday.",
+            "cue": "explain",
+            "a": "explained"
           },
           {
-            "s": "Dictionary experts ____ how words are used in books and online.",
-            "cue": "watch",
-            "a": "watch"
+            "s": "Last week, someone in our class ____ a funny new expression.",
+            "cue": "invent",
+            "a": "invented"
           },
           {
-            "s": "First, the word \"skibidi\" ____ popular because of a YouTube series. Then the dictionary included it.",
-            "cue": "become",
-            "a": "became"
+            "s": "I ____ this word for the first time in a book yesterday.",
+            "cue": "see",
+            "a": "saw"
           },
           {
-            "s": "In the last twelve months, the dictionary included more than 6,000 words, but many other words ____ not get in.",
-            "cue": "do",
-            "a": "did"
+            "s": "The teacher usually ____ the class to use a dictionary.",
+            "cue": "encourage",
+            "a": "encourages"
           },
           {
-            "s": "They look for words that people keep ____, not only for a week or a month.",
+            "s": "We ____ the new expression in several different sentences during yesterday's lesson.",
             "cue": "use",
-            "a": "using"
+            "a": "used"
           }
         ]
       },
       "tfn": [
         {
-          "s": "Some internet words joined the Cambridge Dictionary in August 2025.",
+          "s": "The Cambridge Dictionary added 'delulu' in August 2025.",
           "a": "T",
-          "why": "The text says: \"In August 2025, the Cambridge Dictionary added some new words from the internet.\""
+          "why": "The text identifies it as one of the words added that month."
         },
         {
-          "s": "\"Skibidi\" grew popular because of a cooking show.",
+          "s": "'Skibidi' always has a positive meaning.",
           "a": "F",
-          "why": "The text says the opposite: \"It became popular because of a YouTube series called Skibidi Toilet.\""
+          "why": "It can mean either 'cool' or 'bad'."
         },
         {
-          "s": "\"Delulu\" is now used in school exams.",
+          "s": "The editors received suggestions for new words from more than a thousand teenagers.",
           "a": "N",
-          "why": "Not stated. The text does not say whether \"delulu\" is used in school exams."
+          "why": "The text gives no information about suggestions received from teenagers."
         },
         {
-          "s": "Words can be dropped from a dictionary when nobody uses them any more.",
+          "s": "Dictionary editors look for evidence that people continue using a word over time.",
           "a": "T",
-          "why": "The text says: \"Words can also leave a dictionary when people stop using them.\""
+          "why": "They look for words with staying power."
         },
         {
-          "s": "If a word is not in a dictionary, it must be wrong.",
+          "s": "Once a word enters a dictionary, it can never be removed.",
           "a": "F",
-          "why": "The text says the opposite: \"that does not make it wrong or fake\""
+          "why": "Words can be removed when people stop using them."
         }
-      ]
+      ],
+      "pre": [
+        {
+          "t": "delusional",
+          "d": "believing things that are clearly not true"
+        },
+        {
+          "t": "playful",
+          "d": "intended to be funny rather than serious"
+        },
+        {
+          "t": "informal",
+          "d": "suitable for relaxed communication with familiar people"
+        },
+        {
+          "t": "realistic",
+          "d": "based on what is actually possible"
+        },
+        {
+          "t": "lexicographers",
+          "d": "people who write and edit dictionaries"
+        },
+        {
+          "t": "staying power",
+          "d": "the ability to remain popular over time"
+        },
+        {
+          "t": "short-lived",
+          "d": "lasting for only a brief period"
+        },
+        {
+          "t": "disappear",
+          "d": "stop existing or no longer be seen"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Learn common preposition combinations for talking about language and communication.",
+        "items": [
+          {
+            "s": "The abbreviation PE stands ____ physical education.",
+            "a": "for"
+          },
+          {
+            "s": "There is a clear difference ____ formal and informal language.",
+            "a": "between"
+          },
+          {
+            "s": "I'm not familiar ____ that particular expression.",
+            "a": "with"
+          },
+          {
+            "s": "The correct choice of words depends ____ the situation.",
+            "a": "on"
+          },
+          {
+            "s": "This expression is quite different ____ the one we learnt yesterday.",
+            "a": "from"
+          }
+        ],
+        "extra": [
+          "under",
+          "onto"
+        ]
+      }
     },
     "intermediate": {
       "gap": {
         "items": [
           {
-            "s": "Dictionary editors closely ____ how words are used in books, newspapers and online.",
-            "a": "monitor"
+            "s": "The ____ of any examples made the grammatical explanation difficult to understand.",
+            "a": "absence"
           },
           {
-            "s": "The words showed staying power, which means that people were likely to keep ____ them.",
-            "a": "using"
+            "s": "There were twelve possible ____ for the role of editor of the school magazine.",
+            "a": "candidates"
           },
           {
-            "s": "Slang is often ____, so the decision is difficult.",
-            "a": "fleeting"
+            "s": "Students must obtain ____ from the librarian before removing reference books.",
+            "a": "permission"
           },
           {
-            "s": "A dictionary is a record of how a language is used, not a list of ____.",
-            "a": "permissions"
+            "s": "Based on our teacher's ____ of a particularly useful grammar book, several students decided to read it.",
+            "a": "recommendation"
           },
           {
-            "s": "Choosing words for your ____ is part of knowing a language.",
+            "s": "A speaker needs to adapt their language to suit their intended ____.",
             "a": "audience"
           }
         ],
         "extra": [
-          "opinion",
-          "memory"
+          "definitions",
+          "messages"
         ]
       },
-      "match": [
-        {
-          "t": "lexicographers",
-          "d": "people who write or edit dictionaries"
-        },
-        {
-          "t": "vetting",
-          "d": "careful checking before something is accepted"
-        },
-        {
-          "t": "fleeting",
-          "d": "lasting for only a very short time"
-        },
-        {
-          "t": "audience",
-          "d": "the people who read or listen to what you say"
-        }
-      ],
+      "match": [],
       "grammar": {
         "kind": "verb",
         "items": [
           {
-            "s": "The dictionary ____ a handful of internet slang words in August 2025.",
-            "cue": "add",
-            "a": "added"
+            "s": "By the time the expression appeared in print, teenagers ____ it for several years.",
+            "cue": "use",
+            "a": "had been using|had used"
           },
           {
-            "s": "Words can also be ____ from a dictionary.",
-            "cue": "remove",
-            "a": "removed"
+            "s": "Several outdated definitions ____ by the editorial team at the moment.",
+            "cue": "review",
+            "a": "are being reviewed"
           },
           {
-            "s": "Slang frequently ____ to survive the vetting process.",
-            "cue": "fail",
-            "a": "fails"
+            "s": "If the expression became more widely used, editors ____ adding it to the dictionary.",
+            "cue": "consider",
+            "a": "might consider|could consider|would consider"
           },
           {
-            "s": "The dictionary included more than 6,000 words in the previous twelve months, but many more candidates never ____ it in.",
-            "cue": "make",
-            "a": "made"
+            "s": "Since January, the school magazine ____ twenty articles about language and culture.",
+            "cue": "publish",
+            "a": "has published"
           },
           {
-            "s": "The word \"younker\" ____ retired because it fell out of use.",
-            "cue": "be",
-            "a": "was"
+            "s": "When the teacher entered the classroom, the students ____ the meaning of a new slang expression.",
+            "cue": "discuss",
+            "a": "were discussing"
           }
         ]
       },
       "tfn": [
         {
-          "s": "More than 6,000 words joined the dictionary in the previous twelve months.",
+          "s": "Being popular online is not enough on its own to guarantee a word's inclusion.",
           "a": "T",
-          "why": "The text says: \"The dictionary added more than 6,000 words in the previous twelve months\""
+          "why": "Editors look for evidence that a word is likely to remain in use."
         },
         {
-          "s": "Stollznow says a word that is not in a dictionary is not real.",
+          "s": "Every word considered by the editors was accepted into the dictionary.",
           "a": "F",
-          "why": "The text says the opposite: \"a word's absence from a particular dictionary does not make it any less real or valid\""
+          "why": "Many candidates failed to make it into the dictionary."
         },
         {
-          "s": "Cambridge plans to add more slang words next year.",
+          "s": "The editors monitored the use of 'delulu' for exactly three years before adding it.",
           "a": "N",
-          "why": "Not stated. The text does not say whether Cambridge will add more slang next year."
+          "why": "The text does not specify the length of the monitoring period."
         },
         {
-          "s": "A dictionary can show readers that a word is informal.",
+          "s": "The word 'younker' was removed because it was no longer commonly used.",
           "a": "T",
-          "why": "The text says: \"A dictionary can also tell you when a word is informal.\""
+          "why": "The text explains that it fell out of use."
         },
         {
-          "s": "A dictionary entry tells readers to use slang in every situation.",
+          "s": "Dictionary definitions remain unchanged once they have been published.",
           "a": "F",
-          "why": "The text says the opposite: \"a dictionary entry is not a recommendation to use slang everywhere\""
+          "why": "Definitions are reviewed because word meanings can change."
         }
-      ]
+      ],
+      "pre": [
+        {
+          "t": "handful",
+          "d": "a small number of people or things"
+        },
+        {
+          "t": "trending",
+          "d": "currently attracting widespread attention especially on the internet"
+        },
+        {
+          "t": "monitor",
+          "d": "regularly observe something to identify changes"
+        },
+        {
+          "t": "staying power",
+          "d": "the ability to maintain popularity or relevance"
+        },
+        {
+          "t": "fleeting",
+          "d": "lasting for a very short time"
+        },
+        {
+          "t": "vetting process",
+          "d": "a series of checks to establish suitability"
+        },
+        {
+          "t": "retired",
+          "d": "officially taken out of regular use"
+        },
+        {
+          "t": "valid",
+          "d": "acceptable or reasonable in a particular context"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "The prepositions following abstract nouns and adjectives often need to be learnt as part of the expression.",
+        "items": [
+          {
+            "s": "The editor raised an objection ____ the proposed definition.",
+            "a": "to"
+          },
+          {
+            "s": "The team carried out an investigation ____ the origins of the expression.",
+            "a": "into"
+          },
+          {
+            "s": "This particular term is associated ____ internet culture.",
+            "a": "with"
+          },
+          {
+            "s": "The word was removed ____ the latest edition of the dictionary.",
+            "a": "from"
+          },
+          {
+            "s": "There has been a noticeable decline ____ the use of certain traditional expressions.",
+            "a": "in"
+          }
+        ],
+        "extra": [
+          "under",
+          "between"
+        ]
+      }
     },
     "advanced": {
       "gap": {
         "items": [
           {
-            "s": "Slang is a difficult case, because it is often ____.",
-            "a": "fleeting"
+            "s": "The approval process is not merely a ____; every proposal is examined in considerable detail.",
+            "a": "formality"
           },
           {
-            "s": "Lexicographers closely ____ how words are used in books, newspapers and online.",
-            "a": "monitor"
+            "s": "The researchers examined contemporary language ____ by analysing thousands of examples of written and spoken English.",
+            "a": "usage"
           },
           {
-            "s": "Some users may find that spoils the fun, but others will ____ using it.",
-            "a": "carry on"
+            "s": "The editorial team debated the proposed ____ of several new terms in the dictionary.",
+            "a": "inclusion"
           },
           {
-            "s": "A dictionary ____; it does not give orders.",
-            "a": "describes"
+            "s": "Using the club's distinctive expressions can signal ____ of a particular social group.",
+            "a": "membership"
           },
           {
-            "s": "A dictionary entry makes a word easier for ____ to understand.",
-            "a": "outsiders"
+            "s": "The revised ____ of the reference book contains several chapters that were absent from the previous version.",
+            "a": "edition"
           }
         ],
         "extra": [
-          "approval",
-          "choice"
+          "expression",
+          "politician"
         ]
       },
-      "match": [
-        {
-          "t": "vetting",
-          "d": "careful checking before something is accepted"
-        },
-        {
-          "t": "fleeting",
-          "d": "lasting for only a very short time"
-        },
-        {
-          "t": "monitor",
-          "d": "to watch something carefully over a period of time"
-        },
-        {
-          "t": "unscrupulous",
-          "d": "willing to be dishonest to get what you want"
-        }
-      ],
+      "match": [],
       "grammar": {
         "kind": "word",
         "items": [
           {
-            "s": "A word's ____ from a dictionary does not make it any less real.",
-            "cue": "ABSENT",
-            "a": "absence"
+            "s": "The ____ of outdated terms from the dictionary followed a lengthy editorial review.",
+            "cue": "EXCLUDE",
+            "a": "exclusion"
           },
           {
-            "s": "Words can also be removed, but ____ is not taken lightly.",
-            "cue": "REMOVE",
-            "a": "removal"
+            "s": "The ____ of an informal expression depends largely on the circumstances in which it is used.",
+            "cue": "APPROPRIATE",
+            "a": "appropriateness"
           },
           {
-            "s": "Adding a word involves a careful review of its usage and ____.",
-            "cue": "POPULAR",
-            "a": "popularity"
+            "s": "Without sufficient context, the ____ of an unfamiliar expression can be difficult.",
+            "cue": "INTERPRET",
+            "a": "interpretation"
           },
           {
-            "s": "____ does not make a word correct everywhere.",
-            "cue": "INCLUDE",
-            "a": "Inclusion"
+            "s": "The editorial team aims to maintain ____ across all dictionary definitions.",
+            "cue": "CONSISTENT",
+            "a": "consistency"
           },
           {
-            "s": "Part of the pleasure of slang is that it signals ____ of a group.",
-            "cue": "MEMBER",
-            "a": "membership"
+            "s": "Although the spelling has changed, the original expression is still easily ____.",
+            "cue": "RECOGNISE",
+            "a": "recognisable"
           }
         ]
       },
       "tfn": [
         {
-          "s": "Stollznow says slang often fails to survive the vetting process.",
+          "s": "The article presents dictionary inclusion as recognition of existing language behaviour rather than an instruction about future behaviour.",
           "a": "T",
-          "why": "The text says: \"slang frequently fails to survive the vetting process\""
+          "why": "The author distinguishes recording how words are used from prescribing how people should use them."
         },
         {
-          "s": "Stollznow says a word that is not in a dictionary is not real.",
+          "s": "The author regards the removal of a word as evidence that it was never a legitimate expression.",
           "a": "F",
-          "why": "The text says the opposite: \"a word's absence from a dictionary does not make it any less real\""
+          "why": "Words can be removed because usage changes, not because they were never genuine words."
         },
         {
-          "s": "Cambridge plans to add more slang next year.",
+          "s": "The addition of internet slang to dictionaries measurably reduces its popularity among the teenagers who originally used it.",
           "a": "N",
-          "why": "Not stated. The text does not say whether Cambridge will add more slang next year."
+          "why": "The article suggests that some users may lose interest but provides no evidence of a measurable decline."
         },
         {
-          "s": "Words can be removed from a dictionary when they fall out of use.",
+          "s": "Effective communication requires a judgement that goes beyond understanding a word's dictionary definition.",
           "a": "T",
-          "why": "The text says: \"Words can also be removed when they fall out of use\""
+          "why": "Speakers must also consider their audience, the situation and the degree of formality required."
         },
         {
-          "s": "A dictionary entry can tell a speaker who is listening to them.",
+          "s": "The article presents dictionary editors as people whose primary responsibility is to prevent informal language from entering mainstream use.",
           "a": "F",
-          "why": "The text says the opposite: \"It cannot tell you who is listening.\""
+          "why": "Editors observe and document established patterns of usage, including informal language."
         }
-      ]
+      ],
+      "pre": [
+        {
+          "t": "popularised",
+          "d": "made widely known accepted or frequently used"
+        },
+        {
+          "t": "viral",
+          "d": "spreading extremely rapidly through online sharing"
+        },
+        {
+          "t": "compile",
+          "d": "assemble information from different sources into one collection"
+        },
+        {
+          "t": "fleeting",
+          "d": "temporary and disappearing after a brief period"
+        },
+        {
+          "t": "vetting process",
+          "d": "systematic examination to establish whether something meets requirements"
+        },
+        {
+          "t": "unscrupulous",
+          "d": "willing to behave dishonestly to achieve an objective"
+        },
+        {
+          "t": "taken lightly",
+          "d": "treated as something unimportant or requiring little consideration"
+        },
+        {
+          "t": "signals",
+          "d": "communicates or indicates something without stating it directly"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Formal collocations with prepositions are useful when evaluating evidence and drawing distinctions.",
+        "items": [
+          {
+            "s": "Widespread use is indicative ____ an expression's growing acceptance.",
+            "a": "of"
+          },
+          {
+            "s": "The slang term was initially confined ____ a small online community.",
+            "a": "to"
+          },
+          {
+            "s": "The editors' decision was consistent ____ their established selection criteria.",
+            "a": "with"
+          },
+          {
+            "s": "The expression's long-term survival is contingent ____ its continued use.",
+            "a": "on"
+          },
+          {
+            "s": "Learners need to distinguish genuine changes in language ____ temporary online trends.",
+            "a": "from"
+          }
+        ],
+        "extra": [
+          "under",
+          "between"
+        ]
+      }
     }
+  },
+  "speak": {
+    "title": "Invent a Dictionary Entry",
+    "phrases": [
+      "We've invented a word that means ...",
+      "You'd normally use it when ...",
+      "Here's an example of how it might be used.",
+      "We'd label it informal because ...",
+      "Before adding it to a real dictionary, we'd need evidence that ...",
+      "We'd want to know whether people still use it after ..."
+    ]
   }
 }

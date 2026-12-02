@@ -1,4 +1,5 @@
 title: The World Championship Where You Guess the Place
+short-title: Guess the Place
 date: 2026-10-25
 summary: Twenty-four players met in Berlin to guess where a street was, using only small clues. What they look at shows how much an ordinary picture can tell you.
 tags: Games, Geography
@@ -12,6 +13,7 @@ source: taz, Valérie Catil, Geoguessr-Weltmeisterschaft in Berlin (in German) |
 source-date: 7 September 2026
 source-2: GeoGuessr, official announcements on Steam | https://steamcommunity.com/app/3478870/allnews/?l=english
 source-2-date: 28 August and 2 September 2026
+layout: lesson
 ---
 === Core ===
 

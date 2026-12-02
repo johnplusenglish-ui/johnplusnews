@@ -428,27 +428,27 @@
         {
           "s": "The writer treats the 53% figure as suggestive rather than conclusive.",
           "a": "T",
-          "why": "The text says the numbers \"should not be treated as a precise measure of a universal trend, but they help explain\" the discussion."
+          "why": "The writer warns that the figures \"should not be treated as a definitive measure of a universal trend\"."
         },
         {
           "s": "The text argues that a signed prenup guarantees fair treatment for the partner who earns less.",
           "a": "F",
-          "why": "The text says the idea that a contract \"automatically protects both people deserves scrutiny\"."
+          "why": "The writer questions whether a signed contract \"automatically protects both people\" and highlights differences in financial power."
         },
         {
           "s": "Most couples who sign a prenup have been married before.",
           "a": "N",
-          "why": "The text does not say whether the couples have been married before."
+          "why": "The text provides information about the respondents' ages and relationship status but not their previous marriages."
         },
         {
           "s": "A partner who leaves a career to raise children could end up worse off under an agreement made before the wedding.",
           "a": "T",
-          "why": "The text says an arrangement that seemed reasonable could later feel \"profoundly unequal\" after one partner steps away from a career."
+          "why": "After one partner gives up a career to raise children, a previously reasonable arrangement \"could later feel markedly unequal\"."
         },
         {
           "s": "The text says that independent advice alone makes every prenup enforceable.",
           "a": "F",
-          "why": "The text says enforceability \"may depend on disclosure, independent advice and whether the terms are considered fair\", so advice is not enough."
+          "why": "Enforceability \"may depend on disclosure, independent advice and whether the terms are considered fair\", so advice alone is insufficient."
         }
       ],
       "pre": [

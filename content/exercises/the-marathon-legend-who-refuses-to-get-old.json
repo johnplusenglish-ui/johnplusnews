@@ -428,27 +428,27 @@
         {
           "s": "The writer implies that the amateur runners' difficulties deserve as much attention as the winner's result.",
           "a": "T",
-          "why": "The text says a marathon's success \"is also measured by what happens to the less celebrated people behind him.\""
+          "why": "The writer says that a marathon's success \"is also measured by what happens to the less celebrated people\" behind the winner."
         },
         {
           "s": "The writer argues that the Melbourne win proves Kipchoge's decline has ended.",
           "a": "F",
-          "why": "The text says \"one result cannot erase the consequences of age.\""
+          "why": "The writer cautions that \"one result cannot erase the consequences of age\"."
         },
         {
           "s": "Kipchoge's coach advised him to stay with the leading group in Melbourne.",
           "a": "N",
-          "why": "Not stated. The text mentions no coach or instructions."
+          "why": "The text describes Kipchoge's patience and control during the race but does not mention advice from his coach."
         },
         {
           "s": "Kipchoge's Melbourne time was slower than his best marks.",
           "a": "T",
-          "why": "The text says the win \"did not require a return to his former, world-record-breaking pace.\""
+          "why": "Kipchoge previously completed the marathon distance \"in under two hours\" but finished Melbourne in 2:09:10."
         },
         {
           "s": "Both the Vienna run and the Melbourne race took place under conditions allowed in ordinary competition.",
           "a": "F",
-          "why": "The text says the Vienna \"assistance and pacing arrangements differed from those permitted in ordinary competition.\""
+          "why": "The assistance and pacing arrangements in Vienna \"departed from those permitted in ordinary competition\"."
         }
       ],
       "pre": [

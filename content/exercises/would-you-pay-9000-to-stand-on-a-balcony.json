@@ -428,27 +428,27 @@
         {
           "s": "The writer implies that the high price of a balcony reflects competition for places rather than a better view.",
           "a": "T",
-          "why": "The text says \"The balcony itself has not improved; the number of people competing for it has risen.\""
+          "why": "The writer explains that the going rate reflects \"scarcity rather than quality\" because competition has intensified."
         },
         {
           "s": "The final paragraph says owners should not be allowed to charge for a view.",
           "a": "F",
-          "why": "The text says the opposite: \"The question is not whether an owner may charge for a view\"."
+          "why": "The final paragraph questions the effect of commercialisation \"regardless of an owner's right to charge for a view\"."
         },
         {
           "s": "Most balcony owners are hospitality businesses rather than families.",
           "a": "N",
-          "why": "Not stated. The text mentions \"property owners and hospitality businesses\" but gives no proportions."
+          "why": "The text mentions \"property owners and hospitality businesses\" but gives no figures about who owns most balconies."
         },
         {
           "s": "The writer suggests that the social cost of letting balconies to visitors may be noticed before the financial one.",
           "a": "T",
-          "why": "The text says the loss \"could register socially long before it appears in any economic account\"."
+          "why": "The text says the loss \"could be felt in the community long before it appears\" in an economic account."
         },
         {
           "s": "The writer argues that tourist spending is always harmful to a festival.",
           "a": "F",
-          "why": "The text says tourist spending \"can help sustain a local economy that sustains the festival in turn\"."
+          "why": "The text acknowledges that tourist spending \"can help sustain the local economy and thereby support the festival\"."
         }
       ],
       "pre": [

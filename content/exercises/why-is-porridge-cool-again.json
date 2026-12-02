@@ -5,324 +5,480 @@
       "gap": {
         "items": [
           {
-            "s": "Fibre is found in foods such as oats, beans, fruit and ____.",
-            "a": "vegetables"
+            "s": "This traditional breakfast is made by cooking rolled ____ in milk or water.",
+            "a": "oats"
           },
           {
-            "s": "People have been making porridge for ____.",
+            "s": "You can choose three pizza ____, such as mushrooms, peppers and olives.",
+            "a": "toppings"
+          },
+          {
+            "s": "Beans and wholemeal bread contain plenty of dietary ____.",
+            "a": "fibre"
+          },
+          {
+            "s": "The process of breaking down food inside the body is called ____.",
+            "a": "digestion"
+          },
+          {
+            "s": "The family recipe has been passed down through four ____.",
             "a": "generations"
           },
           {
-            "s": "A plain breakfast can turn into a beautiful ____ with berries on top.",
-            "a": "photo"
-          },
-          {
-            "s": "The amount of fibre in the food people buy for home had gone down ____.",
-            "a": "slightly"
-          },
-          {
-            "s": "Porridge is a simple way to eat some fibre in the ____.",
-            "a": "morning"
+            "s": "Eating a variety of healthy foods is part of a balanced ____.",
+            "a": "diet"
           }
         ],
         "extra": [
-          "lunch",
-          "dinner"
+          "bowls",
+          "menus"
         ]
       },
-      "match": [
-        {
-          "t": "fashionable",
-          "d": "popular at a particular time"
-        },
-        {
-          "t": "trend",
-          "d": "something many people start doing at the same time"
-        },
-        {
-          "t": "toppings",
-          "d": "things you put on top of food"
-        },
-        {
-          "t": "balanced",
-          "d": "with the right amounts of different things"
-        }
-      ],
+      "match": [],
       "grammar": {
         "kind": "verb",
         "items": [
           {
-            "s": "On 24 October 2026, the Guardian ____ that interest in porridge was rising.",
-            "cue": "report",
-            "a": "reported"
+            "s": "Yesterday, we ____ a cake for the school fair.",
+            "cue": "make",
+            "a": "made"
           },
           {
-            "s": "Sales of White's jumbo oats ____ also up 56%.",
-            "cue": "be",
-            "a": "were"
+            "s": "Last Saturday, my brother ____ all the ingredients at the supermarket.",
+            "cue": "buy",
+            "a": "bought"
           },
           {
-            "s": "Fibre ____ found in foods such as oats and beans.",
-            "cue": "be",
-            "a": "is"
+            "s": "Our school café usually ____ breakfast until ten o'clock.",
+            "cue": "serve",
+            "a": "serves"
           },
           {
-            "s": "Cafes are also ____ up with creative versions.",
-            "cue": "come",
-            "a": "coming"
+            "s": "Look! The chef ____ fresh fruit to the mixture.",
+            "cue": "add",
+            "a": "is adding"
           },
           {
-            "s": "An old-fashioned breakfast has suddenly ____ something people want to show off.",
-            "cue": "become",
-            "a": "become"
+            "s": "Last night, I ____ a video about traditional breakfasts.",
+            "cue": "watch",
+            "a": "watched"
           }
         ]
       },
       "tfn": [
         {
-          "s": "The Guardian reported on 24 October 2026 that interest in porridge was rising.",
+          "s": "Searches for organic jumbo oats at Ocado increased by 98%.",
           "a": "T",
-          "why": "The text says: \"On 24 October 2026, the Guardian reported that interest in porridge was rising in Britain.\""
+          "why": "This is the increase reported in the article."
         },
         {
-          "s": "The figures come from every shop in the country.",
+          "s": "Fibremaxxing encourages people to eat less fibre.",
           "a": "F",
-          "why": "The text says: \"These figures are from particular businesses, not every shop in the country\""
+          "why": "The trend encourages people to include more fibre in their meals."
         },
         {
-          "s": "Porridge is more popular in Scotland than in England.",
+          "s": "The British cafés mentioned in the article serve more porridge than sandwiches.",
           "a": "N",
-          "why": "The text does not say where in Britain porridge is most popular."
+          "why": "The text does not compare sales of these two foods."
         },
         {
-          "s": "Fibre is found in beans and fruit.",
+          "s": "People have been eating porridge for many generations.",
           "a": "T",
-          "why": "The text says: \"Fibre is found in foods such as oats, beans, fruit and vegetables.\""
+          "why": "The article explains that porridge is a traditional food."
         },
         {
-          "s": "Sweet toppings automatically make breakfast better.",
+          "s": "The amount of fibre in food bought for home had increased.",
           "a": "F",
-          "why": "The text says: \"And adding lots of sweet toppings does not automatically make breakfast better.\""
+          "why": "The Grocer reported that the amount had gone down slightly."
         }
-      ]
+      ],
+      "pre": [
+        {
+          "t": "fashionable",
+          "d": "popular and considered stylish at the moment"
+        },
+        {
+          "t": "organic",
+          "d": "produced using methods that restrict artificial agricultural chemicals"
+        },
+        {
+          "t": "previous year",
+          "d": "the year before the one being discussed"
+        },
+        {
+          "t": "presented",
+          "d": "shown or arranged in a particular way"
+        },
+        {
+          "t": "plain",
+          "d": "simple and without anything extra added"
+        },
+        {
+          "t": "caramelised",
+          "d": "cooked until the sugars turn golden brown"
+        },
+        {
+          "t": "slightly",
+          "d": "by a small amount or degree"
+        },
+        {
+          "t": "comforting",
+          "d": "making someone feel calm and relaxed"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Food descriptions often use particular prepositions to explain ingredients, choices and preparation.",
+        "items": [
+          {
+            "s": "This breakfast consists ____ fruit, yoghurt and cereal.",
+            "a": "of"
+          },
+          {
+            "s": "We need to choose ____ the sweet and savoury dishes.",
+            "a": "between"
+          },
+          {
+            "s": "Nuts and beans are rich ____ fibre.",
+            "a": "in"
+          },
+          {
+            "s": "Remember to cut the banana ____ small pieces.",
+            "a": "into"
+          },
+          {
+            "s": "This recipe is suitable ____ vegetarians.",
+            "a": "for"
+          }
+        ],
+        "extra": [
+          "against",
+          "under"
+        ]
+      }
     },
     "intermediate": {
       "gap": {
         "items": [
           {
-            "s": "Searches for organic jumbo oats at Ocado had ____ by 98% year on year.",
-            "a": "risen"
+            "s": "The recipe lists flour, butter and sugar as its three main ____.",
+            "a": "ingredients"
           },
           {
-            "s": "These figures come from individual ____.",
+            "s": "Many clothing ____ operate both physical shops and online stores.",
             "a": "retailers"
           },
           {
-            "s": "Oats are a ____ source of fibre because they are easy to prepare.",
-            "a": "convenient"
+            "s": "The school café has earned an excellent ____ for serving fresh food.",
+            "a": "reputation"
           },
           {
-            "s": "Some chefs are experimenting with ____ versions of porridge.",
-            "a": "savoury"
+            "s": "Drinking water regularly helps you maintain an adequate daily fluid ____.",
+            "a": "intake"
           },
           {
-            "s": "A bowl covered in sugary extras is not automatically ____ just because oats are underneath.",
-            "a": "healthier"
+            "s": "The school campaign aims to raise ____ of the importance of reducing food waste.",
+            "a": "awareness"
           },
           {
-            "s": "Porridge is familiar, affordable and easy to ____ to different tastes.",
-            "a": "adapt"
+            "s": "The pupils showed great ____ for the cooking competition, eagerly volunteering to take part.",
+            "a": "enthusiasm"
           }
         ],
         "extra": [
-          "frozen",
-          "nutritious"
+          "saucepans",
+          "portions"
         ]
       },
-      "match": [
-        {
-          "t": "humble",
-          "d": "ordinary and not showing off"
-        },
-        {
-          "t": "convenient",
-          "d": "easy and quick to use"
-        },
-        {
-          "t": "flexible",
-          "d": "able to change to fit different needs"
-        },
-        {
-          "t": "awareness",
-          "d": "knowing about something"
-        }
-      ],
+      "match": [],
       "grammar": {
         "kind": "verb",
         "items": [
           {
-            "s": "The humble bowl of oats ____ to be making a comeback.",
-            "cue": "appear",
-            "a": "appears"
+            "s": "By the time our guests arrived, we ____ all the food for the party.",
+            "cue": "prepare",
+            "a": "had prepared"
           },
           {
-            "s": "Sales of White's jumbo oats ____ up 56%.",
-            "cue": "be",
-            "a": "were"
+            "s": "My brother ____ with new pancake recipes all morning, and he hasn't finished yet.",
+            "cue": "experiment",
+            "a": "has been experimenting"
           },
           {
-            "s": "Fibre ____ support healthy digestion.",
-            "cue": "help",
-            "a": "helps"
+            "s": "We ____ the vegetables when the oven suddenly stopped working.",
+            "cue": "chop",
+            "a": "were chopping"
           },
           {
-            "s": "Social media ____ people to make everyday food look impressive.",
-            "cue": "encourage",
-            "a": "encourages"
+            "s": "If we had followed the recipe yesterday, the cake ____ properly.",
+            "cue": "rise",
+            "a": "would have risen"
           },
           {
-            "s": "Reporting in The Grocer ____ that fibre intake remained below recommended levels.",
-            "cue": "suggest",
-            "a": "suggested"
+            "s": "By the end of tomorrow's cooking lesson, every group ____ three dishes.",
+            "cue": "produce",
+            "a": "will have produced"
           }
         ]
       },
       "tfn": [
         {
-          "s": "The Guardian article was published on 24 October 2026.",
+          "s": "The reported sales figures relate to particular businesses and products.",
           "a": "T",
-          "why": "The text says: \"In an article published on 24 October 2026, the Guardian reported growing interest in porridge and other oat-based products.\""
+          "why": "The figures come from Ocado and sales of White's jumbo oats."
         },
         {
-          "s": "The figures prove that everybody in Britain has changed breakfast habits.",
+          "s": "The article describes porridge as expensive and difficult to prepare.",
           "a": "F",
-          "why": "The text says: \"so they do not prove that everybody in Britain has suddenly changed breakfast habits\""
+          "why": "It describes porridge as inexpensive, convenient and simple to make."
         },
         {
-          "s": "Ocado sells more porridge than any other supermarket.",
+          "s": "Some chefs are experimenting with porridge that is not sweet.",
+          "a": "T",
+          "why": "The article mentions savoury versions and unusual toppings."
+        },
+        {
+          "s": "Most people who follow fibremaxxing are under the age of 30.",
           "a": "N",
-          "why": "The text does not say how Ocado compares with other supermarkets."
+          "why": "The ages of people following the trend are not given."
         },
         {
-          "s": "Porridge can be made with oats, milk or water and a saucepan.",
-          "a": "T",
-          "why": "The text says: \"porridge can be made with little more than oats, milk or water and a saucepan\""
-        },
-        {
-          "s": "Fibre intake in Britain was above recommended levels.",
+          "s": "Average fibre intake in Britain had reached recommended levels.",
           "a": "F",
-          "why": "The text says: \"average fibre intake in Britain remained below recommended levels\""
+          "why": "The article states that intake remained below recommended levels."
         }
-      ]
+      ],
+      "pre": [
+        {
+          "t": "glamorous",
+          "d": "attractive and exciting in a fashionable way"
+        },
+        {
+          "t": "filling",
+          "d": "making you feel satisfied after eating"
+        },
+        {
+          "t": "humble",
+          "d": "simple and not particularly impressive or luxurious"
+        },
+        {
+          "t": "comeback",
+          "d": "a return to popularity after a decline"
+        },
+        {
+          "t": "convenient",
+          "d": "easy to use without much time or effort"
+        },
+        {
+          "t": "savoury",
+          "d": "having a salty or spicy rather than sweet taste"
+        },
+        {
+          "t": "dipped",
+          "d": "decreased by a relatively small amount"
+        },
+        {
+          "t": "affordable",
+          "d": "reasonably priced and not too expensive"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Learn the combinations commonly used to describe changes, preferences and relationships between things.",
+        "items": [
+          {
+            "s": "The new café specialises ____ traditional breakfast dishes.",
+            "a": "in"
+          },
+          {
+            "s": "The menu appeals ____ customers who enjoy simple homemade food.",
+            "a": "to"
+          },
+          {
+            "s": "You can experiment ____ different combinations of fruit and spices.",
+            "a": "with"
+          },
+          {
+            "s": "The popularity of particular dishes varies ____ region to region.",
+            "a": "from"
+          },
+          {
+            "s": "Oats are often used as a substitute ____ flour in pancake recipes.",
+            "a": "for"
+          }
+        ],
+        "extra": [
+          "against",
+          "under"
+        ]
+      }
     },
     "advanced": {
       "gap": {
         "items": [
           {
-            "s": "Searches for organic jumbo oats at Ocado had ____ by 98% compared with the previous year.",
-            "a": "increased"
+            "s": "The soup was so ____ that it seemed to have almost no flavour at all.",
+            "a": "bland"
           },
           {
-            "s": "The figures are retailer-specific ____ rather than a picture of national consumption.",
-            "a": "indicators"
+            "s": "The students constructed an ____ cake decoration featuring dozens of tiny handmade figures.",
+            "a": "elaborate"
           },
           {
-            "s": "Oats are a good starting point because they ____ fibre.",
-            "a": "contain"
+            "s": "The report provides a ____ overview of every aspect of the school's catering service.",
+            "a": "comprehensive"
           },
           {
-            "s": "Eating more whole grains is hardly a ____ idea.",
-            "a": "revolutionary"
+            "s": "The café charges extra for its ____ range of luxury handmade desserts.",
+            "a": "premium"
           },
           {
-            "s": "The enthusiasm should not be mistaken for ____ that the population's diet has improved.",
-            "a": "evidence"
+            "s": "There was a statistically ____ difference between the results of the two surveys.",
+            "a": "significant"
           },
           {
-            "s": "The gap between awareness and ____ is significant.",
-            "a": "behaviour"
+            "s": "The recipe is remarkably ____ and can be modified to suit almost any dietary requirement.",
+            "a": "adaptable"
           }
         ],
         "extra": [
-          "nostalgia",
-          "regulation"
+          "frozen",
+          "crunchy"
         ]
       },
-      "match": [
-        {
-          "t": "makeover",
-          "d": "a complete change to how something looks"
-        },
-        {
-          "t": "repackaged",
-          "d": "presented again in a new way"
-        },
-        {
-          "t": "comprehensive",
-          "d": "complete and including everything"
-        },
-        {
-          "t": "adaptable",
-          "d": "easy to change for different uses"
-        }
-      ],
+      "match": [],
       "grammar": {
         "kind": "word",
         "items": [
           {
-            "s": "Porridge is enjoying an ____ image makeover.",
-            "cue": "EXPECT",
-            "a": "unexpected"
+            "s": "The survey examined patterns of food ____ among secondary school pupils.",
+            "cue": "CONSUME",
+            "a": "consumption"
           },
           {
-            "s": "The homemade breakfast is ____ compared with the premium cafe version.",
-            "cue": "EXPENSIVE",
-            "a": "inexpensive"
+            "s": "The environmental ____ of food packaging was a central theme of the project.",
+            "cue": "SUSTAIN",
+            "a": "sustainability"
           },
           {
-            "s": "Visually ____ breakfast bowls have helped cafes sell a cheap meal.",
-            "cue": "APPEAL",
-            "a": "appealing"
+            "s": "The judges were impressed by the ____ with which the pupils presented their dishes.",
+            "cue": "CREATE",
+            "a": "creativity"
           },
           {
-            "s": "Highly ____ toppings may complicate claims about how healthy a bowl is.",
-            "cue": "SWEET",
-            "a": "sweetened"
+            "s": "The popularity of the café demonstrates the commercial ____ of traditional recipes.",
+            "cue": "VIABLE",
+            "a": "viability"
           },
           {
-            "s": "Porridge is comforting and ____, which suits many tastes.",
-            "cue": "ADAPT",
-            "a": "adaptable"
+            "s": "The website makes a useful ____ between established nutritional evidence and fashionable claims.",
+            "cue": "DISTINCT",
+            "a": "distinction"
           }
         ]
       },
       "tfn": [
         {
-          "s": "The Guardian reported that demand for some oat products was rising.",
+          "s": "Increased interest in particular oat products is insufficient to establish a nationwide improvement in eating habits.",
           "a": "T",
-          "why": "The text says: \"The Guardian reported on 24 October 2026 that demand for certain oat products was rising.\""
+          "why": "The figures concern individual retailers rather than national consumption."
         },
         {
-          "s": "The figures give a full picture of national consumption.",
+          "s": "Fibremaxxing represents a fundamentally new nutritional discovery.",
           "a": "F",
-          "why": "The text says: \"These are retailer-specific indicators rather than a comprehensive picture of national consumption.\""
+          "why": "The article describes it as familiar dietary advice presented under a new identity."
         },
         {
-          "s": "Cafe porridge is usually healthier than homemade porridge.",
+          "s": "The appeal of a fashionable café breakfast may extend beyond the nutritional qualities of the food itself.",
+          "a": "T",
+          "why": "Presentation, surroundings and the desire to share an attractive image may contribute to its appeal."
+        },
+        {
+          "s": "Consumers who discovered porridge through social media were more likely to maintain the habit for six months than other consumers.",
           "a": "N",
-          "why": "The text does not say whether cafe porridge is healthier than homemade porridge."
+          "why": "The article provides no long-term comparison of consumer habits."
         },
         {
-          "s": "Average fibre intake in Britain was reported to be below recommended amounts.",
-          "a": "T",
-          "why": "The text says: \"average intake in Britain remained below recommended amounts\""
-        },
-        {
-          "s": "Nutrition depends mainly on the reputation of one ingredient.",
+          "s": "The author considers the reputation of an individual ingredient sufficient to assess the nutritional quality of an entire diet.",
           "a": "F",
-          "why": "The text says: \"Nutrition depends on the overall pattern of what people eat, not the reputation of one ingredient.\""
+          "why": "The article stresses the importance of overall dietary patterns."
         }
-      ]
+      ],
+      "pre": [
+        {
+          "t": "image makeover",
+          "d": "a change intended to improve how something is perceived"
+        },
+        {
+          "t": "dismissed",
+          "d": "rejected as unimportant or not worth considering"
+        },
+        {
+          "t": "crowned with",
+          "d": "decorated on top with a final addition"
+        },
+        {
+          "t": "retailer-specific",
+          "d": "relating to particular sellers rather than the whole market"
+        },
+        {
+          "t": "renewed appeal",
+          "d": "a return of interest in something previously overlooked"
+        },
+        {
+          "t": "dietary fibre",
+          "d": "plant material that supports healthy functioning of the digestive system"
+        },
+        {
+          "t": "overlooked",
+          "d": "failed to notice or appreciate something's importance"
+        },
+        {
+          "t": "passing trend",
+          "d": "a fashion that remains popular only briefly"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Formal prepositional collocations are useful when evaluating evidence and challenging claims.",
+        "items": [
+          {
+            "s": "An attractive photograph is not necessarily conducive ____ healthier eating habits.",
+            "a": "to"
+          },
+          {
+            "s": "The advertising campaign is symptomatic ____ a wider fascination with food trends.",
+            "a": "of"
+          },
+          {
+            "s": "The article's nutritional claims are at variance ____ established scientific evidence.",
+            "a": "with"
+          },
+          {
+            "s": "Consumers should refrain ____ drawing conclusions based solely on social media posts.",
+            "a": "from"
+          },
+          {
+            "s": "Judgements about a food's nutritional value should not hinge ____ its popularity.",
+            "a": "on"
+          }
+        ],
+        "extra": [
+          "under",
+          "against"
+        ]
+      }
     }
+  },
+  "speak": {
+    "title": "Pitch Your Porridge",
+    "phrases": [
+      "We've called our new breakfast ...",
+      "It's topped with three ingredients: ...",
+      "What makes it stand out is ...",
+      "We think it'll appeal to people who enjoy ...",
+      "That sounds interesting, but what makes it different from ordinary porridge?",
+      "I'd order yours because ..."
+    ]
   }
 }

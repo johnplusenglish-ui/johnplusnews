@@ -428,27 +428,27 @@
         {
           "s": "The article suggests that identifying genes linked to the dodo's beak is easier than producing a viable bird.",
           "a": "T",
-          "why": "The text says the distance between \"identifying promising genetic targets and producing a viable animal remains considerable\"."
+          "why": "The text says the gulf between \"identifying promising genetic targets and producing a viable animal remains considerable\"."
         },
         {
           "s": "The writer thinks funding and publicity would be enough to close the gap between genetic research and a viable bird.",
           "a": "F",
-          "why": "The text says: \"Nor is that a gap which funding and publicity alone will bridge.\""
+          "why": "The writer says this is not a gap that \"funding and publicity alone will bridge\"."
         },
         {
           "s": "The writer accepts that both supporters and critics of the project have a reasonable point.",
           "a": "T",
-          "why": "The text says: \"Both arguments have merit\"."
+          "why": "The writer explicitly acknowledges that \"Both arguments have merit\"."
         },
         {
           "s": "Mauritius has agreed to release any engineered bird into the wild.",
           "a": "N",
-          "why": "Not stated. The text does not say whether Mauritius has agreed to any release of engineered birds."
+          "why": "The text mentions collaboration \"with Mauritian partners on habitat preparation\" but does not mention an agreement to release birds."
         },
         {
           "s": "The writer treats a convincing likeness of the dodo as scientifically worthless.",
           "a": "F",
-          "why": "The text says it \"could be a remarkable scientific achievement\"."
+          "why": "The writer says a convincing likeness \"could be a remarkable scientific achievement\"."
         }
       ],
       "pre": [

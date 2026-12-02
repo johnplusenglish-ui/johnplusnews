@@ -428,27 +428,27 @@
         {
           "s": "The writer implies that the lack of drinking is part of the sauna's appeal for some visitors.",
           "a": "T",
-          "why": "The text says nobody in a sauna \"is obliged to explain why they are not drinking\"."
+          "why": "The writer says that in a sauna \"nobody is obliged to explain why they are not drinking\"."
         },
         {
           "s": "The text shows that saunas are cheaper to visit than pubs.",
           "a": "N",
-          "why": "Not stated. The text says saunas are not economically accessible but never compares prices with pubs."
+          "why": "The text says that sauna visits must be paid for but does not compare their cost with visiting pubs."
         },
         {
           "s": "The writer believes one pleasant Saturday session shows that a person has found a community.",
           "a": "F",
-          "why": "The text says such an encounter \"does not guarantee a deeper sense of belonging\"."
+          "why": "The writer says that a pleasant encounter \"does not guarantee a deeper sense of belonging\"."
         },
         {
           "s": "According to the text, what people wear and where they sit helps to reduce differences in status.",
           "a": "T",
-          "why": "The text says titles count for little \"when everyone is sitting in a towel\"."
+          "why": "The writer says that titles and occupations matter little \"when everyone is sitting in a towel\"."
         },
         {
           "s": "The writer concludes that the trend shows Irish public life is thriving.",
           "a": "F",
-          "why": "The text says the answer is \"unlikely to be especially flattering\" and points to what has \"quietly disappeared elsewhere\"."
+          "why": "The writer suggests that what the trend reveals about ordinary public life is \"unlikely to be especially flattering\"."
         }
       ],
       "pre": [

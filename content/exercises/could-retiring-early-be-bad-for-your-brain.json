@@ -428,27 +428,27 @@
         {
           "s": "The study's design gives stronger evidence about retirement than comparing people who chose when to stop.",
           "a": "T",
-          "why": "The text says such a design \"offers stronger evidence\" than simply comparing people who stopped at different ages."
+          "why": "The text says the research design \"offers a more robust basis for judging the effects of retirement\"."
         },
         {
           "s": "The findings could be applied with confidence to men who retire early.",
           "a": "F",
-          "why": "The text says the effects \"cannot automatically be applied to men, younger retirees or workers in other countries.\""
+          "why": "The text says the estimated effects \"cannot automatically be applied to men, younger retirees or workers in other countries\"."
         },
         {
           "s": "The authors recommend raising the retirement age across Europe.",
           "a": "N",
-          "why": "Not stated. The text does not say that the authors recommend raising the retirement age anywhere."
+          "why": "The text examines the consequences of \"a specific German policy\" but gives no recommendation about raising the retirement age across Europe."
         },
         {
           "s": "The study found weaker scores on some tests alongside improvements in some health indicators.",
           "a": "T",
-          "why": "The text reports weaker fluid intelligence and also better hypertension, depression and sleep indicators."
+          "why": "The text reports \"weaker performance on measures of fluid intelligence\" alongside health indicators that \"showed signs of improvement\"."
         },
         {
           "s": "The study suggests that knowledge built up over a lifetime is the first thing to weaken in retirement.",
           "a": "F",
-          "why": "The text says crystallised intelligence \"appeared less affected\" than fluid intelligence."
+          "why": "The text says crystallised intelligence, which reflects \"knowledge accumulated over a lifetime\", appeared less affected."
         }
       ],
       "pre": [

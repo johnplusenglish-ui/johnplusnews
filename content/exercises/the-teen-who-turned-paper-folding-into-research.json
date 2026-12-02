@@ -5,316 +5,480 @@
       "gap": {
         "items": [
           {
-            "s": "Folding paper alone is not ____.",
-            "a": "science"
+            "s": "The scientists published their ____ in a science magazine.",
+            "a": "research"
           },
           {
-            "s": "In May 2026, he took part in a big ____ in Phoenix, in the United States.",
-            "a": "fair"
+            "s": "The geography teacher built a small ____ of a volcano.",
+            "a": "model"
           },
           {
-            "s": "The wing of a ladybird opens and ____.",
-            "a": "closes"
+            "s": "Press the paper flat to remove the ____ before drawing on it.",
+            "a": "creases"
           },
           {
-            "s": "He used only the folds and small dents to work out how a shape can ____.",
-            "a": "move"
+            "s": "The winner of the school art competition received a ____.",
+            "a": "prize"
           },
           {
-            "s": "Using the model for new technology is only an ____ for now.",
-            "a": "idea"
+            "s": "The dancer repeated the same arm ____ until she got it right.",
+            "a": "movement"
+          },
+          {
+            "s": "My brother's favourite ____ is collecting old postcards.",
+            "a": "hobby"
           }
         ],
         "extra": [
-          "bird",
-          "tiny"
+          "equipment",
+          "materials"
         ]
       },
-      "match": [
-        {
-          "t": "creases",
-          "d": "the lines that are made in paper when it is folded"
-        },
-        {
-          "t": "origami",
-          "d": "the art of folding paper into shapes"
-        },
-        {
-          "t": "model",
-          "d": "a smaller or simpler version of something, used to study it"
-        },
-        {
-          "t": "research",
-          "d": "careful study to find out new facts"
-        }
-      ],
+      "match": [],
       "grammar": {
         "kind": "verb",
         "items": [
           {
-            "s": "In May 2026, Hikaru ____ a prize of $100,000.",
-            "cue": "win",
-            "a": "won"
-          },
-          {
-            "s": "Before the competition, Hikaru ____ a computer model of a ladybird wing.",
+            "s": "Last Saturday, our science club ____ a bridge out of paper.",
             "cue": "build",
             "a": "built"
           },
           {
-            "s": "He did not win for making paper animals. He ____ his question into research.",
-            "cue": "turn",
-            "a": "turned"
+            "s": "The students ____ three different designs yesterday.",
+            "cue": "make",
+            "a": "made"
           },
           {
-            "s": "The wing of a ladybird ____ many creases.",
-            "cue": "have",
-            "a": "has"
+            "s": "A bird usually ____ its wings before taking off.",
+            "cue": "open",
+            "a": "opens"
           },
           {
-            "s": "He thinks this could ____ scientists design new technology.",
-            "cue": "help",
-            "a": "help"
+            "s": "Look! The paper boat ____ across the water.",
+            "cue": "move",
+            "a": "is moving"
+          },
+          {
+            "s": "Our class ____ part in a science competition last month.",
+            "cue": "take",
+            "a": "took"
           }
         ]
       },
       "tfn": [
         {
-          "s": "Hikaru went to a competition in the United States.",
+          "s": "Hikaru is a secondary school student in Japan.",
           "a": "T",
-          "why": "The text says: \"In May 2026, he took part in a big science fair in Phoenix, in the United States\""
+          "why": "He is 17 and attends Sapporo Kaisei Secondary School."
         },
         {
-          "s": "Hikaru won a prize for making paper animals.",
+          "s": "Hikaru won his prize for making paper animals.",
           "a": "F",
-          "why": "The text says the opposite: \"He did not win for making paper animals.\""
+          "why": "His project involved scientific research and computer work."
         },
         {
-          "s": "More than 1,000 students took part in the event.",
+          "s": "Hikaru studied how a ladybird's wing moves.",
+          "a": "T",
+          "why": "He built a computer model of a ladybird wing."
+        },
+        {
+          "s": "Hikaru's science teacher helped him prepare his project.",
           "a": "N",
-          "why": "Not stated. The text does not say how many students took part."
+          "why": "The text does not mention any help from his teacher."
         },
         {
-          "s": "Hikaru made a computer model of a ladybird wing.",
-          "a": "T",
-          "why": "The text says: \"Hikaru built a computer model of a ladybird wing.\""
-        },
-        {
-          "s": "The text says the new technology already exists.",
+          "s": "Hikaru's method has already produced new technology that people can buy.",
           "a": "F",
-          "why": "The text says the opposite: \"This is only an idea for now\""
+          "why": "The possible technological uses are only an idea for now."
         }
-      ]
+      ],
+      "pre": [
+        {
+          "t": "folded",
+          "d": "bent so that one part covers another"
+        },
+        {
+          "t": "ladybird",
+          "d": "a small round insect, often red with black spots"
+        },
+        {
+          "t": "origami",
+          "d": "the Japanese art of making shapes from paper"
+        },
+        {
+          "t": "science fair",
+          "d": "an event where students present their scientific projects"
+        },
+        {
+          "t": "dents",
+          "d": "small hollow marks in a surface"
+        },
+        {
+          "t": "physical",
+          "d": "existing as a real object you can touch"
+        },
+        {
+          "t": "engineers",
+          "d": "people who design and build machines or structures"
+        },
+        {
+          "t": "method",
+          "d": "a particular way of doing something"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Learn common combinations of verbs and prepositions together, such as belong to.",
+        "items": [
+          {
+            "s": "This notebook belongs ____ the science teacher.",
+            "a": "to"
+          },
+          {
+            "s": "The students are interested ____ paper folding.",
+            "a": "in"
+          },
+          {
+            "s": "Our team is proud ____ its finished design.",
+            "a": "of"
+          },
+          {
+            "s": "The result depends ____ the strength of the paper.",
+            "a": "on"
+          },
+          {
+            "s": "My sister is particularly good ____ making paper animals.",
+            "a": "at"
+          }
+        ],
+        "extra": [
+          "under",
+          "during"
+        ]
+      }
     },
     "intermediate": {
       "gap": {
         "items": [
           {
-            "s": "Folding is useful whenever something must be small when it is stored and larger when it is ____.",
-            "a": "used"
+            "s": "The weather app calculates the ____ of rain during the afternoon.",
+            "a": "probability"
           },
           {
-            "s": "His project was research and computer ____, not a craft project.",
-            "a": "work"
+            "s": "The technician installed new ____ on the school computers.",
+            "a": "software"
           },
           {
-            "s": "A ladybird's wing opens, closes and is full of ____.",
-            "a": "creases"
+            "s": "The judges awarded separate prizes in each ____ of the competition.",
+            "a": "category"
           },
           {
-            "s": "His method models every possible motion, including the temporary ____ of flexible materials.",
-            "a": "bending"
+            "s": "The clock contains a ____ that moves its hands.",
+            "a": "mechanism"
           },
           {
-            "s": "The article does not independently ____ Hikaru's claims.",
-            "a": "check"
+            "s": "The clay was covered in small ____ left by the artist's fingertips.",
+            "a": "indentations"
+          },
+          {
+            "s": "The newspaper asked for evidence to support the scientist's ____ about the discovery.",
+            "a": "claims"
           }
         ],
         "extra": [
-          "build",
-          "prize"
+          "laboratories",
+          "microscopes"
         ]
       },
-      "match": [
-        {
-          "t": "mechanism",
-          "d": "a set of parts that operate together to make something move"
-        },
-        {
-          "t": "indentations",
-          "d": "small dents or marks pressed into a surface"
-        },
-        {
-          "t": "temporary",
-          "d": "lasting for a short time only"
-        },
-        {
-          "t": "probability",
-          "d": "how likely it is that something will happen"
-        }
-      ],
+      "match": [],
       "grammar": {
         "kind": "verb",
         "items": [
           {
-            "s": "At the 2026 fair, Hikaru ____ the $100,000 award.",
-            "cue": "win",
-            "a": "won"
+            "s": "By the time the judges arrived, our team ____ the model.",
+            "cue": "finish",
+            "a": "had finished"
           },
           {
-            "s": "He ____ a computer model of the ladybird wing and showed its movement with a physical model.",
+            "s": "Since September, our science club ____ three different designs.",
+            "cue": "test",
+            "a": "has tested"
+          },
+          {
+            "s": "While we ____ the second model, the first one collapsed.",
             "cue": "build",
-            "a": "built"
+            "a": "were building"
           },
           {
-            "s": "Engineers often ____ every shape a structure could take.",
-            "cue": "map",
-            "a": "map"
+            "s": "Yesterday, the winning project ____ to the whole school by its creator.",
+            "cue": "present",
+            "a": "was presented"
           },
           {
-            "s": "The article ____ some possible uses.",
-            "cue": "suggest",
-            "a": "suggests"
-          },
-          {
-            "s": "The report was ____ on 18 May 2026 by Science News Explores.",
-            "cue": "publish",
-            "a": "published"
+            "s": "If paper were waterproof, we ____ it to make longer-lasting boats.",
+            "cue": "use",
+            "a": "could use|would use"
           }
         ]
       },
       "tfn": [
         {
-          "s": "Hikaru won first place in the physics category.",
+          "s": "Hikaru received more than one award at the science fair.",
           "a": "T",
-          "why": "The text says: \"He also won first place in the physics category\""
+          "why": "He won the Innovator Award and first place in physics."
         },
         {
-          "s": "Hikaru's prize was for making paper animals.",
+          "s": "An independent organisation confirmed all of Hikaru's claims.",
           "a": "F",
-          "why": "The text says the opposite: \"His project was about folding, but not about making paper animals\""
+          "why": "The report comes from the organisation running the fair and does not independently verify his claims."
         },
         {
-          "s": "The fair is held in a different country every year.",
+          "s": "The ability to store objects in a smaller space is one reason folding is useful.",
+          "a": "T",
+          "why": "Folded structures can be compact when stored and larger when used."
+        },
+        {
+          "s": "Hikaru spent two years developing his software.",
           "a": "N",
-          "why": "Not stated. The text does not say where the fair is held in other years."
+          "why": "The development time is not given."
         },
         {
-          "s": "Birds' movement is one possible use mentioned for his method.",
-          "a": "T",
-          "why": "The text says: \"analysing the way birds move\""
-        },
-        {
-          "s": "The text says Hikaru's claims were tested by independent experts.",
+          "s": "Hikaru's method ignores the temporary bending of materials.",
           "a": "F",
-          "why": "The text says the opposite: \"it does not independently check Hikaru's claims\""
+          "why": "His method includes temporary bending."
         }
-      ]
+      ],
+      "pre": [
+        {
+          "t": "independent",
+          "d": "not controlled or influenced by another organisation"
+        },
+        {
+          "t": "structures",
+          "d": "objects made from several connected parts"
+        },
+        {
+          "t": "creases",
+          "d": "lines made by folding or pressing a material"
+        },
+        {
+          "t": "stored",
+          "d": "kept somewhere until needed again"
+        },
+        {
+          "t": "calculate",
+          "d": "work something out using numbers or mathematics"
+        },
+        {
+          "t": "temporary",
+          "d": "lasting for only a limited period"
+        },
+        {
+          "t": "flexible",
+          "d": "able to bend easily without breaking"
+        },
+        {
+          "t": "worthwhile",
+          "d": "valuable enough to justify the time or effort"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "In scientific English, particular prepositions connect ideas such as purpose, evidence and results.",
+        "items": [
+          {
+            "s": "The design was inspired ____ the shape of a butterfly's wings.",
+            "a": "by"
+          },
+          {
+            "s": "Our experiment consists ____ three separate stages.",
+            "a": "of"
+          },
+          {
+            "s": "The material is suitable ____ making lightweight models.",
+            "a": "for"
+          },
+          {
+            "s": "The two teams collaborated ____ each other on the project.",
+            "a": "with"
+          },
+          {
+            "s": "The software prevents users ____ entering impossible measurements.",
+            "a": "from"
+          }
+        ],
+        "extra": [
+          "beneath",
+          "among"
+        ]
+      }
     },
     "advanced": {
       "gap": {
         "items": [
           {
-            "s": "A ____ influences where a folded structure bends.",
-            "a": "crease"
+            "s": "Thin sheets of wood can ____ when exposed to excessive moisture.",
+            "a": "warp"
           },
           {
-            "s": "The work behind the prizes involved ____ as well as folds.",
-            "a": "software"
+            "s": "The documentary ____ on interviews conducted over several years.",
+            "a": "draws"
           },
           {
-            "s": "Hikaru took a movement he could ____ and developed a way to study it.",
-            "a": "observe"
+            "s": "Researchers hope to ____ the precise cause of the unusual phenomenon.",
+            "a": "investigate"
           },
           {
-            "s": "The possible uses of the research still need ____.",
-            "a": "investigating"
+            "s": "The gymnast ____ the technique before the other athletes attempted it.",
+            "a": "demonstrated"
           },
           {
-            "s": "Broad claims about the method should stay ____ to Hikaru.",
+            "s": "The discovery was initially ____ to the wrong scientist.",
             "a": "attributed"
+          },
+          {
+            "s": "The position of a hinge ____ the direction in which a door opens.",
+            "a": "influences"
           }
         ],
         "extra": [
-          "money",
-          "tickets"
+          "assemble",
+          "dismantle"
         ]
       },
-      "match": [
-        {
-          "t": "flexible",
-          "d": "able to bend without breaking"
-        },
-        {
-          "t": "warp",
-          "d": "to bend or twist out of the normal shape"
-        },
-        {
-          "t": "demonstrated",
-          "d": "showed clearly how something works"
-        },
-        {
-          "t": "mechanism",
-          "d": "a set of parts that work together to make something move"
-        }
-      ],
+      "match": [],
       "grammar": {
         "kind": "word",
         "items": [
           {
-            "s": "His approach uses ____ to explore how a folded structure might move.",
-            "cue": "PROBABLE",
-            "a": "probability"
+            "s": "The judges were impressed by the ____ of the proposed solution.",
+            "cue": "ORIGINAL",
+            "a": "originality"
           },
           {
-            "s": "The ____ is that a flexible structure can change in several ways at once.",
-            "cue": "DIFFICULT",
-            "a": "difficulty"
+            "s": "The ____ of the material allows it to bend repeatedly without breaking.",
+            "cue": "FLEXIBLE",
+            "a": "flexibility"
           },
           {
-            "s": "The model made an ____ piece of research easier to picture.",
-            "cue": "FAMILIAR",
-            "a": "unfamiliar"
+            "s": "Further ____ is necessary before the researchers can draw a conclusion.",
+            "cue": "INVESTIGATE",
+            "a": "investigation"
           },
           {
-            "s": "The immediate ____ is more specific than a new product.",
-            "cue": "ACHIEVE",
-            "a": "achievement"
+            "s": "The diagram provides a clear visual ____ of the process.",
+            "cue": "REPRESENT",
+            "a": "representation"
           },
           {
-            "s": "Its ____ draws on Hikaru's description of his work.",
-            "cue": "EXPLAIN",
-            "a": "explanation"
+            "s": "The ____ of the measurements is essential to the success of the experiment.",
+            "cue": "ACCURATE",
+            "a": "accuracy"
           }
         ]
       },
       "tfn": [
         {
-          "s": "The prize-winning work included computer programs as well as folding.",
+          "s": "Hikaru's research treats movement itself as a problem worth studying, rather than concentrating solely on final shapes.",
           "a": "T",
-          "why": "The text says: \"The work behind the prizes involved software as well as folds.\""
+          "why": "His method examines how structures move between different shapes."
         },
         {
-          "s": "The text says the article comes from a source with no link to the fair.",
+          "s": "The fact that Hikaru received a major award is sufficient grounds for treating every proposed application as proven.",
           "a": "F",
-          "why": "The text says the opposite: \"published by the organisation behind the fair\""
+          "why": "The article distinguishes his achievement from potential applications that require further investigation."
         },
         {
-          "s": "More than 1,000 students entered the fair.",
+          "s": "Readers have reason to distinguish Hikaru's account of his method from an independent assessment of its effectiveness.",
+          "a": "T",
+          "why": "The reporting organisation runs the fair and relies on Hikaru's description."
+        },
+        {
+          "s": "Hikaru's approach is computationally faster than every existing method for studying folded structures.",
           "a": "N",
-          "why": "Not stated. The text does not say how many students entered the fair."
+          "why": "No comparative processing times are provided."
         },
         {
-          "s": "Hikaru made a computer model of a ladybird's wing opening and closing.",
-          "a": "T",
-          "why": "The text says: \"he built a computer model of a ladybird's wing opening and closing\""
-        },
-        {
-          "s": "The report describes a product that is already on sale.",
+          "s": "The research assumes that the material between creases remains completely rigid during movement.",
           "a": "F",
-          "why": "The text says the opposite: \"The report describes research, not a finished product that has been tested and put on sale.\""
+          "why": "The method recognises that the material can warp as it moves."
         }
-      ]
+      ],
+      "pre": [
+        {
+          "t": "packed away",
+          "d": "folded or stored until needed again"
+        },
+        {
+          "t": "crease",
+          "d": "a line formed where something has been folded"
+        },
+        {
+          "t": "probability",
+          "d": "a measure of how likely something is to happen"
+        },
+        {
+          "t": "approach",
+          "d": "a particular way of dealing with a problem"
+        },
+        {
+          "t": "key points",
+          "d": "particularly important positions or locations within a structure"
+        },
+        {
+          "t": "account",
+          "d": "a description or report of events or research"
+        },
+        {
+          "t": "mechanisms",
+          "d": "systems of connected parts that produce particular movements"
+        },
+        {
+          "t": "achievement",
+          "d": "something successfully accomplished through effort or skill"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Advanced academic collocations often require a fixed preposition. Learn the expression as a complete unit.",
+        "items": [
+          {
+            "s": "The research is contingent ____ access to reliable measurements.",
+            "a": "on"
+          },
+          {
+            "s": "The material is susceptible ____ distortion under pressure.",
+            "a": "to"
+          },
+          {
+            "s": "The original design was fraught ____ technical difficulties.",
+            "a": "with"
+          },
+          {
+            "s": "The proposed explanation is devoid ____ supporting evidence.",
+            "a": "of"
+          },
+          {
+            "s": "The final prototype deviates ____ the original specifications.",
+            "a": "from"
+          }
+        ],
+        "extra": [
+          "throughout",
+          "beneath"
+        ]
+      }
     }
+  },
+  "speak": {
+    "title": "Turn a Fold Into an Experiment",
+    "phrases": [
+      "I'd like to find out which shape is stronger.",
+      "What happens if we fold the paper like this?",
+      "Let's change just one thing at a time.",
+      "We'll need to use the same amount of paper for both versions.",
+      "I think this design will hold more weight because ...",
+      "That's how we could make the comparison fair."
+    ]
   }
 }

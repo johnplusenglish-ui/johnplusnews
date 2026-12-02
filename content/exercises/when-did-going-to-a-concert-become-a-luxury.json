@@ -428,27 +428,27 @@
         {
           "s": "The authority's findings suggest that the Oasis sale's difficulties came from poor communication rather than algorithmic pricing.",
           "a": "T",
-          "why": "It found that Ticketmaster \"had not communicated key information adequately\" but did not establish real-time price fluctuations."
+          "why": "The authority found that Ticketmaster \"had not communicated key information with sufficient clarity\" but found no evidence establishing algorithmic price fluctuations."
         },
         {
           "s": "The writer says the Oasis sale proved that dynamic pricing was used.",
           "a": "F",
-          "why": "The authority \"did not establish\" real-time algorithmic price fluctuations."
+          "why": "The authority \"found no basis for concluding\" that algorithmic price fluctuations had occurred."
         },
         {
           "s": "The writer believes clearer pricing information would make concerts affordable.",
           "a": "F",
-          "why": "The text says \"Transparency is not the same thing as affordability\"."
+          "why": "The writer explicitly states that \"Transparency is not the same thing as affordability\"."
         },
         {
           "s": "The authority ordered Ticketmaster to refund fans who bought tiered tickets.",
           "a": "N",
-          "why": "Refunds are never mentioned; the text only describes undertakings about information."
+          "why": "The text describes requirements for clearer ticket information but does not mention refunds."
         },
         {
           "s": "Independent venues face pressure whichever side of the pricing argument is accepted.",
           "a": "T",
-          "why": "\"Neither argument removes the pressure on independent venues.\""
+          "why": "The writer states that \"Neither argument removes the pressure on independent venues\"."
         }
       ],
       "pre": [

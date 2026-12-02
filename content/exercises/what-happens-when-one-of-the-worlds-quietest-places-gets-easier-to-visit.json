@@ -428,27 +428,27 @@
         {
           "s": "The tourism accounts were not written by Visit Greenland itself.",
           "a": "T",
-          "why": "The text says Visit Greenland \"commissioned the tourism accounts from a consultancy\"."
+          "why": "Visit Greenland \"commissioned the tourism accounts from a consultancy\"."
         },
         {
           "s": "The Guardian and the Associated Press both say a surge in visitors has clearly arrived.",
           "a": "F",
-          "why": "The Associated Press says \"the expected surge has yet to arrive\"."
+          "why": "The Associated Press reports that \"the expected surge has yet to arrive\"."
         },
         {
           "s": "The two visitor totals could both be correct if the sources count different groups of people.",
           "a": "T",
-          "why": "The text says the figures \"need not conflict, since the sources may count different kinds of visitor\"."
+          "why": "The writer explains that the figures may differ because \"the sources may count different kinds of visitor\"."
         },
         {
           "s": "Visit Greenland receives most of its funding from cruise companies.",
           "a": "N",
-          "why": "The text says only that it is wholly owned by the government, not where its funding comes from."
+          "why": "Visit Greenland is described as \"wholly owned by the government\", but its sources of funding are not specified."
         },
         {
           "s": "Tourism provides a smaller share of Greenland's jobs than of its GDP.",
           "a": "F",
-          "why": "The text gives 4.9% of GDP but \"a little over 6%\" of all jobs, so the job share is larger."
+          "why": "Tourism supplied 4.9% of GDP but accounted for \"slightly over 6% of all jobs\"."
         }
       ],
       "pre": [

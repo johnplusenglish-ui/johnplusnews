@@ -1,4 +1,5 @@
 title: Would You Buy a Box Without Knowing What's Inside?
+short-title: The Blind Box Craze
 date: 2026-10-25
 summary: Blind boxes sell a toy you can't see until you open it. A 2025 AP story about Labubu shows why some people love the surprise and others don't.
 tags: Business, Culture
@@ -10,6 +11,7 @@ source-date: 4 June 2025
 image: images/would-you-buy-a-box-without-knowing-whats-inside-ea2955.jpg
 image-alt: A grinning young man in a coral hoodie holding a brown box tied with red ribbon and marked with a large question mark up to his ear.
 image-credit-label: AI illustration
+layout: lesson
 ---
 === Core ===
 

@@ -1,328 +1,484 @@
 {
- "slug": "could-bloomscrolling-replace-doomscrolling",
- "levels": {
-  "core": {
-   "gap": {
-    "items": [
-     {
-      "s": "Doomscrolling means reading bad ____ for a long time.",
-      "a": "news"
-     },
-     {
-      "s": "Lucy Bloom deleted her Instagram ____ and started again.",
-      "a": "account"
-     },
-     {
-      "s": "She said she felt calmer and more ____.",
-      "a": "motivated"
-     },
-     {
-      "s": "Hasbro is a toy ____ that paid for a survey.",
-      "a": "company"
-     },
-     {
-      "s": "The people in the survey are adults, not ____.",
-      "a": "teenagers"
-     }
-    ],
-    "extra": [
-     "doctors",
-     "shops"
-    ]
-   },
-   "match": [
-    {
-     "t": "linger",
-     "d": "to stay on something a little longer than you need to"
+  "slug": "could-bloomscrolling-replace-doomscrolling",
+  "levels": {
+    "core": {
+      "gap": {
+        "items": [
+          {
+            "s": "The photos and videos that appear on your social media ____ can change over time.",
+            "a": "feed"
+          },
+          {
+            "s": "Our coach's encouraging words made everyone feel more ____ to practise.",
+            "a": "motivated"
+          },
+          {
+            "s": "You can ____ notifications from the group chat without leaving it.",
+            "a": "mute"
+          },
+          {
+            "s": "The school carried out a ____ to discover students' favourite activities.",
+            "a": "survey"
+          },
+          {
+            "s": "A fair report should remain ____ rather than support either side.",
+            "a": "neutral"
+          },
+          {
+            "s": "Reading for twenty minutes before bed is a relaxing daily ____.",
+            "a": "habit"
+          }
+        ],
+        "extra": [
+          "account",
+          "popular"
+        ]
+      },
+      "match": [],
+      "grammar": {
+        "kind": "verb",
+        "items": [
+          {
+            "s": "Yesterday, Maya ____ an interesting video with our class.",
+            "cue": "share",
+            "a": "shared"
+          },
+          {
+            "s": "My phone ____ ringing while I was doing my homework.",
+            "cue": "keep",
+            "a": "kept"
+          },
+          {
+            "s": "Our teacher usually ____ her phone in her bag.",
+            "cue": "leave",
+            "a": "leaves"
+          },
+          {
+            "s": "I ____ this photograph last summer.",
+            "cue": "take",
+            "a": "took"
+          },
+          {
+            "s": "Please be quiet. We ____ a documentary.",
+            "cue": "watch",
+            "a": "are watching"
+          }
+        ]
+      },
+      "tfn": [
+        {
+          "s": "Bloomscrolling involves choosing more pleasant online content.",
+          "a": "T",
+          "why": "It means selecting content that makes people smile or feel calm."
+        },
+        {
+          "s": "Lucy Bloom started following only sports accounts.",
+          "a": "F",
+          "why": "She followed accounts about art."
+        },
+        {
+          "s": "TikTok uses information about the videos people like and share.",
+          "a": "T",
+          "why": "The app uses these actions to decide what content to show."
+        },
+        {
+          "s": "Lucy Bloom deleted her Instagram account on a Monday.",
+          "a": "N",
+          "why": "The text does not mention the day she deleted her account."
+        },
+        {
+          "s": "The Hasbro survey focused on teenagers.",
+          "a": "F",
+          "why": "The people surveyed were aged eighteen to thirty-four."
+        }
+      ],
+      "pre": [
+        {
+          "t": "doomscrolling",
+          "d": "spending a long time reading upsetting news online"
+        },
+        {
+          "t": "bloomscrolling",
+          "d": "choosing to look at positive online content"
+        },
+        {
+          "t": "linked",
+          "d": "connected to another person, thing or idea"
+        },
+        {
+          "t": "linger",
+          "d": "stay somewhere longer than is usual or necessary"
+        },
+        {
+          "t": "filter out",
+          "d": "remove particular things that you do not want"
+        },
+        {
+          "t": "refresh",
+          "d": "update something so that new content appears"
+        },
+        {
+          "t": "unfollow",
+          "d": "stop receiving updates from a social media account"
+        },
+        {
+          "t": "a pinch of salt",
+          "d": "an attitude of not believing something completely"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Pay attention to the prepositions used after familiar verbs and adjectives.",
+        "items": [
+          {
+            "s": "Our class talked ____ the advantages of taking breaks.",
+            "a": "about"
+          },
+          {
+            "s": "She's keen ____ digital photography.",
+            "a": "on"
+          },
+          {
+            "s": "The website is full ____ interesting art projects.",
+            "a": "of"
+          },
+          {
+            "s": "My cousin is interested ____ making short videos.",
+            "a": "in"
+          },
+          {
+            "s": "This website is famous ____ its funny animal videos.",
+            "a": "for"
+          }
+        ],
+        "extra": [
+          "beneath",
+          "against"
+        ]
+      }
     },
-    {
-     "t": "motivated",
-     "d": "wanting to do things and feeling full of energy"
+    "intermediate": {
+      "gap": {
+        "items": [
+          {
+            "s": "The artist ____ chose bright colours to create a cheerful atmosphere.",
+            "a": "deliberately"
+          },
+          {
+            "s": "The museum ____ a collection of photographs for its latest exhibition.",
+            "a": "curated"
+          },
+          {
+            "s": "The students' online ____ changed when the school introduced clearer rules.",
+            "a": "behaviour"
+          },
+          {
+            "s": "The researchers questioned a ____ of two hundred students.",
+            "a": "sample"
+          },
+          {
+            "s": "The film tells an ____ story about a team overcoming difficulties.",
+            "a": "uplifting"
+          },
+          {
+            "s": "The school's computer system allows teachers to block particular search ____.",
+            "a": "keywords"
+          }
+        ],
+        "extra": [
+          "residencies",
+          "popularised"
+        ]
+      },
+      "match": [],
+      "grammar": {
+        "kind": "verb",
+        "items": [
+          {
+            "s": "By the time the lesson started, everyone ____ their phones.",
+            "cue": "switch off",
+            "a": "had switched off"
+          },
+          {
+            "s": "At six tomorrow evening, the students ____ their digital art exhibition.",
+            "cue": "prepare",
+            "a": "will be preparing"
+          },
+          {
+            "s": "So far this term, several new online safety guidelines ____.",
+            "cue": "introduce",
+            "a": "have been introduced"
+          },
+          {
+            "s": "If we had saved the original photograph, we ____ it yesterday.",
+            "cue": "use",
+            "a": "could have used|would have used"
+          },
+          {
+            "s": "When the internet connection failed, the class ____ a video.",
+            "cue": "stream",
+            "a": "was streaming"
+          }
+        ]
+      },
+      "tfn": [
+        {
+          "s": "Ruha Benjamin originally used bloomscrolling to describe content that encourages hope for change.",
+          "a": "T",
+          "why": "Her original use involved seeking out people whose work gives others hope."
+        },
+        {
+          "s": "TikTok recommends content without considering users' previous actions.",
+          "a": "F",
+          "why": "Its recommendations are influenced by viewing, liking and sharing behaviour."
+        },
+        {
+          "s": "The Hasbro research measured what adults reported doing with their feeds.",
+          "a": "T",
+          "why": "It describes people's reported behaviour rather than the effects of that behaviour."
+        },
+        {
+          "s": "The Hasbro survey included exactly one thousand participants.",
+          "a": "N",
+          "why": "The sample size was not given in the coverage."
+        },
+        {
+          "s": "The article recommends bloomscrolling as a proven treatment for mental health difficulties.",
+          "a": "F",
+          "why": "It explicitly states that a kinder feed has not been shown to improve mental health."
+        }
+      ],
+      "pre": [
+        {
+          "t": "taken off",
+          "d": "become successful or popular very quickly"
+        },
+        {
+          "t": "seeking out",
+          "d": "actively trying to find someone or something"
+        },
+        {
+          "t": "artist residencies",
+          "d": "opportunities for artists to work in particular places"
+        },
+        {
+          "t": "replay",
+          "d": "play a recording or video another time"
+        },
+        {
+          "t": "signals",
+          "d": "pieces of information indicating what someone wants"
+        },
+        {
+          "t": "released",
+          "d": "made available for the public to see"
+        },
+        {
+          "t": "bottomless pit",
+          "d": "something that seems to have no end"
+        },
+        {
+          "t": "sensible",
+          "d": "showing good judgement and practical thinking"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Learn the preposition that naturally follows each verb in common expressions.",
+        "items": [
+          {
+            "s": "The recommendations are based ____ previous viewing habits.",
+            "a": "on"
+          },
+          {
+            "s": "Students can benefit ____ regular breaks away from screens.",
+            "a": "from"
+          },
+          {
+            "s": "The club specialises ____ creating educational videos.",
+            "a": "in"
+          },
+          {
+            "s": "The teacher objected ____ the use of phones during the activity.",
+            "a": "to"
+          },
+          {
+            "s": "The instructions are consistent ____ the school's digital safety policy.",
+            "a": "with"
+          }
+        ],
+        "extra": [
+          "beneath",
+          "throughout"
+        ]
+      }
     },
-    {
-     "t": "neutral",
-     "d": "not supporting any side"
-    },
-    {
-     "t": "mute",
-     "d": "to stop yourself seeing or hearing something"
+    "advanced": {
+      "gap": {
+        "items": [
+          {
+            "s": "The documentary contains ____ scenes of animals losing their natural habitats.",
+            "a": "distressing"
+          },
+          {
+            "s": "The school ____ an independent study of its new teaching programme.",
+            "a": "commissioned"
+          },
+          {
+            "s": "Understanding the ____ behind automated recommendations requires some technical knowledge.",
+            "a": "mechanism"
+          },
+          {
+            "s": "Greater ____ about how decisions are made would help students trust the system.",
+            "a": "transparency"
+          },
+          {
+            "s": "The careful ____ of artworks gave the exhibition a clear theme.",
+            "a": "curation"
+          },
+          {
+            "s": "The author uses ____ observations to make a serious subject more entertaining.",
+            "a": "humorous"
+          }
+        ],
+        "extra": [
+          "coverage",
+          "straightforward"
+        ]
+      },
+      "match": [],
+      "grammar": {
+        "kind": "word",
+        "items": [
+          {
+            "s": "The app makes personalised ____ based on previous viewing habits.",
+            "cue": "RECOMMEND",
+            "a": "recommendations"
+          },
+          {
+            "s": "The school council questioned the ____ of the survey results.",
+            "cue": "RELY",
+            "a": "reliability"
+          },
+          {
+            "s": "The volunteers showed remarkable ____ in organising the exhibition.",
+            "cue": "DETERMINE",
+            "a": "determination"
+          },
+          {
+            "s": "The platform's ____ with younger audiences increased rapidly.",
+            "cue": "POPULAR",
+            "a": "popularity"
+          },
+          {
+            "s": "The excessive use of animations can become an unnecessary ____ during presentations.",
+            "cue": "DISTRACT",
+            "a": "distraction"
+          }
+        ]
+      },
+      "tfn": [
+        {
+          "s": "The current popular interpretation of bloomscrolling places less emphasis on social change than Benjamin's original interpretation.",
+          "a": "T",
+          "why": "The newer interpretation concentrates on pleasant content rather than work that encourages hope for wider change."
+        },
+        {
+          "s": "Lucy Bloom's experience is presented as scientifically established evidence of improved mental health.",
+          "a": "F",
+          "why": "The author distinguishes her personal account from a measured research outcome."
+        },
+        {
+          "s": "The article implies that the emotional tone of online content and the amount of time spent consuming it are separate issues.",
+          "a": "T",
+          "why": "Even pleasant material can encourage prolonged scrolling."
+        },
+        {
+          "s": "Participants in the Hasbro research experienced a measurable reduction in their daily screen time.",
+          "a": "N",
+          "why": "The coverage does not provide information about changes in participants' screen time."
+        },
+        {
+          "s": "The article regards greater control over online content as entirely pointless.",
+          "a": "F",
+          "why": "It recognises deliberate management of online content as a potentially useful, though limited, practice."
+        }
+      ],
+      "pre": [
+        {
+          "t": "surfacing",
+          "d": "emerging from an activity that absorbed your attention"
+        },
+        {
+          "t": "vivid",
+          "d": "clear, striking and easy to imagine"
+        },
+        {
+          "t": "lingering",
+          "d": "remaining somewhere longer than might normally be expected"
+        },
+        {
+          "t": "statistic",
+          "d": "a numerical fact derived from collected information"
+        },
+        {
+          "t": "a pinch of salt",
+          "d": "a cautious attitude towards the accuracy of something"
+        },
+        {
+          "t": "column",
+          "d": "an article expressing opinions in a regular publication"
+        },
+        {
+          "t": "drifting",
+          "d": "continuing without a clear purpose or conscious direction"
+        },
+        {
+          "t": "modest",
+          "d": "limited in size, importance or ambition"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Fixed academic and evaluative expressions often contain prepositions that cannot be translated literally.",
+        "items": [
+          {
+            "s": "The research findings are open ____ several different interpretations.",
+            "a": "to"
+          },
+          {
+            "s": "The article is predicated ____ the assumption that users can control their feeds.",
+            "a": "on"
+          },
+          {
+            "s": "The report is lacking ____ methodological detail.",
+            "a": "in"
+          },
+          {
+            "s": "The conclusion is at odds ____ the available evidence.",
+            "a": "with"
+          },
+          {
+            "s": "The promotional material is devoid ____ any independent evaluation.",
+            "a": "of"
+          }
+        ],
+        "extra": [
+          "alongside",
+          "beneath"
+        ]
+      }
     }
-   ],
-   "grammar": {
-    "kind": "verb",
-    "items": [
-     {
-      "s": "She ____ her Instagram account and started again.",
-      "cue": "delete",
-      "a": "deleted"
-     },
-     {
-      "s": "She said she ____ calmer and more motivated than before.",
-      "cue": "feel",
-      "a": "felt"
-     },
-     {
-      "s": "Apps ____ from what you do.",
-      "cue": "learn",
-      "a": "learn"
-     },
-     {
-      "s": "A toy company called Hasbro ____ for a survey.",
-      "cue": "pay",
-      "a": "paid"
-     },
-     {
-      "s": "The word has recently ____ popular on TikTok.",
-      "cue": "become",
-      "a": "become"
-     }
-    ]
-   },
-   "tfn": [
-    {
-     "s": "On her new account, Lucy Bloom only followed accounts about art.",
-     "a": "T",
-     "why": "The text says: \"this time she only followed accounts about art\""
-    },
-    {
-     "s": "The 93% survey was about teenagers.",
-     "a": "F",
-     "why": "The text says: \"The people in the survey are adults, not teenagers\""
-    },
-    {
-     "s": "The survey asked one thousand people.",
-     "a": "N",
-     "why": "The text does not give this information."
-    },
-    {
-     "s": "You can unfollow people who make you feel bad.",
-     "a": "T",
-     "why": "The text says: \"unfollow people who make you feel bad\""
-    },
-    {
-     "s": "Researchers have shown that a kinder feed makes people happier.",
-     "a": "F",
-     "why": "The text says: \"Nobody has shown that a kinder feed makes people healthier or happier\""
-    }
-   ]
   },
-  "intermediate": {
-   "gap": {
-    "items": [
-     {
-      "s": "Doomscrolling means spending a long time reading bad ____ online.",
-      "a": "news"
-     },
-     {
-      "s": "Lucy Bloom deleted her Instagram ____ and started again.",
-      "a": "account"
-     },
-     {
-      "s": "She said she felt calmer and more ____.",
-      "a": "motivated"
-     },
-     {
-      "s": "On TikTok, if you let a video ____, you are likely to see more of the same.",
-      "a": "replay"
-     },
-     {
-      "s": "The 93% figure comes from research that Hasbro, a toy company, ____ for.",
-      "a": "paid"
-     },
-     {
-      "s": "Nobody has shown that a kinder feed improves mental ____.",
-      "a": "health"
-     }
-    ],
-    "extra": [
-     "memory",
-     "weather"
+  "speak": {
+    "title": "Design a Better Feed",
+    "phrases": [
+      "Let's design a feed for someone who's feeling stressed.",
+      "I'd include relaxing music and nature videos.",
+      "That content might make someone feel more energetic.",
+      "We're trying to create a different mood with each feed.",
+      "Even positive content can become distracting if ...",
+      "Our rule is that it's time to stop scrolling when ..."
     ]
-   },
-   "match": [
-    {
-     "t": "curated",
-     "d": "chosen and arranged with care"
-    },
-    {
-     "t": "linger",
-     "d": "to stay on something a little longer than you need to"
-    },
-    {
-     "t": "uplifting",
-     "d": "making you feel more cheerful and hopeful"
-    },
-    {
-     "t": "deliberately",
-     "d": "on purpose, not by accident"
-    }
-   ],
-   "grammar": {
-    "kind": "verb",
-    "items": [
-     {
-      "s": "Lucy Bloom ____ her Instagram account and started again.",
-      "cue": "delete",
-      "a": "deleted"
-     },
-     {
-      "s": "This time she only ____ art accounts.",
-      "cue": "follow",
-      "a": "followed"
-     },
-     {
-      "s": "She said she ____ calmer and more motivated.",
-      "cue": "feel",
-      "a": "felt"
-     },
-     {
-      "s": "Feeds ____ from your behaviour.",
-      "cue": "learn",
-      "a": "learn"
-     },
-     {
-      "s": "The word has recently ____ off on TikTok.",
-      "cue": "take",
-      "a": "taken"
-     }
-    ]
-   },
-   "tfn": [
-    {
-     "s": "The 93% figure comes from research that Hasbro paid for.",
-     "a": "T",
-     "why": "The text says: \"It comes from research that a toy company, Hasbro, paid for\""
-    },
-    {
-     "s": "The 93% figure describes teenagers.",
-     "a": "F",
-     "why": "The text says: \"It describes adults, not teenagers\""
-    },
-    {
-     "s": "Lucy Bloom is a teenager.",
-     "a": "N",
-     "why": "The text does not give this information."
-    },
-    {
-     "s": "Researchers have proved that a kinder feed improves mental health.",
-     "a": "F",
-     "why": "The text says: \"Nobody has shown that a kinder feed improves mental health\""
-    },
-    {
-     "s": "TikTok offers a way to refresh your feed.",
-     "a": "T",
-     "why": "The text says: \"refresh your For You feed\""
-    }
-   ]
-  },
-  "advanced": {
-   "gap": {
-    "items": [
-     {
-      "s": "Doomscrolling is a long session of reading ____ news.",
-      "a": "distressing"
-     },
-     {
-      "s": "The current meaning is linked to the ____ Lucy Bloom.",
-      "a": "author"
-     },
-     {
-      "s": "Lucy Bloom described feeling calmer and more ____.",
-      "a": "motivated"
-     },
-     {
-      "s": "TikTok's page says its system uses videos you view, like or ____.",
-      "a": "share"
-     },
-     {
-      "s": "The 93% figure was commissioned by the toy maker ____.",
-      "a": "Hasbro"
-     },
-     {
-      "s": "A pleasant feed is not necessarily a ____ one.",
-      "a": "healthy"
-     }
-    ],
-    "extra": [
-     "expensive",
-     "private"
-    ]
-   },
-   "match": [
-    {
-     "t": "curated",
-     "d": "chosen and arranged with care"
-    },
-    {
-     "t": "commissioned",
-     "d": "formally asked and paid for something to be made or done"
-    },
-    {
-     "t": "mechanism",
-     "d": "the way a process works, step by step"
-    },
-    {
-     "t": "deliberate",
-     "d": "done with thought, on purpose"
-    }
-   ],
-   "grammar": {
-    "kind": "word",
-    "items": [
-     {
-      "s": "Doomscrolling is a long session of reading ____ news.",
-      "cue": "DISTRESS",
-      "a": "distressing"
-     },
-     {
-      "s": "She described feeling calmer and more ____.",
-      "cue": "MOTIVATE",
-      "a": "motivated"
-     },
-     {
-      "s": "A pleasant feed is not necessarily a ____ one.",
-      "cue": "HEALTH",
-      "a": "healthy"
-     },
-     {
-      "s": "A stream of ____ clips can be hard to put down.",
-      "cue": "UPLIFT",
-      "a": "uplifting"
-     },
-     {
-      "s": "The Guardian piece is a light, ____ column.",
-      "cue": "HUMOUR",
-      "a": "humorous"
-     }
-    ]
-   },
-   "tfn": [
-    {
-     "s": "The 93% figure comes from research commissioned by Hasbro.",
-     "a": "T",
-     "why": "The text says: \"It comes from research commissioned by the toy maker Hasbro\""
-    },
-    {
-     "s": "The 93% figure describes teenagers.",
-     "a": "F",
-     "why": "The text says: \"the figure describes adults, not teenagers\""
-    },
-    {
-     "s": "The Hasbro survey covered five countries.",
-     "a": "N",
-     "why": "The text does not give this information."
-    },
-    {
-     "s": "Lucy Bloom started again with a feed made of art accounts.",
-     "a": "T",
-     "why": "The text says: \"started again with a feed made only of art accounts\""
-    },
-    {
-     "s": "The story proves that a kinder feed improves mental health.",
-     "a": "F",
-     "why": "The text says: \"Nobody has shown that a kinder feed improves mental health\""
-    }
-   ]
   }
- }
 }

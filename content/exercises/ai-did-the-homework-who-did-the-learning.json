@@ -5,316 +5,480 @@
       "gap": {
         "items": [
           {
-            "s": "In May 2026, Ofcom ____ new research on children's online lives.",
-            "a": "published"
+            "s": "Our teacher gave us a small ____ without telling us the answer.",
+            "a": "hint"
           },
           {
-            "s": "Ofcom said that few children ____ whether the answers are correct.",
-            "a": "ask"
+            "s": "Scientists are doing ____ into how teenagers use technology.",
+            "a": "research"
           },
           {
-            "s": "Help that ____ gives you a hint or the meaning of a word.",
-            "a": "explains"
+            "s": "I made a spelling ____ in the first sentence.",
+            "a": "mistake"
           },
           {
-            "s": "An AI tool can sound sure and still be ____.",
-            "a": "wrong"
+            "s": "Write one ____ of about eighty words.",
+            "a": "paragraph"
           },
           {
-            "s": "One problem is ____: is the answer right?",
+            "s": "The teacher gave each group a different ____ to complete before lunch.",
+            "a": "task"
+          },
+          {
+            "s": "The ____ of the information matters more than how quickly you find it.",
             "a": "accuracy"
           }
         ],
         "extra": [
-          "regulator",
-          "copy"
+          "country",
+          "empire"
         ]
       },
-      "match": [
-        {
-          "t": "accuracy",
-          "d": "the quality of being correct, with no mistakes"
-        },
-        {
-          "t": "regulator",
-          "d": "an organisation that checks that rules are followed"
-        },
-        {
-          "t": "ownership",
-          "d": "the fact that something is yours"
-        },
-        {
-          "t": "hint",
-          "d": "a small clue that helps you find an answer"
-        }
-      ],
+      "match": [],
       "grammar": {
         "kind": "verb",
         "items": [
           {
-            "s": "In May 2026, Ofcom ____ new research.",
-            "cue": "publish",
-            "a": "published"
+            "s": "Yesterday, our teacher ____ us a difficult question.",
+            "cue": "give",
+            "a": "gave"
           },
           {
-            "s": "Find out what is ____ in your class.",
-            "cue": "allow",
-            "a": "allowed"
+            "s": "Last night, I ____ three paragraphs without any help.",
+            "cue": "write",
+            "a": "wrote"
           },
           {
-            "s": "Many children don't seem to ____ how AI works.",
-            "cue": "know",
-            "a": "know"
+            "s": "My brother usually ____ his answers before handing in his homework.",
+            "cue": "check",
+            "a": "checks"
           },
           {
-            "s": "Second, help that checks: someone ____ you a mistake.",
-            "cue": "show",
-            "a": "shows"
+            "s": "We ____ a new way to solve the problem yesterday.",
+            "cue": "find",
+            "a": "found"
           },
           {
-            "s": "Even a correct answer isn't your learning if you ____ not do the thinking.",
-            "cue": "do",
-            "a": "did"
+            "s": "At the moment, everyone ____ on their own project.",
+            "cue": "work",
+            "a": "is working"
           }
         ]
       },
       "tfn": [
         {
-          "s": "Ofcom is the media regulator in the United Kingdom.",
+          "s": "Ofcom published new research in May 2026.",
           "a": "T",
-          "why": "The text says: \"Ofcom, the media regulator in the United Kingdom, published new research on children's online lives.\""
+          "why": "The text gives May 2026 as the publication date."
         },
         {
-          "s": "Ofcom says 56 out of 100 children aged 8 to 17 never use AI.",
-          "a": "F",
-          "why": "The text says the opposite: \"It said that 56 out of 100 children aged 8 to 17 use AI.\""
-        },
-        {
-          "s": "Among 16- and 17-year-olds, 66 out of 100 use AI.",
+          "s": "More than half of children aged 8 to 17 in the UK use AI.",
           "a": "T",
-          "why": "The text says: \"Among 16- and 17-year-olds, it is 66 out of 100.\""
+          "why": "The figure is 56 out of 100."
         },
         {
-          "s": "The numbers show that AI makes students learn more.",
+          "s": "The research proves that AI helps students learn more.",
           "a": "F",
-          "why": "The text says the opposite: \"And they don't show that AI makes students learn more or less.\""
+          "why": "The research does not show whether AI improves learning."
         },
         {
-          "s": "Ofcom asked students in Spain about homework.",
+          "s": "Maths is the most popular subject for which UK children use AI.",
           "a": "N",
-          "why": "Not stated. This version does not give this information."
+          "why": "The text does not give information about individual school subjects."
+        },
+        {
+          "s": "All schools have the same rules about using AI.",
+          "a": "F",
+          "why": "The text explains that teachers and schools have different rules."
         }
-      ]
+      ],
+      "pre": [
+        {
+          "t": "regulator",
+          "d": "an organisation that makes sure rules are followed"
+        },
+        {
+          "t": "published",
+          "d": "made information available for people to read"
+        },
+        {
+          "t": "tool",
+          "d": "something that helps you do a job"
+        },
+        {
+          "t": "ownership",
+          "d": "the state of something belonging to someone"
+        },
+        {
+          "t": "allowed",
+          "d": "given permission to do or use something"
+        },
+        {
+          "t": "copy",
+          "d": "make another version of something without changing it"
+        },
+        {
+          "t": "correct",
+          "d": "right and free from any errors"
+        },
+        {
+          "t": "finished",
+          "d": "completed and needing no more work"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Learn adjectives together with the prepositions that normally follow them.",
+        "items": [
+          {
+            "s": "My sister is good ____ solving maths problems.",
+            "a": "at"
+          },
+          {
+            "s": "Are you interested ____ learning how AI works?",
+            "a": "in"
+          },
+          {
+            "s": "Our teacher is proud ____ our progress.",
+            "a": "of"
+          },
+          {
+            "s": "This website is useful ____ practising English.",
+            "a": "for"
+          },
+          {
+            "s": "I'm not familiar ____ this computer program.",
+            "a": "with"
+          }
+        ],
+        "extra": [
+          "under",
+          "throughout"
+        ]
+      }
     },
     "intermediate": {
       "gap": {
         "items": [
           {
-            "s": "The paragraph is not wrong. The problem is that nobody can say who did the ____.",
-            "a": "thinking"
+            "s": "After several failures, her final ____ to solve the puzzle was successful.",
+            "a": "attempt"
           },
           {
-            "s": "Ofcom described ____ understanding of how AI works.",
-            "a": "limited"
+            "s": "Reading for twenty minutes before bed is part of my daily ____.",
+            "a": "routine"
           },
           {
-            "s": "Few children ____ the accuracy of what they were told.",
-            "a": "questioned"
+            "s": "The teacher gave a detailed ____ of how the machine worked.",
+            "a": "explanation"
           },
           {
-            "s": "Help that ____ looks at your own attempt and points out mistakes.",
-            "a": "checks"
+            "s": "We checked the ____ of the statistics before including them in our report.",
+            "a": "accuracy"
           },
           {
-            "s": "A ____ answer can still be wrong, so checking matters.",
-            "a": "confident"
+            "s": "The competition rules clearly establish ____ of the winning artwork, so everyone knows who owns it.",
+            "a": "ownership"
+          },
+          {
+            "s": "The volunteers developed a better ____ of how the equipment worked.",
+            "a": "understanding"
           }
         ],
         "extra": [
-          "routine",
-          "ownership"
+          "paragraph",
+          "regulator"
         ]
       },
-      "match": [
-        {
-          "t": "regulator",
-          "d": "an official body that makes sure rules are followed"
-        },
-        {
-          "t": "accuracy",
-          "d": "the quality of being correct, with no mistakes"
-        },
-        {
-          "t": "ownership",
-          "d": "the question of whose work something is"
-        },
-        {
-          "t": "distinguish",
-          "d": "to see the difference between two things"
-        }
-      ],
+      "match": [],
       "grammar": {
         "kind": "verb",
         "items": [
           {
-            "s": "A student ____ in a perfect paragraph on Monday.",
-            "cue": "hand",
-            "a": "hands"
+            "s": "By the time the lesson started yesterday, everyone ____ their homework.",
+            "cue": "finish",
+            "a": "had finished"
           },
           {
-            "s": "Ofcom ____ research on how children spend their time online.",
-            "cue": "publish",
-            "a": "published"
+            "s": "Look at the screen. The computer ____ a new version of the program right now.",
+            "cue": "download",
+            "a": "is downloading"
           },
           {
-            "s": "It ____ that 56% of 8 to 17-year-olds in the UK use AI.",
-            "cue": "report",
-            "a": "reported"
+            "s": "This time tomorrow, our group ____ its project to the class.",
+            "cue": "present",
+            "a": "will be presenting"
           },
           {
-            "s": "These figures ____ children in the UK, not every teenager.",
-            "cue": "describe",
-            "a": "describe"
+            "s": "She ____ the same puzzle three times so far this week.",
+            "cue": "solve",
+            "a": "has solved"
           },
           {
-            "s": "A teacher who asks for an explanation ____ the second question.",
-            "cue": "test",
-            "a": "is testing|tests"
+            "s": "If I ____ more about the subject, I'd be able to explain it.",
+            "cue": "know",
+            "a": "knew"
           }
         ]
       },
       "tfn": [
         {
-          "s": "More than half of 8 to 17-year-olds in the UK use AI, according to Ofcom.",
+          "s": "Ofcom's figures suggest that AI use is more common among older teenagers than among the wider age group studied.",
           "a": "T",
-          "why": "The text says: \"It reported that 56% of 8 to 17-year-olds in the UK use AI, rising to 66% of 16 and 17-year-olds.\""
+          "why": "The figure rises from 56% among children aged 8 to 17 to 66% among those aged 16 and 17."
         },
         {
-          "s": "The figures show that AI makes students learn more.",
+          "s": "Most children in the research regularly checked whether AI answers were accurate.",
           "a": "F",
-          "why": "The text says the opposite: \"they don't show whether AI makes students learn more or less\""
+          "why": "The text says that few children questioned the accuracy of the answers."
         },
         {
-          "s": "The three kinds of help are an Ofcom finding.",
+          "s": "Ofcom developed the three categories of help described in the article.",
           "a": "F",
-          "why": "The text says the opposite: \"this is our own way of thinking, not an Ofcom finding\""
+          "why": "The article explicitly says that the categories are its own way of thinking."
         },
         {
-          "s": "Many children did not seem to tell different AI tools apart.",
+          "s": "A student might submit an accurate answer without understanding it.",
           "a": "T",
-          "why": "The text says: \"Many children didn't appear to distinguish between different AI tools\""
+          "why": "The opening example illustrates this distinction between accuracy and ownership."
         },
         {
-          "s": "Ofcom recommends a single AI rule for every school.",
+          "s": "The research identified which AI tool was most popular among British teenagers.",
           "a": "N",
-          "why": "Not stated. This version does not give this information."
+          "why": "No figures comparing the popularity of individual tools are provided."
         }
-      ]
+      ],
+      "pre": [
+        {
+          "t": "hands in",
+          "d": "gives completed work to a teacher"
+        },
+        {
+          "t": "limited",
+          "d": "not very great in amount or extent"
+        },
+        {
+          "t": "distinguish",
+          "d": "recognise the differences between two or more things"
+        },
+        {
+          "t": "figures",
+          "d": "numbers that provide information about something"
+        },
+        {
+          "t": "finding",
+          "d": "a fact discovered through research or investigation"
+        },
+        {
+          "t": "confident",
+          "d": "certain about what you believe or say"
+        },
+        {
+          "t": "replaces",
+          "d": "takes the place of something else"
+        },
+        {
+          "t": "stuck",
+          "d": "unable to continue or make further progress"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Verbs such as distinguish and rely form fixed combinations with particular prepositions.",
+        "items": [
+          {
+            "s": "It's important to distinguish ____ facts and opinions.",
+            "a": "between"
+          },
+          {
+            "s": "Students shouldn't rely ____ technology for every answer.",
+            "a": "on"
+          },
+          {
+            "s": "Our teacher warned us ____ copying entire paragraphs.",
+            "a": "against"
+          },
+          {
+            "s": "She succeeded ____ solving the problem independently.",
+            "a": "in"
+          },
+          {
+            "s": "Everyone is responsible ____ checking their own work.",
+            "a": "for"
+          }
+        ],
+        "extra": [
+          "beneath",
+          "among"
+        ]
+      }
     },
     "advanced": {
       "gap": {
         "items": [
           {
-            "s": "Help that replaces the task ____ the work itself.",
-            "a": "supplies"
-          },
-          {
-            "s": "A model paragraph might explain one student's problem and become another student's ____.",
+            "s": "Taking the path through the park provides a ____ to the sports centre.",
             "a": "shortcut"
           },
           {
-            "s": "A fluent answer can be wrong, which is a problem of ____.",
-            "a": "accuracy"
+            "s": "The medicine was tested in a clinical ____ before receiving approval.",
+            "a": "trial"
           },
           {
-            "s": "A rule that bans AI may be impossible to ____.",
-            "a": "check"
+            "s": "The overlap between art and technology makes the ____ of the two disciplines difficult to define.",
+            "a": "boundaries"
           },
           {
-            "s": "Some teachers change the task rather than the ____.",
-            "a": "rule"
+            "s": "The library provides free ____ to its digital resources.",
+            "a": "access"
+          },
+          {
+            "s": "The school introduced a system to ensure ____ in the selection of team members.",
+            "a": "fairness"
+          },
+          {
+            "s": "The editor asked to see several ____ of the article before the final version was published.",
+            "a": "drafts"
           }
         ],
         "extra": [
-          "regulator",
-          "tempting"
+          "devices",
+          "ownership"
         ]
       },
-      "match": [
-        {
-          "t": "fluent",
-          "d": "smooth and easy to read or speak"
-        },
-        {
-          "t": "blur",
-          "d": "to become less clear"
-        },
-        {
-          "t": "trial",
-          "d": "a test to find out whether something works well"
-        },
-        {
-          "t": "visible",
-          "d": "able to be seen"
-        }
-      ],
+      "match": [],
       "grammar": {
         "kind": "word",
         "items": [
           {
-            "s": "Ofcom described a limited ____ of how AI works.",
-            "cue": "UNDERSTAND",
-            "a": "understanding"
+            "s": "The ability to evaluate information ____ is an essential academic skill.",
+            "cue": "CRITICAL",
+            "a": "critically"
           },
           {
-            "s": "The figures come from media research rather than an ____ trial.",
-            "cue": "EDUCATE",
-            "a": "education"
+            "s": "The apparent ____ of the explanation concealed several serious errors.",
+            "cue": "SIMPLE",
+            "a": "simplicity"
           },
           {
-            "s": "A correct answer can be ____, which is a problem of ownership.",
-            "cue": "EXPLAIN",
-            "a": "unexplained"
+            "s": "The teacher encouraged greater ____ by asking students to develop their own arguments.",
+            "cue": "INDEPENDENT",
+            "a": "independence"
           },
           {
-            "s": "Students can make their ____ visible by explaining an answer aloud.",
-            "cue": "THINK",
-            "a": "thinking"
+            "s": "The two accounts were so different that their ____ was immediately obvious.",
+            "cue": "CONSISTENT",
+            "a": "inconsistency"
           },
           {
-            "s": "Teachers who ask students to explain their work are mostly testing ____.",
-            "cue": "OWN",
-            "a": "ownership"
+            "s": "The effectiveness of the method depends on its ____ to the task.",
+            "cue": "RELEVANT",
+            "a": "relevance"
           }
         ]
       },
       "tfn": [
         {
-          "s": "Ofcom is the UK's media regulator.",
+          "s": "Two students using the same AI-generated model paragraph could receive fundamentally different kinds of help.",
           "a": "T",
-          "why": "The text says: \"Ofcom, the UK's media regulator, published its latest research on children's online lives.\""
+          "why": "The categories overlap, and a model can support one student's understanding while replacing another student's thinking."
         },
         {
-          "s": "The figures show that AI use harms learning.",
+          "s": "The reported prevalence of AI use provides a reliable basis for estimating its educational benefits.",
           "a": "F",
-          "why": "The text says the opposite: \"they say nothing about whether AI use helps or harms learning\""
+          "why": "Media research measuring usage cannot establish whether that usage improves learning."
         },
         {
-          "s": "The three kinds of help are described as research findings.",
-          "a": "F",
-          "why": "The text says the opposite: \"These categories are a teaching tool, not research findings\""
-        },
-        {
-          "s": "Some teachers ask students to show drafts or write part of the work in class.",
+          "s": "A rule giving every student permission to use AI could still reinforce existing inequalities.",
           "a": "T",
-          "why": "The text says: \"they ask students to explain an answer aloud, to show drafts or to write part of the work in class\""
+          "why": "Equal permission does not guarantee equal access to technology or support."
         },
         {
-          "s": "Ofcom also surveyed teachers about AI.",
+          "s": "Oral explanations eliminate the possibility of students submitting work produced by someone else.",
+          "a": "F",
+          "why": "They make students' thinking more visible, but the article does not present them as eliminating the problem; understanding and assistance can coexist."
+        },
+        {
+          "s": "Schools that require students to submit drafts achieve better exam results than schools that prohibit AI.",
           "a": "N",
-          "why": "Not stated. This version does not give this information."
+          "why": "The article provides no comparative evidence about examination outcomes."
         }
-      ]
+      ],
+      "pre": [
+        {
+          "t": "tempting",
+          "d": "attractive enough to make someone want something"
+        },
+        {
+          "t": "handling",
+          "d": "the way something is managed or dealt with"
+        },
+        {
+          "t": "attempt",
+          "d": "an effort to achieve or complete something"
+        },
+        {
+          "t": "supplies",
+          "d": "provides something that is wanted or needed"
+        },
+        {
+          "t": "blur",
+          "d": "become less clear or less easily distinguished"
+        },
+        {
+          "t": "fluent",
+          "d": "expressed smoothly and naturally without obvious difficulty"
+        },
+        {
+          "t": "claim",
+          "d": "a reason for asserting a right to something"
+        },
+        {
+          "t": "achievements",
+          "d": "things successfully accomplished through effort or ability"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Learn advanced collocations as complete units, including their dependent prepositions.",
+        "items": [
+          {
+            "s": "Presenting someone else's work as your own is tantamount ____ plagiarism.",
+            "a": "to"
+          },
+          {
+            "s": "The distinction is contingent ____ how the material is used.",
+            "a": "on"
+          },
+          {
+            "s": "A policy that ignores unequal access is fraught ____ difficulties.",
+            "a": "with"
+          },
+          {
+            "s": "The conclusion is not borne out ____ the available evidence.",
+            "a": "by"
+          },
+          {
+            "s": "A convincing argument should be grounded ____ reliable evidence.",
+            "a": "in"
+          }
+        ],
+        "extra": [
+          "among",
+          "beneath"
+        ]
+      }
     }
+  },
+  "speak": {
+    "title": "Sort the Help",
+    "phrases": [
+      "I'd put this in the usually useful category.",
+      "That's helpful because the student still does the thinking.",
+      "It depends on what the teacher wants us to practise.",
+      "I wouldn't call that help because it replaces the task.",
+      "We don't agree on where this example belongs.",
+      "We've decided that the important difference is ..."
+    ]
   }
 }

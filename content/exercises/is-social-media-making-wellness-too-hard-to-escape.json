@@ -428,27 +428,27 @@
         {
           "s": "The institute's forecast implies growth of more than two trillion US dollars between 2023 and 2028.",
           "a": "T",
-          "why": "It expects growth from roughly 6.3 trillion to about nine trillion, a rise of around 2.7 trillion."
+          "why": "The forecast rises from \"roughly 6.3 trillion US dollars in 2023\" to \"about nine trillion by 2028\", an increase of approximately 2.7 trillion."
         },
         {
           "s": "Dr Hinz sees young Australians' interest in health as a cause for concern in itself.",
           "a": "F",
-          "why": "She notes it as a genuine trend and says her worry \"lies in the format\"."
+          "why": "Dr Hinz recognises young Australians' interest in health as a genuine trend and says that \"Her concern is with the format\"."
         },
         {
           "s": "Dr Hinz and Mathieu Cadart both put responsibility on creators as well as on platforms.",
           "a": "T",
-          "why": "Dr Hinz wants profiting creators held accountable and Cadart says creators carry a moral duty."
+          "why": "Dr Hinz wants creators who profit from harmful content to be held accountable, while Cadart insists that \"creators have an ethical responsibility too\"."
         },
         {
           "s": "Kathleen McBride has campaigned for the duty-of-care laws that Dr Hinz favours.",
           "a": "N",
-          "why": "The text does not say whether Ms McBride supports or campaigns for those laws."
+          "why": "The text describes Kathleen McBride's experiences and concerns about wellness content but does not mention her campaigning for legislation."
         },
         {
           "s": "The specialists present dieting as a risk that people cannot realistically change.",
           "a": "F",
-          "why": "They describe it as \"one of the largest risk factors that can be changed\"."
+          "why": "The specialists describe dieting as \"one of the most significant risk factors open to change\"."
         }
       ],
       "pre": [

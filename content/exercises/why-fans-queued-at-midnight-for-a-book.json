@@ -5,316 +5,480 @@
       "gap": {
         "items": [
           {
-            "s": "Suzanne Collins wrote a new ____ in the Hunger Games series.",
-            "a": "novel"
-          },
-          {
-            "s": "Some fans wore ____ to look like people from the books.",
+            "s": "The actors wore colourful ____ for the school play.",
             "a": "costumes"
           },
           {
-            "s": "They did scavenger hunts, solved puzzles and played a ____ game.",
-            "a": "trivia"
+            "s": "The ____ of the film follows two children searching for a lost dog.",
+            "a": "plot"
           },
           {
-            "s": "As an adult, she connects more with the ____.",
+            "s": "We spent the afternoon solving ____ that tested our logical thinking.",
+            "a": "puzzles"
+          },
+          {
+            "s": "My sister is writing a ____ about life on another planet.",
+            "a": "novel"
+          },
+          {
+            "s": "The ____ corrected several mistakes before the book was printed.",
+            "a": "editor"
+          },
+          {
+            "s": "The main ____ in the cartoon are two talking bears.",
             "a": "characters"
-          },
-          {
-            "s": "Waterstones held 110 midnight ____ in its shops.",
-            "a": "parties"
           }
         ],
         "extra": [
-          "prizes",
-          "seasons"
+          "chapters",
+          "illustrations"
         ]
       },
-      "match": [
-        {
-          "t": "scavenger hunts",
-          "d": "games in which people search for hidden things or answers"
-        },
-        {
-          "t": "launch",
-          "d": "an event when a new product is shown or sold for the first time"
-        },
-        {
-          "t": "editor",
-          "d": "a person who checks and improves a book before it is published"
-        },
-        {
-          "t": "plot",
-          "d": "the main events in a story"
-        }
-      ],
+      "match": [],
       "grammar": {
         "kind": "verb",
         "items": [
           {
-            "s": "In March 2025, many fans ____ to the shops at midnight.",
-            "cue": "go",
-            "a": "went"
+            "s": "We ____ funny hats to the party yesterday.",
+            "cue": "wear",
+            "a": "wore"
           },
           {
-            "s": "In New York, hundreds of fans ____ to a bookshop at midnight.",
+            "s": "Our teacher ____ us a funny story this morning.",
+            "cue": "tell",
+            "a": "told"
+          },
+          {
+            "s": "The library ____ at nine every weekday.",
+            "cue": "open",
+            "a": "opens"
+          },
+          {
+            "s": "Last Saturday, hundreds of people ____ to the festival.",
             "cue": "come",
             "a": "came"
           },
           {
-            "s": "The book ____ published on 18 March.",
-            "cue": "be",
-            "a": "was"
-          },
-          {
-            "s": "Now they ____ the books again as adults and notice different things.",
-            "cue": "read",
-            "a": "read"
-          },
-          {
-            "s": "The fans ____ the news agency AP that they loved the books as children.",
-            "cue": "tell",
-            "a": "told"
+            "s": "My brother ____ three books from the library last week.",
+            "cue": "borrow",
+            "a": "borrowed"
           }
         ]
       },
       "tfn": [
         {
-          "s": "The new Hunger Games book appeared in shops in the middle of March 2025.",
+          "s": "The book was published on 18 March 2025.",
           "a": "T",
-          "why": "The text says: \"It was published on 18 March\""
+          "why": "The text gives this exact publication date."
         },
         {
-          "s": "The midnight events were only in New York.",
+          "s": "The book's editor found every trivia question easy.",
           "a": "F",
-          "why": "The text says the opposite: \"shops around the world held midnight parties the night before\""
+          "why": "He said he could not answer every question."
         },
         {
-          "s": "Waterstones sold a million copies on the first night.",
+          "s": "Waterstones organised more than 100 midnight parties.",
+          "a": "T",
+          "why": "The text says that Waterstones held 110 parties."
+        },
+        {
+          "s": "The New York party included a prize for the best costume.",
           "a": "N",
-          "why": "Not stated. The text does not say how many copies Waterstones sold."
+          "why": "Costumes are mentioned, but a costume competition is not."
         },
         {
-          "s": "Some fans dressed like people from the books.",
-          "a": "T",
-          "why": "The text says: \"Some wore costumes of characters from the books.\""
-        },
-        {
-          "s": "The editor could answer every question in the game.",
+          "s": "Savannah Miller reads the books in exactly the same way as she did as a child.",
           "a": "F",
-          "why": "The text says the opposite: \"he could not answer every question\""
+          "why": "She now connects more with the characters."
         }
-      ]
+      ],
+      "pre": [
+        {
+          "t": "midnight",
+          "d": "twelve o'clock in the middle of the night"
+        },
+        {
+          "t": "published",
+          "d": "made available for people to read"
+        },
+        {
+          "t": "scavenger hunts",
+          "d": "games where players search for particular objects"
+        },
+        {
+          "t": "trivia",
+          "d": "small facts about different subjects"
+        },
+        {
+          "t": "chain",
+          "d": "a group of shops belonging to one company"
+        },
+        {
+          "t": "focused on",
+          "d": "gave most of your attention to something"
+        },
+        {
+          "t": "connects",
+          "d": "feels an emotional link with someone"
+        },
+        {
+          "t": "launch",
+          "d": "an event introducing something new to the public"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Learn adjectives and their usual prepositions together.",
+        "items": [
+          {
+            "s": "We're excited ____ the new book.",
+            "a": "about"
+          },
+          {
+            "s": "My cousin is brilliant ____ solving riddles.",
+            "a": "at"
+          },
+          {
+            "s": "I'm interested ____ adventure stories.",
+            "a": "in"
+          },
+          {
+            "s": "The librarian is responsible ____ organising the event.",
+            "a": "for"
+          },
+          {
+            "s": "Our teacher is proud ____ our reading club.",
+            "a": "of"
+          }
+        ],
+        "extra": [
+          "under",
+          "through"
+        ]
+      }
     },
     "intermediate": {
       "gap": {
         "items": [
           {
-            "s": "The party included scavenger hunts, puzzles and a ____ game.",
-            "a": "trivia"
-          },
-          {
-            "s": "Part of the fun is ____.",
+            "s": "The cinema was filled with a sense of ____ before the premiere began.",
             "a": "anticipation"
           },
           {
-            "s": "AP reported that the book had reached number one on Amazon before it was ____.",
-            "a": "published"
+            "s": "The company's ____ is its largest and most important branch.",
+            "a": "flagship"
           },
           {
-            "s": "Some fans had posted videos of copies that were ____ too early.",
-            "a": "shipped"
+            "s": "An unexpected ____ in the review revealed the film's ending.",
+            "a": "spoiler"
           },
           {
-            "s": "The reports describe particular events and particular ____.",
-            "a": "people"
+            "s": "The new magazine's ____ has worked in publishing for twenty years.",
+            "a": "editor"
+          },
+          {
+            "s": "The main ____ of the story involves a mysterious disappearance.",
+            "a": "plot"
+          },
+          {
+            "s": "The opening ceremony was a lively ____ of local culture.",
+            "a": "celebration"
           }
         ],
         "extra": [
-          "delayed",
-          "hidden"
+          "publisher",
+          "edition"
         ]
       },
-      "match": [
-        {
-          "t": "launch",
-          "d": "an event when a new product is shown or sold for the first time"
-        },
-        {
-          "t": "spoiler",
-          "d": "information that tells you what happens in a story before you read it"
-        },
-        {
-          "t": "scavenger hunts",
-          "d": "games in which players search for hidden things or answers"
-        },
-        {
-          "t": "flagship",
-          "d": "the most important one of a group, such as a shop"
-        }
-      ],
+      "match": [],
       "grammar": {
         "kind": "verb",
         "items": [
           {
-            "s": "Many of the fans AP interviewed had ____ the books in middle school.",
-            "cue": "love",
-            "a": "loved"
+            "s": "By the time the doors opened, the fans ____ outside for three hours and were still waiting.",
+            "cue": "wait",
+            "a": "had been waiting"
           },
           {
-            "s": "In March 2025, many fans of the Hunger Games ____ the second option.",
-            "cue": "choose",
-            "a": "chose"
+            "s": "This novel ____ into several languages since its publication.",
+            "cue": "translate",
+            "a": "has been translated"
           },
           {
-            "s": "Ella Dolynchuk has ____ reading the books since she was 12.",
-            "cue": "be",
-            "a": "been"
+            "s": "When I reached the library, the last visitor ____ already.",
+            "cue": "leave",
+            "a": "had left"
           },
           {
-            "s": "Bookshops around the world ____ midnight parties the night before.",
-            "cue": "hold",
-            "a": "held"
+            "s": "At this time tomorrow, we ____ our book club meeting.",
+            "cue": "attend",
+            "a": "will be attending"
           },
           {
-            "s": "Even the author's editor ____ he could not answer every question.",
-            "cue": "say",
-            "a": "said"
+            "s": "My friend ____ all the books in the series so far.",
+            "cue": "read",
+            "a": "has read"
           }
         ]
       },
       "tfn": [
         {
-          "s": "The Bookseller counted 110 midnight parties at Waterstones shops.",
+          "s": "The novel had reached the top position on Amazon before publication.",
           "a": "T",
-          "why": "The text says: \"The Bookseller reported 110 midnight parties at Waterstones shops in Britain\""
+          "why": "AP reported that it was already number one."
         },
         {
-          "s": "The fans AP interviewed were mainly teenagers.",
+          "s": "All copies of the novel remained unavailable until the official publication date.",
           "a": "F",
-          "why": "The text says the opposite: \"Many of the fans AP interviewed were women in their twenties and thirties\""
+          "why": "Some copies were shipped or placed on shelves early."
         },
         {
-          "s": "The book sold more than a million copies in its first week.",
+          "s": "Ella Dolynchuk first read the series at the age of twelve.",
+          "a": "T",
+          "why": "She said she had been reading the books since she was twelve."
+        },
+        {
+          "s": "The London event attracted more visitors than the Manhattan event.",
           "a": "N",
-          "why": "Not stated. The text does not say how many copies were sold in the first week."
+          "why": "The text provides no attendance comparison between the two events."
         },
         {
-          "s": "Some fans posted videos of copies that arrived before the official date.",
-          "a": "T",
-          "why": "The text says: \"some fans had posted videos of copies that were shipped or put on shelves too early\""
-        },
-        {
-          "s": "The text says all readers prefer to get a book at midnight.",
+          "s": "The author of the article considers private reading less enjoyable than group events.",
           "a": "F",
-          "why": "The text says the opposite: \"Many readers prefer a quiet copy at home or one borrowed from a library\""
+          "why": "The article says that neither choice is worse than the other."
         }
-      ]
+      ],
+      "pre": [
+        {
+          "t": "strangers",
+          "d": "people you have never met before"
+        },
+        {
+          "t": "launch parties",
+          "d": "events celebrating the release of something new"
+        },
+        {
+          "t": "scavenger hunts",
+          "d": "games involving a search for hidden or listed objects"
+        },
+        {
+          "t": "trivia",
+          "d": "interesting facts used in general knowledge games"
+        },
+        {
+          "t": "interviewed",
+          "d": "asked someone questions to obtain information"
+        },
+        {
+          "t": "shipped",
+          "d": "sent goods from one place to another"
+        },
+        {
+          "t": "publisher",
+          "d": "a company that produces books for readers"
+        },
+        {
+          "t": "shared",
+          "d": "experienced or enjoyed together with other people"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Many verbs require a particular preposition before their object.",
+        "items": [
+          {
+            "s": "The organisers apologised ____ cancelling the quiz.",
+            "a": "for"
+          },
+          {
+            "s": "The success of the event depends ____ good planning.",
+            "a": "on"
+          },
+          {
+            "s": "Several students participated ____ the reading challenge.",
+            "a": "in"
+          },
+          {
+            "s": "The club consists ____ twelve regular members.",
+            "a": "of"
+          },
+          {
+            "s": "Everyone listened carefully ____ the author's explanation.",
+            "a": "to"
+          }
+        ],
+        "extra": [
+          "beneath",
+          "among"
+        ]
+      }
     },
     "advanced": {
       "gap": {
         "items": [
           {
-            "s": "Hundreds of people were willing to ____ until midnight to collect a novel.",
-            "a": "stay up"
+            "s": "The weeks leading up to the concert were filled with growing ____.",
+            "a": "anticipation"
           },
           {
-            "s": "A fandom event can feel like a ____ of who is the biggest fan.",
-            "a": "test"
+            "s": "The club gives students a sense of ____ that they sometimes struggle to find elsewhere.",
+            "a": "belonging"
           },
           {
-            "s": "A good book event might offer a way to join without buying a ____.",
-            "a": "copy"
+            "s": "There is little ____ for excluding beginners from an introductory workshop.",
+            "a": "justification"
           },
           {
-            "s": "The four earlier books have sold tens of millions of copies and have been ____ in 55 languages.",
-            "a": "published"
+            "s": "The enduring ____ of the detective genre lies in its intellectual challenges.",
+            "a": "appeal"
           },
           {
-            "s": "You can read a book ____, in silence, on any day you like.",
-            "a": "alone"
+            "s": "The cartoon contains an amusing ____ to a famous Shakespeare play.",
+            "a": "reference"
+          },
+          {
+            "s": "The organisers imposed a restriction on sharing plot details to prevent a ____.",
+            "a": "spoiler"
           }
         ],
         "extra": [
-          "queueing",
-          "sooner"
+          "publication",
+          "attendance"
         ]
       },
-      "match": [
-        {
-          "t": "fandom",
-          "d": "the community of people who love the same thing"
-        },
-        {
-          "t": "newcomer",
-          "d": "a person who is new to a group or activity"
-        },
-        {
-          "t": "reference",
-          "d": "a mention of something that other people may know"
-        },
-        {
-          "t": "spoiler",
-          "d": "information that tells you what happens in a story before you read it"
-        }
-      ],
+      "match": [],
       "grammar": {
         "kind": "word",
         "items": [
           {
-            "s": "One answer is shared ____: waiting together makes the moment feel bigger.",
-            "cue": "ANTICIPATE",
-            "a": "anticipation"
+            "s": "The competition attracted an ____ diverse range of participants.",
+            "cue": "EXCEPTION",
+            "a": "exceptionally"
           },
           {
-            "s": "Another answer is ____: a costume or a trivia question is a way of saying \"I am one of you\".",
-            "cue": "BELONG",
-            "a": "belonging"
+            "s": "The school's new reading programme aims to improve ____.",
+            "cue": "LITERATE",
+            "a": "literacy"
           },
           {
-            "s": "A third answer is simply fun, which needs no further ____.",
-            "cue": "JUSTIFY",
-            "a": "justification"
+            "s": "The organisers handled the unexpected disruption with remarkable ____.",
+            "cue": "EFFICIENT",
+            "a": "efficiency"
           },
           {
-            "s": "A fandom event could make a newcomer feel ____.",
-            "cue": "WELCOME",
-            "a": "unwelcome"
+            "s": "The exhibition was deliberately designed to be ____ to younger visitors.",
+            "cue": "ACCESS",
+            "a": "accessible"
           },
           {
-            "s": "The trivia game was so ____ that even the editor could not answer every question.",
-            "cue": "CHALLENGE",
-            "a": "challenging"
+            "s": "Her ____ to reconsider the original plan impressed the entire committee.",
+            "cue": "WILLING",
+            "a": "willingness"
           }
         ]
       },
       "tfn": [
         {
-          "s": "Some fans posted videos of copies that had been shipped early.",
+          "s": "The popularity of the midnight events suggests that immediate access to the novel was not necessarily the only attraction.",
           "a": "T",
-          "why": "The text says: \"some fans posted videos of copies that had been shipped early\""
+          "why": "The article identifies anticipation, belonging and entertainment as additional motivations."
         },
         {
-          "s": "The text says all the fans at the party were teenagers.",
+          "s": "The experiences of the adult fans provide sufficient evidence of a general revival in teenage reading.",
           "a": "F",
-          "why": "The text says the opposite: \"Many of the fans AP quoted were women in their twenties and thirties\""
+          "why": "The article explicitly limits what can be inferred from these particular events."
         },
         {
-          "s": "Suzanne Collins attended the Manhattan party.",
+          "s": "A highly competitive fandom event could undermine the sense of community it intends to create.",
+          "a": "T",
+          "why": "The pressure to demonstrate knowledge could make newcomers feel unwelcome."
+        },
+        {
+          "s": "The majority of participants maintained friendships with people they met at the launch events.",
           "a": "N",
-          "why": "Not stated. This version does not give this information."
+          "why": "The article does not follow participants after the events."
         },
         {
-          "s": "Waterstones held 110 midnight parties, according to The Bookseller.",
-          "a": "T",
-          "why": "The text says: \"Waterstones held 110 midnight parties\""
-        },
-        {
-          "s": "The text says the reports show a wider change in teenage reading.",
+          "s": "An event can only generate shared excitement if everyone purchases the book.",
           "a": "F",
-          "why": "The text says the opposite: \"They do not measure a wider change in teenage reading.\""
+          "why": "The article proposes ways to participate without purchasing a copy."
         }
-      ]
+      ],
+      "pre": [
+        {
+          "t": "challenging",
+          "d": "requiring considerable effort or skill to complete"
+        },
+        {
+          "t": "appreciates",
+          "d": "recognises the quality or value of something"
+        },
+        {
+          "t": "publication",
+          "d": "the process of making written work publicly available"
+        },
+        {
+          "t": "fandom",
+          "d": "a community of enthusiastic followers of something"
+        },
+        {
+          "t": "newcomer",
+          "d": "someone who has recently joined a group"
+        },
+        {
+          "t": "unwelcome",
+          "d": "made to feel unwanted in a place"
+        },
+        {
+          "t": "pressure",
+          "d": "a feeling of being expected to do something"
+        },
+        {
+          "t": "beginner-friendly",
+          "d": "suitable for people with little previous experience"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Advanced adjective and noun collocations often contain fixed prepositions.",
+        "items": [
+          {
+            "s": "An event of this scale is contingent ____ sufficient volunteer support.",
+            "a": "on"
+          },
+          {
+            "s": "The selection process was fraught ____ unnecessary complications.",
+            "a": "with"
+          },
+          {
+            "s": "Excluding inexperienced readers would be detrimental ____ the club's development.",
+            "a": "to"
+          },
+          {
+            "s": "The committee remained oblivious ____ the growing frustration among participants.",
+            "a": "of"
+          },
+          {
+            "s": "The organisers were instrumental ____ establishing an inclusive reading community.",
+            "a": "in"
+          }
+        ],
+        "extra": [
+          "beneath",
+          "among"
+        ]
+      }
     }
+  },
+  "speak": {
+    "title": "Design a Book Launch",
+    "phrases": [
+      "Our invented book is about ...",
+      "We'd start with an activity that everyone can enjoy.",
+      "You wouldn't need to know the story beforehand.",
+      "Let's agree on a spoiler rule.",
+      "People could take part without buying anything by ...",
+      "Do you think a newcomer would feel welcome?"
+    ]
   }
 }

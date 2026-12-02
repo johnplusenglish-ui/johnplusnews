@@ -428,27 +428,27 @@
         {
           "s": "The labour ministry's 2026 change removed the legal ceiling on overtime.",
           "a": "F",
-          "why": "The text calls it \"a change in guidance, not a wholesale abolition of statutory overtime protections\"."
+          "why": "The text describes it as \"a change in guidance rather than a wholesale abolition\" of statutory overtime protections."
         },
         {
           "s": "The survey found nearly three times as many workers wanting fewer hours as wanting more.",
           "a": "T",
-          "why": "The text gives 30% for fewer hours against 10.5% for more."
+          "why": "The survey found that \"30% of respondents wanted fewer hours\", compared with 10.5% who wanted more."
         },
         {
           "s": "The text suggests that a four-day week always reduces an employee's workload.",
           "a": "F",
-          "why": "The text says \"a four-day schedule does not necessarily mean a four-day workload\"."
+          "why": "The text says that a shorter working schedule \"does not necessarily mean\" a reduced workload."
         },
         {
           "s": "The labour ministry plans to restore the 45-hour recommendation next year.",
           "a": "N",
-          "why": "The text says nothing about the ministry's future plans."
+          "why": "The text describes the change in guidance but gives no information about the ministry's future plans."
         },
         {
           "s": "The text suggests that one overtime policy can feel like freedom to one employee and pressure to another.",
           "a": "T",
-          "why": "One worker wanting extra income may find limits frustrating, while an anxious colleague \"may experience the same supposed freedom as pressure\"."
+          "why": "While one employee may welcome extra hours, another \"may experience the same supposed freedom as pressure\"."
         }
       ],
       "pre": [

@@ -1,4 +1,5 @@
 title: Why Mbappé Swapped Nike for On
+short-title: Mbappé's New Partnership
 date: 2026-10-25
 summary: A famous footballer has left the brand that supported him for almost twenty years to help a newcomer build its first football boots.
 tags: Sport, Business
@@ -12,6 +13,7 @@ source: On, announcement of its entry into football | https://press.on-running.c
 source-date: 18 September 2026
 source-2: Reuters, republished by Investing.com | https://www.investing.com/news/stock-market-news/mbappe-leaves-nike-signs-with-on-as-swiss-sportswear-maker-forays-into-soccer-4907702
 source-2-date: 18 September 2026
+layout: lesson
 ---
 === Core ===
 

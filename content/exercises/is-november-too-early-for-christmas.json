@@ -375,27 +375,27 @@
         {
           "s": "The writer treats the rise in tree sales as conclusive proof that households now decorate earlier.",
           "a": "F",
-          "why": "The text calls the figures \"an imperfect proxy\" and says sales can rise \"even when households plan to mark the occasion at exactly the same time as before\""
+          "why": "The writer describes the sales figures as \"an imperfect proxy for a national change in behaviour\"."
         },
         {
           "s": "The article implies that someone could buy a tree in November and still begin decorating in December.",
           "a": "T",
-          "why": "The text says: \"An early purchase can be an act of forward planning. Putting lights on it is a separate choice.\""
+          "why": "The text says that buying early and decorating early \"are not one and the same\"."
         },
         {
           "s": "The writer regards the seller's account as a substitute for a broader study.",
           "a": "F",
-          "why": "The text calls it \"useful anecdotal evidence\" and then says what \"A broader study might\" do."
+          "why": "The writer describes the seller's account as \"useful anecdotal evidence\" and explains what a broader study might establish."
         },
         {
           "s": "Most British households had put their trees up before December.",
           "a": "N",
-          "why": "Not stated. The text gives sales figures, not how many households had decorated."
+          "why": "The text provides figures for tree purchases but does not establish when most British households decorated their trees."
         },
         {
           "s": "The article suggests that retailers and families may not use the same point to mark the start of Christmas.",
           "a": "T",
-          "why": "The text says: \"Retailers count the point when someone chooses to spend money. Families have their own markers\""
+          "why": "Retailers count when people spend money, whereas \"Families have their own markers\"."
         }
       ],
       "pre": [

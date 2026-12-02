@@ -1,328 +1,472 @@
 {
- "slug": "were-children-making-art-thousands-of-years-ago",
- "levels": {
-  "core": {
-   "gap": {
-    "items": [
-     {
-      "s": "The team studied 154 small clay ____ from three Natufian sites.",
-      "a": "objects"
-     },
-     {
-      "s": "The collection includes 15 figurines, most of them shaped like ____.",
-      "a": "birds"
-     },
-     {
-      "s": "The lines on a child's fingers are closer ____ than the lines on an adult's.",
-      "a": "together"
-     },
-     {
-      "s": "Most of the pieces are broken, and only two are ____.",
-      "a": "complete"
-     },
-     {
-      "s": "The Natufians found food by hunting and collecting ____.",
-      "a": "plants"
-     }
-    ],
-    "extra": [
-     "ships",
-     "songs"
-    ]
-   },
-   "match": [
-    {
-     "t": "figurines",
-     "d": "small statues of people or animals"
+  "slug": "were-children-making-art-thousands-of-years-ago",
+  "levels": {
+    "core": {
+      "gap": {
+        "items": [
+          {
+            "s": "The detective found a ____ left by someone's finger on the window.",
+            "a": "fingerprint"
+          },
+          {
+            "s": "We used soft ____ to make small pots in our art lesson.",
+            "a": "clay"
+          },
+          {
+            "s": "The mountains are dotted with small ____ where only a few families live.",
+            "a": "villages"
+          },
+          {
+            "s": "Children under twelve must be accompanied by ____ aged eighteen or over.",
+            "a": "adults"
+          },
+          {
+            "s": "The word blue describes a ____ rather than a shape.",
+            "a": "colour"
+          }
+        ],
+        "extra": [
+          "plants",
+          "animals"
+        ]
+      },
+      "match": [],
+      "grammar": {
+        "kind": "verb",
+        "items": [
+          {
+            "s": "Yesterday our class ____ some ancient objects at the museum.",
+            "cue": "see",
+            "a": "saw"
+          },
+          {
+            "s": "My brother ____ a small bird out of clay last weekend.",
+            "cue": "make",
+            "a": "made"
+          },
+          {
+            "s": "The children ____ their models home after yesterday's lesson.",
+            "cue": "take",
+            "a": "took"
+          },
+          {
+            "s": "Last Tuesday our teacher ____ us how to make a bowl.",
+            "cue": "show",
+            "a": "showed"
+          },
+          {
+            "s": "The clay ____ hard after we left it outside overnight.",
+            "cue": "become",
+            "a": "became"
+          }
+        ]
+      },
+      "tfn": [
+        {
+          "s": "The objects were made before farming began.",
+          "a": "T",
+          "why": "The Natufians lived before farming began."
+        },
+        {
+          "s": "All the figures were shaped like birds.",
+          "a": "F",
+          "why": "Some appear to show animals or people."
+        },
+        {
+          "s": "Researchers used fingerprints to estimate people's ages.",
+          "a": "T",
+          "why": "They measured and compared the lines in fingerprints."
+        },
+        {
+          "s": "The children who made the objects were mostly girls.",
+          "a": "N",
+          "why": "The text does not identify the children's gender."
+        },
+        {
+          "s": "Researchers have discovered where the clay came from.",
+          "a": "F",
+          "why": "The origin of the clay is still unknown."
+        }
+      ],
+      "pre": [
+        {
+          "t": "researchers",
+          "d": "people who study things to discover new information"
+        },
+        {
+          "t": "sites",
+          "d": "places where something important happened or was found"
+        },
+        {
+          "t": "figurines",
+          "d": "small models of people or animals"
+        },
+        {
+          "t": "estimate",
+          "d": "calculate an amount without knowing the exact answer"
+        },
+        {
+          "t": "interpretation",
+          "d": "an explanation of what something might mean"
+        },
+        {
+          "t": "preliminary",
+          "d": "done at an early stage before further work"
+        },
+        {
+          "t": "hardened",
+          "d": "made solid and no longer soft"
+        },
+        {
+          "t": "learned the ropes",
+          "d": "discovered how to do a particular activity"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Learn adjectives together with the prepositions that normally follow them.",
+        "items": [
+          {
+            "s": "My sister is interested ____ ancient history.",
+            "a": "in"
+          },
+          {
+            "s": "He's particularly good ____ drawing animals.",
+            "a": "at"
+          },
+          {
+            "s": "The children were proud ____ their finished models.",
+            "a": "of"
+          },
+          {
+            "s": "We were excited ____ visiting the museum.",
+            "a": "about"
+          },
+          {
+            "s": "The finished design depends ____ the materials available.",
+            "a": "on"
+          }
+        ],
+        "extra": [
+          "from",
+          "between"
+        ]
+      }
     },
-    {
-     "t": "interpretation",
-     "d": "an idea about what something means"
+    "intermediate": {
+      "gap": {
+        "items": [
+          {
+            "s": "Only a small ____ of the broken plate was recovered.",
+            "a": "fragment"
+          },
+          {
+            "s": "The tyre has raised ____ running along its surface to improve grip.",
+            "a": "ridges"
+          },
+          {
+            "s": "After cleaning the wall, we could still see faint ____ of blue paint.",
+            "a": "traces"
+          },
+          {
+            "s": "The teacher asked us to make a direct ____ between the two photographs.",
+            "a": "comparison"
+          },
+          {
+            "s": "Each actor offered a different ____ of what the final scene meant.",
+            "a": "interpretation"
+          }
+        ],
+        "extra": [
+          "figurines",
+          "skills"
+        ]
+      },
+      "match": [],
+      "grammar": {
+        "kind": "verb",
+        "items": [
+          {
+            "s": "By the time the exhibition opened, the museum ____ all the objects.",
+            "cue": "catalogue",
+            "a": "had catalogued"
+          },
+          {
+            "s": "At this time yesterday, the students ____ their clay models.",
+            "cue": "decorate",
+            "a": "were decorating"
+          },
+          {
+            "s": "The museum ____ in 1995 and has welcomed visitors ever since.",
+            "cue": "open",
+            "a": "was opened|opened"
+          },
+          {
+            "s": "Look at the finished bowl. Someone ____ it, and the paint is still wet.",
+            "cue": "paint",
+            "a": "has just painted|has painted"
+          },
+          {
+            "s": "If we had more materials, we ____ a larger model.",
+            "cue": "build",
+            "a": "would build"
+          }
+        ]
+      },
+      "tfn": [
+        {
+          "s": "The study suggests that clay figures existed before farming.",
+          "a": "T",
+          "why": "The objects were made by people who hunted and gathered food."
+        },
+        {
+          "s": "The researchers identified people's ages by examining their fingerprints.",
+          "a": "T",
+          "why": "They compared the width of fingerprint ridges with modern examples."
+        },
+        {
+          "s": "The researchers are certain that the overlapping fingerprints show a formal art lesson.",
+          "a": "F",
+          "why": "They cannot establish why the people touched the clay."
+        },
+        {
+          "s": "The researchers used a microscope made in Germany.",
+          "a": "N",
+          "why": "The equipment's manufacturer is not mentioned."
+        },
+        {
+          "s": "Most of the objects survived without being broken.",
+          "a": "F",
+          "why": "Only two objects are complete."
+        }
+      ],
+      "pre": [
+        {
+          "t": "gathering",
+          "d": "collecting things such as food from the surrounding area"
+        },
+        {
+          "t": "tradition",
+          "d": "a practice passed from one generation to another"
+        },
+        {
+          "t": "handled",
+          "d": "touched or held something with the hands"
+        },
+        {
+          "t": "stands out",
+          "d": "attracts attention by being different from other things"
+        },
+        {
+          "t": "hands-on learning",
+          "d": "developing abilities by doing practical activities"
+        },
+        {
+          "t": "preliminary",
+          "d": "initial and likely to require further investigation"
+        },
+        {
+          "t": "hardened",
+          "d": "changed from a soft material into something solid"
+        },
+        {
+          "t": "learn the ropes",
+          "d": "become familiar with how an activity is done"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Many academic verbs form fixed combinations with particular prepositions.",
+        "items": [
+          {
+            "s": "The discovery contributed ____ our understanding of ancient life.",
+            "a": "to"
+          },
+          {
+            "s": "The researchers based their conclusions ____ physical evidence.",
+            "a": "on"
+          },
+          {
+            "s": "The original object differs ____ the modern copy.",
+            "a": "from"
+          },
+          {
+            "s": "The museum specialises ____ prehistoric art.",
+            "a": "in"
+          },
+          {
+            "s": "Scientists must distinguish ____ facts and assumptions.",
+            "a": "between"
+          }
+        ],
+        "extra": [
+          "under",
+          "against"
+        ]
+      }
     },
-    {
-     "t": "preliminary",
-     "d": "early, before the full work is finished"
-    },
-    {
-     "t": "fingerprint",
-     "d": "the mark left by the tip of a finger"
+    "advanced": {
+      "gap": {
+        "items": [
+          {
+            "s": "A sticky ____ remained on the desk after the tape was removed.",
+            "a": "residue"
+          },
+          {
+            "s": "The artist extracted a natural red ____ from crushed minerals.",
+            "a": "pigment"
+          },
+          {
+            "s": "Although the gesture looked unfriendly, nobody knew the speaker's true ____.",
+            "a": "intention"
+          },
+          {
+            "s": "The exhibition impressed visitors with the sheer ____ of its historical coverage.",
+            "a": "breadth"
+          },
+          {
+            "s": "Pottery is a traditional ____ that involves shaping and firing objects by hand.",
+            "a": "craft"
+          }
+        ],
+        "extra": [
+          "generations",
+          "symbols"
+        ]
+      },
+      "match": [],
+      "grammar": {
+        "kind": "word",
+        "items": [
+          {
+            "s": "The precise ____ of the object's age proved difficult.",
+            "cue": "DETERMINE",
+            "a": "determination"
+          },
+          {
+            "s": "The exhibition encouraged students to appreciate the ____ of early artists.",
+            "cue": "CREATE",
+            "a": "creativity"
+          },
+          {
+            "s": "The absence of written records makes the claim difficult to ____.",
+            "cue": "VERIFICATION",
+            "a": "verify"
+          },
+          {
+            "s": "The researchers were praised for their ____ in presenting uncertain findings.",
+            "cue": "CAUTIOUS",
+            "a": "caution"
+          },
+          {
+            "s": "Several objects were so badly damaged that they were almost ____.",
+            "cue": "RECOGNISE",
+            "a": "unrecognisable"
+          }
+        ]
+      },
+      "tfn": [
+        {
+          "s": "The findings challenge a purely observational role for children in early artistic communities.",
+          "a": "T",
+          "why": "Children's fingerprints indicate direct involvement in shaping and colouring objects."
+        },
+        {
+          "s": "The overlapping fingerprints eliminate uncertainty about the purpose of the interaction.",
+          "a": "F",
+          "why": "Physical contact and its sequence do not establish the people's intentions."
+        },
+        {
+          "s": "The researchers' age estimates depend on an assumption about the comparability of ancient and modern fingerprints.",
+          "a": "T",
+          "why": "The estimates are based on comparisons with fingerprints from modern people."
+        },
+        {
+          "s": "The researchers rejected an alternative age-estimation method because it would have damaged the objects.",
+          "a": "N",
+          "why": "No such methodological decision is described."
+        },
+        {
+          "s": "The author regards the methodological limitations as sufficient grounds for dismissing the discovery.",
+          "a": "F",
+          "why": "The author considers the finding meaningful despite the limitations."
+        }
+      ],
+      "pre": [
+        {
+          "t": "figurative",
+          "d": "representing recognisable physical objects or living things in art"
+        },
+        {
+          "t": "ridges",
+          "d": "narrow raised lines on a surface"
+        },
+        {
+          "t": "acknowledge",
+          "d": "accept or openly recognise that something is true"
+        },
+        {
+          "t": "preliminary",
+          "d": "conducted before more detailed or conclusive investigation"
+        },
+        {
+          "t": "identifications",
+          "d": "decisions about what particular objects or things are"
+        },
+        {
+          "t": "handed down",
+          "d": "transmitted from older people to younger generations"
+        },
+        {
+          "t": "trivial",
+          "d": "too insignificant to deserve serious attention"
+        },
+        {
+          "t": "dismiss",
+          "d": "reject something as unimportant or unworthy of consideration"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Advanced academic collocations often express the strength or limitations of evidence.",
+        "items": [
+          {
+            "s": "The conclusion is contingent ____ the accuracy of the measurements.",
+            "a": "on"
+          },
+          {
+            "s": "The interpretation is consistent ____ the available evidence.",
+            "a": "with"
+          },
+          {
+            "s": "A confident assertion is not tantamount ____ proof.",
+            "a": "to"
+          },
+          {
+            "s": "The findings are indicative ____ a wider pattern.",
+            "a": "of"
+          },
+          {
+            "s": "The researchers were reluctant to draw conclusions ____ the absence of further evidence.",
+            "a": "in"
+          }
+        ],
+        "extra": [
+          "beneath",
+          "among"
+        ]
+      }
     }
-   ],
-   "grammar": {
-    "kind": "verb",
-    "items": [
-     {
-      "s": "A team ____ by Laurent Davin studied 154 small clay objects.",
-      "cue": "lead",
-      "a": "led"
-     },
-     {
-      "s": "The team ____ at fingerprints.",
-      "cue": "look",
-      "a": "looked"
-     },
-     {
-      "s": "Some prints ____ from adults.",
-      "cue": "come",
-      "a": "came"
-     },
-     {
-      "s": "The Natufians ____ in some of the first villages.",
-      "cue": "live",
-      "a": "lived"
-     },
-     {
-      "s": "The researchers ____ that an adult may have passed the figure to a child.",
-      "cue": "think",
-      "a": "think"
-     }
-    ]
-   },
-   "tfn": [
-    {
-     "s": "The team studied 154 clay objects.",
-     "a": "T",
-     "why": "The text says: \"studied 154 small clay objects from three Natufian sites\""
-    },
-    {
-     "s": "All the clay objects are complete.",
-     "a": "F",
-     "why": "The text says: \"Most of the pieces are broken, and only two are complete\""
-    },
-    {
-     "s": "The study found fingerprints from more than ten children.",
-     "a": "N",
-     "why": "The text does not give this information."
-    },
-    {
-     "s": "The idea that an adult passed the figure to a child is only the researchers' interpretation.",
-     "a": "T",
-     "why": "The text says: \"That is their interpretation\""
-    },
-    {
-     "s": "The text says that someone gave an art lesson.",
-     "a": "F",
-     "why": "The text says: \"We also cannot say that anyone gave an art lesson\""
-    }
-   ]
   },
-  "intermediate": {
-   "gap": {
-    "items": [
-     {
-      "s": "The objects date from about 15,000 to 11,650 years ____.",
-      "a": "ago"
-     },
-     {
-      "s": "The ridges on children's fingers are ____ than those on adults.",
-      "a": "narrower"
-     },
-     {
-      "s": "The results suggest that both adults and children ____ the clay.",
-      "a": "handled"
-     },
-     {
-      "s": "A fingerprint shows who touched the clay, not ____.",
-      "a": "why"
-     },
-     {
-      "s": "Only two of the objects are complete, and the rest are ____.",
-      "a": "fragments"
-     },
-     {
-      "s": "One fragment may show a gazelle's ____.",
-      "a": "face"
-     }
-    ],
-    "extra": [
-     "tail",
-     "colour"
+  "speak": {
+    "title": "Facts or Guesses?",
+    "phrases": [
+      "We can say for certain that ...",
+      "It's possible that the object was used for ...",
+      "We can't tell from the evidence whether ...",
+      "That's an interesting theory, but how could we test it?",
+      "I'd be careful about assuming that ...",
+      "We've decided that the most interesting guess to investigate is ..."
     ]
-   },
-   "match": [
-    {
-     "t": "traces",
-     "d": "small signs that something was there"
-    },
-    {
-     "t": "ridges",
-     "d": "raised lines, such as the lines on a fingertip"
-    },
-    {
-     "t": "interpretation",
-     "d": "an idea about what something means"
-    },
-    {
-     "t": "preliminary",
-     "d": "early, before the full work has been done"
-    }
-   ],
-   "grammar": {
-    "kind": "verb",
-    "items": [
-     {
-      "s": "The team ____ the fingerprints left in the clay.",
-      "cue": "study",
-      "a": "studied"
-     },
-     {
-      "s": "The researchers ____ the age of the people who left each mark.",
-      "cue": "estimate",
-      "a": "estimated"
-     },
-     {
-      "s": "The authors ____ it preliminary.",
-      "cue": "call",
-      "a": "call"
-     },
-     {
-      "s": "The print of a child partly ____ it.",
-      "cue": "cover",
-      "a": "covers"
-     },
-     {
-      "s": "The Natufians ____ in some of the first villages.",
-      "cue": "live",
-      "a": "lived"
-     }
-    ]
-   },
-   "tfn": [
-    {
-     "s": "Both adults and children handled the clay, according to the results.",
-     "a": "T",
-     "why": "The text says: \"The results suggest that both adults and children handled the clay\""
-    },
-    {
-     "s": "A fingerprint tells us why someone touched the clay.",
-     "a": "F",
-     "why": "The text says: \"A fingerprint shows who touched the clay, not why\""
-    },
-    {
-     "s": "The text gives the height of the children.",
-     "a": "N",
-     "why": "The text does not give this information."
-    },
-    {
-     "s": "Only two of the objects are complete.",
-     "a": "T",
-     "why": "The text says: \"Only two of the objects are complete, and the rest are fragments\""
-    },
-    {
-     "s": "The text says that children were definitely taught art.",
-     "a": "F",
-     "why": "The text says: \"We cannot say that children were taught art, or that they were playing\""
-    }
-   ]
-  },
-  "advanced": {
-   "gap": {
-    "items": [
-     {
-      "s": "The Natufians lived in some of the earliest villages, before ____.",
-      "a": "agriculture"
-     },
-     {
-      "s": "The ridges on a child's fingertips are ____ than those on an adult's.",
-      "a": "narrower"
-     },
-     {
-      "s": "The results suggest that the children were not simply ____.",
-      "a": "watching"
-     },
-     {
-      "s": "A fingerprint records who touched the clay, but it cannot reveal ____.",
-      "a": "intention"
-     },
-     {
-      "s": "The study is described as ____.",
-      "a": "preliminary"
-     },
-     {
-      "s": "Only two of the objects are ____.",
-      "a": "complete"
-     }
-    ],
-    "extra": [
-     "expensive",
-     "permanent"
-    ]
-   },
-   "match": [
-    {
-     "t": "figurative",
-     "d": "showing real things, such as animals or people, in a shape or picture"
-    },
-    {
-     "t": "acknowledge",
-     "d": "to accept that something is true"
-    },
-    {
-     "t": "residue",
-     "d": "a small amount of something left behind"
-    },
-    {
-     "t": "trivial",
-     "d": "of little importance"
-    }
-   ],
-   "grammar": {
-    "kind": "word",
-    "items": [
-     {
-      "s": "The most ____ part of the study is its method.",
-      "cue": "ORIGIN",
-      "a": "original"
-     },
-     {
-      "s": "The limits are ____, and the authors acknowledge many of them.",
-      "cue": "CONSIDER",
-      "a": "considerable"
-     },
-     {
-      "s": "A fingerprint cannot reveal ____.",
-      "cue": "INTEND",
-      "a": "intention"
-     },
-     {
-      "s": "The Natufians lived in some of the ____ villages.",
-      "cue": "EARLY",
-      "a": "earliest"
-     },
-     {
-      "s": "It is unusual when archaeology offers something as ____ as a fingerprint.",
-      "cue": "PERSON",
-      "a": "personal"
-     }
-    ]
-   },
-   "tfn": [
-    {
-     "s": "The study looked at 154 small clay objects.",
-     "a": "T",
-     "why": "The text says: \"published a study in PLOS One of 154 small clay objects from three Natufian sites in Israel\""
-    },
-    {
-     "s": "Only adults left fingerprints in the clay.",
-     "a": "F",
-     "why": "The text says: \"children and adults both took part\""
-    },
-    {
-     "s": "The text says exactly how many fingerprints were measured.",
-     "a": "N",
-     "why": "The text does not give this information."
-    },
-    {
-     "s": "The authors describe the study as preliminary.",
-     "a": "T",
-     "why": "The text says: \"The study is described as preliminary\""
-    },
-    {
-     "s": "The text says it is certain that the children were learning beliefs.",
-     "a": "F",
-     "why": "The text says: \"Nobody can say whether the children were playing, practising a craft or learning beliefs\""
-    }
-   ]
   }
- }
 }

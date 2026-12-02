@@ -5,324 +5,468 @@
       "gap": {
         "items": [
           {
-            "s": "Zoric became the ____ winner in the competition's history.",
-            "a": "youngest"
-          },
-          {
-            "s": "At thirteen, she won an under-18 world ____ title.",
-            "a": "junior"
-          },
-          {
-            "s": "Ethan Ewing won the men's ____ at the same event.",
+            "s": "Our team is hoping to win the national ____ and become champions.",
             "a": "title"
           },
           {
-            "s": "Surfers must make quick ____ because the ocean changes constantly.",
-            "a": "decisions"
+            "s": "The previous winners returned to compete against this year's ____.",
+            "a": "champions"
           },
           {
-            "s": "Zoric still needs another very good ____ next year.",
-            "a": "result"
+            "s": "The ____ awarded points for the difficulty of each gymnastics routine.",
+            "a": "judges"
+          },
+          {
+            "s": "Only the fastest swimmers in each qualifying ____ reached the final.",
+            "a": "heat"
+          },
+          {
+            "s": "With regular ____ from an experienced instructor, the team improved quickly.",
+            "a": "coaching"
           }
         ],
         "extra": [
-          "prize",
-          "coach"
+          "waves",
+          "medals"
         ]
       },
-      "match": [
-        {
-          "t": "experienced",
-          "d": "having done something for a long time and knowing it well"
-        },
-        {
-          "t": "unpredictable",
-          "d": "hard to know in advance what will happen"
-        },
-        {
-          "t": "disappointment",
-          "d": "the sad feeling when something does not go as you hoped"
-        },
-        {
-          "t": "qualification",
-          "d": "the process of earning a place in a big event"
-        }
-      ],
+      "match": [],
       "grammar": {
         "kind": "verb",
         "items": [
           {
-            "s": "Zoric ____ the women's title in November 2026.",
+            "s": "Our school team ____ its first competition last Friday.",
             "cue": "win",
             "a": "won"
           },
           {
-            "s": "She ____ the youngest winner in the competition's history.",
-            "cue": "become",
-            "a": "became"
+            "s": "She ____ off her skateboard during yesterday's practice.",
+            "cue": "fall",
+            "a": "fell"
           },
           {
-            "s": "Zoric ____ a heat early in the event.",
-            "cue": "lose",
-            "a": "lost"
+            "s": "The coach ____ us some useful advice before the race.",
+            "cue": "give",
+            "a": "gave"
           },
           {
-            "s": "Judges ____ how difficult the moves are.",
-            "cue": "watch",
-            "a": "watch"
+            "s": "Last summer my cousin ____ to swim in the sea.",
+            "cue": "learn",
+            "a": "learnt|learned"
           },
           {
-            "s": "Another Australian, Ethan Ewing, ____ the men's title.",
-            "cue": "win",
-            "a": "won"
+            "s": "The youngest runner ____ all the older competitors yesterday.",
+            "cue": "beat",
+            "a": "beat"
           }
         ]
       },
       "tfn": [
         {
-          "s": "Zoric won an under-18 world junior title when she was thirteen.",
+          "s": "Zoric was fourteen when she won the women's title in Peru.",
           "a": "T",
-          "why": "The text says: \"she won an under-18 world junior title at the age of thirteen\""
+          "why": "She had recently turned fourteen."
         },
         {
-          "s": "Zoric had already qualified for the Olympics because of her win.",
+          "s": "The competition was only for junior surfers.",
           "a": "F",
-          "why": "The text says: \"did not automatically mean that she herself had a place at the Olympics\""
+          "why": "Experienced adult surfers also competed."
         },
         {
-          "s": "Zoric's parents watched the final from the beach.",
+          "s": "Zoric lost a heat before eventually reaching the final.",
+          "a": "T",
+          "why": "She recovered from an early defeat."
+        },
+        {
+          "s": "Zoric started surfing at the age of five.",
           "a": "N",
-          "why": "The text does not say where Zoric's parents were during the final."
+          "why": "The text does not say when she began surfing."
         },
         {
-          "s": "The ocean changes all the time.",
-          "a": "T",
-          "why": "The text says: \"The ocean changes constantly\""
-        },
-        {
-          "s": "Ethan Ewing won the women's title.",
+          "s": "Her victory automatically qualified her for the Olympics.",
           "a": "F",
-          "why": "The text says: \"Another Australian, Ethan Ewing, won the men's title at the same competition\""
+          "why": "She still needs another strong result."
         }
-      ]
+      ],
+      "pre": [
+        {
+          "t": "competing",
+          "d": "taking part in a contest against other people"
+        },
+        {
+          "t": "experience",
+          "d": "knowledge gained by doing something over time"
+        },
+        {
+          "t": "former",
+          "d": "having held a particular position in the past"
+        },
+        {
+          "t": "constantly",
+          "d": "all the time or without stopping"
+        },
+        {
+          "t": "Qualification",
+          "d": "the process of earning a place in a competition"
+        },
+        {
+          "t": "disappointment",
+          "d": "sadness when something does not happen as hoped"
+        },
+        {
+          "t": "unpredictable",
+          "d": "difficult to know or guess about in advance"
+        },
+        {
+          "t": "achieve",
+          "d": "successfully reach a goal through effort"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Sports vocabulary often includes fixed combinations of verbs, adjectives and prepositions.",
+        "items": [
+          {
+            "s": "The young athlete is afraid ____ making mistakes.",
+            "a": "of"
+          },
+          {
+            "s": "She's been training ____ the competition all month.",
+            "a": "for"
+          },
+          {
+            "s": "Our coach was pleased ____ our performance.",
+            "a": "with"
+          },
+          {
+            "s": "He's particularly talented ____ swimming.",
+            "a": "at"
+          },
+          {
+            "s": "Thirty students took part ____ the tournament.",
+            "a": "in"
+          }
+        ],
+        "extra": [
+          "under",
+          "between"
+        ]
+      }
     },
     "intermediate": {
       "gap": {
         "items": [
           {
-            "s": "Most fourteen-year-olds are trying to ____ homework, friendships and hobbies.",
-            "a": "balance"
+            "s": "Completing the marathon was her greatest sporting ____ to date.",
+            "a": "achievement"
           },
           {
-            "s": "Zoric did not simply enter to gain ____.",
-            "a": "experience"
+            "s": "The ____ of competitors included several experienced international runners.",
+            "a": "field"
           },
           {
-            "s": "In surfing, competitors have to ____ which waves are worth taking.",
-            "a": "decide"
+            "s": "Despite several ____ caused by injuries and cancelled events, the athlete continued training.",
+            "a": "setbacks"
           },
           {
-            "s": "Australia won the overall ____ gold medal.",
-            "a": "team"
+            "s": "The coach warned parents against placing unrealistic ____ on young players.",
+            "a": "expectations"
           },
           {
-            "s": "People naturally celebrate extraordinary ____.",
-            "a": "talent"
-          },
-          {
-            "s": "Behind a world title lie countless hours of practice, good ____ and setbacks.",
-            "a": "coaching"
+            "s": "Enjoying the sport gives her the ____ to get up early and practise every morning.",
+            "a": "motivation"
           }
         ],
         "extra": [
-          "equipment",
-          "sponsors"
+          "opportunities",
+          "consequences"
         ]
       },
-      "match": [
-        {
-          "t": "exceptional",
-          "d": "much better than usual"
-        },
-        {
-          "t": "unrealistic",
-          "d": "not sensible or not likely to happen"
-        },
-        {
-          "t": "setbacks",
-          "d": "problems that stop or slow your progress"
-        },
-        {
-          "t": "guarantee",
-          "d": "to promise that something will definitely happen"
-        }
-      ],
+      "match": [],
       "grammar": {
         "kind": "verb",
         "items": [
           {
-            "s": "Zoric ____ fourteen only days before the final.",
-            "cue": "turn",
-            "a": "had turned|turned"
+            "s": "By the time she entered the final, she ____ several experienced opponents.",
+            "cue": "defeat",
+            "a": "had defeated"
           },
           {
-            "s": "Two months earlier, she ____ the ISA under-18 World Junior Championship.",
-            "cue": "win",
-            "a": "had won|won"
+            "s": "At six yesterday morning, the athletes ____ on the beach.",
+            "cue": "train",
+            "a": "were training"
           },
           {
-            "s": "Ethan Ewing ____ the men's individual title.",
-            "cue": "take",
-            "a": "took"
+            "s": "The final ____ because of dangerous weather conditions last Saturday.",
+            "cue": "cancel",
+            "a": "was cancelled"
           },
           {
-            "s": "After a loss in Round 3, she ____ to win eight repechage heats.",
-            "cue": "need",
-            "a": "needed"
+            "s": "If I were more experienced, I ____ the advanced competition.",
+            "cue": "enter",
+            "a": "would enter"
           },
           {
-            "s": "Behind a world title ____ countless hours of practice.",
-            "cue": "lie",
-            "a": "lie"
+            "s": "Our swimming team ____ four medals so far this season.",
+            "cue": "collect",
+            "a": "has collected|have collected"
           }
         ]
       },
       "tfn": [
         {
-          "s": "Zoric had won a junior world title two months before the final.",
+          "s": "Zoric had already won an international junior title before competing in Peru.",
           "a": "T",
-          "why": "The text says: \"Two months earlier, at the age of thirteen, she had won the ISA under-18 World Junior Championship\""
+          "why": "She won the under-18 championship two months earlier."
         },
         {
-          "s": "Zoric reached the final without losing a heat.",
+          "s": "She reached the final without losing a single heat.",
           "a": "F",
-          "why": "The text says: \"After a loss in Round 3, she needed to win eight repechage heats just to reach the final.\""
+          "why": "She suffered a defeat in Round 3."
         },
         {
-          "s": "Zoric's father was her coach.",
+          "s": "Australia's performance had implications beyond the medals awarded in Peru.",
+          "a": "T",
+          "why": "The country earned an additional Olympic place."
+        },
+        {
+          "s": "Zoric's original coach travelled with her to Peru.",
           "a": "N",
-          "why": "The text does not say who coached Zoric."
+          "why": "The text does not mention her original coach or travel companions."
         },
         {
-          "s": "Australia won the team gold medal.",
-          "a": "T",
-          "why": "The text says: \"the country won the overall team gold medal\""
-        },
-        {
-          "s": "Zoric's win guarantees her a place at the Olympics.",
+          "s": "The author suggests that all talented teenagers should aim to become famous.",
           "a": "F",
-          "why": "The text says: \"That does not guarantee Zoric a personal Olympic place\""
+          "why": "The article emphasises development and enjoyment rather than fame."
         }
-      ]
+      ],
+      "pre": [
+        {
+          "t": "taken on",
+          "d": "challenged or competed against someone in a difficult contest"
+        },
+        {
+          "t": "establishing",
+          "d": "creating a recognised position or reputation for oneself"
+        },
+        {
+          "t": "exceptional",
+          "d": "unusually good compared with most other examples"
+        },
+        {
+          "t": "step up",
+          "d": "a move to a more demanding level"
+        },
+        {
+          "t": "repechage heats",
+          "d": "extra qualifying rounds giving defeated competitors another chance"
+        },
+        {
+          "t": "contributed",
+          "d": "helped to produce a particular result"
+        },
+        {
+          "t": "guarantee",
+          "d": "make something certain to happen"
+        },
+        {
+          "t": "countless",
+          "d": "so numerous that they are difficult to count"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Learn the prepositions used when describing achievement, preparation and sporting challenges.",
+        "items": [
+          {
+            "s": "The player is capable ____ competing at a higher level.",
+            "a": "of"
+          },
+          {
+            "s": "She recovered ____ her injury before the next tournament.",
+            "a": "from"
+          },
+          {
+            "s": "Young athletes sometimes struggle to cope ____ pressure.",
+            "a": "with"
+          },
+          {
+            "s": "The team is determined to qualify ____ the national championship.",
+            "a": "for"
+          },
+          {
+            "s": "The coach insisted ____ giving everyone an opportunity to compete.",
+            "a": "on"
+          }
+        ],
+        "extra": [
+          "beneath",
+          "throughout"
+        ]
+      }
     },
     "advanced": {
       "gap": {
         "items": [
           {
-            "s": "Zoric became a world champion against elite adult ____.",
-            "a": "opposition"
-          },
-          {
-            "s": "Surfers must respond to an ____ that changes from moment to moment.",
-            "a": "environment"
-          },
-          {
-            "s": "Judges assess the difficulty and ____ of each performance.",
-            "a": "quality"
-          },
-          {
-            "s": "Her victory showed ____ under pressure as well as technical ability.",
+            "s": "Despite the hostile crowd, the goalkeeper maintained her ____ and saved the penalty.",
             "a": "composure"
           },
           {
-            "s": "Celebrating young performers can create ____ to keep achieving extraordinary results.",
-            "a": "pressure"
+            "s": "Learning a demanding skill takes considerable ____ when progress is frustratingly slow.",
+            "a": "perseverance"
           },
           {
-            "s": "A world championship is not a ____ that every future competition will go equally well.",
-            "a": "promise"
+            "s": "The documentary follows several musical ____ who performed professionally before their tenth birthdays.",
+            "a": "prodigies"
+          },
+          {
+            "s": "The cyclist executed a skilful ____ to avoid the obstacle without losing speed.",
+            "a": "manoeuvre"
+          },
+          {
+            "s": "The junior team faced formidable ____ from the reigning national champions.",
+            "a": "opposition"
           }
         ],
         "extra": [
-          "disaster",
-          "ceremony"
+          "assumptions",
+          "headlines"
         ]
       },
-      "match": [
-        {
-          "t": "prodigies",
-          "d": "children or teenagers who are extremely good at something"
-        },
-        {
-          "t": "unconditional",
-          "d": "without any limits or conditions"
-        },
-        {
-          "t": "perseverance",
-          "d": "the quality of continuing to try even when things are difficult"
-        },
-        {
-          "t": "obliged",
-          "d": "feeling that you must do something"
-        }
-      ],
+      "match": [],
       "grammar": {
         "kind": "word",
         "items": [
           {
-            "s": "The achievement was ____ not merely because she was so young.",
-            "cue": "REMARK",
-            "a": "remarkable"
+            "s": "Her remarkable ____ enabled her to remain focused despite repeated defeats.",
+            "cue": "RESILIENT",
+            "a": "resilience"
           },
           {
-            "s": "The result also ____ Australia's position internationally.",
-            "cue": "STRONG",
-            "a": "strengthened"
+            "s": "The coach discouraged ____ comparisons between beginners and professional athletes.",
+            "cue": "REAL",
+            "a": "unrealistic"
           },
           {
-            "s": "It would be ____ to suggest that Zoric had qualified for the Olympics automatically.",
-            "cue": "LEAD",
-            "a": "misleading"
+            "s": "The athlete's ____ to improve was evident throughout the training camp.",
+            "cue": "DETERMINE",
+            "a": "determination"
           },
           {
-            "s": "Her wellbeing may depend on maintaining the genuine ____ that first drew her to surfing.",
-            "cue": "ENJOY",
-            "a": "enjoyment"
+            "s": "The ____ of the weather made preparing for the event particularly difficult.",
+            "cue": "PREDICT",
+            "a": "unpredictability"
           },
           {
-            "s": "Stories about teenage prodigies are difficult to interpret ____.",
-            "cue": "FAIR",
-            "a": "fairly"
+            "s": "Training programmes must be adjusted to reflect individual athletes' physical ____.",
+            "cue": "CAPABLE",
+            "a": "capabilities"
           }
         ]
       },
       "tfn": [
         {
-          "s": "Zoric won the under-18 world junior title before the open title.",
+          "s": "Zoric's progression from junior success to an open title was not an inevitable outcome.",
           "a": "T",
-          "why": "The text says: \"she had already claimed the ISA under-18 World Junior Championship\""
+          "why": "The article stresses that junior success does not automatically transfer to adult competition."
         },
         {
-          "s": "Zoric had automatically qualified for the Olympics.",
+          "s": "The structure of the competition gave Zoric an opportunity to recover from an earlier defeat.",
+          "a": "T",
+          "why": "The repechage rounds allowed her to reach the final despite losing in Round 3."
+        },
+        {
+          "s": "The additional Olympic place removes any further qualification requirements for Zoric herself.",
           "a": "F",
-          "why": "The text says: \"It would be misleading, however, to suggest that Zoric had automatically qualified for the Olympics herself.\""
+          "why": "The place benefits Australia but does not guarantee Zoric's participation."
         },
         {
-          "s": "Zoric plans to turn professional next year.",
+          "s": "Zoric's coaching team deliberately reduced her training schedule to protect her long-term development.",
           "a": "N",
-          "why": "The text does not say whether Zoric plans to turn professional."
+          "why": "No specific training decisions by her coaches are described."
         },
         {
-          "s": "Zoric had to win eight repechage heats to reach the final.",
-          "a": "T",
-          "why": "The text says: \"a loss in Round 3 left her needing to win eight repechage heats to reach the final\""
-        },
-        {
-          "s": "Ethan Ewing won the women's gold medal.",
+          "s": "The author presents exposure to intense public attention as an essential condition for developing young talent.",
           "a": "F",
-          "why": "The text says: \"Ethan Ewing secured the men's gold medal\""
+          "why": "The article questions whether talent might benefit from developing away from public attention."
         }
-      ]
+      ],
+      "pre": [
+        {
+          "t": "elite",
+          "d": "belonging to the highest level of ability or achievement"
+        },
+        {
+          "t": "outperformed",
+          "d": "achieved better results than another person or group"
+        },
+        {
+          "t": "split-second",
+          "d": "happening within an extremely short period of time"
+        },
+        {
+          "t": "translate into",
+          "d": "produce or develop into a particular result"
+        },
+        {
+          "t": "assess",
+          "d": "evaluate the quality or effectiveness of something"
+        },
+        {
+          "t": "unconditional",
+          "d": "not dependent on any additional requirements being met"
+        },
+        {
+          "t": "imposed",
+          "d": "placed upon someone by an outside influence"
+        },
+        {
+          "t": "obliged",
+          "d": "feeling required or expected to do something"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Formal sporting commentary uses fixed expressions to describe pressure, ability and achievement.",
+        "items": [
+          {
+            "s": "The athlete's confidence was instrumental ____ securing the victory.",
+            "a": "in"
+          },
+          {
+            "s": "Her success was attributable ____ years of disciplined practice.",
+            "a": "to"
+          },
+          {
+            "s": "The young competitor was undeterred ____ her initial defeat.",
+            "a": "by"
+          },
+          {
+            "s": "The decision was fraught ____ uncertainty.",
+            "a": "with"
+          },
+          {
+            "s": "His long-term development takes precedence ____ immediate competitive success.",
+            "a": "over"
+          }
+        ],
+        "extra": [
+          "among",
+          "beneath"
+        ]
+      }
     }
+  },
+  "speak": {
+    "title": "Facing a Big Challenge",
+    "phrases": [
+      "I'm excited about it, but I'm worried that ...",
+      "What if I'm not experienced enough?",
+      "You've got nothing to prove to anyone.",
+      "I'd concentrate on enjoying the experience.",
+      "Even if you don't win, you'll learn something valuable.",
+      "We'd recommend focusing on what you can control."
+    ]
   }
 }

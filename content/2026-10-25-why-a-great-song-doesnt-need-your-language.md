@@ -1,4 +1,5 @@
 title: Why a Great Song Doesn't Need Your Language
+short-title: Music Beyond Words
 date: 2026-10-25
 summary: Songs in 16 languages reached a streaming service's global top 50 in 2025. What makes a song travel, and what gets lost on the way?
 tags: Music, Culture
@@ -10,6 +11,7 @@ source-date: 11 March 2026
 image: images/why-a-great-song-doesnt-need-your-language-33f8bc.jpg
 image-alt: A young man in over-ear headphones and a blue zip-up jacket dances with one fist raised, his eyes closed and his mouth open in a wide grin.
 image-credit-label: AI illustration
+layout: lesson
 ---
 === Core ===
 

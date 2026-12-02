@@ -428,27 +428,27 @@
         {
           "s": "The writer would agree that a person's birth year tells you little about their income or health.",
           "a": "T",
-          "why": "Differences within a cohort are \"usually larger than the average gap\" between cohorts."
+          "why": "Differences within birth cohorts are \"usually larger than the average gap between one cohort and the next\"."
         },
         {
           "s": "The writer treats the Eurostat figures as proof that generational stereotypes are accurate.",
           "a": "F",
-          "why": "The writer calls it a difficulty when \"a measured behaviour is promoted into a personality\"."
+          "why": "The writer identifies a difficulty when \"one measured behaviour is taken to encapsulate an entire personality\"."
         },
         {
           "s": "The National Academies review recommended replacing generational categories with age bands.",
           "a": "N",
-          "why": "The text gives its conclusion but no recommended alternative."
+          "why": "The text describes the review's criticism of generational categories but gives no recommended alternative."
         },
         {
           "s": "The article would classify the effect of a new platform used by every age group as a period effect, not a cohort effect.",
           "a": "T",
-          "why": "Period effects \"reach everyone at once, as a pandemic or a new platform does\"."
+          "why": "The text says period effects \"reach everyone at once, as a pandemic or a new platform does\"."
         },
         {
           "s": "The article suggests generational labels last mainly because strong evidence supports them.",
           "a": "F",
-          "why": "It says they survive \"partly because they are convenient and partly because they sell\"."
+          "why": "The text says the labels survive \"partly because they are convenient and partly because they are marketable\"."
         }
       ],
       "pre": [

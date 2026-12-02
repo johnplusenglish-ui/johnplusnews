@@ -428,27 +428,27 @@
         {
           "s": "Peter's coping strategies became less dependable once the Covid lockdowns began.",
           "a": "T",
-          "why": "The text says the supermarket incident \"stripped away the reassurance those strategies had provided\"."
+          "why": "The supermarket incident during lockdown \"stripped away the reassurance those strategies had provided\"."
         },
         {
           "s": "The text suggests that Peter's difficulty with reading only began after he left school.",
           "a": "F",
-          "why": "The text says that at school he found lessons hard to follow, and he left carrying \"a problem\" into adulthood."
+          "why": "Peter struggled at school and left education \"carrying into adulthood a problem\" that had already existed."
         },
         {
           "s": "Alison had worked as a teacher before she volunteered for Read Easy.",
           "a": "N",
-          "why": "The text does not say what Alison did before she became a volunteer."
+          "why": "The text describes Alison's work as a volunteer coach but does not mention her previous occupation."
         },
         {
           "s": "Choosing a Harry Potter book carried a risk for Peter, yet it also made the lessons more meaningful.",
           "a": "T",
-          "why": "The text says it \"might have exposed him to ridicule\" but \"gave the process a meaning beyond exercises and assessments\"."
+          "why": "Choosing the book \"might have left him open to ridicule\", but it also \"gave the process a purpose beyond exercises and assessments\"."
         },
         {
           "s": "The writer thinks adults should be expected to have learnt to read as children.",
           "a": "F",
-          "why": "The text calls that expectation \"the greatest obstacle\" and \"an assumption that encourages silence\"."
+          "why": "The writer describes the expectation that adults should already know how to read as something that \"can undermine confidence and encourage silence\"."
         }
       ],
       "pre": [

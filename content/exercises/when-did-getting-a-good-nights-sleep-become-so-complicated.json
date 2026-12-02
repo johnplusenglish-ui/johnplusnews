@@ -428,27 +428,27 @@
         {
           "s": "The writer treats a tracker that supports a doctor's judgement differently from one that replaces it.",
           "a": "T",
-          "why": "The text says: \"The distinction lies in whether measurements inform judgement or replace it.\""
+          "why": "The writer distinguishes between whether measurements \"inform judgement or replace it\"."
         },
         {
           "s": "The writer suggests that a person whose sleep problems persist can safely rely on tracker data alone.",
           "a": "F",
-          "why": "The text says such problems need assessment \"not just a consumer algorithm.\""
+          "why": "Persistent sleep problems require assessment based on medical evidence, \"not just a consumer algorithm\"."
         },
         {
           "s": "Most sleep-tracker manufacturers fund their own research into accuracy.",
           "a": "N",
-          "why": "The text does not say who pays for research."
+          "why": "The text discusses the limitations of consumer sleep measurements but does not identify who funds accuracy research."
         },
         {
           "s": "A person who feels fine after a poor score may end up noticing tiredness they would otherwise ignore.",
           "a": "T",
-          "why": "The text describes someone who \"begins monitoring their tiredness for evidence that the device was correct.\""
+          "why": "The text describes someone who feels reasonably well but \"begins monitoring their tiredness for evidence that the device was correct\"."
         },
         {
           "s": "The writer sees measuring sleep as an isolated trend rather than part of a wider cultural pattern.",
           "a": "F",
-          "why": "The text says: \"The deeper issue is cultural. We increasingly quantify ordinary human experiences, from exercise to productivity and recovery.\""
+          "why": "The writer says \"We increasingly quantify ordinary human experiences\", including exercise, productivity and recovery."
         }
       ],
       "pre": [

@@ -383,27 +383,27 @@
         {
           "s": "The writer accepts a single club's story as proof of how common such groups are.",
           "a": "F",
-          "why": "Paragraph 2 says an anecdote does not settle how common groups are."
+          "why": "An anecdote can illustrate how a group works \"without establishing how prevalent such groups are\"."
         },
         {
           "s": "The writer implies that the PwC figure shows what people plan to do, not what they have done.",
           "a": "T",
-          "why": "Paragraph 2 calls it self-reported intentions."
+          "why": "The text says respondents \"said they were prioritising\" particular gifts but does not establish their actual behaviour."
         },
         {
           "s": "Most of the extra Faire orders came from young buyers.",
           "a": "N",
-          "why": "Not stated. The text does not say who placed the orders."
+          "why": "The text mentions \"increased orders on the wholesale marketplace Faire\" but does not identify the ages of the buyers."
         },
         {
           "s": "The writer thinks a fashionable label is of no use to a genuinely old pastime.",
           "a": "F",
-          "why": "Paragraph 3 calls it a useful entry point."
+          "why": "The text says \"A fashionable label can still be a useful entry point\"."
         },
         {
           "s": "The writer considers a person's return visit more telling than the first attraction.",
           "a": "T",
-          "why": "The final paragraph calls the second visit the best clue."
+          "why": "The writer concludes that \"the best clue is the second visit\"."
         }
       ],
       "pre": [

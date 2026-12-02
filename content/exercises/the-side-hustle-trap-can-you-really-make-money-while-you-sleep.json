@@ -428,27 +428,27 @@
         {
           "s": "A seller who brings in £4,000 but pays £4,500 in subscriptions, advertising and fees has made no profit.",
           "a": "T",
-          "why": "The text defines profit as what remains after platform charges, subscriptions and advertising, so costs above income leave nothing."
+          "why": "The text defines profit as \"what remains after platform charges, subscriptions and advertising\", so expenses exceeding income leave no profit."
         },
         {
           "s": "The writer treats every creator who sells training as dishonest.",
           "a": "F",
-          "why": "The text says: \"Some experienced creators sell genuinely useful training\", so the criticism is limited to some."
+          "why": "The writer acknowledges that \"Some experienced creators sell genuinely useful training\"."
         },
         {
           "s": "Most respondents who earned under £500 planned to give up their ventures.",
           "a": "N",
-          "why": "The text gives their earnings but says nothing about their plans."
+          "why": "The survey reports how much respondents earned but does not discuss whether they intended to continue their ventures."
         },
         {
           "s": "The writer implies that easy entry to digital marketplaces is both an advantage and a weakness for sellers.",
           "a": "T",
-          "why": "No stock is needed, but low barriers attract competitors and products are easy to imitate."
+          "why": "Digital products require no physical stock, but \"low barriers to entry cut both ways\" because they also attract competitors."
         },
         {
           "s": "The writer says commercial surveys of British side hustlers contradict the student survey.",
           "a": "F",
-          "why": "The text says they \"similarly suggest\" that modest, inconsistent earnings are common."
+          "why": "The commercial surveys support the student survey by suggesting that \"modest, inconsistent earnings are markedly more common\" than exceptional earnings."
         }
       ],
       "pre": [

@@ -1,4 +1,5 @@
 title: When Minecraft Fans Turned the Cinema into a Show
+short-title: Cinema Chaos
 date: 2026-10-25
 summary: At some screenings of A Minecraft Movie, the audience became part of the performance. Reports from Australia show what happens when people want different things from the same room.
 tags: Film, Society
@@ -10,6 +11,7 @@ image-alt: Three people in cinema seats: one cheering with a rubber chicken, one
 image-credit-label: AI illustration
 source: ABC News, Sohani Goonetillake and Dannielle Maguire | https://www.abc.net.au/news/2025-04-17/a-minecraft-movie-chicken-jockey-cinema-/105177846
 source-date: 17 April 2025, updated 18 April 2025
+layout: lesson
 ---
 === Core ===
 

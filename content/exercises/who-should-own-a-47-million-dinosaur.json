@@ -428,27 +428,27 @@
         {
           "s": "The writer implies that Sotheby's has a financial interest in how the dinosaur is classified.",
           "a": "T",
-          "why": "The classification is \"offered while selling the object it describes\"."
+          "why": "The writer notes that Sotheby's account of the classification is \"offered while selling the object it describes\"."
         },
         {
           "s": "The writer suggests the skeleton became more valuable during the twelve minutes of bidding.",
           "a": "F",
-          "why": "The text says nothing about the specimen changed during those twelve minutes."
+          "why": "The text says \"Nothing about the specimen changed during those twelve minutes\", distinguishing its intrinsic worth from its auction price."
         },
         {
           "s": "By Holtz's figures, the price of Jodi could have covered the shortfalls at American institutions several times over.",
           "a": "T",
-          "why": "Their shortfalls are \"roughly a tenth of what Jodi fetched\", so about ten times over."
+          "why": "American institutions are under threat over sums \"roughly a tenth of what Jodi fetched\"."
         },
         {
           "s": "The law is likely to be changed to prevent such sales.",
           "a": "N",
-          "why": "Not stated. The text explains the legal position but reports no proposals to alter it."
+          "why": "The text explains why the sale was lawful but mentions no plans to change the law."
         },
         {
           "s": "Holtz argues that a fossil in a private collection still keeps some scientific value.",
           "a": "F",
-          "why": "He says it is \"for scientific purposes no different from a specimen still in the rock\"."
+          "why": "Holtz considers a privately owned specimen that researchers cannot access to be \"on a par with a specimen still in the rock\"."
         }
       ],
       "pre": [

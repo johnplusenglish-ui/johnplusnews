@@ -5,316 +5,480 @@
       "gap": {
         "items": [
           {
-            "s": "In the story, Chopper has a blue nose and a giant pink ____.",
-            "a": "hat"
+            "s": "The rabbit's thick ____ keeps it warm in winter.",
+            "a": "fur"
           },
           {
-            "s": "Chopper is made with ____, but real people make him feel alive.",
-            "a": "computers"
+            "s": "Everyone wore a different ____ to the fancy dress party.",
+            "a": "costume"
           },
           {
-            "s": "An actor, Mikaela Hoover, gives Chopper his ____.",
-            "a": "voice"
+            "s": "The magician pulled a strange ____ out of a box.",
+            "a": "creature"
           },
           {
-            "s": "Chopper is clever, and he wants to cure every ____.",
-            "a": "illness"
+            "s": "She received several ____ on her beautiful painting.",
+            "a": "compliments"
           },
           {
-            "s": "Chopper looks sweet, but he is ____ than he seems.",
-            "a": "tougher"
+            "s": "The doctor hopes to find a ____ for the disease.",
+            "a": "cure"
+          },
+          {
+            "s": "The film is an ____ of a popular children's book.",
+            "a": "adaptation"
           }
         ],
         "extra": [
-          "street",
-          "kind"
+          "voice",
+          "shape"
         ]
       },
-      "match": [
-        {
-          "t": "manga",
-          "d": "a type of printed story told in drawings, from Japan"
-        },
-        {
-          "t": "facial capture",
-          "d": "recording the movements of a face so a computer character can copy them"
-        },
-        {
-          "t": "loyal",
-          "d": "always supporting your friends and never letting them down"
-        },
-        {
-          "t": "adaptation",
-          "d": "a new version of a story in a different form, such as a series"
-        }
-      ],
+      "match": [],
       "grammar": {
         "kind": "verb",
         "items": [
           {
-            "s": "Framestore ____ Oda's drawing into a character for the series, and then Oda approved the work.",
-            "cue": "change",
-            "a": "changed"
-          },
-          {
-            "s": "Chopper is a small reindeer character who ____ as a doctor.",
-            "cue": "work",
-            "a": "works"
-          },
-          {
-            "s": "These movements help the computer character ____ real feelings.",
+            "s": "Yesterday, our teacher ____ us a short animated film.",
             "cue": "show",
-            "a": "show"
+            "a": "showed"
           },
           {
-            "s": "The series is ____ on a Japanese comic by Eiichiro Oda.",
-            "cue": "base",
-            "a": "based"
+            "s": "My brother usually ____ cartoons after school.",
+            "cue": "watch",
+            "a": "watches"
           },
           {
-            "s": "Chopper likes compliments, but he ____ to hide it.",
-            "cue": "try",
-            "a": "tries"
+            "s": "Last weekend, we ____ our own comic book.",
+            "cue": "make",
+            "a": "made"
+          },
+          {
+            "s": "Look! The character ____ towards the camera.",
+            "cue": "run",
+            "a": "is running"
+          },
+          {
+            "s": "I ____ this book for the first time last summer.",
+            "cue": "read",
+            "a": "read"
           }
         ]
       },
       "tfn": [
         {
-          "s": "Framestore turned Oda's drawing into a character for the show.",
+          "s": "One Piece is based on a Japanese comic.",
           "a": "T",
-          "why": "The text says: \"Framestore changed Oda's drawing into a character for the show\""
+          "why": "The original story is a manga by Eiichiro Oda."
         },
         {
-          "s": "Chopper is played by an actor in a costume.",
+          "s": "Chopper is played by an actor wearing a special costume.",
           "a": "F",
-          "why": "The text says the opposite: \"Chopper is not an actor in a costume.\""
+          "why": "Chopper is created using computers."
         },
         {
-          "s": "Chopper appears in every episode of the second season.",
+          "s": "Mikaela Hoover's facial movements help Chopper express feelings.",
+          "a": "T",
+          "why": "Her movements are recorded through facial capture."
+        },
+        {
+          "s": "Hoover spent six months recording Chopper's voice.",
           "a": "N",
-          "why": "Not stated. The text does not say which episodes Chopper appears in."
+          "why": "The recording period is not mentioned."
         },
         {
-          "s": "Hoover's face movements were recorded for the computer character.",
-          "a": "T",
-          "why": "The text says: \"a system records the movements of her face\""
-        },
-        {
-          "s": "Chopper never likes compliments.",
+          "s": "Chopper dislikes receiving compliments.",
           "a": "F",
-          "why": "The text says the opposite: \"He likes compliments, but he tries to hide it.\""
+          "why": "He enjoys compliments but tries to hide his feelings."
         }
-      ]
+      ],
+      "pre": [
+        {
+          "t": "manga",
+          "d": "a type of comic from Japan"
+        },
+        {
+          "t": "reindeer",
+          "d": "a large deer that lives in cold northern regions"
+        },
+        {
+          "t": "giant",
+          "d": "much bigger than most things of its kind"
+        },
+        {
+          "t": "approved",
+          "d": "officially accepted something as good enough"
+        },
+        {
+          "t": "facial capture",
+          "d": "technology that records how a person's face moves"
+        },
+        {
+          "t": "tougher",
+          "d": "stronger and better able to deal with difficulties"
+        },
+        {
+          "t": "loyal",
+          "d": "always supporting someone you care about"
+        },
+        {
+          "t": "personality",
+          "d": "the qualities that make someone who they are"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Learn common adjectives together with the prepositions that follow them.",
+        "items": [
+          {
+            "s": "My sister is keen ____ Japanese comics.",
+            "a": "on"
+          },
+          {
+            "s": "The little creature is afraid ____ loud noises.",
+            "a": "of"
+          },
+          {
+            "s": "Our art teacher is brilliant ____ drawing animals.",
+            "a": "at"
+          },
+          {
+            "s": "The fans are interested ____ the new character.",
+            "a": "in"
+          },
+          {
+            "s": "This cartoon is popular ____ younger children.",
+            "a": "with"
+          }
+        ],
+        "extra": [
+          "from",
+          "under"
+        ]
+      }
     },
     "intermediate": {
       "gap": {
         "items": [
           {
-            "s": "Chopper is a computer-____ character.",
-            "a": "generated"
+            "s": "The actor's facial ____ showed exactly how the character was feeling.",
+            "a": "expressions"
           },
           {
-            "s": "Oda said the work covered everything from Chopper's form and fur to his voice and the ____ of gravity.",
+            "s": "The flight ____ allows students to practise flying without leaving the ground.",
             "a": "simulation"
           },
           {
-            "s": "In the story, Chopper is also clever, ____ to cure all diseases, and fiercely loyal.",
-            "a": "determined"
+            "s": "A mule is a ____ of a horse and a donkey.",
+            "a": "hybrid"
           },
           {
-            "s": "The appeal comes from the conflict between his aloof front and his big ____.",
-            "a": "heart"
+            "s": "There was a clear ____ between the two characters' opposing beliefs.",
+            "a": "conflict"
           },
           {
-            "s": "Visual effects can give a character a body, but a ____ gives it a personality.",
+            "s": "The director praised the young actor's convincing ____ on stage.",
             "a": "performance"
+          },
+          {
+            "s": "The television ____ follows the original novel quite closely.",
+            "a": "adaptation"
           }
         ],
         "extra": [
-          "ticket",
-          "pattern"
+          "gravity",
+          "costume"
         ]
       },
-      "match": [
-        {
-          "t": "manga",
-          "d": "a Japanese comic book"
-        },
-        {
-          "t": "hybrid",
-          "d": "something that is a mixture of two different things"
-        },
-        {
-          "t": "aloof",
-          "d": "seeming distant and not friendly on the surface"
-        },
-        {
-          "t": "adaptation",
-          "d": "a new version of a story in a different form, such as a series"
-        }
-      ],
+      "match": [],
       "grammar": {
         "kind": "verb",
         "items": [
           {
-            "s": "Netflix ____ him in 2025, ahead of the second season.",
-            "cue": "reveal",
-            "a": "revealed"
+            "s": "By the time filming began, the designers ____ the creature's appearance.",
+            "cue": "finalise",
+            "a": "had finalised"
           },
           {
-            "s": "The series is ____ on the manga by Eiichiro Oda.",
-            "cue": "base",
-            "a": "based"
+            "s": "The team ____ on the animation since Monday and still hasn't finished.",
+            "cue": "work",
+            "a": "has been working"
           },
           {
-            "s": "After the company finished, Oda ____ the work.",
-            "cue": "approve",
-            "a": "approved"
+            "s": "If the character had looked completely different, some fans ____ disappointed.",
+            "cue": "feel",
+            "a": "would have felt"
           },
           {
-            "s": "Chopper ____ to hide his feelings, but he cannot.",
-            "cue": "try",
-            "a": "tries"
+            "s": "Every scene in last year's animated film ____ on a computer.",
+            "cue": "create",
+            "a": "was created"
           },
           {
-            "s": "Hoover has ____ what makes Chopper appealing.",
-            "cue": "describe",
-            "a": "described"
+            "s": "While the actors ____ their lines, the director was checking the lighting.",
+            "cue": "rehearse",
+            "a": "were rehearsing"
           }
         ]
       },
       "tfn": [
         {
-          "s": "Netflix showed Chopper to the public in 2025.",
+          "s": "Chopper's appearance was revealed before Netflix published its March 2026 feature.",
           "a": "T",
-          "why": "The text says: \"Netflix revealed him in 2025, ahead of the second season.\""
+          "why": "Netflix revealed the character in 2025."
         },
         {
-          "s": "Chopper is an actor in a costume.",
+          "s": "Oda rejected Framestore's interpretation of Chopper.",
           "a": "F",
-          "why": "The text says the opposite: \"Chopper is not an actor in a costume\""
+          "why": "Oda approved the company's work."
         },
         {
-          "s": "Chopper appears in every episode of the second season.",
+          "s": "Hoover contributed more than just Chopper's voice.",
+          "a": "T",
+          "why": "She also performed his facial expressions."
+        },
+        {
+          "s": "Hoover was already a fan of the manga before joining the production.",
           "a": "N",
-          "why": "Not stated. The text does not say which episodes Chopper appears in."
+          "why": "Her previous interest in the manga is not discussed."
         },
         {
-          "s": "Hoover's face was recorded to help guide Chopper's expressions.",
-          "a": "T",
-          "why": "The text says: \"the recording of her face could guide the computer character\""
-        },
-        {
-          "s": "Hoover says Chopper shows his feelings on purpose.",
+          "s": "The article argues that greater realism always improves a character.",
           "a": "F",
-          "why": "The text says the opposite: \"he tries to hide his feelings, but he cannot\""
+          "why": "It explains that excessive changes can make a familiar character feel like a stranger."
         }
-      ]
+      ],
+      "pre": [
+        {
+          "t": "production",
+          "d": "the process of making a film or television programme"
+        },
+        {
+          "t": "toddler-sized",
+          "d": "approximately the size of a very young child"
+        },
+        {
+          "t": "revealed",
+          "d": "showed something publicly for the first time"
+        },
+        {
+          "t": "visual-effects",
+          "d": "relating to artificially created images in films"
+        },
+        {
+          "t": "appealing",
+          "d": "attractive or interesting to other people"
+        },
+        {
+          "t": "aloof",
+          "d": "seeming distant and unwilling to show feelings"
+        },
+        {
+          "t": "fiercely",
+          "d": "with very strong feelings or great intensity"
+        },
+        {
+          "t": "physical",
+          "d": "seeming to have a real material presence"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Certain verbs and adjectives need particular prepositions to complete their meaning.",
+        "items": [
+          {
+            "s": "The animated series is based ____ a Japanese comic.",
+            "a": "on"
+          },
+          {
+            "s": "The designer insisted ____ a larger hat for the character.",
+            "a": "upon"
+          },
+          {
+            "s": "The team succeeded ____ creating a believable fantasy creature.",
+            "a": "in"
+          },
+          {
+            "s": "The new design differs ____ the original illustration.",
+            "a": "from"
+          },
+          {
+            "s": "The actor is responsible ____ bringing the character to life.",
+            "a": "for"
+          }
+        ],
+        "extra": [
+          "under",
+          "beside"
+        ]
+      }
     },
     "advanced": {
       "gap": {
         "items": [
           {
-            "s": "Chopper is a doctor who is a reindeer-boy ____.",
-            "a": "hybrid"
+            "s": "The costume designer remained ____ to the author's original description.",
+            "a": "faithful"
           },
           {
-            "s": "Oda said the team's work covered the lighting and the ____ of gravity.",
-            "a": "simulation"
-          },
-          {
-            "s": "A very realistic design can make a fantasy character feel less ____.",
-            "a": "convincing"
-          },
-          {
-            "s": "The appeal lies in the conflict between his ____ front and his big heart.",
+            "s": "The actor's deliberately ____ manner made the character appear emotionally distant.",
             "a": "aloof"
           },
           {
-            "s": "A character feels real when design, voice and performance all point in the same ____.",
-            "a": "direction"
+            "s": "The imaginary creature seemed entirely ____ despite its unusual anatomy.",
+            "a": "convincing"
+          },
+          {
+            "s": "The character's ____ height in the comic would look absurd in a realistic film.",
+            "a": "exaggerated"
+          },
+          {
+            "s": "The director rejected a strictly ____ interpretation of the metaphor.",
+            "a": "literal"
+          },
+          {
+            "s": "The performance made the character's inner conflict feel deeply ____ rather than merely intellectual.",
+            "a": "emotional"
           }
         ],
         "extra": [
-          "budget",
-          "software"
+          "technical",
+          "loyal"
         ]
       },
-      "match": [
-        {
-          "t": "hybrid",
-          "d": "something that is a mixture of two different things"
-        },
-        {
-          "t": "aloof",
-          "d": "seeming distant and not friendly on the surface"
-        },
-        {
-          "t": "faithful",
-          "d": "staying close to the original"
-        },
-        {
-          "t": "literal",
-          "d": "following the exact details, not the deeper idea"
-        }
-      ],
+      "match": [],
       "grammar": {
         "kind": "word",
         "items": [
           {
-            "s": "Another meaning of faithful is ____: the same personality, expressed in a different medium.",
-            "cue": "EMOTION",
-            "a": "emotional"
+            "s": "The ____ of the transition between animation and live action impressed viewers.",
+            "cue": "SMOOTH",
+            "a": "smoothness"
           },
           {
-            "s": "In the story, he is clever, ____ loyal and eager to cure every disease.",
-            "cue": "FIERCE",
-            "a": "fiercely"
+            "s": "The director encouraged greater ____ in the actors' gestures.",
+            "cue": "EXPRESSIVE",
+            "a": "expressiveness"
           },
           {
-            "s": "Netflix is describing its own show, so the picture is ____.",
-            "cue": "HOPE",
-            "a": "hopeful"
+            "s": "The artist's attention to detail increased the ____ of the imaginary world.",
+            "cue": "BELIEVE",
+            "a": "believability"
           },
           {
-            "s": "A drawing allows an ____ that a camera does not.",
-            "cue": "EXAGGERATE",
-            "a": "exaggeration"
+            "s": "The character's immediate ____ was essential to the success of the redesign.",
+            "cue": "RECOGNISE",
+            "a": "recognisability"
           },
           {
-            "s": "Fans take his ____ so seriously.",
-            "cue": "APPEAR",
-            "a": "appearance"
+            "s": "There was considerable ____ among fans about the proposed changes.",
+            "cue": "AGREE",
+            "a": "disagreement"
           }
         ]
       },
       "tfn": [
         {
-          "s": "Chopper was revealed publicly in 2025.",
+          "s": "Preserving Chopper's recognisable features is partly a way of meeting established fan expectations.",
           "a": "T",
-          "why": "The text says: \"Netflix revealed Chopper in 2025, ahead of the show's second season\""
+          "why": "The article identifies these features as the details fans are likely to check first."
         },
         {
-          "s": "Chopper's computer-generated body was made without any human performance.",
+          "s": "The article treats human acting as largely unnecessary once a convincing digital body has been created.",
           "a": "F",
-          "why": "The text says the opposite: \"the computer-generated body was shaped by a human performance\""
+          "why": "It presents human performance as essential to the character's emotional credibility."
         },
         {
-          "s": "Chopper appears in every episode of the second season.",
+          "s": "The article suggests that visual accuracy and faithfulness to a character's personality can sometimes conflict.",
+          "a": "T",
+          "why": "A literal reproduction is distinguished from emotional faithfulness."
+        },
+        {
+          "s": "Framestore considered several alternative versions of Chopper's facial structure before receiving Oda's approval.",
           "a": "N",
-          "why": "Not stated. The text does not say which episodes Chopper appears in."
+          "why": "The article does not explain how many alternative designs were considered."
         },
         {
-          "s": "The text suggests that Netflix's articles may show the show in a flattering way.",
-          "a": "T",
-          "why": "The text says: \"so they present a hopeful picture and give few technical details\""
-        },
-        {
-          "s": "The text says the articles name the software that was used.",
+          "s": "Netflix's promotional interest gives readers good reason to treat its account as a comprehensive technical assessment.",
           "a": "F",
-          "why": "The text says the opposite: \"They do not name the software\""
+          "why": "The article explicitly acknowledges the optimistic framing and limited technical information."
         }
-      ]
+      ],
+      "pre": [
+        {
+          "t": "hybrid",
+          "d": "something combining features of two distinct types"
+        },
+        {
+          "t": "supervisor",
+          "d": "someone responsible for overseeing other people's work"
+        },
+        {
+          "t": "simulation",
+          "d": "an artificial reproduction of a real process"
+        },
+        {
+          "t": "drive",
+          "d": "cause or control the operation of something"
+        },
+        {
+          "t": "appeal",
+          "d": "the quality that makes something attractive to people"
+        },
+        {
+          "t": "softy",
+          "d": "someone who is easily affected by sentimental feelings"
+        },
+        {
+          "t": "proportions",
+          "d": "the relative sizes of different parts of something"
+        },
+        {
+          "t": "medium",
+          "d": "a particular form of artistic expression or communication"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Advanced collocations often express precise relationships between ideas. Learn the complete expression.",
+        "items": [
+          {
+            "s": "A complete redesign would be tantamount ____ abandoning the original character.",
+            "a": "to"
+          },
+          {
+            "s": "The proposed adaptation is fraught ____ creative difficulties.",
+            "a": "with"
+          },
+          {
+            "s": "The project's success is contingent ____ the quality of the animation.",
+            "a": "on"
+          },
+          {
+            "s": "The designer remained mindful ____ the author's original intentions.",
+            "a": "of"
+          },
+          {
+            "s": "The finished character is markedly different ____ the initial concept.",
+            "a": "from"
+          }
+        ],
+        "extra": [
+          "through",
+          "against"
+        ]
+      }
     }
+  },
+  "speak": {
+    "title": "Design a Fantasy Creature",
+    "phrases": [
+      "I'd give my creature an enormous head and tiny feet.",
+      "In the comic version, we'd exaggerate its features.",
+      "For the film, I'd make its movements more realistic.",
+      "That's one feature we definitely shouldn't change.",
+      "We'd need to adapt this detail because ...",
+      "Even if it looks different, it'll still have the same personality."
+    ]
   }
 }

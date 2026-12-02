@@ -428,27 +428,27 @@
         {
           "s": "Perugia has introduced a tourist tax.",
           "a": "N",
-          "why": "Not stated. The text says nothing about tourist taxes in Perugia."
+          "why": "The text discusses Perugia's popularity and setting but does not mention a tourist tax."
         },
         {
           "s": "The destination with the fastest search growth necessarily receives the most visitors.",
           "a": "F",
-          "why": "The text says: \"A smaller destination may show a dramatic growth rate without attracting more tourists than a major capital.\""
+          "why": "A smaller destination may experience rapid growth \"without attracting more tourists than a major capital\"."
         },
         {
           "s": "The writer suggests that publicising lesser-known places could simply move crowding elsewhere.",
           "a": "T",
-          "why": "The text says: \"Publicity can redirect visitor pressure rather than reduce it.\""
+          "why": "The text says \"Publicity can displace visitor pressure without reducing it\"."
         },
         {
           "s": "The period Expedia compared had ended before the report was published.",
           "a": "T",
-          "why": "The searches ran from September 2025 to July 2026, and the report appeared in October 2026."
+          "why": "The October 2026 report examined searches \"from September 2025 to July 2026\"."
         },
         {
           "s": "The writer recommends ignoring trending lists altogether.",
           "a": "F",
-          "why": "The text says: \"Readers can use these lists as a starting point while checking seasonal conditions, local concerns and what they actually enjoy.\""
+          "why": "The text says \"Readers can use these lists as a starting point\"."
         }
       ],
       "pre": [

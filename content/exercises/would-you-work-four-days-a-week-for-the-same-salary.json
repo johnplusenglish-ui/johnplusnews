@@ -428,27 +428,27 @@
         {
           "s": "The sample may not represent employers in general.",
           "a": "T",
-          "why": "Participating organisations \"were willing to experiment\", so their experiences may not translate to every sector."
+          "why": "The participating organisations \"were willing to experiment\", and their experiences may not apply to every sector."
         },
         {
           "s": "The biggest wellbeing gains were found among people who cut their hours the most.",
           "a": "T",
-          "why": "The text says individuals who reduced hours more \"tended to experience greater wellbeing gains\"."
+          "why": "Employees who achieved more substantial reductions in working hours \"tended to experience greater wellbeing gains\"."
         },
         {
           "s": "The writer treats the trial as proof that shorter weeks suit every sector.",
           "a": "F",
-          "why": "The text calls it \"neither a universal prescription\" nor an excuse to dismiss shorter hours."
+          "why": "The writer says the participating organisations' experiences \"may not readily translate to every sector\"."
         },
         {
           "s": "The control companies later moved to shorter weeks themselves.",
           "a": "N",
-          "why": "The text only says the twelve control companies were used for comparison."
+          "why": "The text mentions twelve control companies for comparison but does not describe any subsequent changes to their working hours."
         },
         {
           "s": "The trial asked staff to fit a full week's workload into fewer days.",
           "a": "F",
-          "why": "The text says \"This was not simply an instruction to deliver a conventional week's workload in four compressed days\"."
+          "why": "The trial involved reorganising work rather than simply asking employees to \"deliver a conventional week's workload in four compressed days\"."
         }
       ],
       "pre": [

@@ -428,27 +428,27 @@
         {
           "s": "Greece's hesitation over loans is linked to what a loan would suggest about ownership.",
           "a": "T",
-          "why": "A loan \"assumes that the lender owns what it is lending\", which Greece has been reluctant to accept."
+          "why": "A loan \"generally assumes that the lender owns what it is lending\", which Greece is reluctant to accept."
         },
         {
           "s": "The 1963 Act rules out any temporary movement of the sculptures from London.",
           "a": "F",
-          "why": "The Act restricts disposal; the text says discussions have explored \"reciprocal loans\"."
+          "why": "The Act restricts disposal, but discussions have \"explored partnership arrangements, including reciprocal loans\"."
         },
         {
           "s": "Critics of the 1816 purchase claim that it broke British law.",
           "a": "N",
-          "why": "Critics are quoted only on Greek lack of control over decisions, not on British law."
+          "why": "Critics argue that the Greek population \"had no real authority over the decisions\", but do not specifically claim that British law was broken."
         },
         {
           "s": "Proposals have repeatedly failed to progress partly because neither side wants to look as if it has given way.",
           "a": "T",
-          "why": "The text says \"Neither side can afford to be seen backing down\" and proposals stall at the same point."
+          "why": "The text says \"Neither side can afford to be seen backing down\", causing repeated initiatives to stall."
         },
         {
           "s": "The writer treats the Greek case for reunification as weak because the pieces came from several different monuments.",
           "a": "F",
-          "why": "The text says the pieces \"formed an artistic programme associated with one identifiable monument\"."
+          "why": "The text describes the argument as strong because the pieces \"formed a coherent artistic programme associated with one identifiable monument\"."
         }
       ],
       "pre": [

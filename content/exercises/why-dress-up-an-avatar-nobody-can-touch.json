@@ -5,316 +5,468 @@
       "gap": {
         "items": [
           {
-            "s": "An ____ is a character that stands for you in a game.",
+            "s": "The little picture representing my player in the game is called an ____.",
             "a": "avatar"
           },
           {
-            "s": "Players can try on many items for ____.",
-            "a": "free"
-          },
-          {
-            "s": "If a player buys an item, it goes into the player's ____.",
+            "s": "I checked my game's ____ to see which objects I already owned.",
             "a": "inventory"
           },
           {
-            "s": "An outfit can say something about you, even when nobody can see your real ____.",
-            "a": "face"
+            "s": "The shop sells clothes in ____ containing several matching items.",
+            "a": "bundles"
           },
           {
-            "s": "You can try a style you would never ____ outside the game.",
-            "a": "wear"
+            "s": "Our drama club needed someone to play the main ____ in the school play.",
+            "a": "character"
+          },
+          {
+            "s": "The local gaming ____ organises friendly competitions every month.",
+            "a": "community"
           }
         ],
         "extra": [
-          "price",
-          "ticket"
+          "jokes",
+          "colours"
         ]
       },
-      "match": [
-        {
-          "t": "community",
-          "d": "a group of people who share an interest"
-        },
-        {
-          "t": "outfit",
-          "d": "a set of clothes chosen to go together"
-        },
-        {
-          "t": "separate",
-          "d": "different and not joined to something else"
-        },
-        {
-          "t": "digital",
-          "d": "existing on a screen, not as a real object"
-        }
-      ],
+      "match": [],
       "grammar": {
         "kind": "verb",
         "items": [
           {
-            "s": "One Roblox experience was ____ just for this.",
-            "cue": "build",
-            "a": "built"
+            "s": "Yesterday, I ____ a funny hat for my game character.",
+            "cue": "choose",
+            "a": "chose"
           },
           {
-            "s": "Trying on an item ____ nothing.",
-            "cue": "cost",
-            "a": "costs"
+            "s": "My sister usually ____ colourful clothes when she plays games.",
+            "cue": "wear",
+            "a": "wears"
           },
           {
-            "s": "Saving a look is a separate step from ____.",
-            "cue": "buy",
-            "a": "buying"
+            "s": "Look! Our friend ____ a new digital costume.",
+            "cue": "make",
+            "a": "is making"
           },
           {
-            "s": "The page says that a bought item can be ____ in other games.",
-            "cue": "use",
-            "a": "used"
+            "s": "Last week, we ____ three pictures for our art project.",
+            "cue": "draw",
+            "a": "drew"
           },
           {
-            "s": "Players can ____ items, save a look and see outfits made by other players.",
-            "cue": "mix",
-            "a": "mix"
+            "s": "I ____ this game before, so I know how it works.",
+            "cue": "play",
+            "a": "have played"
           }
         ]
       },
       "tfn": [
         {
-          "s": "Players can see outfits made by other players.",
+          "s": "Catalog Avatar Creator allows players to try on items for free.",
           "a": "T",
-          "why": "The text says: \"They can mix items, save a look and see outfits made by other players.\""
+          "why": "The article says that trying on items costs nothing."
         },
         {
-          "s": "Players cannot save their looks.",
+          "s": "Muneeb created a game entirely about racing cars.",
           "a": "F",
-          "why": "The text says the opposite: \"They can mix items, save a look and see outfits made by other players.\""
+          "why": "The experience described is about designing and dressing avatars."
         },
         {
-          "s": "The experience can be played on a tablet.",
+          "s": "Hats are the most popular items in Catalog Avatar Creator.",
           "a": "N",
-          "why": "Not stated. The text does not say which devices the experience works on."
+          "why": "The text does not say which items players prefer."
         },
         {
-          "s": "Whether a bought item works in another game depends on the game.",
+          "s": "Players can look at designs created by other users.",
           "a": "T",
-          "why": "The text says: \"The page says it can be used in other games, but that depends on the game.\""
+          "why": "The article says players can see outfits made by other people."
         },
         {
-          "s": "Everything in the experience must be bought.",
+          "s": "Every item works in every other game.",
           "a": "F",
-          "why": "The text says the opposite: \"players can try on many items for free\""
+          "why": "Whether an item can be used elsewhere depends on the game."
         }
-      ]
+      ],
+      "pre": [
+        {
+          "t": "knight",
+          "d": "a historical soldier who usually wore armour"
+        },
+        {
+          "t": "stands for",
+          "d": "represents a particular person, thing or idea"
+        },
+        {
+          "t": "creator",
+          "d": "someone who makes or invents something new"
+        },
+        {
+          "t": "outfits",
+          "d": "sets of clothes worn together by someone"
+        },
+        {
+          "t": "separate",
+          "d": "different from something else and not connected"
+        },
+        {
+          "t": "depends on",
+          "d": "is affected or decided by something else"
+        },
+        {
+          "t": "creative",
+          "d": "good at producing new and interesting ideas"
+        },
+        {
+          "t": "value",
+          "d": "the importance or worth of something"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Remember the prepositions that follow common verbs and adjectives when describing things.",
+        "items": [
+          {
+            "s": "This bag belongs ____ my brother.",
+            "a": "to"
+          },
+          {
+            "s": "The costume consists ____ a jacket and a hat.",
+            "a": "of"
+          },
+          {
+            "s": "She's interested ____ costume design.",
+            "a": "in"
+          },
+          {
+            "s": "My friend is excellent ____ drawing fantasy creatures.",
+            "a": "at"
+          },
+          {
+            "s": "This character is famous ____ its enormous shoes.",
+            "a": "for"
+          }
+        ],
+        "extra": [
+          "under",
+          "between"
+        ]
+      }
     },
     "intermediate": {
       "gap": {
         "items": [
           {
-            "s": "An avatar is the character that ____ you in a game.",
-            "a": "represents"
+            "s": "The costume designer selected several ____ such as necklaces, belts and sunglasses.",
+            "a": "accessories"
           },
           {
-            "s": "Players can ____ items and save the looks they like.",
-            "a": "combine"
+            "s": "We looked through the online ____ to see every costume currently available.",
+            "a": "catalogue"
           },
           {
-            "s": "Some people see a digital item as a ____, because it only exists on a screen.",
-            "a": "waste"
+            "s": "The game ____ spent several months fixing technical problems before the release.",
+            "a": "developer"
           },
           {
-            "s": "Items that a player buys appear in their ____.",
-            "a": "inventory"
+            "s": "The students conducted an ____ to see how different colours affected people's impressions.",
+            "a": "experiment"
           },
           {
-            "s": "An outfit can communicate something about you without showing your real ____.",
-            "a": "face"
+            "s": "A special effect created the ____ of the character's movements.",
+            "a": "animation"
           }
         ],
         "extra": [
-          "price",
-          "ticket"
+          "inventory",
+          "face"
         ]
       },
-      "match": [
-        {
-          "t": "experiment",
-          "d": "to try something new to see what happens"
-        },
-        {
-          "t": "self-expression",
-          "d": "showing your personality or ideas through what you make or wear"
-        },
-        {
-          "t": "digital",
-          "d": "existing on a screen, not as a real object"
-        },
-        {
-          "t": "ridiculous",
-          "d": "very silly, so that people may laugh"
-        }
-      ],
+      "match": [],
       "grammar": {
         "kind": "verb",
         "items": [
           {
-            "s": "The experience is ____ entirely around that idea.",
-            "cue": "build",
-            "a": "built"
+            "s": "By the time the competition started, every participant ____ a costume.",
+            "cue": "design",
+            "a": "had designed"
           },
           {
-            "s": "The description ____ a clear line between trying and buying.",
-            "cue": "draw",
-            "a": "draws"
+            "s": "The students ____ on their digital art project all week and have not finished yet.",
+            "cue": "work",
+            "a": "have been working"
           },
           {
-            "s": "They can browse outfits ____ by other users.",
-            "cue": "make",
-            "a": "made"
+            "s": "If I could create any character, I ____ a robot with enormous wings.",
+            "cue": "invent",
+            "a": "would invent"
           },
           {
-            "s": "One day you ____ a knight, and the next day you wear a ridiculous hat.",
-            "cue": "be",
-            "a": "are"
+            "s": "The new accessories ____ to the game during yesterday's update.",
+            "cue": "add",
+            "a": "were added"
           },
           {
-            "s": "This lesson is based on the experience's public page, ____ in October 2026.",
-            "cue": "check",
-            "a": "checked"
+            "s": "While the other students were preparing their presentations, Mia ____ her final illustration.",
+            "cue": "finish",
+            "a": "was finishing|finished"
           }
         ]
       },
       "tfn": [
         {
-          "s": "Trying items on in the experience is free.",
+          "s": "Players can combine different items and save the resulting designs.",
           "a": "T",
-          "why": "The text says: \"Trying items on is free.\""
+          "why": "The description explains that users can combine items and save looks."
         },
         {
-          "s": "The text says all teenagers dress avatars like this.",
+          "s": "Saving an outfit automatically gives the player ownership of every item in it.",
           "a": "F",
-          "why": "The text says the opposite: \"so it would be wrong to say that all teenagers do\""
+          "why": "Saving, trying and owning items are separate things."
         },
         {
-          "s": "The experience can be played on a tablet.",
+          "s": "Most users spend more than an hour designing each outfit.",
           "a": "N",
-          "why": "Not stated. The text does not say which devices the experience works on."
+          "why": "The text does not provide information about design times."
         },
         {
-          "s": "A bought item may not work in every game.",
+          "s": "An avatar can allow someone to experiment with unfamiliar styles.",
           "a": "T",
-          "why": "The text says: \"they can be used in other games, although that depends on the game\""
+          "why": "Players can try styles they would not normally wear outside the game."
         },
         {
-          "s": "The page says how many people play like this.",
+          "s": "The experience's public page establishes that all teenagers enjoy designing avatars.",
           "a": "F",
-          "why": "The text says the opposite: \"The page does not say how many people play like this\""
+          "why": "The article explicitly says that the available information cannot support that claim."
         }
-      ]
+      ],
+      "pre": [
+        {
+          "t": "ridiculous",
+          "d": "extremely silly or difficult to take seriously"
+        },
+        {
+          "t": "represents",
+          "d": "acts as a symbol or image of something"
+        },
+        {
+          "t": "entirely",
+          "d": "completely and without any other element involved"
+        },
+        {
+          "t": "browse",
+          "d": "look through a collection without choosing immediately"
+        },
+        {
+          "t": "draws a clear line",
+          "d": "makes an important difference between two things clear"
+        },
+        {
+          "t": "self-expression",
+          "d": "showing your personality through your actions or choices"
+        },
+        {
+          "t": "trusted",
+          "d": "considered reliable, honest and safe to rely on"
+        },
+        {
+          "t": "taste",
+          "d": "personal preferences concerning beauty, style or quality"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Certain adjectives and verbs take fixed prepositions when describing ownership, suitability and preferences.",
+        "items": [
+          {
+            "s": "The software is compatible ____ several operating systems.",
+            "a": "with"
+          },
+          {
+            "s": "The character's appearance is based ____ a traditional folk tale.",
+            "a": "on"
+          },
+          {
+            "s": "This design is suitable ____ younger players.",
+            "a": "for"
+          },
+          {
+            "s": "The new version differs ____ the original in several ways.",
+            "a": "from"
+          },
+          {
+            "s": "The designer succeeded ____ creating a memorable character.",
+            "a": "in"
+          }
+        ],
+        "extra": [
+          "under",
+          "of"
+        ]
+      }
     },
     "advanced": {
       "gap": {
         "items": [
           {
-            "s": "Clothes protect us, but they also ____ who we are.",
-            "a": "announce"
+            "s": "Keeping the same central character throughout the series provides a sense of ____.",
+            "a": "continuity"
           },
           {
-            "s": "Several details in the description are the creator's own ____.",
-            "a": "claims"
-          },
-          {
-            "s": "Whether an owned item works in another experience depends on the item's ____.",
+            "s": "Before installing the software, check its ____ with your existing equipment.",
             "a": "compatibility"
           },
           {
-            "s": "An avatar lets you try a style you would never wear outside the game, with no ____ if you do not like it.",
-            "a": "cost"
+            "s": "The article draws an important ____ between originality and technical skill.",
+            "a": "distinction"
           },
           {
-            "s": "A cynic would say a digital item has no value because it only exists on a ____.",
-            "a": "screen"
+            "s": "A ____ might dismiss the school's ambitious proposal as nothing more than an attempt to impress visitors.",
+            "a": "cynic"
+          },
+          {
+            "s": "For many artists, clothing is a powerful medium of ____.",
+            "a": "self-expression"
           }
         ],
         "extra": [
-          "shop",
-          "fashion"
+          "catalogue",
+          "award"
         ]
       },
-      "match": [
-        {
-          "t": "experiment",
-          "d": "to try something new to see what happens"
-        },
-        {
-          "t": "cynic",
-          "d": "a person who tends to doubt that things are worth anything"
-        },
-        {
-          "t": "exaggerate",
-          "d": "to make something seem bigger or stronger than it is"
-        },
-        {
-          "t": "vanish",
-          "d": "to disappear suddenly and not be seen again"
-        }
-      ],
+      "match": [],
       "grammar": {
         "kind": "word",
         "items": [
           {
-            "s": "The truth probably depends on whether you made the ____.",
-            "cue": "DECIDE",
-            "a": "decision"
+            "s": "The competition rewards ____ rather than the ability to reproduce existing designs.",
+            "cue": "ORIGINAL",
+            "a": "originality"
           },
           {
-            "s": "Neither claim has been ____ checked.",
-            "cue": "INDEPENDENT",
-            "a": "independently"
+            "s": "The character's ____ appearance makes it immediately recognisable.",
+            "cue": "DISTINCT",
+            "a": "distinctive"
           },
           {
-            "s": "Nobody needs to buy anything to be ____.",
-            "cue": "CREATE",
-            "a": "creative"
+            "s": "The platform offers considerable scope for ____ of individual characters.",
+            "cue": "CUSTOM",
+            "a": "customisation"
           },
           {
-            "s": "Part of the ____ is that you can become someone different.",
-            "cue": "PLEASE",
-            "a": "pleasure"
+            "s": "The two designers approached the same challenge from ____ different perspectives.",
+            "cue": "FUNDAMENTAL",
+            "a": "fundamentally"
           },
           {
-            "s": "It keeps a sense of ____ between the player and the character.",
-            "cue": "CONTINUE",
-            "a": "continuity"
+            "s": "The competition judges praised the ____ of the student's artistic approach.",
+            "cue": "CONSISTENT",
+            "a": "consistency"
           }
         ]
       },
       "tfn": [
         {
-          "s": "The page says players can try on items for free.",
+          "s": "An avatar can fulfil some of the social functions of clothing without providing its physical benefits.",
           "a": "T",
-          "why": "The text says: \"try on a wide range of catalogue items for free\""
+          "why": "Digital clothing can express identity but cannot physically protect the player."
         },
         {
-          "s": "The text says the award claim has been verified by outside experts.",
+          "s": "The author treats the platform's promotional claims as independently established facts.",
           "a": "F",
-          "why": "The text says the opposite: \"Neither claim has been independently checked\""
+          "why": "The article explicitly notes that the claims have not been independently checked."
         },
         {
-          "s": "The experience can be played on a tablet.",
+          "s": "Players who create their own outfits remain active on the platform longer than those who copy existing designs.",
           "a": "N",
-          "why": "Not stated. The text does not say which devices the experience works on."
+          "why": "The article provides no comparative evidence about user activity or retention."
         },
         {
-          "s": "Whether an owned item works elsewhere depends on the other experience.",
+          "s": "Creating a digital outfit may have value even when no purchase takes place.",
           "a": "T",
-          "why": "The text says: \"depends on that experience and the item's compatibility\""
+          "why": "The article presents experimentation and personal creative choices as sources of value."
         },
         {
-          "s": "The text says an avatar that looks like you is more honest.",
+          "s": "The author considers a realistic representation of the player more authentic than an exaggerated fantasy character.",
           "a": "F",
-          "why": "The text says the opposite: \"Neither is more honest\""
+          "why": "Both approaches are presented as equally legitimate forms of play."
         }
-      ]
+      ],
+      "pre": [
+        {
+          "t": "announce",
+          "d": "make something noticeable or known to other people"
+        },
+        {
+          "t": "claims",
+          "d": "statements presented as true without necessarily providing proof"
+        },
+        {
+          "t": "independently",
+          "d": "without relying on the involvement of interested parties"
+        },
+        {
+          "t": "exaggerate",
+          "d": "make a particular feature appear more extreme"
+        },
+        {
+          "t": "browse",
+          "d": "explore available options without a specific commitment"
+        },
+        {
+          "t": "vanish",
+          "d": "disappear completely or cease to be available"
+        },
+        {
+          "t": "defender",
+          "d": "someone who supports or argues for a position"
+        },
+        {
+          "t": "advertisement",
+          "d": "material intended to promote a product or service"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Advanced adjective and noun collocations are useful for discussing identity and evaluating creative choices.",
+        "items": [
+          {
+            "s": "The student's design is synonymous ____ simplicity and originality.",
+            "a": "with"
+          },
+          {
+            "s": "The competition was conducive ____ creative experimentation.",
+            "a": "to"
+          },
+          {
+            "s": "The character's appearance is reminiscent ____ traditional comic book heroes.",
+            "a": "of"
+          },
+          {
+            "s": "Her artistic approach is rooted ____ Japanese animation.",
+            "a": "in"
+          },
+          {
+            "s": "The final appearance is contingent ____ the player's preferences.",
+            "a": "on"
+          }
+        ],
+        "extra": [
+          "against",
+          "under"
+        ]
+      }
     }
+  },
+  "speak": {
+    "title": "Three Versions of One Avatar",
+    "phrases": [
+      "We've created three versions of the same imaginary person.",
+      "We've kept this feature the same in all three designs.",
+      "The everyday version is meant to look ...",
+      "We've exaggerated this feature in the fantasy version.",
+      "For the team event, we've deliberately changed ...",
+      "We think these choices communicate different sides of the same character."
+    ]
   }
 }

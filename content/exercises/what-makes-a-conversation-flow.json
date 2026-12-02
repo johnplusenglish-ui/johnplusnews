@@ -5,324 +5,480 @@
       "gap": {
         "items": [
           {
-            "s": "Pink noise is a term used in ____ to describe a pattern.",
-            "a": "science"
+            "s": "There were several uncomfortable ____ when nobody knew what to say.",
+            "a": "silences"
           },
           {
-            "s": "The researchers used ____ to examine how topics changed over time.",
-            "a": "computers"
+            "s": "The coloured tiles form a repeating ____ across the classroom floor.",
+            "a": "pattern"
           },
           {
-            "s": "If both people keep repeating the same ideas, it may become ____.",
-            "a": "boring"
+            "s": "The salad contains a ____ of five different vegetables.",
+            "a": "mixture"
           },
           {
-            "s": "The scientists also looked at podcasts with two ____.",
+            "s": "The school podcast has two ____ who interview a different guest each week.",
             "a": "hosts"
           },
           {
-            "s": "Pick up on something the other person has ____.",
-            "a": "said"
+            "s": "The latest three ____ of the television series were released together.",
+            "a": "episodes"
+          },
+          {
+            "s": "Swimming is a useful ____ that takes time to develop.",
+            "a": "skill"
           }
         ],
         "extra": [
-          "jokes",
-          "weather"
+          "opinions",
+          "listeners"
         ]
       },
-      "match": [
-        {
-          "t": "topic",
-          "d": "a subject that people talk about"
-        },
-        {
-          "t": "pattern",
-          "d": "a regular way that something happens or is arranged"
-        },
-        {
-          "t": "confused",
-          "d": "not able to understand what is happening"
-        },
-        {
-          "t": "formula",
-          "d": "a fixed set of steps or numbers used to get a result"
-        }
-      ],
+      "match": [],
       "grammar": {
         "kind": "verb",
         "items": [
           {
-            "s": "Researchers ____ for a similar pattern in conversations.",
-            "cue": "look",
-            "a": "looked"
+            "s": "We ____ about our favourite films during lunch yesterday.",
+            "cue": "talk",
+            "a": "talked"
           },
           {
-            "s": "The study ____ that people enjoyed conversations more with a mixture of ideas.",
-            "cue": "find",
-            "a": "found"
+            "s": "My friend always ____ carefully when someone is speaking.",
+            "cue": "listen",
+            "a": "listens"
           },
           {
-            "s": "One person ____ a holiday where they watched a match.",
-            "cue": "mention",
-            "a": "mentions"
+            "s": "She ____ me a funny question at the end of the lesson.",
+            "cue": "ask",
+            "a": "asked"
           },
           {
-            "s": "If someone changes the subject every few seconds, the other person can ____ confused.",
-            "cue": "get",
-            "a": "get"
+            "s": "Last night, we ____ an interesting podcast together.",
+            "cue": "hear",
+            "a": "heard"
           },
           {
-            "s": "For nearly all of the podcasts, the pattern ____ stronger over the first 50 episodes.",
-            "cue": "become",
-            "a": "became"
+            "s": "I ____ what he meant until he explained it again.",
+            "cue": "not understand",
+            "a": "didn't understand|did not understand"
           }
         ]
       },
       "tfn": [
         {
-          "s": "The study was published on 6 November 2026.",
+          "s": "The researchers used computers to study conversations.",
           "a": "T",
-          "why": "The text says: \"In a study published on 6 November 2026\""
+          "why": "They used computers to examine how conversation topics changed."
         },
         {
-          "s": "The scientists say there is one perfect way to talk.",
+          "s": "The study suggests that people enjoy conversations where the subject never changes.",
           "a": "F",
-          "why": "The text says: \"It does not mean there is one perfect way to talk\""
+          "why": "People enjoyed a mixture of familiar and new ideas."
         },
         {
-          "s": "The podcast hosts in the study were famous.",
+          "s": "The researchers interviewed children under the age of twelve.",
           "a": "N",
-          "why": "The text does not say whether the podcast hosts were famous."
+          "why": "The ages of the people studied are not given."
         },
         {
-          "s": "Good conversations seem to find a middle point.",
+          "s": "The pattern became stronger in nearly all the podcasts examined.",
           "a": "T",
-          "why": "The text says: \"Good conversations seem to find a middle point\""
+          "why": "It became stronger over the first 50 episodes."
         },
         {
-          "s": "Changing the subject every few seconds helps people understand each other.",
+          "s": "The study provides a perfect formula for making friends.",
           "a": "F",
-          "why": "The text says: \"if someone suddenly changes the subject every few seconds, the other person can get confused\""
+          "why": "The article says friendship cannot be created simply by following a mathematical formula."
         }
-      ]
+      ],
+      "pre": [
+        {
+          "t": "in common",
+          "d": "shared by two or more different people"
+        },
+        {
+          "t": "get on well",
+          "d": "to have a good relationship with someone"
+        },
+        {
+          "t": "familiar",
+          "d": "already known or recognised through previous experience"
+        },
+        {
+          "t": "abroad",
+          "d": "in or to a different country"
+        },
+        {
+          "t": "repeating",
+          "d": "doing or saying the same thing again"
+        },
+        {
+          "t": "confused",
+          "d": "unable to understand something clearly"
+        },
+        {
+          "t": "small talk",
+          "d": "friendly conversation about simple everyday topics"
+        },
+        {
+          "t": "desperately",
+          "d": "with a very strong feeling of urgency"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Learn the prepositions that commonly follow words about speaking and listening.",
+        "items": [
+          {
+            "s": "Please listen ____ the instructions before starting.",
+            "a": "to"
+          },
+          {
+            "s": "We talked ____ our favourite video games.",
+            "a": "about"
+          },
+          {
+            "s": "Don't laugh ____ someone who makes a mistake.",
+            "a": "at"
+          },
+          {
+            "s": "Her little brother is afraid ____ speaking in public.",
+            "a": "of"
+          },
+          {
+            "s": "I agree ____ your suggestion completely.",
+            "a": "with"
+          }
+        ],
+        "extra": [
+          "under",
+          "during"
+        ]
+      }
     },
     "intermediate": {
       "gap": {
         "items": [
           {
-            "s": "The study looked at the ____ of ideas between two speakers.",
-            "a": "movement"
+            "s": "The unusual bird call closely ____ the sound of a telephone.",
+            "a": "resembles"
           },
           {
-            "s": "Researchers used computer methods to ____ more than 1,000 conversations between strangers.",
-            "a": "analyse"
+            "s": "Students were selected ____ using a computer program rather than according to ability.",
+            "a": "randomly"
           },
           {
-            "s": "Every new idea has a connection to the ____ one.",
-            "a": "previous"
+            "s": "The film's ending was so ____ that everyone guessed it halfway through.",
+            "a": "predictable"
           },
           {
-            "s": "A conversation can get ____ when the speakers agree on everything.",
-            "a": "stuck"
-          },
-          {
-            "s": "Enjoyable talk sits between being too predictable and too ____.",
+            "s": "The classroom became ____ when three different groups started shouting at once.",
             "a": "chaotic"
           },
           {
-            "s": "Start with something the other person has said and take it one ____ further.",
-            "a": "step"
+            "s": "Every member of the group should ____ at least one idea to the discussion.",
+            "a": "contribute"
+          },
+          {
+            "s": "The book explains scientific ideas without using complicated specialist ____.",
+            "a": "terminology"
           }
         ],
         "extra": [
-          "decade",
-          "border"
+          "hesitate",
+          "silent"
         ]
       },
-      "match": [
-        {
-          "t": "resembles",
-          "d": "is similar to"
-        },
-        {
-          "t": "predictable",
-          "d": "easy to guess before it happens"
-        },
-        {
-          "t": "chaotic",
-          "d": "completely disorganised"
-        },
-        {
-          "t": "curiosity",
-          "d": "a strong wish to learn about something"
-        }
-      ],
+      "match": [],
       "grammar": {
         "kind": "verb",
         "items": [
           {
-            "s": "The researchers ____ how closely one part of a discussion was related to another.",
-            "cue": "measure",
-            "a": "measured"
+            "s": "By the time the lesson ended, everyone ____ something to the discussion.",
+            "cue": "add",
+            "a": "had added"
           },
           {
-            "s": "One classmate mentions the music, which ____ to a conversation about favourite artists.",
-            "cue": "lead",
-            "a": "leads"
+            "s": "The two presenters ____ together since September.",
+            "cue": "work",
+            "a": "have been working|have worked"
           },
           {
-            "s": "That ____ the other classmate of a concert.",
-            "cue": "remind",
-            "a": "reminds"
+            "s": "If the speaker explained the idea more clearly, more people ____ it.",
+            "cue": "understand",
+            "a": "would understand"
           },
           {
-            "s": "Neither speaker ____ simply repeating what the other says.",
-            "cue": "be",
-            "a": "is"
+            "s": "The interviews ____ yet, so the results are not available.",
+            "cue": "not analyse",
+            "a": "haven't been analysed|have not been analysed"
           },
           {
-            "s": "In podcasts with two hosts, the pattern ____ stronger over the first 50 episodes.",
-            "cue": "become",
-            "a": "became"
+            "s": "While we ____ the film, someone mentioned the soundtrack.",
+            "cue": "discuss",
+            "a": "were discussing"
           }
         ]
       },
       "tfn": [
         {
-          "s": "The researchers analysed more than 1,000 conversations.",
+          "s": "The study analysed more than 1,000 conversations between people who did not know each other.",
           "a": "T",
-          "why": "The text says: \"analyse more than 1,000 conversations between strangers\""
+          "why": "The researchers examined over 1,000 conversations between strangers."
         },
         {
-          "s": "The study gives a guaranteed formula for friendship.",
+          "s": "The researchers suggest that sudden, unrelated changes of topic always improve conversations.",
           "a": "F",
-          "why": "The text says: \"the study does not provide a guaranteed formula for friendship\""
+          "why": "Constant changes can make it difficult for the other person to keep up."
         },
         {
-          "s": "The researchers recorded the conversations themselves.",
+          "s": "The podcast presenters received professional conversation training.",
           "a": "N",
-          "why": "The text does not say who recorded the conversations."
+          "why": "The text does not mention any formal training."
         },
         {
-          "s": "Pink noise has its name because it shares features with some signals.",
+          "s": "Pink noise involves mathematical features found in signals that change over different periods.",
           "a": "T",
-          "why": "The text says: \"it shares mathematical features with signals that combine short changes and longer trends\""
+          "why": "The article describes signals combining short changes and longer trends."
         },
         {
-          "s": "Memorising scientific terminology matters more than listening.",
+          "s": "The article recommends controlling a discussion by constantly introducing new topics.",
           "a": "F",
-          "why": "The text says: \"still matter far more than memorising scientific terminology\""
+          "why": "It recommends developing ideas together rather than controlling the discussion."
         }
-      ]
+      ],
+      "pre": [
+        {
+          "t": "structure",
+          "d": "the way different parts are organised together"
+        },
+        {
+          "t": "signals",
+          "d": "changing sounds or patterns that carry information"
+        },
+        {
+          "t": "familiar ground",
+          "d": "subjects or situations that someone already knows"
+        },
+        {
+          "t": "previous",
+          "d": "coming or happening before the current one"
+        },
+        {
+          "t": "keep up",
+          "d": "to follow something without falling behind"
+        },
+        {
+          "t": "middle ground",
+          "d": "a position between two different extremes"
+        },
+        {
+          "t": "genuine",
+          "d": "real and sincere rather than deliberately pretended"
+        },
+        {
+          "t": "curiosity",
+          "d": "a strong desire to discover or learn something"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Certain verbs require a particular preposition when describing participation in a conversation.",
+        "items": [
+          {
+            "s": "The discussion eventually shifted ____ environmental issues.",
+            "a": "to"
+          },
+          {
+            "s": "Everyone should participate ____ the group activity.",
+            "a": "in"
+          },
+          {
+            "s": "We need to concentrate ____ the speaker's main argument.",
+            "a": "on"
+          },
+          {
+            "s": "The students benefited ____ the opportunity to practise speaking.",
+            "a": "from"
+          },
+          {
+            "s": "The presenter dealt ____ the interruption calmly.",
+            "a": "with"
+          }
+        ],
+        "extra": [
+          "under",
+          "during"
+        ]
+      }
     },
     "advanced": {
       "gap": {
         "items": [
           {
-            "s": "Other exchanges feel painfully ____.",
+            "s": "The customer service dialogue sounded ____ because every response followed an identical script.",
             "a": "mechanical"
           },
           {
-            "s": "The researchers examined how closely the meanings of successive contributions were ____.",
-            "a": "related"
+            "s": "The film explores the ____ between individual freedom and social responsibility.",
+            "a": "interplay"
           },
           {
-            "s": "Pink noise is a phenomenon in which ____ occurs over several timescales.",
-            "a": "variation"
+            "s": "Three ____ generations of pupils have taken part in the annual competition.",
+            "a": "successive"
           },
           {
-            "s": "If speakers merely repeat one another's opinions, the exchange risks running out of ____.",
-            "a": "steam"
+            "s": "The novel contains a ____ contrast between its cheerful opening and tragic ending.",
+            "a": "dazzling"
           },
           {
-            "s": "What feels stimulating to one person may be ____ to another.",
+            "s": "The sheer volume of information made the first lecture rather ____ for beginners.",
             "a": "overwhelming"
           },
           {
-            "s": "A good chat is not a ____ delivered by one impressive speaker.",
-            "a": "performance"
+            "s": "The project requires advanced ____ methods to process millions of pieces of data.",
+            "a": "computational"
           }
         ],
         "extra": [
-          "tradition",
-          "rhythm"
+          "ritualistic",
+          "accidental"
         ]
       },
-      "match": [
-        {
-          "t": "semantic",
-          "d": "connected with meaning in language"
-        },
-        {
-          "t": "continuity",
-          "d": "the state of continuing without a break"
-        },
-        {
-          "t": "stimulating",
-          "d": "interesting and full of new ideas"
-        },
-        {
-          "t": "insight",
-          "d": "a clear understanding of something"
-        }
-      ],
+      "match": [],
       "grammar": {
         "kind": "word",
         "items": [
           {
-            "s": "The study linked the pattern with greater ____.",
-            "cue": "ENJOY",
-            "a": "enjoyment"
-          },
-          {
-            "s": "The pattern was associated with feelings of ____ between speakers.",
-            "cue": "CONNECT",
-            "a": "connection"
-          },
-          {
-            "s": "A satisfying exchange also depends on emotional ____.",
+            "s": "The strength of the friendship depends partly on the emotional ____ of both people.",
             "cue": "SENSITIVE",
             "a": "sensitivity"
           },
           {
-            "s": "Someone who introduces a ____ new subject at every opportunity may leave their partner struggling to keep up.",
-            "cue": "DAZZLE",
-            "a": "dazzling"
+            "s": "The speaker's ____ to consider alternative viewpoints impressed the audience.",
+            "cue": "WILLING",
+            "a": "willingness"
           },
           {
-            "s": "The statistical pattern offers insight, not a set of ____.",
-            "cue": "INSTRUCT",
-            "a": "instructions"
+            "s": "There was considerable ____ in how different groups approached the discussion.",
+            "cue": "VARY",
+            "a": "variation"
+          },
+          {
+            "s": "The team needs a greater degree of ____ before the new players can perform consistently.",
+            "cue": "STABLE",
+            "a": "stability"
+          },
+          {
+            "s": "The author maintains narrative ____ despite frequently changing the setting.",
+            "cue": "CONTINUE",
+            "a": "continuity"
           }
         ]
       },
       "tfn": [
         {
-          "s": "The study appeared in Science Advances.",
+          "s": "Two people can develop an enjoyable conversation without introducing completely unrelated subjects.",
           "a": "T",
-          "why": "The text says: \"Writing in Science Advances on 6 November\""
+          "why": "The article highlights the importance of introducing novelty through connected ideas."
         },
         {
-          "s": "The research establishes a universal recipe for making friends.",
+          "s": "The research establishes mathematical structure as the only factor determining conversational enjoyment.",
           "a": "F",
-          "why": "The text says: \"the research does not establish a universal recipe for making friends\""
+          "why": "It also recognises emotional sensitivity, context, culture and listening."
         },
         {
-          "s": "The conversations were recorded in a laboratory.",
+          "s": "The improvement observed in podcasts supports the possibility that conversational ability develops over time.",
+          "a": "T",
+          "why": "The pattern strengthened across successive episodes, suggesting a role for practice."
+        },
+        {
+          "s": "The pink noise pattern becomes more pronounced when speakers share the same cultural background.",
           "a": "N",
-          "why": "The text does not say where the conversations were recorded."
+          "why": "The article does not compare conversations according to cultural background."
         },
         {
-          "s": "Stronger evidence of the pattern was linked with greater enjoyment.",
-          "a": "T",
-          "why": "The text says: \"Stronger evidence of this pattern was associated with greater enjoyment and feelings of connection between speakers\""
-        },
-        {
-          "s": "The text says people should play a particular sound while talking.",
+          "s": "According to the article, the most effective conversational strategy is to impress the listener with increasingly original topics.",
           "a": "F",
-          "why": "The text says: \"Pink noise does not mean that people should play a particular sound while talking\""
+          "why": "It presents conversation as a collaborative process rather than an individual performance."
         }
-      ]
+      ],
+      "pre": [
+        {
+          "t": "semantic similarity",
+          "d": "the extent to which different expressions share meaning"
+        },
+        {
+          "t": "dialogue",
+          "d": "a spoken exchange between two or more people"
+        },
+        {
+          "t": "timescales",
+          "d": "periods over which processes develop or change"
+        },
+        {
+          "t": "rooted in",
+          "d": "firmly based on or connected to something"
+        },
+        {
+          "t": "running out of steam",
+          "d": "gradually losing energy, enthusiasm or momentum"
+        },
+        {
+          "t": "conversely",
+          "d": "introducing a contrasting or opposite situation"
+        },
+        {
+          "t": "metaphor",
+          "d": "a comparison that describes one thing as another"
+        },
+        {
+          "t": "stimulating",
+          "d": "encouraging interest, thought or an enthusiastic response"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Precise adjective and noun combinations help express subtle relationships between ideas.",
+        "items": [
+          {
+            "s": "The interview was devoid ____ any spontaneous interaction.",
+            "a": "of"
+          },
+          {
+            "s": "An effective discussion is conducive ____ the exchange of ideas.",
+            "a": "to"
+          },
+          {
+            "s": "The debate was fraught ____ misunderstandings.",
+            "a": "with"
+          },
+          {
+            "s": "The interpretation stems ____ a misunderstanding of the original research.",
+            "a": "from"
+          },
+          {
+            "s": "Both speakers are adept ____ developing each other's ideas.",
+            "a": "at"
+          }
+        ],
+        "extra": [
+          "under",
+          "during"
+        ]
+      }
     }
+  },
+  "speak": {
+    "title": "Keep the Chat Flowing",
+    "phrases": [
+      "That's interesting. It reminds me of ...",
+      "Speaking of that, have you ever heard of ...?",
+      "I'd like to pick up on something you've just said.",
+      "That's actually quite similar to ...",
+      "I hadn't thought of it like that before.",
+      "I think our conversation flowed better when we ..."
+    ]
   }
 }

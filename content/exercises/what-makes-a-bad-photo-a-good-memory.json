@@ -5,321 +5,480 @@
       "gap": {
         "items": [
           {
-            "s": "In the second photo, the picture is a little ____.",
-            "a": "blurry"
-          },
-          {
-            "s": "Someone's hand is in front of the ____.",
-            "a": "lens"
-          },
-          {
-            "s": "Rackham nearly forgot to charge the ____.",
+            "s": "The camera stopped working because its ____ was empty.",
             "a": "battery"
           },
           {
-            "s": "Redman also likes the ____ of seeing the photos later.",
-            "a": "surprise"
+            "s": "Be careful not to touch the camera's ____ with your fingers.",
+            "a": "lens"
           },
           {
-            "s": "People said they hadn't ____ one for years.",
-            "a": "seen"
+            "s": "We turned off the camera's ____ because we were inside a museum.",
+            "a": "flash"
+          },
+          {
+            "s": "My brother listens to music through his ____ on the bus.",
+            "a": "headphones"
+          },
+          {
+            "s": "Checking the weather every morning has become a ____ for our walking group.",
+            "a": "habit"
+          },
+          {
+            "s": "The unexpected visit from our former teacher was a lovely ____.",
+            "a": "surprise"
           }
         ],
         "extra": [
-          "laughing",
-          "music"
+          "tripod",
+          "speakers"
         ]
       },
-      "match": [
-        {
-          "t": "habit",
-          "d": "something you do regularly, often without thinking"
-        },
-        {
-          "t": "lens",
-          "d": "the glass part of a camera that light goes through"
-        },
-        {
-          "t": "grainy",
-          "d": "looking rough, as if made of tiny dots"
-        },
-        {
-          "t": "surprise",
-          "d": "something you did not expect"
-        }
-      ],
+      "match": [],
       "grammar": {
         "kind": "verb",
         "items": [
           {
-            "s": "Rackham ____ a digital camera to a DJ set.",
+            "s": "Yesterday, my sister ____ some photographs of the school concert.",
             "cue": "take",
             "a": "took"
           },
           {
-            "s": "It was the camera she last ____ 15 years ago.",
-            "cue": "use",
-            "a": "used"
+            "s": "I ____ my camera at home last Saturday.",
+            "cue": "leave",
+            "a": "left"
           },
           {
-            "s": "These days, some people ____ back to digital cameras and wired headphones.",
-            "cue": "go",
-            "a": "are going|go"
+            "s": "My friend usually ____ her favourite pictures in an album.",
+            "cue": "keep",
+            "a": "keeps"
           },
           {
-            "s": "A perfect picture can ____ how a party looked.",
-            "cue": "show",
-            "a": "show"
+            "s": "Look! Everyone ____ at the camera.",
+            "cue": "smile",
+            "a": "is smiling"
           },
           {
-            "s": "Her friend is laughing so hard that her eyes ____ closed.",
-            "cue": "be",
-            "a": "are"
+            "s": "We ____ our old family photographs in a cupboard yesterday.",
+            "cue": "find",
+            "a": "found"
           }
         ]
       },
       "tfn": [
         {
-          "s": "The reporter took an old digital camera to a DJ set with a friend.",
+          "s": "Rackham took a camera she had used on a family holiday years earlier.",
           "a": "T",
-          "why": "The text says: \"She took a digital camera to a DJ set with her best friend.\""
+          "why": "She had last used it 15 years before."
         },
         {
-          "s": "The camera was new.",
+          "s": "Lily Redman prefers the appearance of photographs taken with her phone.",
           "a": "F",
-          "why": "The text says the opposite: \"It was the camera she last used 15 years ago, on a family holiday.\""
+          "why": "She likes the look of photographs from her digital camera."
         },
         {
-          "s": "Lily Redman is 26 years old.",
+          "s": "Redman waits until she uses a computer to see her photographs.",
           "a": "T",
-          "why": "The text says: \"Lily Redman, a 26-year-old content creator from South Wales\""
+          "why": "She checks the photographs after putting her memory card into a computer."
         },
         {
-          "s": "The article proves that most young people prefer old cameras.",
-          "a": "F",
-          "why": "The text says the opposite: \"so it doesn't prove that most young people prefer old cameras\""
-        },
-        {
-          "s": "Rackham sold her digital camera after the DJ set.",
+          "s": "Rackham took more than fifty photographs during the evening.",
           "a": "N",
-          "why": "Not stated. This version does not give this information."
+          "why": "The number of photographs she took is not mentioned."
+        },
+        {
+          "s": "The article proves that most young people prefer older cameras.",
+          "a": "F",
+          "why": "It is based on a few people's experiences and cannot prove that."
         }
-      ]
+      ],
+      "pre": [
+        {
+          "t": "blurry",
+          "d": "not clear enough to see the details"
+        },
+        {
+          "t": "digital camera",
+          "d": "a device that saves photographs as electronic files"
+        },
+        {
+          "t": "reporter",
+          "d": "someone whose job is to report news"
+        },
+        {
+          "t": "wired",
+          "d": "connected to a device using a cable"
+        },
+        {
+          "t": "content creator",
+          "d": "someone who makes videos or posts for an audience"
+        },
+        {
+          "t": "grainy",
+          "d": "having a rough appearance with many tiny dots"
+        },
+        {
+          "t": "sharp",
+          "d": "showing the details of an image very clearly"
+        },
+        {
+          "t": "memory card",
+          "d": "a small device used to store electronic files"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Learn the prepositions that commonly follow words about pictures, feelings and preferences.",
+        "items": [
+          {
+            "s": "Everyone smiled ____ the camera.",
+            "a": "at"
+          },
+          {
+            "s": "I'm interested ____ learning more about photography.",
+            "a": "in"
+          },
+          {
+            "s": "This picture reminds me ____ our school trip.",
+            "a": "of"
+          },
+          {
+            "s": "The camera belongs ____ my older brother.",
+            "a": "to"
+          },
+          {
+            "s": "We bought a new case ____ the camera.",
+            "a": "for"
+          }
+        ],
+        "extra": [
+          "during",
+          "beneath"
+        ]
+      }
     },
     "intermediate": {
       "gap": {
         "items": [
           {
-            "s": "In the first photo, everyone is ____ and the light is flattering.",
-            "a": "posing"
+            "s": "The novel challenges our ____ of what makes a person successful.",
+            "a": "perception"
           },
           {
-            "s": "Redman says a digital camera captures a quality her phone can't ____.",
-            "a": "replicate"
-          },
-          {
-            "s": "She believes phone photos have ____ our perception of time.",
-            "a": "warped"
-          },
-          {
-            "s": "Endless options can cause decision ____.",
+            "s": "The number of choices left the group suffering from decision ____.",
             "a": "paralysis"
           },
           {
-            "s": "People want to be in ____ of their own experiences.",
-            "a": "control"
+            "s": "Adjust the camera's ____ before taking photographs in the dark.",
+            "a": "settings"
+          },
+          {
+            "s": "The students conducted an ____ to compare different types of lighting.",
+            "a": "experiment"
+          },
+          {
+            "s": "The unexpected ending added an ____ of surprise to the performance.",
+            "a": "element"
+          },
+          {
+            "s": "The photographer changed the ____ of the camera to include the whole building.",
+            "a": "angle"
           }
         ],
         "extra": [
-          "surprise",
-          "settings"
+          "portraits",
+          "batteries"
         ]
       },
-      "match": [
-        {
-          "t": "flattering",
-          "d": "making someone or something look attractive"
-        },
-        {
-          "t": "replicate",
-          "d": "to copy something exactly"
-        },
-        {
-          "t": "decision paralysis",
-          "d": "being unable to choose because there are too many options"
-        },
-        {
-          "t": "grit",
-          "d": "a rough, real quality that is not polished"
-        }
-      ],
+      "match": [],
       "grammar": {
         "kind": "verb",
         "items": [
           {
-            "s": "In August 2026, Annabel Rackham ____ a digital camera to a DJ set as an experiment.",
+            "s": "By the time the exhibition opened, the students ____ their best photographs.",
+            "cue": "select",
+            "a": "had selected"
+          },
+          {
+            "s": "Since Christmas, our photography club ____ two exhibitions.",
+            "cue": "organise",
+            "a": "has organised"
+          },
+          {
+            "s": "While my friend ____ the group, someone walked in front of the camera.",
+            "cue": "photograph",
+            "a": "was photographing"
+          },
+          {
+            "s": "These pictures ____ during last year's school trip.",
             "cue": "take",
-            "a": "took"
+            "a": "were taken"
           },
           {
-            "s": "She nearly ____ at the first hurdle by leaving the battery at home.",
-            "cue": "fall",
-            "a": "fell"
-          },
-          {
-            "s": "One man said he hadn't ____ one in years.",
-            "cue": "see",
-            "a": "seen"
-          },
-          {
-            "s": "In her view, phone flash ____ grainy and too high definition.",
-            "cue": "look",
-            "a": "looks"
-          },
-          {
-            "s": "He ____ that simpler technology appeals to many people.",
-            "cue": "argue",
-            "a": "argues|argued"
+            "s": "If the room were brighter, we ____ without using the flash.",
+            "cue": "manage",
+            "a": "could manage|would manage"
           }
         ]
       },
       "tfn": [
         {
-          "s": "Rackham had not used the camera for about 15 years before the DJ set.",
+          "s": "Rackham almost forgot a piece of equipment that her camera needed.",
           "a": "T",
-          "why": "The text says: \"It was the camera she last used 15 years ago on a family holiday\""
+          "why": "She nearly left the battery charging at home."
         },
         {
-          "s": "Redman says phone flash looks soft and flattering.",
-          "a": "F",
-          "why": "The text says the opposite: \"phone flash looks grainy and too high definition\""
-        },
-        {
-          "s": "Redman's idea about time is described as her opinion, not a proven fact.",
+          "s": "Redman believes modern photographs can affect how people experience the passage of time.",
           "a": "T",
-          "why": "The text says: \"That's her opinion, not a proven fact\""
+          "why": "She argues that phone photographs have warped our perception of time."
         },
         {
-          "s": "The article says old technology makes people happier.",
+          "s": "Redman's theory about time has been scientifically proven in the article.",
           "a": "F",
-          "why": "The text says the opposite: \"the piece doesn't claim that old technology makes people happier\""
+          "why": "The article presents her claim as an opinion rather than a proven fact."
         },
         {
-          "s": "The article says digital cameras are cheaper than phones.",
+          "s": "Przybylski regularly uses an older digital camera himself.",
           "a": "N",
-          "why": "Not stated. This version does not give this information."
+          "why": "His personal photography habits are not discussed."
+        },
+        {
+          "s": "Przybylski argues that having more choices always makes experiences easier to enjoy.",
+          "a": "F",
+          "why": "He suggests that endless options can cause decision paralysis."
         }
-      ]
+      ],
+      "pre": [
+        {
+          "t": "posing",
+          "d": "holding a particular position for a photograph"
+        },
+        {
+          "t": "flattering",
+          "d": "making someone appear more attractive than usual"
+        },
+        {
+          "t": "fell at the first hurdle",
+          "d": "experienced a problem at the very beginning"
+        },
+        {
+          "t": "going back to basics",
+          "d": "returning to simpler ways of doing things"
+        },
+        {
+          "t": "replicate",
+          "d": "produce an exact or very similar copy"
+        },
+        {
+          "t": "grit",
+          "d": "a rough quality that feels authentic or realistic"
+        },
+        {
+          "t": "warped",
+          "d": "changed something in an unnatural or misleading way"
+        },
+        {
+          "t": "appeals",
+          "d": "seems attractive or interesting to someone"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "When comparing experiences and preferences, pay attention to the prepositions that link your ideas.",
+        "items": [
+          {
+            "s": "Some photographers prefer natural light ____ artificial lighting.",
+            "a": "to"
+          },
+          {
+            "s": "The exhibition focuses ____ everyday moments rather than special occasions.",
+            "a": "on"
+          },
+          {
+            "s": "Her classmates were impressed ____ the quality of her photographs.",
+            "a": "by|with"
+          },
+          {
+            "s": "The older camera differs considerably ____ the newer version.",
+            "a": "from"
+          },
+          {
+            "s": "Several students complained ____ the poor lighting in the hall.",
+            "a": "about"
+          }
+        ],
+        "extra": [
+          "beneath",
+          "throughout"
+        ]
+      }
     },
     "advanced": {
       "gap": {
         "items": [
           {
-            "s": "Redman makes a ____ claim that many people would argue with.",
-            "a": "provocative"
-          },
-          {
-            "s": "It raises a real question about what a photograph is supposed to ____.",
-            "a": "preserve"
-          },
-          {
-            "s": "A few interviews can't ____ what any generation prefers.",
-            "a": "establish"
-          },
-          {
-            "s": "What the piece does offer is a useful ____.",
+            "s": "The novel offers a fascinating ____ between appearance and reality.",
             "a": "distinction"
           },
           {
-            "s": "Endless choice can produce decision ____.",
+            "s": "His lifelong ____ for wildlife photography began during a school trip.",
+            "a": "fondness"
+          },
+          {
+            "s": "The documentary challenges the public's ____ of everyday life in the city.",
+            "a": "perception"
+          },
+          {
+            "s": "The conclusion was based on a single personal ____ rather than extensive research.",
+            "a": "observation"
+          },
+          {
+            "s": "Only a ____ of the original photographs survived the flood.",
+            "a": "handful"
+          },
+          {
+            "s": "Too many competing options can lead to ____ when a quick decision is required.",
             "a": "paralysis"
           }
         ],
         "extra": [
-          "settings",
-          "grit"
+          "archives",
+          "portraits"
         ]
       },
-      "match": [
-        {
-          "t": "public image",
-          "d": "the way you want other people to see you"
-        },
-        {
-          "t": "feature",
-          "d": "a long article about a subject, not a news report"
-        },
-        {
-          "t": "perception",
-          "d": "the way you notice and understand something"
-        },
-        {
-          "t": "grainy",
-          "d": "looking rough, as if made of tiny dots"
-        }
-      ],
+      "match": [],
       "grammar": {
         "kind": "word",
         "items": [
           {
-            "s": "She says phone photos have warped our ____ of time.",
-            "cue": "PERCEIVE",
-            "a": "perception"
+            "s": "The exhibition explores the ____ of childhood memories.",
+            "cue": "PRESERVE",
+            "a": "preservation"
           },
           {
-            "s": "He argues that ____ for simpler devices reflects a deep wish to be in control.",
-            "cue": "FOND",
-            "a": "fondness"
+            "s": "The photographer deliberately avoided excessive editing to maintain the image's ____.",
+            "cue": "AUTHENTIC",
+            "a": "authenticity"
           },
           {
-            "s": "That is a personal observation, not a finding, and it could have several ____.",
-            "cue": "EXPLAIN",
-            "a": "explanations"
+            "s": "The teacher questioned the ____ of drawing conclusions from such a small sample.",
+            "cue": "VALID",
+            "a": "validity"
           },
           {
-            "s": "It does not claim that older devices bring more ____.",
-            "cue": "HAPPY",
-            "a": "happiness"
+            "s": "The film presents a highly ____ account of an ordinary school day.",
+            "cue": "PROVOKE",
+            "a": "provocative"
           },
           {
-            "s": "A few interviews can't prove what a generation's ____ are.",
-            "cue": "PREFER",
-            "a": "preferences"
+            "s": "The camera's ____ is one of its most attractive features.",
+            "cue": "SIMPLE",
+            "a": "simplicity"
           }
         ]
       },
       "tfn": [
         {
-          "s": "Rackham's piece is a feature article, not a piece of research.",
+          "s": "Redman's enjoyment of delayed access to her photographs depends partly on her chosen routine rather than an unavoidable technological restriction.",
           "a": "T",
-          "why": "The text says: \"It is a feature, not a study\""
+          "why": "The article explains that waiting is her personal habit, not a requirement of digital photography."
         },
         {
-          "s": "Rackham used a camera she bought for the experiment.",
+          "s": "The article provides sufficient evidence to conclude that an entire generation is rejecting smartphones.",
           "a": "F",
-          "why": "The text says the opposite: \"a camera she had last used 15 years earlier\""
+          "why": "A handful of interviews cannot establish generational preferences or widespread smartphone abandonment."
         },
         {
-          "s": "Redman's idea about time is described as a personal observation.",
+          "s": "A photograph's emotional significance may be independent of its technical quality.",
           "a": "T",
-          "why": "The text says: \"That is a personal observation, not a finding\""
+          "why": "The article distinguishes technically attractive public images from meaningful private memories."
         },
         {
-          "s": "The piece claims that smartphones are being abandoned.",
-          "a": "F",
-          "why": "The text says the opposite: \"the piece does not claim that older devices make anyone happier or that smartphones are being abandoned\""
-        },
-        {
-          "s": "Redman has been taking photos since she was a child.",
+          "s": "Most people interviewed for the feature had deliberately reduced their daily screen time before returning to older devices.",
           "a": "N",
-          "why": "Not stated. This version does not give this information."
+          "why": "Their previous screen habits and any deliberate reductions are not established."
         },
         {
-          "s": "Przybylski says endless choice can lead to decision paralysis.",
-          "a": "T",
-          "why": "The text says: \"Endless choice can produce decision paralysis, he says\""
+          "s": "Przybylski's explanation assumes that people benefit from having the greatest possible number of options available.",
+          "a": "F",
+          "why": "He suggests that excessive choice can undermine people's sense of control."
         }
-      ]
+      ],
+      "pre": [
+        {
+          "t": "posed",
+          "d": "deliberately arranged for the camera rather than spontaneous"
+        },
+        {
+          "t": "wider mood",
+          "d": "a feeling or attitude shared by many people"
+        },
+        {
+          "t": "feature",
+          "d": "an article exploring a subject in some detail"
+        },
+        {
+          "t": "replicate",
+          "d": "reproduce something with the same qualities or characteristics"
+        },
+        {
+          "t": "grit",
+          "d": "a rough quality suggesting realism or authenticity"
+        },
+        {
+          "t": "warped",
+          "d": "altered something so that it becomes distorted"
+        },
+        {
+          "t": "whereas",
+          "d": "used to contrast two different facts or situations"
+        },
+        {
+          "t": "abandoned",
+          "d": "given up completely or stopped using"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Advanced expressions for interpreting images and experiences often contain fixed prepositional patterns.",
+        "items": [
+          {
+            "s": "The photographs are evocative ____ a particular period in the school's history.",
+            "a": "of"
+          },
+          {
+            "s": "The emotional effect of the image is attributable ____ its unexpected details.",
+            "a": "to"
+          },
+          {
+            "s": "The photographer dispensed ____ unnecessary editing tools.",
+            "a": "with"
+          },
+          {
+            "s": "The artistic value of the image cannot be separated ____ its context.",
+            "a": "from"
+          },
+          {
+            "s": "Her preference is predicated ____ the idea that imperfections can add character.",
+            "a": "on"
+          }
+        ],
+        "extra": [
+          "beneath",
+          "throughout"
+        ]
+      }
     }
+  },
+  "speak": {
+    "title": "One Trip, Two Photos",
+    "phrases": [
+      "I'd choose Photo B for the memory album.",
+      "It captures the atmosphere better, even though it's blurry.",
+      "Photo A would probably work better on a poster.",
+      "We're looking for something that makes the trip appealing.",
+      "That doesn't necessarily make it the better memory.",
+      "We've chosen different pictures because they serve different purposes."
+    ]
   }
 }

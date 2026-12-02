@@ -1,4 +1,5 @@
 title: Pickleball Instead of Parties? How Teen Celebrations Are Changing
+short-title: A New Kind of Celebration
 date: 2026-11-21
 summary: Schoolies, Australia's end-of-school celebration, is adding pickleball, line dancing and a Ferris wheel as fewer school leavers register. What does one event really tell us about teenage tastes?
 tags: Lifestyle, Australia
@@ -12,6 +13,7 @@ source-2-date: 30 October 2026
 image: images/pickleball-instead-of-parties-how-teen-celebrations-are-changing-4d3dfc.jpg
 image-alt: A young woman in a white visor and coral top lunges at the net on a seafront pickleball court, swinging an orange paddle at a yellow ball with the sea behind.
 image-credit-label: AI illustration
+layout: lesson
 ---
 === Core ===
 

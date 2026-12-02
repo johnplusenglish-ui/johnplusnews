@@ -5,316 +5,480 @@
       "gap": {
         "items": [
           {
-            "s": "A ____ is an idea that tries to explain something.",
-            "a": "theory"
+            "s": "The detective looked for a ____ that would help her solve the mystery.",
+            "a": "clue"
           },
           {
-            "s": "Fans looked for ____ in the show.",
-            "a": "clues"
+            "s": "Scientists need strong ____ before they can prove an idea is true.",
+            "a": "evidence"
           },
           {
-            "s": "According to Netflix, all the episodes were already ____.",
-            "a": "available"
+            "s": "The first ____ of the new series is forty minutes long.",
+            "a": "episode"
           },
           {
-            "s": "Many fans made jokes about the ____ on social media.",
+            "s": "He couldn't hide his ____ when the school trip was cancelled.",
             "a": "disappointment"
           },
           {
-            "s": "Netflix had not ____ any extra episode.",
-            "a": "announced"
+            "s": "My ____ is that the two characters are secretly working together.",
+            "a": "theory"
+          },
+          {
+            "s": "The actors wore colourful ____ for the historical play.",
+            "a": "costumes"
           }
         ],
         "extra": [
-          "rumours",
-          "season"
+          "reviews",
+          "rehearsal"
         ]
       },
-      "match": [
-        {
-          "t": "creators",
-          "d": "the people who make something new, such as a TV show"
-        },
-        {
-          "t": "certain",
-          "d": "completely sure that something is true"
-        },
-        {
-          "t": "evidence",
-          "d": "facts that show whether something is true"
-        },
-        {
-          "t": "hidden",
-          "d": "kept secret, or not easy to see"
-        }
-      ],
+      "match": [],
       "grammar": {
         "kind": "verb",
         "items": [
           {
-            "s": "The last episode ____ out on New Year's Eve 2025.",
-            "cue": "come",
-            "a": "came"
+            "s": "Last night, we ____ the final episode together.",
+            "cue": "watch",
+            "a": "watched"
           },
           {
-            "s": "They ____ that one more secret episode would appear a week later.",
-            "cue": "think",
-            "a": "thought"
+            "s": "My friend ____ me a message about the series yesterday.",
+            "cue": "send",
+            "a": "sent"
           },
           {
-            "s": "The Duffer brothers ____ that there was hardly any film that they had not already used.",
-            "cue": "say",
-            "a": "said"
+            "s": "The film ____ at eight o'clock last Saturday.",
+            "cue": "begin",
+            "a": "began"
           },
           {
-            "s": "No new episode ____ on 7 January.",
-            "cue": "appear",
-            "a": "appeared"
+            "s": "I ____ an interesting detail when I watched the film again yesterday.",
+            "cue": "notice",
+            "a": "noticed"
           },
           {
-            "s": "Then people repeat it, and some words ____.",
-            "cue": "change",
-            "a": "change"
+            "s": "Yesterday, our teacher ____ us how the story ended.",
+            "cue": "tell",
+            "a": "told"
           }
         ]
       },
       "tfn": [
         {
-          "s": "Fans expected a secret episode on 7 January 2026.",
+          "s": "The final episode came out on New Year's Eve 2025.",
           "a": "T",
-          "why": "The text says: \"one more secret episode would appear a week later, on 7 January 2026\""
+          "why": "The text gives New Year's Eve 2025 as the release date."
         },
         {
-          "s": "A new episode came out on 7 January.",
+          "s": "Netflix officially announced a secret episode for 7 January.",
           "a": "F",
-          "why": "The text says the opposite: \"no new episode appeared\""
+          "why": "Netflix had not announced an extra episode."
         },
         {
-          "s": "The idea began in a chat group in Spain.",
+          "s": "Some fans thought that details in the costumes contained hidden messages.",
+          "a": "T",
+          "why": "Fans used costume details as clues for their theory."
+        },
+        {
+          "s": "The Duffer brothers watched the final episode together at home.",
           "a": "N",
-          "why": "Not stated. The text does not say where the theory started."
+          "why": "The text does not say where or with whom they watched it."
         },
         {
-          "s": "Netflix told fans that every episode was already out.",
-          "a": "T",
-          "why": "The text says: \"Netflix said that all the episodes were already available.\""
-        },
-        {
-          "s": "The creators claimed they had hours of unused film.",
+          "s": "Repeating a theory automatically gives people more evidence that it is true.",
           "a": "F",
-          "why": "The text says the opposite: \"there was hardly any film that they had not already used\""
+          "why": "The article explains that the evidence stays the same."
         }
-      ]
+      ],
+      "pre": [
+        {
+          "t": "series",
+          "d": "a programme made up of several connected parts"
+        },
+        {
+          "t": "season",
+          "d": "a group of episodes released as one set"
+        },
+        {
+          "t": "announced",
+          "d": "made information publicly known"
+        },
+        {
+          "t": "details",
+          "d": "small individual parts of something"
+        },
+        {
+          "t": "set",
+          "d": "the place where a scene is filmed"
+        },
+        {
+          "t": "hidden",
+          "d": "kept out of sight or difficult to notice"
+        },
+        {
+          "t": "creators",
+          "d": "people who originally make or develop something"
+        },
+        {
+          "t": "available",
+          "d": "ready for people to use or access"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Common verbs often need a preposition before the next noun.",
+        "items": [
+          {
+            "s": "The fans were waiting ____ a new episode.",
+            "a": "for"
+          },
+          {
+            "s": "I don't believe ____ ghosts.",
+            "a": "in"
+          },
+          {
+            "s": "The two friends talked ____ their favourite characters.",
+            "a": "about"
+          },
+          {
+            "s": "The message came directly ____ the show's creators.",
+            "a": "from"
+          },
+          {
+            "s": "We listened ____ a podcast about the series.",
+            "a": "to"
+          }
+        ],
+        "extra": [
+          "beneath",
+          "along"
+        ]
+      }
     },
     "intermediate": {
       "gap": {
         "items": [
           {
-            "s": "Some fans believed the finale was not the real ____.",
-            "a": "ending"
-          },
-          {
-            "s": "Fans pointed to hidden messages in objects on the ____.",
-            "a": "set"
-          },
-          {
-            "s": "The Duffer brothers said there was hardly any ____ that had not been used.",
-            "a": "footage"
-          },
-          {
-            "s": "About 390,000 people signed a ____ asking Netflix for the unseen clips.",
+            "s": "The students organised a ____ asking the school to open a chess club.",
             "a": "petition"
           },
           {
-            "s": "Each time a message is passed on, the ____ tends to disappear.",
+            "s": "The documentary includes original ____ recorded during the expedition.",
+            "a": "footage"
+          },
+          {
+            "s": "There is still considerable ____ about whether the outdoor concert will take place.",
             "a": "uncertainty"
+          },
+          {
+            "s": "The spectacular ____ brought the entire television series to an end.",
+            "a": "finale"
+          },
+          {
+            "s": "The science club collected solid ____ to support its findings.",
+            "a": "evidence"
+          },
+          {
+            "s": "The exact ____ of the instruction matters because a single word can change its meaning.",
+            "a": "wording"
           }
         ],
         "extra": [
-          "budget",
-          "poster"
+          "dialogue",
+          "publicity"
         ]
       },
-      "match": [
-        {
-          "t": "theory",
-          "d": "an idea that tries to explain something but has not been proved"
-        },
-        {
-          "t": "rumour",
-          "d": "a story that people pass on without proof"
-        },
-        {
-          "t": "suspect",
-          "d": "to think something is probably true without proof"
-        },
-        {
-          "t": "confirmed",
-          "d": "shown to be definitely true"
-        }
-      ],
+      "match": [],
       "grammar": {
         "kind": "verb",
         "items": [
           {
-            "s": "The last episode of the final season was ____ on New Year's Eve 2025.",
+            "s": "By the time I checked the message, my friends ____ it with the whole class.",
+            "cue": "share",
+            "a": "had shared"
+          },
+          {
+            "s": "At ten last night, thousands of viewers ____ for news of their favourite show.",
+            "cue": "wait",
+            "a": "were waiting"
+          },
+          {
+            "s": "The official trailer ____ by the studio tomorrow morning.",
             "cue": "release",
-            "a": "released"
+            "a": "will be released"
           },
           {
-            "s": "Fans pointed to details in costumes, and they ____ that these were clues.",
-            "cue": "argue",
-            "a": "argued"
+            "s": "If I saw an unexpected announcement, I ____ its source first.",
+            "cue": "check",
+            "a": "would check"
           },
           {
-            "s": "But on 7 January, no extra episode ____.",
-            "cue": "appear",
-            "a": "appeared"
-          },
-          {
-            "s": "One report said Netflix crashed because so many people were ____ for the episode.",
-            "cue": "look",
-            "a": "looking"
-          },
-          {
-            "s": "\"The creators announced\" is the only kind that ____ from the people who actually decide.",
-            "cue": "come",
-            "a": "comes"
+            "s": "The actors ____ the final scene last Tuesday.",
+            "cue": "film",
+            "a": "filmed"
           }
         ]
       },
       "tfn": [
         {
-          "s": "Fans expected the extra episode a week after the finale.",
+          "s": "The proposed release date for the secret episode was one week after the finale.",
           "a": "T",
-          "why": "The text says: \"one more episode would appear on Wednesday 7 January 2026, a week after the finale\""
+          "why": "Fans expected an episode on 7 January, following the New Year's Eve finale."
         },
         {
-          "s": "The report that Netflix crashed was confirmed.",
+          "s": "Approximately 390,000 people signed a petition requesting unseen material.",
+          "a": "T",
+          "why": "The article gives this approximate number of petition signatures."
+        },
+        {
+          "s": "It was confirmed that Netflix crashed because of the people searching for the episode.",
           "a": "F",
-          "why": "The text says the opposite: \"but this was not confirmed\""
+          "why": "The report about the crash was not confirmed."
         },
         {
-          "s": "The Duffer brothers read the fan theory online.",
+          "s": "The petition was originally created by a university student.",
           "a": "N",
-          "why": "Not stated. The text does not say whether the Duffer brothers read the fan theory."
+          "why": "The text does not identify the person who started the petition."
         },
         {
-          "s": "Many people made jokes about the disappointment.",
-          "a": "T",
-          "why": "The text says: \"there were many jokes about the disappointment\""
-        },
-        {
-          "s": "Viewers asked Netflix to destroy the unseen clips.",
+          "s": "The writer recommends that fans completely stop developing theories.",
           "a": "F",
-          "why": "The text says the opposite: \"asking for unseen clips to be released\""
+          "why": "The writer encourages fans to enjoy theories while remaining careful about claims."
         }
-      ]
+      ],
+      "pre": [
+        {
+          "t": "released",
+          "d": "made publicly available for the first time"
+        },
+        {
+          "t": "harmless",
+          "d": "unlikely to cause damage or hurt anyone"
+        },
+        {
+          "t": "confirmed",
+          "d": "established as definitely true or correct"
+        },
+        {
+          "t": "unseen",
+          "d": "not previously watched or looked at"
+        },
+        {
+          "t": "disappointment",
+          "d": "sadness when expectations are not met"
+        },
+        {
+          "t": "rumour",
+          "d": "information being shared without proof of its truth"
+        },
+        {
+          "t": "suspect",
+          "d": "think something is probably true without being certain"
+        },
+        {
+          "t": "spoiling",
+          "d": "reducing the pleasure someone gets from something"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Learn noun and adjective combinations used when discussing claims and evidence.",
+        "items": [
+          {
+            "s": "The article makes a distinction ____ fact and opinion.",
+            "a": "between"
+          },
+          {
+            "s": "The conclusion is based ____ reliable information.",
+            "a": "on"
+          },
+          {
+            "s": "The students are sceptical ____ the claim.",
+            "a": "of"
+          },
+          {
+            "s": "The message is identical ____ the original announcement.",
+            "a": "to"
+          },
+          {
+            "s": "Everyone remained interested ____ the mystery.",
+            "a": "in"
+          }
+        ],
+        "extra": [
+          "beneath",
+          "throughout"
+        ]
+      }
     },
     "advanced": {
       "gap": {
         "items": [
           {
-            "s": "Most of the people involved were not trying to ____ anyone.",
-            "a": "mislead"
+            "s": "The unexpected ending prompted considerable ____ about a possible sequel.",
+            "a": "speculation"
           },
           {
-            "s": "As a claim is repeated, its wording ____.",
-            "a": "hardens"
-          },
-          {
-            "s": "It is a reason to be slow to ____ something that sounds too good to be true.",
-            "a": "forward"
-          },
-          {
-            "s": "It helps to separate a guess, a report and an official ____.",
-            "a": "statement"
-          },
-          {
-            "s": "By the time a claim is checked, the ____ rarely travels as far as the claim.",
+            "s": "The editor published a ____ after discovering an error in the original article.",
             "a": "correction"
+          },
+          {
+            "s": "The report's misleading ____ made a tentative suggestion sound like an established fact.",
+            "a": "wording"
+          },
+          {
+            "s": "The students launched a ____ requesting changes to the library's opening hours.",
+            "a": "petition"
+          },
+          {
+            "s": "The documentary contains previously unreleased ____ of the original expedition.",
+            "a": "footage"
+          },
+          {
+            "s": "The investigator refused to draw conclusions without sufficient ____.",
+            "a": "evidence"
           }
         ],
         "extra": [
-          "ending",
-          "joke"
+          "dialogue",
+          "consent"
         ]
       },
-      "match": [
-        {
-          "t": "petition",
-          "d": "a request signed by many people, asking for a change"
-        },
-        {
-          "t": "hardens",
-          "d": "becomes firmer and less open to change"
-        },
-        {
-          "t": "official",
-          "d": "coming from the people who have the authority to say it"
-        },
-        {
-          "t": "case in point",
-          "d": "a good example of what has just been said"
-        }
-      ],
+      "match": [],
       "grammar": {
         "kind": "word",
         "items": [
           {
-            "s": "Fans can enjoy ____ without calling it news.",
-            "cue": "SPECULATE",
-            "a": "speculation"
+            "s": "The advertisement made several potentially ____ claims about the product.",
+            "cue": "LEAD",
+            "a": "misleading"
           },
           {
-            "s": "An attractive explanation can feel more ____ than the evidence justifies.",
-            "cue": "BELIEVE",
-            "a": "believable"
+            "s": "The article offered a particularly ____ account of the strange incident.",
+            "cue": "CONVINCE",
+            "a": "convincing"
           },
           {
-            "s": "A story with ____ questions can be better than one that answers all of them.",
-            "cue": "ANSWER",
-            "a": "unanswered"
+            "s": "Without independent ____, the story should be treated cautiously.",
+            "cue": "CONFIRM",
+            "a": "confirmation"
           },
           {
-            "s": "The ____ skill is to enjoy a theory as a theory.",
-            "cue": "PRACTICE",
-            "a": "practical"
+            "s": "The dramatic ending exceeded the audience's ____.",
+            "cue": "EXPECT",
+            "a": "expectations"
           },
           {
-            "s": "The evidence has not changed at all. Only the ____ has.",
-            "cue": "CONFIDENT",
-            "a": "confidence"
+            "s": "The discovery raised the ____ of an alternative explanation.",
+            "cue": "POSSIBLE",
+            "a": "possibility"
           }
         ]
       },
       "tfn": [
         {
-          "s": "Fans expected an extra episode on 7 January 2026.",
+          "s": "The article suggests that linguistic certainty can increase independently of factual reliability.",
           "a": "T",
-          "why": "The text says: \"another episode would appear on Wednesday 7 January 2026\""
+          "why": "The wording becomes more definite even though the evidence remains unchanged."
         },
         {
-          "s": "The text says the Netflix crash report was confirmed.",
+          "s": "The writer regards deliberate deception as the principal motivation behind the fan theory.",
           "a": "F",
-          "why": "The text says the opposite: \"this has not been confirmed\""
+          "why": "The writer suggests that most participants were simply enjoying a shared game."
         },
         {
-          "s": "The Duffer brothers laughed about the theory.",
+          "s": "The desire for a particular outcome can make people less critical of explanations that support it.",
+          "a": "T",
+          "why": "The article explains how appealing explanations can seem more credible than their evidence warrants."
+        },
+        {
+          "s": "Fans who encountered the original theory through group chats were less likely to question it than those who encountered it elsewhere.",
           "a": "N",
-          "why": "Not stated. The text does not say whether the Duffer brothers laughed about the theory."
+          "why": "The article contains no comparison of fans' responses across different platforms."
         },
         {
-          "s": "About 390,000 people signed a petition.",
-          "a": "T",
-          "why": "The text says: \"About 390,000 people signed a petition\""
-        },
-        {
-          "s": "The text says most fans deliberately tried to deceive others.",
+          "s": "The writer considers unresolved questions in fiction to be a weakness that creators should eliminate.",
           "a": "F",
-          "why": "The text says the opposite: \"Most of them were not trying to mislead anyone\""
+          "why": "The writer argues that unanswered questions can improve a story."
         }
-      ]
+      ],
+      "pre": [
+        {
+          "t": "case in point",
+          "d": "an example that clearly demonstrates an argument"
+        },
+        {
+          "t": "finale",
+          "d": "the concluding part of a series or performance"
+        },
+        {
+          "t": "hardens",
+          "d": "becomes firmer and less open to doubt"
+        },
+        {
+          "t": "distrust",
+          "d": "lack confidence in someone's honesty or reliability"
+        },
+        {
+          "t": "forward",
+          "d": "send a received message to another person"
+        },
+        {
+          "t": "justifies",
+          "d": "provides sufficient grounds for accepting or doing something"
+        },
+        {
+          "t": "guess",
+          "d": "an answer reached without sufficient factual knowledge"
+        },
+        {
+          "t": "official statement",
+          "d": "a formal declaration issued by an authorised source"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Fixed prepositional combinations help express careful judgements about the reliability of information.",
+        "items": [
+          {
+            "s": "The allegation was devoid ____ credible evidence.",
+            "a": "of"
+          },
+          {
+            "s": "The conclusion is contingent ____ the accuracy of the original report.",
+            "a": "on"
+          },
+          {
+            "s": "The confident announcement was incompatible ____ the limited information available.",
+            "a": "with"
+          },
+          {
+            "s": "The proposed explanation is open ____ alternative interpretations.",
+            "a": "to"
+          },
+          {
+            "s": "Readers should refrain ____ circulating unverified claims.",
+            "a": "from"
+          }
+        ],
+        "extra": [
+          "amid",
+          "beneath"
+        ]
+      }
     }
+  },
+  "speak": {
+    "title": "Opinion, Rumour or Fact?",
+    "phrases": [
+      "I think the main character will return because...",
+      "Someone says there's another episode, but we don't know for sure.",
+      "The creators have officially announced that...",
+      "I'd need to see the original announcement before believing it.",
+      "This sounds certain, but what's the source?",
+      "We should make it clear that we're only guessing."
+    ]
   }
 }

@@ -1,4 +1,5 @@
 title: Would You Wear a Rival Team's Shirt?
+short-title: Football Meets Fashion
 date: 2026-10-25
 summary: A writer argues that fashion has discovered the football shirt. So what are you saying when you wear one, and who decides what it means?
 tags: Sport, Culture
@@ -10,6 +11,7 @@ source-date: 27 August 2026
 image: images/would-you-wear-a-rival-teams-shirt-a49644.jpg
 image-alt: One friend holding up a blue and white striped football shirt while another, in a red shirt, folds their arms and raises an eyebrow.
 image-credit-label: AI illustration
+layout: lesson
 ---
 === Core ===
 

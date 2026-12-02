@@ -1,4 +1,5 @@
 title: How Did "Delulu" Get into the Dictionary?
+short-title: Delulu in the Dictionary
 date: 2026-10-25
 summary: Slang words from the internet have entered the Cambridge Dictionary. What does it take for a word to count as real English?
 tags: Language, Society
@@ -10,6 +11,7 @@ image-alt: A young woman in a blue cardigan and jeans pointing at a page of a th
 image-credit-label: AI illustration
 source: Cambridge University Press, Karen Stollznow | https://www.cambridge.org/core/blog/2025/08/29/cup-skibidi-delulu-tradwife-are-new-words-in-the-cambridge-dictionary/
 source-date: 29 August 2025, updated 29 October 2025
+layout: lesson
 ---
 === Core ===
 

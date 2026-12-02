@@ -5,324 +5,480 @@
       "gap": {
         "items": [
           {
-            "s": "Researchers from the University of ____ studied this question.",
-            "a": "Amsterdam"
+            "s": "There was a long ____ of people waiting outside the cinema.",
+            "a": "queue"
           },
           {
-            "s": "The online experiment had 750 ____.",
-            "a": "people"
+            "s": "In science class, we carried out an ____ to see how quickly ice melts.",
+            "a": "experiment"
           },
           {
-            "s": "A student may start talking during a ____.",
-            "a": "test"
+            "s": "The team received a small ____ for winning the school competition.",
+            "a": "reward"
           },
           {
-            "s": "One action can set off a chain ____.",
+            "s": "When one domino falls and knocks over the next, it starts a chain ____.",
             "a": "reaction"
           },
           {
-            "s": "About a third of the participants followed the rules every ____.",
-            "a": "time"
+            "s": "Our captain always sets a good ____ by treating other players fairly.",
+            "a": "example"
+          },
+          {
+            "s": "We need to make a final ____ about which activity to choose.",
+            "a": "decision"
           }
         ],
         "extra": [
-          "teacher",
-          "holiday"
+          "classmates",
+          "instructions"
         ]
       },
-      "match": [
-        {
-          "t": "queue",
-          "d": "a line of people waiting for something"
-        },
-        {
-          "t": "participants",
-          "d": "people who take part in a study"
-        },
-        {
-          "t": "escalation",
-          "d": "a change that makes something bigger or worse"
-        },
-        {
-          "t": "cheating",
-          "d": "breaking the rules to win"
-        }
-      ],
+      "match": [],
       "grammar": {
         "kind": "verb",
         "items": [
           {
-            "s": "Researchers from the University of Amsterdam ____ this question.",
-            "cue": "investigate",
-            "a": "investigated"
+            "s": "Yesterday, two students ____ the rules during a football match.",
+            "cue": "break",
+            "a": "broke"
           },
           {
-            "s": "Suddenly, someone ____ straight to the front.",
-            "cue": "walk",
-            "a": "walks"
+            "s": "Last Friday, we ____ all the rubbish from the playground.",
+            "cue": "collect",
+            "a": "collected"
           },
           {
-            "s": "The researchers ____ to know whether a rule break would affect the next person.",
-            "cue": "want",
-            "a": "wanted"
+            "s": "The school bell ____ at nine o'clock every morning.",
+            "cue": "ring",
+            "a": "rings"
           },
           {
-            "s": "Sometimes the new person ____ even further than the person before them.",
-            "cue": "go",
-            "a": "went"
+            "s": "When the teacher arrived yesterday, everyone ____ quiet immediately.",
+            "cue": "become",
+            "a": "became"
           },
           {
-            "s": "Refusing an unfair rule can sometimes ____ brave.",
-            "cue": "be",
-            "a": "be"
+            "s": "Look! Those students ____ in front of everyone else in the queue.",
+            "cue": "push",
+            "a": "are pushing"
           }
         ]
       },
       "tfn": [
         {
-          "s": "The study was published in October 2026.",
+          "s": "The researchers used both computer models and an online experiment.",
           "a": "T",
-          "why": "The text says: \"in a study published in October 2026\""
+          "why": "The study combined these two research methods."
         },
         {
-          "s": "All the participants broke the rules.",
+          "s": "People were less likely to break a rule after seeing someone break it seriously.",
           "a": "F",
-          "why": "The text says: \"About a third of the participants followed the rules every time\""
+          "why": "They became more likely to break the rule themselves."
         },
         {
-          "s": "The participants were all students.",
+          "s": "Every participant broke the rules at least once.",
+          "a": "F",
+          "why": "About a third followed the rules every time."
+        },
+        {
+          "s": "The participants were given ten minutes to complete the online task.",
           "a": "N",
-          "why": "The text does not say who the participants were."
+          "why": "The duration of the task is not stated."
         },
         {
-          "s": "People who saw a serious rule break were more likely to break the rule themselves.",
+          "s": "The article suggests that good behaviour can spread as well as bad behaviour.",
           "a": "T",
-          "why": "The text says: \"When people saw someone breaking a rule seriously, they were more likely to break it themselves\""
+          "why": "It gives examples of people copying positive actions."
+        }
+      ],
+      "pre": [
+        {
+          "t": "annoyed",
+          "d": "slightly angry because something has upset you"
         },
         {
-          "s": "Breaking a rule is always wrong.",
-          "a": "F",
-          "why": "The text says: \"Refusing an unfair rule can sometimes be brave\""
+          "t": "pointless",
+          "d": "having no useful purpose or good reason"
+        },
+        {
+          "t": "participants",
+          "d": "people who take part in an activity"
+        },
+        {
+          "t": "escalation",
+          "d": "a situation becoming gradually more serious"
+        },
+        {
+          "t": "acceptable",
+          "d": "considered good enough or allowed by others"
+        },
+        {
+          "t": "cheating",
+          "d": "acting dishonestly to gain an unfair advantage"
+        },
+        {
+          "t": "independent",
+          "d": "able to act without being influenced by others"
+        },
+        {
+          "t": "speak up",
+          "d": "say something when you think it is important"
         }
-      ]
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Notice which prepositions follow everyday expressions about rules, feelings and behaviour.",
+        "items": [
+          {
+            "s": "Playing fairly is more important than being afraid ____ losing.",
+            "a": "of"
+          },
+          {
+            "s": "The teacher asked everyone to agree ____ a set of classroom rules.",
+            "a": "on"
+          },
+          {
+            "s": "The captain thanked everyone ____ following the rules.",
+            "a": "for"
+          },
+          {
+            "s": "It's important to be kind ____ new students.",
+            "a": "to"
+          },
+          {
+            "s": "Our team is taking part ____ a school tournament.",
+            "a": "in"
+          }
+        ],
+        "extra": [
+          "under",
+          "through"
+        ]
+      }
     },
     "intermediate": {
       "gap": {
         "items": [
           {
-            "s": "The study combined computer ____ with an online experiment.",
+            "s": "Using a banned item during the competition is a serious ____ of the rules.",
+            "a": "violation"
+          },
+          {
+            "s": "Scientists use computer ____ to explore how different situations might develop.",
             "a": "simulations"
           },
           {
-            "s": "The researchers were especially interested in the ____ of the violation.",
-            "a": "size"
+            "s": "The refusal to obey instructions is a form of ____.",
+            "a": "disobedience"
           },
           {
-            "s": "In a multiplayer game, a few players may use an unfair ____.",
-            "a": "trick"
+            "s": "Having less time to prepare put our team at a considerable ____.",
+            "a": "disadvantage"
           },
           {
-            "s": "Someone who calmly does the right thing can ____ a group too.",
+            "s": "The teacher explained her ____ so that everyone knew how they should behave.",
+            "a": "expectations"
+          },
+          {
+            "s": "Older pupils can have a powerful ____ on the behaviour of younger students.",
             "a": "influence"
-          },
-          {
-            "s": "Students, teachers and team captains may be able to ____ bad habits from catching on.",
-            "a": "prevent"
-          },
-          {
-            "s": "Not all rules are ____.",
-            "a": "fair"
           }
         ],
         "extra": [
-          "ignore",
-          "predict"
+          "equipment",
+          "permission"
         ]
       },
-      "match": [
-        {
-          "t": "violation",
-          "d": "an act of breaking a rule"
-        },
-        {
-          "t": "disobedience",
-          "d": "refusing to follow rules"
-        },
-        {
-          "t": "widespread",
-          "d": "found in many places or among many people"
-        },
-        {
-          "t": "pressure",
-          "d": "a strong feeling that you must do something"
-        }
-      ],
+      "match": [],
       "grammar": {
         "kind": "verb",
         "items": [
           {
-            "s": "A study published on 21 October 2026 ____ simulations with an experiment.",
-            "cue": "combine",
-            "a": "combined"
+            "s": "By the time the referee noticed the problem, several players ____ the same rule.",
+            "cue": "break",
+            "a": "had broken"
           },
           {
-            "s": "People who ____ someone breaking a rule tended to break it more themselves.",
-            "cue": "observe",
-            "a": "observed"
+            "s": "We ____ for the school competition since September, and our preparations are still continuing.",
+            "cue": "train",
+            "a": "have been training"
           },
           {
-            "s": "Participants went beyond the behaviour they ____.",
-            "cue": "see",
-            "a": "had seen|saw"
+            "s": "The students ____ their phones when the teacher suddenly entered the room.",
+            "cue": "check",
+            "a": "were checking"
           },
           {
-            "s": "Once it seems that nobody ____ the rules, following them can feel like a disadvantage.",
-            "cue": "respect",
-            "a": "respects"
+            "s": "If the captain had explained the rules beforehand, the players ____ fewer mistakes.",
+            "cue": "make",
+            "a": "would have made"
           },
           {
-            "s": "The researchers ____ decisions in a controlled experiment.",
-            "cue": "test",
-            "a": "tested"
+            "s": "By the end of tomorrow's lesson, every group ____ all five discussion tasks.",
+            "cue": "finish",
+            "a": "will have finished"
           }
         ]
       },
       "tfn": [
         {
-          "s": "The experiment had 750 participants.",
+          "s": "The researchers investigated whether the seriousness of a rule break affected other people's behaviour.",
           "a": "T",
-          "why": "The text says: \"an online behavioural experiment involving 750 participants\""
+          "why": "They were interested in how participants responded to different levels of violation."
         },
         {
-          "s": "The researchers tested decisions in a real school.",
+          "s": "Participants never went beyond the rule-breaking behaviour they observed.",
           "a": "F",
-          "why": "The text says: \"The researchers tested decisions in a controlled experiment, not in a real school, street or online community\""
+          "why": "Some broke the rules more seriously than the person they had observed."
         },
         {
-          "s": "The participants all lived in the Netherlands.",
+          "s": "Some participants accepted a smaller reward in order to follow the rules.",
+          "a": "T",
+          "why": "About a third obeyed the rules throughout the experiment."
+        },
+        {
+          "s": "The participants were divided into groups according to their age.",
           "a": "N",
-          "why": "The text does not say where the participants lived."
+          "why": "The text does not describe how age was used in the experiment."
         },
         {
-          "s": "About a third of the participants kept following the rules.",
-          "a": "T",
-          "why": "The text says: \"About a third of the participants followed the rules throughout\""
-        },
-        {
-          "s": "The study can tell us which rules deserve our support.",
+          "s": "The study establishes which school rules should be considered fair.",
           "a": "F",
-          "why": "The text says: \"it cannot tell us which rules deserve our support\""
+          "why": "It explains social influence but cannot determine which rules deserve support."
         }
-      ]
+      ],
+      "pre": [
+        {
+          "t": "rule-breaking",
+          "d": "behaviour that goes against an established rule"
+        },
+        {
+          "t": "behavioural",
+          "d": "relating to the way people or animals act"
+        },
+        {
+          "t": "observing",
+          "d": "watching or noticing what someone else does"
+        },
+        {
+          "t": "altogether",
+          "d": "completely and without any exception"
+        },
+        {
+          "t": "influential",
+          "d": "having the power to affect people's behaviour"
+        },
+        {
+          "t": "widespread",
+          "d": "existing among many people or across large areas"
+        },
+        {
+          "t": "throughout",
+          "d": "during the whole of a particular period"
+        },
+        {
+          "t": "catching on",
+          "d": "gradually becoming popular or widely adopted"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Practise the fixed combinations used to discuss responsibility, decisions and social behaviour.",
+        "items": [
+          {
+            "s": "Students are responsible ____ keeping their classroom tidy.",
+            "a": "for"
+          },
+          {
+            "s": "Repeated interruptions can lead ____ serious problems during lessons.",
+            "a": "to"
+          },
+          {
+            "s": "The teacher discouraged pupils ____ using their phones during class.",
+            "a": "from"
+          },
+          {
+            "s": "The captain insisted ____ giving everyone an equal opportunity to play.",
+            "a": "on"
+          },
+          {
+            "s": "The new arrangements are ____ accordance with the school's safety regulations.",
+            "a": "in"
+          }
+        ],
+        "extra": [
+          "under",
+          "through"
+        ]
+      }
     },
     "advanced": {
       "gap": {
         "items": [
           {
-            "s": "Their actions can alter what others ____ as normal.",
-            "a": "regard"
+            "s": "The referee monitors players to ensure ____ with the official regulations.",
+            "a": "compliance"
           },
           {
-            "s": "Honest players might feel they are being ____ for following the rules.",
-            "a": "punished"
+            "s": "The campaign gradually gathered ____ as more students became involved.",
+            "a": "momentum"
           },
           {
-            "s": "The simulations suggested that rare escalation could tip an otherwise ____ group towards rule-breaking.",
-            "a": "compliant"
+            "s": "The researchers proposed a psychological ____ to explain how one person's actions influence another's decisions.",
+            "a": "mechanism"
           },
           {
-            "s": "This was a controlled study of a specific decision-making ____.",
-            "a": "task"
+            "s": "Under the tournament regulations, a three-point deduction is the standard ____ for this offence.",
+            "a": "penalty"
           },
           {
-            "s": "Some rules are unfair or ____.",
-            "a": "outdated"
+            "s": "The teacher drew a clear ____ between constructive criticism and personal insults.",
+            "a": "distinction"
           },
           {
-            "s": "The person who refuses to cheat may make an ____ choice feel possible for someone else.",
-            "a": "unpopular"
+            "s": "The situation required sound ____ rather than an automatic response.",
+            "a": "judgement"
           }
         ],
         "extra": [
-          "enforce",
-          "several"
+          "permission",
+          "surveillance"
         ]
       },
-      "match": [
-        {
-          "t": "conspicuous",
-          "d": "easy to notice"
-        },
-        {
-          "t": "momentum",
-          "d": "the force that keeps something growing or moving"
-        },
-        {
-          "t": "norms",
-          "d": "the usual rules about how people behave"
-        },
-        {
-          "t": "deteriorate",
-          "d": "become worse"
-        }
-      ],
+      "match": [],
       "grammar": {
         "kind": "word",
         "items": [
           {
-            "s": "The research combined mathematical ____ with a behavioural experiment.",
-            "cue": "SIMULATE",
-            "a": "simulations"
+            "s": "The repeated ____ of the agreed rules eventually disrupted the entire tournament.",
+            "cue": "VIOLATE",
+            "a": "violation"
           },
           {
-            "s": "The team studied how people respond to examples of ____ and rule-breaking.",
-            "cue": "COMPLY",
-            "a": "compliance"
+            "s": "The team captain handled the disagreement with remarkable ____.",
+            "cue": "MATURE",
+            "a": "maturity"
           },
           {
-            "s": "Challenging unfair rules can be morally ____.",
-            "cue": "JUSTIFY",
-            "a": "justified"
+            "s": "The new arrangements were introduced to prevent the ____ of younger pupils.",
+            "cue": "EXCLUDE",
+            "a": "exclusion"
           },
           {
-            "s": "Such decisions require ____ and careful consideration of the consequences.",
-            "cue": "JUDGE",
-            "a": "judgement"
+            "s": "The players questioned whether the referee had acted ____.",
+            "cue": "PARTIAL",
+            "a": "impartially|partially"
           },
           {
-            "s": "What begins as a personal decision can turn into a ____ problem.",
-            "cue": "COLLECT",
-            "a": "collective"
+            "s": "Clear communication can prevent the unnecessary ____ of minor disagreements.",
+            "cue": "ESCALATE",
+            "a": "escalation"
           }
         ]
       },
       "tfn": [
         {
-          "s": "The study was published on 21 October 2026.",
+          "s": "Widespread disobedience can emerge without every individual being directly influenced by the original rule-breaker.",
           "a": "T",
-          "why": "The text says: \"Published in Proceedings of the Royal Society B on 21 October 2026\""
+          "why": "The simulations suggest that escalation can spread through successive changes in behaviour."
         },
         {
-          "s": "The study proves that every act of disobedience is harmful.",
+          "s": "The experimental findings justify precise predictions about rule-breaking in every real-world environment.",
           "a": "F",
-          "why": "The text says: \"Nor should the findings be used to argue that every act of disobedience is harmful\""
+          "why": "The controlled task lacked penalties and cannot capture the complexity of real situations."
         },
         {
-          "s": "The participants were paid in cash.",
+          "s": "Following the rules despite a smaller reward demonstrates that social influence does not determine everyone's choices.",
+          "a": "T",
+          "why": "A substantial minority remained compliant despite the incentive to behave differently."
+        },
+        {
+          "s": "Participants who regularly played competitive video games were particularly susceptible to escalation.",
           "a": "N",
-          "why": "The text does not say how the participants were paid."
+          "why": "No comparison based on gaming habits is provided."
         },
         {
-          "s": "The simulations suggested that a few escalating people could change a whole group.",
-          "a": "T",
-          "why": "The text says: \"relatively rare episodes of escalation could, under certain conditions, tip an otherwise compliant group towards widespread rule-breaking\""
-        },
-        {
-          "s": "The study was carried out in real classrooms.",
+          "s": "The article equates opposition to an unjust rule with opportunistic cheating.",
           "a": "F",
-          "why": "The text says: \"This was a controlled study of a specific decision-making task\""
+          "why": "It draws a moral distinction between justified opposition and copying others for personal advantage."
         }
-      ]
+      ],
+      "pre": [
+        {
+          "t": "follows suit",
+          "d": "does the same thing as someone else"
+        },
+        {
+          "t": "a mug's game",
+          "d": "an activity in which people are easily exploited"
+        },
+        {
+          "t": "conspicuous",
+          "d": "very noticeable and difficult to overlook"
+        },
+        {
+          "t": "subsequent",
+          "d": "happening after something else has already occurred"
+        },
+        {
+          "t": "exceeded",
+          "d": "went beyond a particular amount or limit"
+        },
+        {
+          "t": "compliant",
+          "d": "willing to obey rules or instructions"
+        },
+        {
+          "t": "morally justified",
+          "d": "acceptable according to principles of right and wrong"
+        },
+        {
+          "t": "deteriorate",
+          "d": "gradually become worse in quality or condition"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Learn formal expressions as complete units, particularly those used to discuss principles and obligations.",
+        "items": [
+          {
+            "s": "The player's actions were in direct contravention ____ the tournament regulations.",
+            "a": "of"
+          },
+          {
+            "s": "The organisers took steps to safeguard the competition ____ deliberate manipulation.",
+            "a": "against"
+          },
+          {
+            "s": "The introduction of stricter rules was met ____ considerable resistance.",
+            "a": "with"
+          },
+          {
+            "s": "The captain refused to succumb ____ pressure from the other players.",
+            "a": "to"
+          },
+          {
+            "s": "The players were absolved ____ responsibility for the technical error.",
+            "a": "from"
+          }
+        ],
+        "extra": [
+          "under",
+          "through"
+        ]
+      }
     }
+  },
+  "speak": {
+    "title": "Stop the Chain Reaction",
+    "phrases": [
+      "Let's imagine someone starts using their phone in class.",
+      "Once one person does it, others might think it's acceptable.",
+      "If nobody says anything, it'll probably get worse.",
+      "I'd suggest reminding everyone why the rule exists.",
+      "I'm not convinced that's a fair rule because ...",
+      "Let's swap roles and try a different situation."
+    ]
   }
 }

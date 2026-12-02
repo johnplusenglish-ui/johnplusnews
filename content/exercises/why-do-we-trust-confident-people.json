@@ -428,27 +428,27 @@
         {
           "s": "Curmi's opinion of the stranger changed although the man's behaviour stayed the same.",
           "a": "T",
-          "why": "The text says: \"Nothing about his manner had changed; only Curmi's estimate of what lay behind it.\""
+          "why": "The text says \"His manner remained unchanged\" and only Curmi's assessment of the man shifted."
         },
         {
           "s": "The writer believes that people who explain things clearly usually understand them less well.",
           "a": "F",
-          "why": "The text says explaining something well \"correlates with understanding it\"."
+          "why": "The writer says the ability to explain something lucidly \"correlates with understanding it\"."
         },
         {
           "s": "Curmi has been criticised by other psychiatrists for his views.",
           "a": "N",
-          "why": "Not stated. The text criticises the headline, not Curmi's profession or peers."
+          "why": "The text questions Curmi's headline but does not mention criticism from other psychiatrists."
         },
         {
           "s": "Early charisma was a reliable signal because it was hard to fake for long.",
           "a": "T",
-          "why": "The text says: \"The signal was reliable because it was expensive to fake over time.\""
+          "why": "The text says charisma was a reliable signal because \"it was expensive to fake over time\"."
         },
         {
           "s": "The writer finds Curmi's recommended remedies harsher than his headline.",
           "a": "F",
-          "why": "The text says: \"Curmi's own remedies are more measured than his framing\"."
+          "why": "The writer says Curmi's remedies \"are more measured than his framing\"."
         }
       ],
       "pre": [

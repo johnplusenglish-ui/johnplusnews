@@ -428,27 +428,27 @@
         {
           "s": "The 2016 review found an association between stress and chronic neck and arm pain, but its authors stopped short of calling stress a risk factor.",
           "a": "T",
-          "why": "The text says stress was associated with the pain, \"yet the authors judged the evidence too weak to call stress a risk factor\"."
+          "why": "The review found an association, but the authors \"deemed the evidence insufficient to call stress a risk factor\"."
         },
         {
           "s": "Because childhood trauma is linked to chronic pain, the specialists conclude that the hips are especially affected.",
           "a": "F",
-          "why": "The text says there is no sign \"that the hips are singled out\"."
+          "why": "Childhood trauma is linked to chronic pain, but there is no evidence \"that the hips are singled out\"."
         },
         {
           "s": "Clinicians suspect sitting shortens some hip muscles, but the evidence that short muscles cause pain is inconclusive.",
           "a": "T",
-          "why": "The text says clinicians suspect it, but \"studies have not conclusively linked short muscles to pain\"."
+          "why": "Clinicians suspect sitting shortens muscles, but \"studies have not established a definitive link between short muscles and pain\"."
         },
         {
           "s": "The text says which exercises best strengthen the gluteal muscles.",
           "a": "N",
-          "why": "The text only says gluteal exercises may improve the hips' tolerance for use, and names none."
+          "why": "The text says gluteal exercises may \"improve the hips' tolerance for use\", but does not identify the best exercises."
         },
         {
           "s": "Tendon irritation outside the joint is said to be equally common across all age groups and sexes.",
           "a": "F",
-          "why": "The text says it is \"especially common in middle-aged and older women\"."
+          "why": "The text identifies women in middle age and beyond as the group in which tendon irritation is \"especially common\"."
         }
       ],
       "pre": [

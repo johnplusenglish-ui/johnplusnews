@@ -1,4 +1,5 @@
 title: The School Sketch That Led to a Book
+short-title: From Sketch to Book
 date: 2026-10-25
 summary: A 15-year-old drew the author who was visiting her school. The portrait led to a published book.
 tags: Art, Young people
@@ -10,6 +11,7 @@ image-alt: A young woman sitting on a stool with a sketchbook showing a pencil p
 image-credit-label: AI illustration
 source: BBC News, Mariam Issimdar, Teenage artist finds confidence in illustrating | https://www.bbc.com/news/articles/ckge433vgp7po
 source-date: 5 October 2026
+layout: lesson
 ---
 === Core ===
 

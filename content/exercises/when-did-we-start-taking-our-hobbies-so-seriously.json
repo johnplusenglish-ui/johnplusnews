@@ -428,27 +428,27 @@
         {
           "s": "The writer suggests that a person's finances can affect how freely they choose to keep a hobby unpaid.",
           "a": "T",
-          "why": "Someone with secure finances \"might freely choose\" to paint unpaid, while another person's \"regular income is inadequate\"."
+          "why": "Someone with secure finances can choose unpaid leisure, while another may need extra earnings because \"their regular income falls short\"."
         },
         {
           "s": "The Forbes article is presented as evidence that hobbies are becoming more commercial.",
           "a": "F",
-          "why": "The text says: \"It is business advice, not evidence of a social trend\"."
+          "why": "The Forbes article is described as \"business advice, not evidence of a social trend\"."
         },
         {
           "s": "The text reveals how many people now earn money from a side hustle.",
           "a": "N",
-          "why": "The text gives no figures about how many people have a side hustle."
+          "why": "The text discusses the financial reasons behind side hustles but gives no figures for how many people have one."
         },
         {
           "s": "The text implies that online comparison can affect both runners and people with creative projects.",
           "a": "T",
-          "why": "A slow run is compared with recorded performances, and a private creative project can look disappointing beside an online portfolio."
+          "why": "A slow run can be compared with \"thousands of recorded performances\", while creative work may pale beside \"a carefully edited online portfolio\"."
         },
         {
           "s": "The writer thinks a hobby that turns into paid work has necessarily lost its value.",
           "a": "F",
-          "why": "The text says an activity may move \"towards paid work\" and that the meaningful distinction is whether changes are \"chosen or imposed\"."
+          "why": "The writer accepts that hobbies may become paid work and emphasises \"whether those changes are chosen or imposed\"."
         }
       ],
       "pre": [

@@ -375,27 +375,27 @@
         {
           "s": "The text suggests that how a film is labelled can affect who chooses to watch it.",
           "a": "T",
-          "why": "It says someone who would pick a detective story might skip it once it is called animated."
+          "why": "Someone who enjoys detective stories might reject the film \"as soon as somebody describes it as animated\"."
         },
         {
           "s": "Computer animation was the obvious way to make a feature when Bird began developing the idea.",
           "a": "F",
-          "why": "The text says development began before computer animation became an obvious choice."
+          "why": "Bird began development \"before computer animation became an obvious way to make a feature film\"."
         },
         {
           "s": "The article treats animation and noir as interchangeable categories.",
           "a": "F",
-          "why": "It separates a medium (animation) from a genre (noir)."
+          "why": "The text states that \"Film noir is a genre\" and separately describes animation as a medium."
         },
         {
           "s": "The writer implies online viewers may judge the film faster than cinema audiences.",
           "a": "T",
-          "why": "In a cinema people have already paid; online a picture and a few words may be all it gets."
+          "why": "Cinema viewers have already paid, whereas online the film may have \"only a picture and a few words\" to attract attention."
         },
         {
           "s": "Many cinema tickets have already been booked.",
           "a": "N",
-          "why": "Not stated. The text says nothing about ticket sales."
+          "why": "The text gives the scheduled cinema and Netflix release dates but provides no information about ticket sales."
         }
       ],
       "pre": [

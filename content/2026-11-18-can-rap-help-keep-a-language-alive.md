@@ -1,4 +1,5 @@
 title: Can Rap Help Keep a Language Alive?
+short-title: Rap and Language
 date: 2026-11-18
 summary: Peruvian rapper Renata Flores mixes hip-hop with Quechua, a language that has often been looked down on. Can a song really help a language survive?
 tags: Music, Language, Culture
@@ -12,6 +13,7 @@ source-2-date: 4 May 2020
 image: images/can-rap-help-keep-a-language-alive-afb98a.jpg
 image-alt: A young woman with two long plaits raps into a studio microphone with one hand raised, wearing headphones, a pink track jacket and a bright striped woven cloth over one shoulder.
 image-credit-label: AI illustration
+layout: lesson
 ---
 === Core ===
 

@@ -428,27 +428,27 @@
         {
           "s": "Several cities have reduced their street lighting as a result.",
           "a": "N",
-          "why": "The text does not say that any city has changed its street lighting."
+          "why": "The text discusses possible improvements to public lighting but does not identify any cities that have implemented them."
         },
         {
           "s": "The 27% figure means that 27% of people exposed to the most light developed insomnia.",
           "a": "F",
-          "why": "The text says the figure is a relative association, \"not an individual's probability of having insomnia\"."
+          "why": "The figure describes a relative association, \"not an individual's probability of having insomnia\"."
         },
         {
           "s": "The writer implies that improving street lighting is a better policy than switching it off.",
           "a": "T",
-          "why": "Public lighting supports safety, so darkness is \"not a practical solution\", while better design \"could balance those benefits\"."
+          "why": "The writer says plunging streets into darkness \"is not a practical solution\" and proposes improvements to lighting design instead."
         },
         {
           "s": "Fitting blinds is presented as easier than changing a demanding work schedule.",
           "a": "T",
-          "why": "The text says these adjustments \"may be easier than changing a demanding work schedule\"."
+          "why": "The text includes fitting blinds among adjustments that \"may be easier than changing a demanding work schedule\"."
         },
         {
           "s": "The text says residents with mobility difficulties should avoid low-level lighting.",
           "a": "F",
-          "why": "The text says they \"may need carefully positioned low-level lighting\"."
+          "why": "The writer says residents with mobility difficulties \"may need carefully positioned\" lighting even when darkness would otherwise be preferable."
         }
       ],
       "pre": [

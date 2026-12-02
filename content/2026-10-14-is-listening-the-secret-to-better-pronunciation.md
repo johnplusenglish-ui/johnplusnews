@@ -1,4 +1,5 @@
 title: Is Listening the Secret to Better Pronunciation?
+short-title: Listening and Pronunciation
 date: 2026-10-14
 summary: A study of 67 Japanese learners of English found that a good ear for small sound differences went with faster, more accurate pronunciation. What does that mean for the rest of us?
 tags: Language, Science
@@ -12,6 +13,7 @@ source-2-date: 14 October 2026
 image: images/is-listening-the-secret-to-better-pronunciation-500502.jpg
 image-alt: Close profile of a young man with his eyes closed in concentration, wearing red over-ear headphones and a mustard hoodie.
 image-credit-label: AI illustration
+layout: lesson
 ---
 === Core ===
 

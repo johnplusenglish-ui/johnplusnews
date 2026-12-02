@@ -428,27 +428,27 @@
         {
           "s": "The writer suggests that an unsuccessful landing could still have been harmful.",
           "a": "T",
-          "why": "Failing to meet anyone \"does not cancel out the risk created by his arrival\"."
+          "why": "The writer says that failing to meet anyone \"does not negate the risk created by his arrival\"."
         },
         {
           "s": "The writer thinks groups that avoid outsiders probably do so because they know nothing about the wider world.",
           "a": "F",
-          "why": "Avoiding outsiders \"can be a deliberate response to historical experience\"."
+          "why": "Avoiding outsiders \"can be a deliberate response to historical experience\" rather than a sign of ignorance."
         },
         {
           "s": "Polyakov had arranged to sell his recordings.",
           "a": "N",
-          "why": "The text says nothing about any plan to sell his footage."
+          "why": "The text describes Polyakov's visit and discusses the commercial value of online content but does not mention any arrangement to sell his recordings."
         },
         {
           "s": "The writer distinguishes between groups that invite journalists and groups approached without an invitation.",
           "a": "T",
-          "why": "The first kind of partnership \"differ fundamentally from an unsolicited approach\"."
+          "why": "The writer says that partnerships involving consent \"differ fundamentally from an unsolicited approach\"."
         },
         {
           "s": "The writer thinks easy technical access to remote places makes visiting them more acceptable.",
           "a": "F",
-          "why": "The text calls it a temptation to \"equate technical access with moral permission\"."
+          "why": "The writer warns against the temptation to \"equate technical access with moral permission\"."
         }
       ],
       "pre": [

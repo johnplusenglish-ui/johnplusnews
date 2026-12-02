@@ -428,27 +428,27 @@
         {
           "s": "More than forty years passed between the family last seeing Jackson and the announcement of his identity.",
           "a": "T",
-          "why": "The family last saw him in the early 1980s and the announcement came in October 2026."
+          "why": "His family had last seen him \"in the early 1980s\", and his identity was announced in October 2026."
         },
         {
           "s": "Investigators remained cautious about a Mafia link even after Jackson was identified.",
           "a": "T",
-          "why": "Police \"had not established a connection to organised crime\" after the identification."
+          "why": "Even after the identification, police \"had not established a connection to organised crime\"."
         },
         {
           "s": "Naming Jackson allowed investigators to say who had shot him.",
           "a": "F",
-          "why": "The text says the identity of \"whoever shot him\" remained uncertain."
+          "why": "The text says that the circumstances \"remained uncertain, as did the identity of whoever shot him\"."
         },
         {
           "s": "The writer regards the identification as a minor achievement because the murder is unsolved.",
           "a": "F",
-          "why": "The text says that giving a name to remains \"is not a minor achievement\"."
+          "why": "The writer explicitly says that giving a name to unidentified remains \"is not a minor achievement\"."
         },
         {
           "s": "Other barrels have since been found in the same reservoir.",
           "a": "N",
-          "why": "Not stated. The text does not mention any other barrels at the reservoir."
+          "why": "The text describes the discovery of one barrel but does not mention whether any others have been found."
         }
       ],
       "pre": [

@@ -428,27 +428,27 @@
         {
           "s": "The prosecutors' valuation of the paintings was lower than some earlier press estimates.",
           "a": "T",
-          "why": "The text says earlier press estimates \"had been considerably higher\" than €4.2 million."
+          "why": "Prosecutors valued the paintings at approximately €4.2 million, but \"earlier estimates in the press had been substantially higher\"."
         },
         {
           "s": "The thieves took away more paintings than they left behind.",
           "a": "F",
-          "why": "They targeted four works, abandoned two and escaped with two, so the numbers were equal."
+          "why": "The thieves removed four works but were \"apparently abandoning half their intended haul\", leaving the numbers equal."
         },
         {
           "s": "Police could link a suspect to the theft partly because of a separate investigation.",
           "a": "T",
-          "why": "The suspect was \"already under investigation in a separate case\", so police knew his vehicle's movements."
+          "why": "The suspect was \"already under investigation in a separate case\", so police had information about his vehicle's movements."
         },
         {
           "s": "A trial date has been set for the four men charged.",
           "a": "N",
-          "why": "Not stated. The text does not mention a trial or any court date."
+          "why": "The text reports preliminary charges against four men but gives no trial date."
         },
         {
           "s": "Police arrested the group only after a second theft had been attempted.",
           "a": "F",
-          "why": "Police feared a robbery was imminent and arrests followed, so the second theft had not happened."
+          "why": "Arrests followed because investigators \"feared a further robbery was imminent\", rather than because another theft had been attempted."
         }
       ],
       "pre": [

@@ -428,22 +428,22 @@
         {
           "s": "The writer thinks dating apps ask people to present a version of themselves.",
           "a": "T",
-          "why": "The text says an app \"requires you to perform a version of yourself\"."
+          "why": "The writer says a dating app \"requires you to perform a version of yourself\"."
         },
         {
           "s": "The writer treats the Nunhead evening as proof of a national movement.",
           "a": "F",
-          "why": "The text calls it \"one evening in one city\" and warns against declaring a movement."
+          "why": "The writer describes the Nunhead event as \"one evening in one city\" and advises caution before proclaiming a movement."
         },
         {
           "s": "Most dancers interviewed said they had come to the pub to get away from dating apps.",
           "a": "N",
-          "why": "The dancers quoted talk about silliness and ego, but none mentions dating apps."
+          "why": "The dancers discuss silliness and the absence of judgement but do not mention attending to escape dating apps."
         },
         {
           "s": "The writer thinks a ceilidh asks less prior social knowledge of strangers than a party does.",
           "a": "T",
-          "why": "The text says \"A party requires you to already know someone\", while a ceilidh gives you a structure."
+          "why": "The writer says \"A party requires you to already know someone\", whereas a ceilidh provides a structure for interacting with strangers."
         },
         {
           "s": "The writer believes the ceilidh itself has changed to attract younger people.",

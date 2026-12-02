@@ -5,316 +5,480 @@
       "gap": {
         "items": [
           {
-            "s": "Jenna Ortega decided to ____ the dance herself.",
-            "a": "create"
+            "s": "The actors learnt their lines from the ____.",
+            "a": "script"
           },
           {
-            "s": "The show's creators talked about hiring a professional ____.",
-            "a": "choreographer"
+            "s": "Our dance teacher showed us a new ____ with eight steps.",
+            "a": "routine"
           },
           {
-            "s": "She added a small ____ step to say thank you to Lisa Loring.",
-            "a": "side"
+            "s": "Learning to ride a bike was a real ____ at first.",
+            "a": "challenge"
           },
           {
-            "s": "Wednesday does not care what other people ____.",
-            "a": "think"
+            "s": "The camera ____ arrived early to set up their equipment.",
+            "a": "crew"
           },
           {
-            "s": "She wanted to show ____ to an older actor.",
+            "s": "We should show ____ to our opponents even when we lose.",
             "a": "respect"
+          },
+          {
+            "s": "My older sister was a big ____ on my taste in music.",
+            "a": "influence"
           }
         ],
         "extra": [
-          "teacher",
-          "costume"
+          "scene",
+          "movement"
         ]
       },
-      "match": [
-        {
-          "t": "choreographer",
-          "d": "a person who plans the steps of a dance"
-        },
-        {
-          "t": "influences",
-          "d": "people or things that affect how someone makes or does something"
-        },
-        {
-          "t": "freeing",
-          "d": "making you feel less worried about being controlled"
-        },
-        {
-          "t": "professional",
-          "d": "trained and paid to do a job as an expert"
-        }
-      ],
+      "match": [],
       "grammar": {
         "kind": "verb",
         "items": [
           {
-            "s": "In episode four, Wednesday ____ to a school dance.",
-            "cue": "go",
-            "a": "goes"
+            "s": "Our class ____ a short play last Friday.",
+            "cue": "perform",
+            "a": "performed"
           },
           {
-            "s": "Ortega ____ them that she already had the dance in her head.",
-            "cue": "tell",
-            "a": "told"
+            "s": "She ____ her costume to school yesterday.",
+            "cue": "bring",
+            "a": "brought"
           },
           {
-            "s": "She ____ ideas from other performers.",
-            "cue": "take",
-            "a": "took"
+            "s": "The dancers ____ tired after yesterday's rehearsal.",
+            "cue": "be",
+            "a": "were"
           },
           {
-            "s": "Lisa Loring ____ Wednesday in the 1960s.",
-            "cue": "play",
-            "a": "played"
+            "s": "He usually ____ his own dance steps.",
+            "cue": "invent",
+            "a": "invents"
           },
           {
-            "s": "At first, nobody ____ what her dance would look like.",
-            "cue": "know",
-            "a": "knew"
+            "s": "We ____ the competition two weeks ago.",
+            "cue": "win",
+            "a": "won"
           }
         ]
       },
       "tfn": [
         {
-          "s": "Jenna Ortega created the dance herself.",
+          "s": "Wednesday's dance takes place at a school event.",
           "a": "T",
-          "why": "The text says: \"decided to create the dance herself\""
+          "why": "She attends a school dance at Nevermore Academy."
         },
         {
-          "s": "A hired expert planned every step of the dance.",
+          "s": "A professional choreographer created the entire dance for Ortega.",
           "a": "F",
-          "why": "The text says the opposite: \"Ortega told them she already had the dance in her head\""
+          "why": "Ortega created the dance herself."
         },
         {
-          "s": "Ortega practised the dance for a month.",
+          "s": "One of the dance steps shows respect for Lisa Loring.",
+          "a": "T",
+          "why": "Ortega included a side step as a way of thanking her."
+        },
+        {
+          "s": "Ortega practised the dance for three weeks.",
           "a": "N",
-          "why": "Not stated. The text does not say how long Ortega practised the dance."
+          "why": "The amount of practice time is not given."
         },
         {
-          "s": "Wednesday attends a school dance in the fourth episode.",
-          "a": "T",
-          "why": "The text says: \"In episode four she goes to a school dance.\""
-        },
-        {
-          "s": "Ortega did not take ideas from any other performers.",
+          "s": "Wednesday is very worried about other people's opinions.",
           "a": "F",
-          "why": "The text says the opposite: \"She took ideas from other performers.\""
+          "why": "She does not care what other people think."
         }
-      ]
+      ],
+      "pre": [
+        {
+          "t": "episode",
+          "d": "one part of a television series"
+        },
+        {
+          "t": "creators",
+          "d": "people who develop or invent something new"
+        },
+        {
+          "t": "hiring",
+          "d": "giving someone paid work to do"
+        },
+        {
+          "t": "choreographer",
+          "d": "someone who plans movements for a dance"
+        },
+        {
+          "t": "performers",
+          "d": "people who entertain others through music or acting"
+        },
+        {
+          "t": "sharp",
+          "d": "quick and sudden rather than gentle"
+        },
+        {
+          "t": "freeing",
+          "d": "making someone feel less worried or restricted"
+        },
+        {
+          "t": "people-pleaser",
+          "d": "someone who tries hard to make everyone happy"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Many everyday expressions have a fixed preposition after the verb or adjective.",
+        "items": [
+          {
+            "s": "My friend is interested ____ learning modern dance.",
+            "a": "in"
+          },
+          {
+            "s": "The students are proud ____ their performance.",
+            "a": "of"
+          },
+          {
+            "s": "She's nervous ____ performing on stage.",
+            "a": "about"
+          },
+          {
+            "s": "We listened ____ the music before choosing our steps.",
+            "a": "to"
+          },
+          {
+            "s": "The actor apologised ____ forgetting his lines.",
+            "a": "for"
+          }
+        ],
+        "extra": [
+          "under",
+          "across"
+        ]
+      }
     },
     "intermediate": {
       "gap": {
         "items": [
           {
-            "s": "She included a side shuffle as a ____ to Lisa Loring.",
+            "s": "The painting was a ____ to the artist's former teacher.",
             "a": "tribute"
           },
           {
-            "s": "Ortega ____ that she already had the dance in her head.",
-            "a": "insisted"
+            "s": "The sudden noise caused a frightened ____ from the audience.",
+            "a": "reaction"
           },
           {
-            "s": "A style does not have to look like everyone else's to work. It has to ____ the person and the moment.",
-            "a": "suit"
+            "s": "The director wanted to create a clear ____ between the serious and humorous scenes.",
+            "a": "contrast"
           },
           {
-            "s": "His shocked reaction was not in the script. It was ____ in the moment.",
-            "a": "improvised"
+            "s": "The students took ____ from traditional dances when creating their performance.",
+            "a": "inspiration"
           },
           {
-            "s": "Where is the line between inspiration and ____?",
-            "a": "copying"
+            "s": "The entire ____ gathered on stage to thank the audience.",
+            "a": "cast"
+          },
+          {
+            "s": "The dancer performed the same complicated ____ three times.",
+            "a": "routine"
           }
         ],
         "extra": [
-          "rehearsed",
-          "planned"
+          "production",
+          "opinion"
         ]
       },
-      "match": [
-        {
-          "t": "tribute",
-          "d": "something done to show respect and thanks to someone"
-        },
-        {
-          "t": "unpredictable",
-          "d": "likely to change in ways nobody expects"
-        },
-        {
-          "t": "central",
-          "d": "most important; forming the main part of something"
-        },
-        {
-          "t": "choreographer",
-          "d": "a person who plans the steps of a dance"
-        }
-      ],
+      "match": [],
       "grammar": {
         "kind": "verb",
         "items": [
           {
-            "s": "In episode four, Wednesday ____ a school dance at Nevermore Academy.",
-            "cue": "attend",
-            "a": "attends"
+            "s": "By the time the director arrived, the students ____ their dance.",
+            "cue": "choreograph",
+            "a": "had choreographed"
           },
           {
-            "s": "Nobody had ____ what the dance would look like.",
-            "cue": "decide",
-            "a": "decided"
+            "s": "Our drama club ____ for the school show since September.",
+            "cue": "prepare",
+            "a": "has been preparing"
           },
           {
-            "s": "When she created the dance, she ____ inspiration from a few performers.",
-            "cue": "take",
-            "a": "took"
+            "s": "If the actor had followed the original plan, the scene ____ less surprising.",
+            "cue": "be",
+            "a": "would have been"
           },
           {
-            "s": "Before the scene, Hunter Doohan ____ asking what the dance would be.",
-            "cue": "keep",
-            "a": "kept"
+            "s": "The final scene of last year's school film ____ without a written script.",
+            "cue": "film",
+            "a": "was filmed"
           },
           {
-            "s": "When Doohan reacted in that way, the director ____ it.",
-            "cue": "encourage",
-            "a": "encouraged"
+            "s": "While the dancers ____ on stage, the audience was clapping along.",
+            "cue": "perform",
+            "a": "were performing"
           }
         ]
       },
       "tfn": [
         {
-          "s": "The co-creator says the team discussed using a professional choreographer.",
+          "s": "The script initially left the details of Wednesday's dance undecided.",
           "a": "T",
-          "why": "The text says: \"A professional choreographer was one option. The show's co-creator, Miles Millar, said the team discussed this idea\""
+          "why": "It stated that she dances without specifying the movements."
         },
         {
-          "s": "Lisa Loring played the original Wednesday in the 1990s.",
+          "s": "Ortega refused to acknowledge any artistic influences.",
           "a": "F",
-          "why": "The text says the opposite: \"who played the original Wednesday in the 1960s\""
+          "why": "She named several performers who inspired her."
         },
         {
-          "s": "Ortega had dance lessons as a child.",
+          "s": "Hunter Doohan's reaction was not completely planned in advance.",
+          "a": "T",
+          "why": "His shocked reaction was improvised."
+        },
+        {
+          "s": "Tim Burton attended every rehearsal of the dance.",
           "a": "N",
-          "why": "Not stated. The text does not say whether Ortega had dance lessons."
+          "why": "The article does not describe his attendance at rehearsals."
         },
         {
-          "s": "The director supported Doohan's unplanned reaction.",
-          "a": "T",
-          "why": "The text says: \"the director, Tim Burton, encouraged it\""
-        },
-        {
-          "s": "The Netflix account is an independent review of the scene.",
+          "s": "The article credits Ortega as the only person who shaped the finished scene.",
           "a": "F",
-          "why": "The text says the opposite: \"this account comes from Netflix, which is talking about its own production\""
+          "why": "It recognises the contributions of the director, actors, creators and crew."
         }
-      ]
+      ],
+      "pre": [
+        {
+          "t": "follow the crowd",
+          "d": "behave like everyone else rather than independently"
+        },
+        {
+          "t": "choreographer",
+          "d": "a person who creates and arranges dance movements"
+        },
+        {
+          "t": "insisted",
+          "d": "stated something firmly and refused to change position"
+        },
+        {
+          "t": "side shuffle",
+          "d": "a sideways movement using small sliding steps"
+        },
+        {
+          "t": "credited",
+          "d": "publicly recognised someone's contribution to something"
+        },
+        {
+          "t": "unpredictable",
+          "d": "difficult to know or guess in advance"
+        },
+        {
+          "t": "improvised",
+          "d": "created spontaneously without following a prepared plan"
+        },
+        {
+          "t": "freeing",
+          "d": "making someone feel able to act without restrictions"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Pay attention to the prepositions used when discussing creative work and its influences.",
+        "items": [
+          {
+            "s": "The teacher encouraged us to experiment ____ different styles.",
+            "a": "with"
+          },
+          {
+            "s": "The choreography was inspired ____ traditional folk dancing.",
+            "a": "by"
+          },
+          {
+            "s": "The young performer succeeded ____ surprising the audience.",
+            "a": "in"
+          },
+          {
+            "s": "The director insisted ____ keeping the unusual ending.",
+            "a": "on"
+          },
+          {
+            "s": "The dance was a tribute ____ an earlier performer.",
+            "a": "to"
+          }
+        ],
+        "extra": [
+          "beneath",
+          "across"
+        ]
+      }
     },
     "advanced": {
       "gap": {
         "items": [
           {
-            "s": "Taking inspiration means learning from someone and ____ so.",
-            "a": "saying"
+            "s": "The speaker's ____ to criticism allowed her to concentrate entirely on her work.",
+            "a": "indifference"
           },
           {
-            "s": "Borrowing and claiming are different acts. Credit helps the audience see the ____.",
-            "a": "difference"
+            "s": "An independent ____ of the performance identified several technical weaknesses.",
+            "a": "assessment"
           },
           {
-            "s": "Her dance is memorable because it is not ____.",
+            "s": "The artist's ____ kept audiences guessing about what she would create next.",
+            "a": "unpredictability"
+          },
+          {
+            "s": "The actor delivered an entirely ____ response when his colleague forgot her lines.",
+            "a": "improvised"
+          },
+          {
+            "s": "The experienced dancers gave a highly ____ performance with no visible mistakes.",
             "a": "polished"
           },
           {
-            "s": "This is a behind-the-scenes ____ from Netflix about its own production.",
-            "a": "account"
-          },
-          {
-            "s": "Awkward-looking can still be a good creative ____.",
-            "a": "choice"
+            "s": "The closing scene offers an affectionate ____ of a misunderstood teenager.",
+            "a": "portrait"
           }
         ],
         "extra": [
-          "rule",
-          "mistake"
+          "stiff",
+          "tribute"
         ]
       },
-      "match": [
-        {
-          "t": "grey area",
-          "d": "a situation that is not clearly one thing or the other"
-        },
-        {
-          "t": "improvised",
-          "d": "done without any preparation"
-        },
-        {
-          "t": "tribute",
-          "d": "something done to show respect and thanks to someone"
-        },
-        {
-          "t": "account",
-          "d": "a description of events given by someone who was involved"
-        }
-      ],
+      "match": [],
       "grammar": {
         "kind": "word",
         "items": [
           {
-            "s": "Wednesday never does what others expect, so her dance shows her ____.",
-            "cue": "PREDICT",
-            "a": "unpredictability"
+            "s": "The judges questioned the ____ of a painting that closely resembled an existing work.",
+            "cue": "ORIGINAL",
+            "a": "originality"
           },
           {
-            "s": "Playing her was ____ because the character does not need to please anyone.",
-            "cue": "FREE",
-            "a": "freeing"
+            "s": "The director encouraged ____ rather than rigid adherence to the script.",
+            "cue": "SPONTANEOUS",
+            "a": "spontaneity"
           },
           {
-            "s": "The movement reflects her ____ to other people's opinions.",
-            "cue": "INDIFFERENT",
-            "a": "indifference"
+            "s": "The dancer's unconventional approach demonstrated considerable artistic ____.",
+            "cue": "MATURE",
+            "a": "maturity"
           },
           {
-            "s": "It was a contrast with her own past as a people-____.",
-            "cue": "PLEASE",
-            "a": "pleaser"
+            "s": "There was some ____ among the audience as to whether the unusual ending was intentional.",
+            "cue": "CERTAIN",
+            "a": "uncertainty"
           },
           {
-            "s": "Doohan's stunned ____ in the scene was improvised.",
-            "cue": "REACT",
-            "a": "reaction"
+            "s": "The student's failure to acknowledge her sources raised questions about her academic ____.",
+            "cue": "HONEST",
+            "a": "honesty"
           }
         ]
       },
       "tfn": [
         {
-          "s": "Ortega credited Denis Lavant as an influence.",
+          "s": "The article presents Ortega's use of earlier performers' ideas as compatible with artistic originality.",
           "a": "T",
-          "why": "The text says: \"credited the French actor Denis Lavant\""
+          "why": "It distinguishes acknowledged inspiration and tribute from dishonest copying."
         },
         {
-          "s": "The text says Ortega worked completely alone.",
+          "s": "According to the article, a technically flawless performance is necessarily more effective than an awkward one.",
           "a": "F",
-          "why": "The text says the opposite: \"does not mean she worked alone\""
+          "why": "It argues that deliberate awkwardness can serve a creative purpose."
         },
         {
-          "s": "Ortega wrote the music for the scene.",
+          "s": "Doohan's account suggests that Ortega's creative choices influenced the performance of another actor.",
+          "a": "T",
+          "why": "His spontaneous reaction arose partly from the unexpected nature of her dance."
+        },
+        {
+          "s": "Ortega deliberately avoided watching recordings of contemporary dancers to preserve her originality.",
           "a": "N",
-          "why": "Not stated. The text does not say who wrote the music for the scene."
+          "why": "The article does not establish whether she avoided contemporary performances."
         },
         {
-          "s": "The dance scene takes place at a school event in episode four.",
-          "a": "T",
-          "why": "The text says: \"At the school dance in episode four of Netflix's Wednesday\""
-        },
-        {
-          "s": "The text calls the Netflix article an independent assessment.",
+          "s": "The article regards the collaborative nature of filmmaking as incompatible with individual creative ownership.",
           "a": "F",
-          "why": "The text says the opposite: \"so it is more of a portrait than an independent assessment\""
+          "why": "It recognises Ortega's authorship of the choreography alongside the team's wider contributions."
         }
-      ]
+      ],
+      "pre": [
+        {
+          "t": "memorable",
+          "d": "particularly likely to remain in someone's memory"
+        },
+        {
+          "t": "choreographed",
+          "d": "planned and arranged a sequence of dance movements"
+        },
+        {
+          "t": "side shuffle",
+          "d": "a sideways movement involving small sliding steps"
+        },
+        {
+          "t": "drew on",
+          "d": "made use of something as a resource"
+        },
+        {
+          "t": "traces",
+          "d": "copies a picture by following its existing lines"
+        },
+        {
+          "t": "grey area",
+          "d": "a situation without a clear distinction or rule"
+        },
+        {
+          "t": "stunned",
+          "d": "extremely surprised and temporarily unable to react normally"
+        },
+        {
+          "t": "cautions",
+          "d": "warnings encouraging people to consider potential limitations"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Fixed prepositional expressions are useful when distinguishing originality from imitation.",
+        "items": [
+          {
+            "s": "The performance was characterised ____ its deliberately awkward movements.",
+            "a": "by"
+          },
+          {
+            "s": "Her creative approach was at odds ____ conventional expectations.",
+            "a": "with"
+          },
+          {
+            "s": "The choreography was reminiscent ____ an earlier theatrical style.",
+            "a": "of"
+          },
+          {
+            "s": "The director's decisions were conducive ____ greater creative freedom.",
+            "a": "to"
+          },
+          {
+            "s": "The artist refrained ____ claiming complete originality.",
+            "a": "from"
+          }
+        ],
+        "extra": [
+          "beneath",
+          "along"
+        ]
+      }
     }
+  },
+  "speak": {
+    "title": "Movement Shows Personality",
+    "phrases": [
+      "My character's the sort of person who never stands still.",
+      "I'd give them a very unusual way of walking.",
+      "This movement shows that they're quite confident.",
+      "I borrowed that idea from a character in a comic.",
+      "Their costume would reflect their personality because ...",
+      "I've changed the original idea by ..."
+    ]
   }
 }

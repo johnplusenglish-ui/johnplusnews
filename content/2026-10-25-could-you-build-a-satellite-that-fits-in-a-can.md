@@ -1,4 +1,5 @@
 title: Could You Build a Satellite That Fits in a Can?
+short-title: Satellite in a Can
 date: 2026-10-25
 summary: Teams of students aged 14 to 19 build a model satellite the size of a drinks can. It never reaches space, but it still has to do real science.
 tags: Science, Education
@@ -10,6 +11,7 @@ source-date: 10 September 2026
 image: images/could-you-build-a-satellite-that-fits-in-a-can-929cea.jpg
 image-alt: Two friends proudly holding a model satellite shaped like a drinks can, with small solar panel wings.
 image-credit-label: AI illustration
+layout: lesson
 ---
 === Core ===
 

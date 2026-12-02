@@ -428,27 +428,27 @@
         {
           "s": "Two friends can follow different rules about money without either of them being aware of it.",
           "a": "T",
-          "why": "The text says neither side \"necessarily realises the other follows different unwritten rules\"."
+          "why": "Neither side necessarily realises that the other \"follows different unwritten rules\"."
         },
         {
           "s": "The amount Cosgrove was asked for fell below her own limit for leaving small sums unclaimed.",
           "a": "T",
-          "why": "The request was for A$12.50, and her informal limit was A$15, \"below that\" one person should pick up the tab."
+          "why": "She was asked to transfer A$12.50, but her \"informal threshold was A$15\"."
         },
         {
           "s": "The writer believes a system of repayment requests works better than a quiet conversation.",
           "a": "F",
-          "why": "The text says a quiet conversation \"may preserve goodwill more effectively than an elaborate system of repayment requests\"."
+          "why": "The writer says a quiet conversation \"may preserve goodwill more effectively\" than a system of repayment requests."
         },
         {
           "s": "Cosgrove's colleague had behaved in a similar way on previous occasions.",
           "a": "N",
-          "why": "The text gives no history of the colleague's behaviour."
+          "why": "The text describes this particular payment request but gives no history of the colleague's behaviour."
         },
         {
           "s": "In the Friday group, the friend who treats everyone is also the one who repays immediately.",
           "a": "F",
-          "why": "The text describes two different people: one \"enjoys treating the group, another immediately repays whatever they owe\"."
+          "why": "The text describes different people: \"One enjoys treating the group, another immediately repays whatever they owe\"."
         }
       ],
       "pre": [

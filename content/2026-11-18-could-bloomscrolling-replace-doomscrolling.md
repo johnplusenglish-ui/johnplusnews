@@ -1,4 +1,5 @@
 title: Could Bloomscrolling Replace Doomscrolling?
+short-title: Bloomscrolling vs Doomscrolling
 date: 2026-11-18
 summary: Some young people are training their feeds to show art, animals and kind messages instead of bad news. A new word, bloomscrolling, describes the habit, but the evidence that it helps anyone feel better is thin.
 tags: Social media, Technology, Young people
@@ -12,6 +13,7 @@ source-2-date: undated page, read on 21 November 2026
 image: images/could-bloomscrolling-replace-doomscrolling-0e0710.jpg
 image-alt: On a flat teal background, a young woman sits on a wooden stool laughing at her phone, with a vase of sunflowers beside her.
 image-credit-label: AI illustration
+layout: lesson
 ---
 === Core ===
 

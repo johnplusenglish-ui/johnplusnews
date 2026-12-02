@@ -5,321 +5,468 @@
       "gap": {
         "items": [
           {
-            "s": "The same message can sound happy or ____.",
-            "a": "annoyed"
+            "s": "The little book contains a ____ of useful computer words and their meanings.",
+            "a": "glossary"
           },
           {
-            "s": "Every group chat has its own ____ rules.",
-            "a": "unwritten"
+            "s": "Our teacher explained the ____ of sharing passwords online.",
+            "a": "risks"
           },
           {
-            "s": "Were they in a ____ when they wrote the message?",
-            "a": "hurry"
-          },
-          {
-            "s": "Before you decide a message is rude, think about the ____.",
+            "s": "You need to understand the ____ of the joke to see why it is funny.",
             "a": "context"
           },
           {
-            "s": "Asking is better than ____.",
-            "a": "guessing"
+            "s": "I sent my friend a message and received a ____ almost immediately.",
+            "a": "reply"
+          },
+          {
+            "s": "We added smiling ____ to make our messages look friendlier.",
+            "a": "emojis"
           }
         ],
         "extra": [
-          "reply",
-          "include"
+          "adults",
+          "networks"
         ]
       },
-      "match": [
-        {
-          "t": "protect",
-          "d": "to keep someone safe from harm or danger"
-        },
-        {
-          "t": "context",
-          "d": "the situation around something that helps you understand it"
-        },
-        {
-          "t": "glossary",
-          "d": "a list of special words with their meanings"
-        },
-        {
-          "t": "unwritten rules",
-          "d": "habits and expectations that everyone follows, though nobody made them official"
-        }
-      ],
+      "match": [],
       "grammar": {
         "kind": "verb",
         "items": [
           {
-            "s": "In October 2025, UNICEF Argentina ____ a guide for teenagers.",
-            "cue": "publish",
-            "a": "published"
-          },
-          {
-            "s": "It is ____ in Spanish.",
-            "cue": "write",
-            "a": "written"
-          },
-          {
-            "s": "Imagine a friend ____ you this message.",
+            "s": "Yesterday, my friend ____ me a funny voice note.",
             "cue": "send",
-            "a": "sends"
+            "a": "sent"
           },
           {
-            "s": "The guide ____ the risks of online life in simple words.",
-            "cue": "explain",
-            "a": "explains"
+            "s": "I ____ this message three times already.",
+            "cue": "read",
+            "a": "have read"
           },
           {
-            "s": "These ____ our examples, not entries from the glossary.",
-            "cue": "be",
-            "a": "are"
+            "s": "Look! Someone ____ a new message in the group.",
+            "cue": "type",
+            "a": "is typing"
+          },
+          {
+            "s": "My sister usually ____ to messages quite quickly.",
+            "cue": "respond",
+            "a": "responds"
+          },
+          {
+            "s": "Last night, we ____ about our plans for the school trip.",
+            "cue": "talk",
+            "a": "talked"
           }
         ]
       },
       "tfn": [
         {
-          "s": "The guide came out in October 2025.",
+          "s": "UNICEF Argentina published a guide for teenagers in October 2025.",
           "a": "T",
-          "why": "The text says: \"In October 2025, UNICEF Argentina published a guide for teenagers.\""
+          "why": "The text gives October 2025 as the publication date."
         },
         {
-          "s": "The guide is written in English.",
+          "s": "The glossary contains fewer than twenty terms.",
           "a": "F",
-          "why": "The text says the opposite: \"It is written in Spanish.\""
+          "why": "It contains more than 100 words, phrases, short forms and emojis."
         },
         {
-          "s": "The glossary has over 100 words, phrases and emojis.",
-          "a": "T",
-          "why": "The text says: \"It has more than 100 words, short forms, phrases and emojis\""
-        },
-        {
-          "s": "Only adults started the glossary.",
-          "a": "F",
-          "why": "The text says the opposite: \"Children and young people started the glossary, using their own voices.\""
-        },
-        {
-          "s": "The glossary was tested in 20 countries.",
+          "s": "The guide is available in five different languages.",
           "a": "N",
-          "why": "Not stated. This version does not give this information."
+          "why": "The text mentions Spanish but does not state how many language versions exist."
+        },
+        {
+          "s": "Young people helped start the glossary.",
+          "a": "T",
+          "why": "Children and young people started it using their own voices."
+        },
+        {
+          "s": "The article recommends guessing someone's feelings instead of asking them.",
+          "a": "F",
+          "why": "The article says asking is better than guessing."
         }
-      ]
+      ],
+      "pre": [
+        {
+          "t": "annoyed",
+          "d": "slightly angry because something has upset you"
+        },
+        {
+          "t": "unwritten",
+          "d": "understood by people without being officially recorded"
+        },
+        {
+          "t": "published",
+          "d": "made information available for people to read"
+        },
+        {
+          "t": "guide",
+          "d": "something that explains how to do things"
+        },
+        {
+          "t": "protecting",
+          "d": "keeping someone safe from danger or harm"
+        },
+        {
+          "t": "short forms",
+          "d": "shorter ways of writing words or phrases"
+        },
+        {
+          "t": "entries",
+          "d": "individual items in a dictionary or list"
+        },
+        {
+          "t": "in a hurry",
+          "d": "needing to do something very quickly"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Pay attention to the prepositions used when describing feelings and reactions.",
+        "items": [
+          {
+            "s": "She apologised ____ sending the wrong message.",
+            "a": "for"
+          },
+          {
+            "s": "He is worried ____ tomorrow's presentation.",
+            "a": "about"
+          },
+          {
+            "s": "Our group consists ____ six students.",
+            "a": "of"
+          },
+          {
+            "s": "The meaning depends ____ the situation.",
+            "a": "on"
+          },
+          {
+            "s": "We listened ____ the voice note together.",
+            "a": "to"
+          }
+        ],
+        "extra": [
+          "under",
+          "between"
+        ]
+      }
     },
     "intermediate": {
       "gap": {
         "items": [
           {
-            "s": "The glossary includes terms, ____ and emojis that teenagers use.",
+            "s": "Text messages often contain ____ such as BTW and ASAP to save time.",
             "a": "abbreviations"
           },
           {
-            "s": "These are expressions that ____ among teenagers online.",
-            "a": "circulate"
+            "s": "The teacher's online vocabulary bank is a useful ____ for language learners.",
+            "a": "resource"
           },
           {
-            "s": "A message has no ____, so it can be read in different ways.",
-            "a": "tone"
+            "s": "When the missing school bag was finally found, everyone felt a sense of ____.",
+            "a": "relief"
           },
           {
-            "s": "For a new member, the unwritten rules can be ____.",
-            "a": "invisible"
+            "s": "The school conducted a ____ to find out which messaging apps students preferred.",
+            "a": "survey"
           },
           {
-            "s": "The chat has no ____ of checking what a message meant.",
-            "a": "habit"
+            "s": "The ____ of the announcement was unfortunate because everyone was taking an exam.",
+            "a": "timing"
           }
         ],
         "extra": [
-          "readings",
-          "relief"
+          "members",
+          "environments"
         ]
       },
-      "match": [
-        {
-          "t": "circulate",
-          "d": "move around from person to person"
-        },
-        {
-          "t": "invisible",
-          "d": "impossible to see or notice"
-        },
-        {
-          "t": "willing",
-          "d": "ready and happy to do something"
-        },
-        {
-          "t": "unwritten rules",
-          "d": "habits and expectations that everyone follows, though nobody made them official"
-        }
-      ],
+      "match": [],
       "grammar": {
         "kind": "verb",
         "items": [
           {
-            "s": "In October 2025, UNICEF Argentina ____ a guide for teenagers.",
-            "cue": "publish",
-            "a": "published"
+            "s": "By the time I checked my phone, the discussion ____.",
+            "cue": "end",
+            "a": "had ended"
           },
           {
-            "s": "The glossary was ____ by children and young people.",
-            "cue": "start",
-            "a": "started"
+            "s": "Our class ____ this messaging platform since September and still uses it every day.",
+            "cue": "use",
+            "a": "has been using|has used"
           },
           {
-            "s": "Nobody ____ on how fast you have to reply.",
-            "cue": "vote",
-            "a": "votes"
+            "s": "If the message were clearer, fewer people ____ it.",
+            "cue": "misunderstand",
+            "a": "would misunderstand"
           },
           {
-            "s": "These rules ____ slowly.",
-            "cue": "grow",
-            "a": "grow"
+            "s": "The group rules ____ by the teacher at yesterday's meeting.",
+            "cue": "explain",
+            "a": "were explained"
           },
           {
-            "s": "The guide aims at ____ a better online environment together.",
-            "cue": "build",
-            "a": "building"
+            "s": "I accidentally ____ the wrong document yesterday.",
+            "cue": "attach",
+            "a": "attached"
           }
         ]
       },
       "tfn": [
         {
-          "s": "The guide came out in October 2025.",
+          "s": "The UNICEF guide aims to make digital environments safer.",
           "a": "T",
-          "why": "The text says: \"In October 2025, UNICEF Argentina published a guide for teenagers\""
+          "why": "It explains online risks and suggests ways to protect people."
         },
         {
-          "s": "The glossary shows which expressions are most common among teenagers in Argentina.",
+          "s": "The glossary establishes which expressions are most popular among Argentinian teenagers.",
           "a": "F",
-          "why": "The text says the opposite: \"It doesn't tell us which expressions are most common, or that every teenager in Argentina uses them.\""
+          "why": "It is not a survey and does not measure popularity."
         },
         {
-          "s": "Adults started the glossary.",
-          "a": "F",
-          "why": "The text says the opposite: \"was started by children and young people, using their own voices\""
-        },
-        {
-          "s": "Mia was angry when she wrote her message.",
+          "s": "Teachers helped decide which abbreviations to include in the glossary.",
           "a": "N",
-          "why": "Not stated. This version does not give this information."
+          "why": "The text does not describe teachers' involvement in selecting terms."
         },
         {
-          "s": "Both of the readings of Mia's message are described as fair.",
+          "s": "New group members may struggle to recognise unwritten rules.",
           "a": "T",
-          "why": "The text says: \"Both readings are fair, because the message has no tone.\""
+          "why": "Rules that seem obvious to existing members can be invisible to newcomers."
+        },
+        {
+          "s": "Only the angry interpretation of Mia's message is reasonable.",
+          "a": "F",
+          "why": "The text says both interpretations are reasonable."
         }
-      ]
+      ],
+      "pre": [
+        {
+          "t": "tone of voice",
+          "d": "the way someone sounds when they speak"
+        },
+        {
+          "t": "companion",
+          "d": "something produced to accompany another related thing"
+        },
+        {
+          "t": "glossary",
+          "d": "a list of terms with their meanings"
+        },
+        {
+          "t": "circulate",
+          "d": "pass between different people within a group"
+        },
+        {
+          "t": "unwritten rules",
+          "d": "shared expectations that are not officially recorded"
+        },
+        {
+          "t": "obvious",
+          "d": "easy to notice, recognise or understand"
+        },
+        {
+          "t": "invisible",
+          "d": "not easily seen or noticed by people"
+        },
+        {
+          "t": "made-up",
+          "d": "invented rather than based on actual events"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Learn which prepositions follow verbs and adjectives connected with communication.",
+        "items": [
+          {
+            "s": "She objected ____ being removed from the group.",
+            "a": "to"
+          },
+          {
+            "s": "New members sometimes struggle to fit ____ with everyone else.",
+            "a": "in"
+          },
+          {
+            "s": "The teacher accused nobody ____ breaking the rules.",
+            "a": "of"
+          },
+          {
+            "s": "The students voted ____ a proposal to ban spoilers, so it was rejected.",
+            "a": "against"
+          },
+          {
+            "s": "Everyone should refrain ____ posting during lessons.",
+            "a": "from"
+          }
+        ],
+        "extra": [
+          "under",
+          "among"
+        ]
+      }
     },
     "advanced": {
       "gap": {
         "items": [
           {
-            "s": "The message could be ____ dressed up as politeness.",
-            "a": "irritation"
+            "s": "Her unexpected silence caused considerable ____ among the other members of the group.",
+            "a": "confusion"
           },
           {
-            "s": "The glossary ____ shared language; it doesn't turn it into a rulebook.",
-            "a": "documents"
+            "s": "There is an important ____ between making a mistake and deliberately breaking a rule.",
+            "a": "distinction"
           },
           {
-            "s": "An in-joke can make a ____ feel like a stranger.",
-            "a": "newcomer"
+            "s": "Before announcing the school trip, we need written ____ that the coach is available.",
+            "a": "confirmation"
           },
           {
-            "s": "An unwritten rule is often ____ only when somebody breaks it.",
-            "a": "discovered"
-          },
-          {
-            "s": "Answer confusion with a ____ rather than a defence.",
+            "s": "The ambiguous wording of the instructions prompted several students to request ____.",
             "a": "clarification"
+          },
+          {
+            "s": "The class representative struggled to conceal her ____ at being interrupted repeatedly.",
+            "a": "irritation"
           }
         ],
         "extra": [
           "constitution",
-          "habit"
+          "expressions"
         ]
       },
-      "match": [
-        {
-          "t": "rulebook",
-          "d": "a document listing what people must and must not do"
-        },
-        {
-          "t": "in-joke",
-          "d": "something funny that only the people in a group understand"
-        },
-        {
-          "t": "clarification",
-          "d": "an explanation that makes something easier to understand"
-        },
-        {
-          "t": "circulate",
-          "d": "to pass from person to person or group to group"
-        }
-      ],
+      "match": [],
       "grammar": {
         "kind": "word",
         "items": [
           {
-            "s": "The message could simply express ____ that the argument is over.",
-            "cue": "RELIEVE",
-            "a": "relief"
+            "s": "The message was open to several equally plausible ____.",
+            "cue": "INTERPRET",
+            "a": "interpretations"
           },
           {
-            "s": "Nobody makes a formal ____ of that rule, but long-standing members know it.",
-            "cue": "ANNOUNCE",
-            "a": "announcement"
+            "s": "The ____ of the instructions made it difficult to establish what was expected.",
+            "cue": "AMBIGUOUS",
+            "a": "ambiguity"
           },
           {
-            "s": "It could be a plain ____ from someone who is simply busy.",
-            "cue": "CONFIRM",
-            "a": "confirmation"
+            "s": "The group responded ____ when asked to reconsider its rules.",
+            "cue": "DEFENCE",
+            "a": "defensively"
           },
           {
-            "s": "Emojis can have ____ in meaning between chats.",
-            "cue": "DIFFER",
-            "a": "differences"
+            "s": "Repeated ____ from group activities can make newcomers reluctant to participate.",
+            "cue": "EXCLUDE",
+            "a": "exclusion"
           },
           {
-            "s": "That ____ on context is one reason the guide is interesting.",
-            "cue": "DEPEND",
-            "a": "dependence"
+            "s": "The moderator's approach helped prevent unnecessary ____ between members.",
+            "cue": "UNDERSTAND",
+            "a": "misunderstandings"
           }
         ]
       },
       "tfn": [
         {
-          "s": "The guide from UNICEF Argentina was published in Spanish.",
+          "s": "Familiarity with a sender's communication habits can be more informative than the literal wording of a message.",
           "a": "T",
-          "why": "The text says: \"published in October 2025 and written in Spanish\""
+          "why": "The article stresses individual writing habits and context when interpreting messages."
         },
         {
-          "s": "The glossary is a survey of which expressions teenagers use most.",
+          "s": "Documenting teenage language gives the glossary the authority to establish how that language should be used.",
           "a": "F",
-          "why": "The text says the opposite: \"It is a glossary, not a usage survey\""
+          "why": "Recording language does not turn the glossary into a rulebook."
         },
         {
-          "s": "The glossary lists over 100 items, including emojis and abbreviations.",
-          "a": "T",
-          "why": "The text says: \"it collects more than 100 terms, abbreviations, phrases and emojis\""
-        },
-        {
-          "s": "The text says every group should write a constitution for its chat.",
-          "a": "F",
-          "why": "The text says the opposite: \"None of this means chats should have a written constitution\""
-        },
-        {
-          "s": "The glossary was translated into English.",
+          "s": "The glossary's creators deliberately excluded expressions that were no longer fashionable.",
           "a": "N",
-          "why": "Not stated. This version does not give this information."
+          "why": "The selection criteria and treatment of outdated expressions are not described."
         },
         {
-          "s": "An emoji can mean different things in different chats.",
+          "s": "The same linguistic habits that strengthen relationships within a group can create barriers for outsiders.",
           "a": "T",
-          "why": "The text says: \"an emoji that is affectionate in one chat can be ironic in another\""
+          "why": "Shared jokes and conventions can produce both belonging and exclusion."
+        },
+        {
+          "s": "The article considers formal regulation essential to preventing misunderstandings in every group chat.",
+          "a": "F",
+          "why": "It suggests that informal habits often work better than written rules."
         }
-      ]
+      ],
+      "pre": [
+        {
+          "t": "dressed up as",
+          "d": "made to appear like something it is not"
+        },
+        {
+          "t": "dependence",
+          "d": "the state of relying on something else"
+        },
+        {
+          "t": "stated purpose",
+          "d": "an objective that has been explicitly communicated"
+        },
+        {
+          "t": "affectionate",
+          "d": "expressing warmth, fondness or care towards someone"
+        },
+        {
+          "t": "ironic",
+          "d": "using words to suggest a contrasting meaning"
+        },
+        {
+          "t": "in-joke",
+          "d": "a joke understood only by particular people"
+        },
+        {
+          "t": "long-standing",
+          "d": "having existed for a considerable period of time"
+        },
+        {
+          "t": "rulebook",
+          "d": "a written collection of regulations or instructions"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Fixed prepositional expressions can distinguish between different attitudes towards an idea.",
+        "items": [
+          {
+            "s": "The moderator's decision was tantamount ____ an admission of error.",
+            "a": "to"
+          },
+          {
+            "s": "The explanation was entirely devoid ____ hostility.",
+            "a": "of"
+          },
+          {
+            "s": "The disagreement stemmed ____ an ambiguous message.",
+            "a": "from"
+          },
+          {
+            "s": "The group dispensed ____ unnecessary formalities.",
+            "a": "with"
+          },
+          {
+            "s": "Her interpretation was predicated ____ a mistaken assumption.",
+            "a": "on"
+          }
+        ],
+        "extra": [
+          "under",
+          "against"
+        ]
+      }
     }
+  },
+  "speak": {
+    "title": "Decode the Message",
+    "phrases": [
+      "In our first situation, they're genuinely pleased.",
+      "In the second situation, they're starting to get annoyed.",
+      "I'd interpret that message differently because ...",
+      "It's difficult to tell what they mean without any context.",
+      "We could make the friendly version clearer by saying ...",
+      "We've changed the wording so there's less room for confusion."
+    ]
   }
 }

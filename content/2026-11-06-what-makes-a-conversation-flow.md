@@ -1,4 +1,5 @@
 title: What Makes a Conversation Flow?
+short-title: The Art of Conversation
 date: 2026-11-06
 summary: Scientists studied more than 1,000 chats and found that the most enjoyable ones mix familiar ideas with new ones. They call the pattern pink noise.
 tags: Psychology, Relationships, Science
@@ -12,6 +13,7 @@ source-2-date: 6 November 2026
 image: images/what-makes-a-conversation-flow-0bd5ab.jpg
 image-alt: Two friends sit on a low wall at a skate park: a young man in a beanie tells a story with both hands raised while a young woman laughs with her eyes shut, holding an iced drink.
 image-credit-label: AI illustration
+layout: lesson
 ---
 === Core ===
 

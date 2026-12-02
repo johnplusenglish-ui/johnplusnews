@@ -428,27 +428,27 @@
         {
           "s": "The writer suggests that the 7,000-metre rule could favour richer climbers.",
           "a": "T",
-          "why": "The text says rules to filter out the unprepared \"may end up filtering out the less wealthy\"."
+          "why": "The text warns that rules intended to exclude unprepared climbers \"may end up filtering out the less wealthy\"."
         },
         {
           "s": "Headlines saying Everest has been closed to novices are accurate.",
           "a": "F",
-          "why": "The text says the measures were part of a legislative process, not \"newly enforceable rules\"."
+          "why": "The proposals formed \"part of a legislative process rather than a settled body\" of enforceable rules."
         },
         {
           "s": "Nepali guides have asked lawmakers to cut the number of permits.",
           "a": "N",
-          "why": "The text does not report what guides have asked lawmakers to do."
+          "why": "The text discusses how restrictions could affect guides but does not say what guides have requested from lawmakers."
         },
         {
           "s": "The writer implies that an earlier climb would not necessarily improve a climber's judgement.",
           "a": "T",
-          "why": "The text says another climb first \"is no guarantee of good judgement\"."
+          "why": "The text says climbing another mountain first \"is no guarantee of good judgement\"."
         },
         {
           "s": "Rules that limit visitor numbers and rules that favour volume would affect guides in the same way.",
           "a": "F",
-          "why": "Fewer visitors would hit guides' income first, while volume would \"expose those same workers to avoidable danger\"."
+          "why": "Fewer visitors would affect guides economically, while rules favouring higher numbers \"expose those same workers to avoidable danger\"."
         }
       ],
       "pre": [

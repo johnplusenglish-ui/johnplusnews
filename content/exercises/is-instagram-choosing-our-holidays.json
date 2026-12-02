@@ -428,27 +428,27 @@
         {
           "s": "The writer is cautious about how much the 39% survey result proves.",
           "a": "T",
-          "why": "The text calls it \"one industry survey reporting what people say about themselves, not proof\"."
+          "why": "The writer describes it as \"one industry survey reporting what people say about themselves\", rather than definitive evidence."
         },
         {
           "s": "The writer thinks the disagreement over the sunset is best settled by deciding which traveller is right.",
           "a": "F",
-          "why": "The text says: \"Neither is wrong\"."
+          "why": "The writer explicitly says of the two travellers that \"Neither is wrong\"."
         },
         {
           "s": "The writer believes social media will eventually reduce the number of people who travel.",
           "a": "N",
-          "why": "The text makes no prediction about how many people will travel."
+          "why": "The text discusses how social media influences travel decisions and crowds but makes no prediction about future traveller numbers."
         },
         {
           "s": "The text suggests that a popular post can be good news for one person and bad news for another on the same street.",
           "a": "T",
-          "why": "The post can bring \"badly needed custom\" to a restaurant yet leave a neighbour \"trying to park\"."
+          "why": "The same attention can \"fill the café at the neighbour's expense\" by making parking more difficult."
         },
         {
           "s": "The writer recommends searching for an undiscovered place as a way of avoiding crowds.",
           "a": "F",
-          "why": "The text says that hunt \"is what empties the quiet places\"."
+          "why": "The writer discourages searching for undiscovered places because \"that hunt is what empties the quiet places\"."
         }
       ],
       "pre": [

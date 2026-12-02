@@ -428,27 +428,27 @@
         {
           "s": "The text suggests that selling clothes on resale platforms leaves charity shops worse off.",
           "a": "T",
-          "why": "The text says platforms encourage people to sell desirable pieces themselves, \"leaving shops to inherit more of the garments with little value.\""
+          "why": "Resale platforms \"encourage people to sell desirable pieces themselves\", leaving charity shops with less valuable clothing."
         },
         {
           "s": "The EU rule on unsold stock leaves the speed at which new clothes appear largely unchallenged.",
           "a": "T",
-          "why": "The text says: \"It marks a shift towards holding businesses responsible for what happens after products fail to sell, although it does not directly challenge the relentless pace at which new collections are launched.\""
+          "why": "The measure \"does not directly challenge the relentless pace\" at which new collections appear."
         },
         {
           "s": "Britain plans to copy the EU rules on unsold clothing.",
           "a": "N",
-          "why": "Not stated. The text does not say whether Britain plans to introduce similar rules."
+          "why": "The text describes European rules on unsold clothing but does not mention any equivalent British plans."
         },
         {
           "s": "The writer blames individual shoppers alone for the problem.",
           "a": "F",
-          "why": "The text says the opposite: \"Shoppers also have limited control over how well clothes are made.\""
+          "why": "The text says \"Shoppers also have limited control over how well clothes are made\" and identifies other parties responsible."
         },
         {
           "s": "Oxfam's figures suggest that fewer than one in five items in British wardrobes goes unworn.",
           "a": "F",
-          "why": "The text says 32% of items were never worn, and that is nearly one in three."
+          "why": "The text says \"32% of items in British wardrobes were reportedly never worn\", which is nearly one in three."
         }
       ],
       "pre": [

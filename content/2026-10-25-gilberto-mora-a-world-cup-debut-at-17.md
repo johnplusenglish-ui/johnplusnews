@@ -1,4 +1,5 @@
 title: Gilberto Mora: A World Cup Debut at 17
+short-title: World Cup at 17
 date: 2026-10-25
 summary: A 17-year-old midfielder played for Mexico at the World Cup. His coach and a teammate explain what makes him stand out, and what it takes to be the youngest in the team.
 tags: Sport, Young people
@@ -12,6 +13,7 @@ source: FIFA, Gilberto Mora, la joya del fútbol mexicano (in Spanish) | https:/
 source-date: 27 June 2026
 source-2: Associated Press, via WTOP | https://wtop.com/sports/2026/06/gilberto-mora-becomes-the-youngest-to-start-in-a-world-cup-for-mexico-at-age-17/
 source-2-date: 24 June 2026
+layout: lesson
 ---
 === Core ===
 

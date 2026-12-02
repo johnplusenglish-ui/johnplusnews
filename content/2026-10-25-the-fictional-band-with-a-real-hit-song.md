@@ -1,4 +1,5 @@
 title: The Fictional Band with a Real Hit Song
+short-title: Fictional Band, Real Music
 date: 2026-10-25
 summary: HUNTR/X exists only in an animated film, yet its song became a real hit. A Netflix article shows how a team of real people built a fictional band's sound.
 tags: Music, Film
@@ -10,6 +11,7 @@ image-alt: A young woman in a cream hoodie with headphones round her neck, smili
 image-credit-label: AI illustration
 source: Netflix Tudum, Stephan Lee, oral history of "Golden" | https://www.netflix.com/tudum/features/kpop-demon-hunters-golden-oral-history
 source-date: 18 February 2026
+layout: lesson
 ---
 === Core ===
 
