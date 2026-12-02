@@ -8,6 +8,9 @@
   "use strict";
 
   var proses = [].slice.call(document.querySelectorAll(".prose"));
+  /* The word list under the article, with meanings, only exists when the page builds a place for it
+     (build.py WORDS_ON). Without it, highlighting still marks and keeps words, but looks nothing up. */
+  var LIST = !!document.querySelector("[data-hl-slot]");
   if (!proses.length || !window.getSelection || !document.createRange || !document.createTreeWalker) return;
 
   var slug = location.pathname.replace(/\/+$/, "").split("/").pop() || "article";
@@ -150,7 +153,7 @@
     box.appendChild(empty); box.appendChild(ol); box.appendChild(actions);
     var slot = document.querySelector('[data-hl-slot="' + levelOf(st.prose) + '"]') ||
                document.querySelector("[data-hl-slot]");
-    (slot || st.prose.parentNode).appendChild(box);
+    if (LIST) (slot || st.prose.parentNode).appendChild(box);
     st.box = box; st.ol = ol; st.empty = empty; st.actions = actions;
     st.row = slot ? slot.closest("details") : null;
 
@@ -372,6 +375,7 @@
      item rather than in storage, so a redraw after a save does not shut rows the
      reader has opened. */
   function render(st) {
+    if (!LIST) { hints.forEach(function (h) { h.hidden = wasUsed(); }); return; }
     st.ol.textContent = "";
     st.items.forEach(function (it, i) {
       var li = document.createElement("li");
@@ -527,7 +531,7 @@
     toast.textContent = "";
     var msg = document.createElement("span");
     var n = st.items.length;
-    msg.textContent = "Saved. " + n + (n === 1 ? " word" : " words") + " on this page.";
+    msg.textContent = LIST ? "Saved. " + n + (n === 1 ? " word" : " words") + " on this page." : "Highlighted.";
     var undo = document.createElement("button");
     undo.type = "button";
     undo.className = "hl-toast-btn";
@@ -540,7 +544,7 @@
     words.className = "hl-toast-link";
     words.href = "/words/";
     words.textContent = "My words";
-    toast.appendChild(msg); toast.appendChild(undo); toast.appendChild(words);
+    toast.appendChild(msg); toast.appendChild(undo); if (LIST) toast.appendChild(words);
     toast.hidden = false;
     clearTimeout(toastTimer);
     toastTimer = setTimeout(hide, 6000);
@@ -553,7 +557,8 @@
       var h = document.createElement("p");
       h.className = "hl-hint";
       var t = document.createElement("span");
-      t.textContent = "Select a word or phrase to save it. Your words gather below with their meanings.";
+      t.textContent = LIST ? "Select a word or phrase to save it. Your words gather below with their meanings."
+                           : "Select a word or phrase and press Highlight to mark it.";
       var x = document.createElement("button");
       x.type = "button";
       x.className = "hl-hint-x";
@@ -673,7 +678,7 @@
      line the reader was asking about. The peek also never generates, so a
      passing tap never costs a look-up: that belongs to the button in the list. */
   function showDefFor(text, rect, st, id) {
-    var G = window.JPNGloss;
+    var G = LIST && window.JPNGloss;
     defRect = rect;
     if (!G || !G.isHeadword(text)) { hideDef(); return false; }
     var have = G.cached(text);

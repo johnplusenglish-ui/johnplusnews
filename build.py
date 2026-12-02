@@ -41,12 +41,22 @@ SITE = {
 }
 
 NAV = [("/", "Articles"), ("/teens/", "Teens"), ("/about/", "About")]
-KOFI = "https://ko-fi.com/johnplusenglish"   # where a reader can support the site; linked in the footer, after a lesson and on the worksheet
+# My words, the word list under each article and the dictionary look-ups are switched off (John, 2026-12-02:
+# the site is free with a donation option, and look-ups of new words cost money). Highlighting stays, and
+# signed-in readers' highlights and progress still reach the Teacher view. True brings it all back.
+WORDS_ON = False
+KOFI = "https://ko-fi.com/johnplusenglish"
+# a coffee cup, drawn here so the Ko-fi buttons need no image or third-party script
+CUP_ICON = ('<svg class="cup" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false">'
+            '<path d="M4 9h12v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V9z" fill="currentColor"/>'
+            '<path d="M16 10.5h1.5a2.5 2.5 0 0 1 0 5H16" fill="none" stroke="currentColor" stroke-width="2"/>'
+            '<path d="M8 3.5c0 1.2 1 1.3 1 2.5M11.5 3.5c0 1.2 1 1.3 1 2.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>')   # where a reader can support the site; linked in the footer, after a lesson and on the worksheet
 TEENS_ON = False  # set by build(): the Teens link and page exist only once a Teens lesson is published
 LEVELS = ["Core", "Intermediate", "Advanced"]
 LANGUAGE_ON = False  # the useful-language boxes are paused; the lists stay in the article files
 FREE_COUNT = 3  # unused; site.json "free_articles" decides what readers who are not signed in can open
 FREE_SLUGS = set()
+ALL_FREE = False   # every article open to everyone: no Free badges, no members notes, no free list page
 DEFAULT_LEVEL = "Intermediate"  # the tab a new reader lands on (the first one if an article has no Intermediate)
 
 
@@ -631,6 +641,7 @@ def page(path, main, title=None, desc=None, current=None, image=None, kind="webs
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="preload" href="/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/{css}">
 {head_extra}
 </head>
@@ -639,18 +650,20 @@ def page(path, main, title=None, desc=None, current=None, image=None, kind="webs
 <header class="site-header">
   <div class="wrap">
     <a class="brand" href="/"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" focusable="false"><path d="M5 20h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v14.5A1.5 1.5 0 0 1 4.5 21 2.5 2.5 0 0 1 2 18.5V11a2 2 0 0 1 2-2h2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M10 7.5h8M10 11.5h8M10 15.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="wm">john<span>plus</span>news</span></a>
-    <nav class="site-nav" aria-label="Main">{nav}</nav>{acct}
+    <nav class="site-nav" aria-label="Main">{nav}</nav>{kofibtn}{acct}
   </div>
 </header>
 <main id="main">
 {main}
 </main>
 {prefetch}<footer class="site-footer">
-  <div class="wrap"><span>{name}. {tagline}</span><nav class="foot-links" aria-label="About this site"><a href="/about/">About</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><a href="/contact/">Contact</a><a href="{kofi}" target="_blank" rel="noopener">Support this site</a></nav></div>
+  <div class="wrap"><span>{name}. {tagline}</span><nav class="foot-links" aria-label="About this site"><a href="/about/">About</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><a href="/contact/">Contact</a><a class="foot-kofi" href="{kofi}" target="_blank" rel="noopener">{cup}Support this site</a></nav></div>
 </footer>
 </body>
 </html>
-""".format(title=esc(full_title), desc=esc(desc), canon=esc(canon), name=SITE["name"], kind=kind, kofi=KOFI,
+""".format(title=esc(full_title), desc=esc(desc), canon=esc(canon), name=SITE["name"], kind=kind, kofi=KOFI, cup=CUP_ICON,
+           # not in the header of Teens pages: those readers are under 18
+           kofibtn="" if current == "/teens/" else '<a class="kofi-btn tourkofi" href="{}" target="_blank" rel="noopener" aria-label="Support johnplusnews on Ko-fi">{}<span>Support</span></a>'.format(KOFI, CUP_ICON),
            og_image=og_image, css=CSS_NAME, nav=nav, main=main, tagline=SITE["tagline"],
            acct=ACCT_SLOT if accounts_on() else "", prefetch=PREFETCH_JS,
            body_class=' class="wide"' if wide else "", head_extra=head_extra)
@@ -927,8 +940,9 @@ def gate_note_html(arts):
 def gallery_page(arts, topics=(), topic=None, teens=0):
     """The home page (topic is None) or the page for one topic."""
     if arts:
-        body = '{gate}<ul class="gallery">{}</ul>{empty}'.format(
-            "".join(card(a, first=(i == 0)) for i, a in enumerate(arts)), gate=gate_note_html(arts), empty=EMPTY_STATE)
+        body = '{gate}<ul class="gallery"{allfree}>{}</ul>{empty}'.format(
+            "".join(card(a, first=(i == 0)) for i, a in enumerate(arts)), gate=gate_note_html(arts), empty=EMPTY_STATE,
+            allfree=" data-all-free" if ALL_FREE else "")
     else:
         body = '<p class="empty">The first article is coming soon.</p>'
     if topic:
@@ -991,11 +1005,11 @@ def teens_page(teens):
         '<p class="teens-small">For learners aged 12 to 18. Every story comes in Core, Intermediate and Advanced English.</p>'
         '</div></section>\n'
         '<div class="wrap" id="stories">{browse}'
-        '{gate}<ul class="gallery" id="tgrid">{grid}</ul>'
+        '{gate}<ul class="gallery" id="tgrid"{allfree}>{grid}</ul>'
         '{empty}{pager}'
         '</div>\n<script>{js}</script>').format(
             browse=browse_html(chips=chips, total=len(teens), heading="All stories"), grid=grid, js=BROWSE_JS,
-            gate=gate_note_html(teens),
+            gate=gate_note_html(teens), allfree=" data-all-free" if ALL_FREE else "",
             pager=PAGER, empty=EMPTY_STATE)
     return page("/teens/", main, title="Teens", current="/teens/", wide=True,
                 desc="Stories worth talking about for English learners aged 12 to 18, at Core, Intermediate and Advanced levels.",
@@ -1057,10 +1071,11 @@ def about_page():
             'the source we link to. If one does not, that is a mistake and we want to hear about it.</li>'
             '</ul>'
 
-            '<h2>Saving words</h2>'
-            '<p>Select any word or phrase while you read and it is saved to <a href="/words/">My words</a>, with the '
-            'sentence you found it in. With a free account your words follow you between devices, and a teacher you '
-            'have joined can see the words you save and look up, and the articles you read. Nobody else can.</p>'
+            '<h2>Highlighting and your account</h2>'
+            '<p>Select any word or phrase while you read and press Highlight to mark it. Every story is free to read. '
+            'A free account is optional: it keeps track of the stories you have read, and your highlights follow you '
+            'between devices. The teacher who runs this site can see the articles you read and the words you '
+            'highlight. Nobody else can.</p>'
 
             '<h2>Corrections</h2>'
             '<p>If something is wrong, please <a href="/contact/">tell us</a> and we will correct it.</p>'
@@ -1070,6 +1085,23 @@ def about_page():
     return page("/about/", main, title="About", current="/about/",
                 desc="Who makes johnplusnews, how the three reading levels work, where the stories come from and how AI is used.")
 
+
+# The reader's saved level, applied the moment the headline and summary exist, before the first paint.
+# The full tab script sits further down with the article text, so without this the page drew the
+# Intermediate headline first and then swapped it, which made the top of every article jump.
+# The tour button is in the page from the start (static/tour.js wires it up), so the bar does not grow
+# a moment after the article appears and push the headline down.
+TOUR_BTN = ('<button type="button" class="tourbtn" aria-label="How it works"><svg viewBox="0 0 24 24" aria-hidden="true">'
+            '<circle cx="12" cy="12" r="9.2"/><path d="M9.6 9.3a2.5 2.5 0 1 1 3.6 2.3c-.8.4-1.2.9-1.2 1.8v.4"/>'
+            '<circle class="d" cx="12" cy="16.9" r=".6"/></svg><span>How it works</span></button>')
+
+EARLY_LEVEL_JS = (
+    '(function(){var k="";try{k=location.hash.slice(1).toLowerCase()||localStorage.getItem("jpn_level")||""}catch(e){}'
+    'var t=document.querySelector(\'[data-tabs] [role=tab][data-level="\'+k+\'"]\');if(!t||t.getAttribute("aria-selected")==="true")return;'
+    '[].forEach.call(document.querySelectorAll("[data-tabs] [role=tab]"),function(x){x.setAttribute("aria-selected",x===t)});'
+    'var h=document.querySelector(".article-head h1"),d=document.querySelector(".dek"),a=t.getAttribute("data-title"),b=t.getAttribute("data-sub");'
+    'if(h&&a)h.textContent=a;if(d&&b)d.textContent=b})();'
+)
 
 TABS_JS = (
     '(function(){var r=document.querySelector("[data-tabs]");if(!r)return;'
@@ -1260,14 +1292,10 @@ def timer_script():
 
 
 def motion_scripts(article=False):
-    """Smooth scroll and scroll reveals on every page. GSAP and SplitText ride along only
-    on articles, where the headline reveal uses them, because together they are 80KB.
+    """Smooth scroll and scroll reveals on every page. The headline slide-in is gone (John, 2026-12-02:
+    the title slid up after a delay), so GSAP and SplitText (80KB) are no longer loaded on articles.
     Every one of these is deferred: the page is finished before any of them runs."""
-    out = ""
-    if article:
-        for name in ("vendor/gsap.min.js", "vendor/SplitText.min.js"):
-            out += versioned(name)
-    out += versioned("vendor/lenis.min.js") + versioned("motion.js")
+    out = versioned("vendor/lenis.min.js") + versioned("motion.js")
     return out
 
 
@@ -1292,12 +1320,14 @@ GUEST_JS = ('<script>try{if(!localStorage.getItem("jpn_session"))document.docume
 def account_scripts():
     """Sign-in lives in static/account.js and does nothing until static/config.js names a Supabase project.
     gloss.js first: account.js reads window.JPNGloss for the My words definitions."""
-    return versioned("config.js") + versioned("gloss.js") + versioned("account.js")
+    return versioned("config.js") + (versioned("gloss.js") if WORDS_ON else "") + versioned("account.js")
 
 
 def gloss_script():
     """Shared word look-ups (static/gloss.js), used by the highlighter and by
     My words. Must load BEFORE both, since they read window.JPNGloss."""
+    if not WORDS_ON:
+        return ""
     f = STATIC / "gloss.js"
     if not f.exists():
         return ""
@@ -1564,7 +1594,7 @@ def highlights_rows(a):
 
 def study_html(a):
     """Everything the learner does with this story, in one joined accordion under one heading."""
-    rows = highlights_rows(a) + questions_html(a, "after") + activity_html(a) + exercises_html(a)
+    rows = (highlights_rows(a) if WORDS_ON else "") + questions_html(a, "after") + activity_html(a) + exercises_html(a)
     if not rows:
         return ""
     return ('<section class="study-tools" aria-labelledby="study-title">'
@@ -1660,7 +1690,7 @@ FIRSTRUN = ('<aside class="guide" id="firstrun" hidden aria-labelledby="firstrun
             '<ul>'
             '<li>Pick <b>Core</b>, <b>Intermediate</b> or <b>Advanced</b> above. Same story, different English.</li>'
             '<li>Select any words you want to keep, then press Highlight.</li>'
-            '<li>They wait for you in <b>My words</b>, with the sentence you found them in.</li>'
+            '<li>Your highlights stay on the page when you come back.</li>'
             '<li>Scroll to the bottom for exercises and questions to talk about.</li>'
             '</ul>'
             '<button type="button" class="guide-x">Got it</button></aside>')
@@ -1923,6 +1953,7 @@ def article_page(a, newer, older, pool=()):
 <script>{studyjs}</script>
 <h1>{title}</h1>
 <p class="dek">{summary}</p>
+<script>{early}</script>
 {img}
 {listen}
 {before}
@@ -1935,7 +1966,7 @@ def article_page(a, newer, older, pool=()):
 {study}
 {pager}
 <p class="print-foot">{foot}</p>
-</article>""".format(locked="" if a["slug"] in FREE_SLUGS else ' data-locked="1"', tabs=level_tabs(a), printlevel=(' data-print-level="{}"'.format(esc(first["level"])) if len(a["versions"]) > 1 else ""), tabcls=" has-tabs" if len(a["versions"]) > 1 else "", meta=article_meta(a), picker=tools_html(timer=not a["teens"]), printjs=PRINT_JS, studyjs=STUDY_JS, firstrun=FIRSTRUN, title=esc(first["title"]), summary=esc(first["summary"]), img=img,
+</article>""".format(locked="" if a["slug"] in FREE_SLUGS else ' data-locked="1"', tabs=level_tabs(a), printlevel=(' data-print-level="{}"'.format(esc(first["level"])) if len(a["versions"]) > 1 else ""), tabcls=" has-tabs" if len(a["versions"]) > 1 else "", meta=article_meta(a), picker=tools_html(timer=not a["teens"]), printjs=PRINT_JS, studyjs=STUDY_JS, early=EARLY_LEVEL_JS, firstrun=FIRSTRUN, title=esc(first["title"]), summary=esc(first["summary"]), img=img,
                      back=('<a class="back" href="/teens/"><span class="back-arrow" aria-hidden="true">&larr;</span> <span class="back-word">Teens</span></a>' if a["teens"] else '<a class="back" href="/"><span class="back-arrow" aria-hidden="true">&larr;</span> <span class="back-word">All articles</span></a>'),
                      topics=("" if a["teens"] else topics_html(a)), versions=versions_html(a), listen=listen_html(a), before=questions_html(a, "before"), study=study_html(a), source=source, pager=pager,
                      foot=esc("Read this article online: " + SITE["url"].replace("https://", "") + url_of(a)))
@@ -1944,11 +1975,12 @@ def article_page(a, newer, older, pool=()):
         main = """<article class="wrap ls"{locked}>
 <header class="article-head ls-head">
 {back}
-<div class="ls-bar">{tabs}<span class="ls-tools">{pdf}{timer}</span></div>
+<div class="ls-bar">{tabs}<span class="ls-tools">{tour}{pdf}{timer}</span></div>
 <script>{studyjs}</script>
 <p class="ls-kicker">{kicker}<span>{date}</span></p>
 <h1>{title}</h1>
 <p class="dek">{summary}</p>
+<script>{early}</script>
 {img}
 {listen}
 {before}
@@ -1960,7 +1992,7 @@ def article_page(a, newer, older, pool=()):
 {versions}
 </section>
 {after}
-<section class="study-tools ls-words ls-sec"><h2 class="ls-stage">Your words</h2><div class="qs-group">{words}</div></section>
+{words}
 {support}
 <footer class="article-info">
 {source}
@@ -1972,12 +2004,13 @@ def article_page(a, newer, older, pool=()):
                      kicker="Teens lesson" if a["teens"] else "News lesson",
                      # one quiet line after the lesson; not on Teens stories, whose readers are under 18
                      support="" if a["teens"] else ('<p class="ls-support">Was this lesson useful? '
-                                                    '<a href="{}" target="_blank" rel="noopener">Support johnplusnews on Ko-fi</a></p>'.format(KOFI)),
-                     pdf=lesson_pdf_links(a), timer="" if a["teens"] else '<div class="timerpick" id="timerslot"></div>', studyjs=STUDY_JS,
+                                                    '<a class="kofi-btn" href="{}" target="_blank" rel="noopener">{}<span>Buy John a coffee</span></a></p>'.format(KOFI, CUP_ICON)),
+                     tour=TOUR_BTN,
+                     pdf=lesson_pdf_links(a), timer="" if a["teens"] else '<div class="timerpick" id="timerslot"></div>', studyjs=STUDY_JS, early=EARLY_LEVEL_JS,
                      date=esc(shown_date(a)), title=esc(first["title"]), summary=esc(first["summary"]),
                      img=re.sub(r"<figcaption.*?</figcaption>", "", img), listen=listen_html(a), before=lesson_before(a),
                      versions=versions_html(a), source=source, topics="" if a["teens"] else topics_html(a), after=lesson_after(a),
-                     words=highlights_rows(a), pager=pager)
+                     words=('<section class="study-tools ls-words ls-sec"><h2 class="ls-stage">Your words</h2><div class="qs-group">{}</div></section>'.format(highlights_rows(a)) if WORDS_ON else ""), pager=pager)
     no_js = ".tools{display:none}" + (".vtabs{display:none}.panel[hidden]{display:block!important}.lvl-head{display:block!important}" if len(a["versions"]) > 1 else "")
     return page(url_of(a), main, title=first["title"], desc=first["summary"], image=a["image"] or None, kind="article", article=a,
                 current="/teens/" if a["teens"] else None,
@@ -2023,7 +2056,8 @@ def sitemap_xml(arts, topics, content_dir):
     changed = {a["slug"]: last_changed(content_dir, a["slug"], a["date"]) for a in arts}
     newest = max(changed.values()) if changed else None
     rows = [("/", newest)]
-    rows += [("/free/", None)]
+    if not ALL_FREE:
+        rows += [("/free/", None)]
     for t in topics:
         rows.append(("/tags/{}/".format(t["slug"]), max((changed[a["slug"]] for a in t["arts"]), default=None)))
     teens = [a for a in arts if a["teens"]]
@@ -2077,6 +2111,8 @@ def build(content_dir=CONTENT, out_dir=OUT, static_dir=STATIC):
     adults = [a for a in arts if not a["teens"]]
     teens = sorted((a for a in arts if a["teens"]), key=lambda a: (a["order"] or 999, a["slug"]))
     FREE_SLUGS.update(a["slug"] for a in (arts if free == "all" else free if isinstance(free, list) else adults[:free]))
+    global ALL_FREE
+    ALL_FREE = len(FREE_SLUGS) >= len(arts)
     global TEENS_ON
     TEENS_ON = bool(teens)
     OUT = out_dir
@@ -2093,14 +2129,19 @@ def build(content_dir=CONTENT, out_dir=OUT, static_dir=STATIC):
     write("index.html", gallery_page(adults, topics, teens=len(teens)))
     if teens:
         write("teens/index.html", teens_page(teens))
-    write("free/index.html", gallery_page([a for a in arts if a["slug"] in FREE_SLUGS], topics, FREE_TOPIC))
+    if not ALL_FREE:
+        write("free/index.html", gallery_page([a for a in arts if a["slug"] in FREE_SLUGS], topics, FREE_TOPIC))
     for t in topics:
         write("tags/{}/index.html".format(t["slug"]), gallery_page(t["arts"], topics, t))
     write("about/index.html", about_page())
     write("privacy/index.html", legal_page("/privacy/", "Privacy notice", legal.privacy(SITE), "How johnplusnews handles your information."))
     write("terms/index.html", legal_page("/terms/", "Terms of use", legal.terms(SITE), "The terms for using johnplusnews."))
     write("contact/index.html", legal_page("/contact/", "Contact", legal.contact(SITE), "How to contact johnplusnews and report a mistake."))
-    write("words/index.html", account_page("/words/", "My words", "words", "The words and phrases you have highlighted in articles, saved to your account."))
+    if WORDS_ON:
+        write("words/index.html", account_page("/words/", "My words", "words", "The words and phrases you have highlighted in articles, saved to your account."))
+    else:   # an old link to My words lands on the account page
+        write("words/index.html", account_page("/words/", "Your account", "account", "Your sign-in and your account."))
+    write("account/index.html", account_page("/account/", "Your account", "account", "Your sign-in and your account."))
     write("teacher/index.html", account_page("/teacher/", "Teacher view", "teacher", "The words your students have saved, and what they have read."))
     write("articles.json", json.dumps({a["slug"]: dict({"title": a["title"]}, **({"teens": True} if a["teens"] else {})) for a in arts}, ensure_ascii=False))
     write("sitemap.xml", sitemap_xml(arts, topics, content_dir))

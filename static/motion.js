@@ -150,7 +150,9 @@
     })["catch"](function () {});
   }
 
-  function start() { scan(); watch(); headlineWhenReady(); smooth(); }
+  /* The headline slide-in is switched off: John found the title sliding up after a short wait
+     unsettling. The title is simply there when the page opens. headline() is kept, unused. */
+  function start() { scan(); watch(); smooth(); }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start);
   else start();
 })();

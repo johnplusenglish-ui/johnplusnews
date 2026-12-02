@@ -9,10 +9,13 @@
   var KEY = "jpn_tour_seen";
   var html = document.documentElement;
 
-  var btn = document.createElement("button");
-  btn.type = "button"; btn.className = "tourbtn"; btn.setAttribute("aria-label", "How it works");
-  btn.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.2"/><path d="M9.6 9.3a2.5 2.5 0 1 1 3.6 2.3c-.8.4-1.2.9-1.2 1.8v.4"/><circle class="d" cx="12" cy="16.9" r=".6"/></svg><span>How it works</span>';
-  tools.insertBefore(btn, tools.firstChild);
+  var btn = tools.querySelector(".tourbtn");          // build.py puts it in the page, so nothing moves when this runs
+  if (!btn) {
+    btn = document.createElement("button");
+    btn.type = "button"; btn.className = "tourbtn"; btn.setAttribute("aria-label", "How it works");
+    btn.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.2"/><path d="M9.6 9.3a2.5 2.5 0 1 1 3.6 2.3c-.8.4-1.2.9-1.2 1.8v.4"/><circle class="d" cx="12" cy="16.9" r=".6"/></svg><span>How it works</span>';
+    tools.insertBefore(btn, tools.firstChild);
+  }
 
   function $(s) { return art.querySelector(s); }
   function shown(el) { return el && el.offsetParent !== null && el.getBoundingClientRect().width > 0; }
@@ -32,8 +35,8 @@
       d: "Press play to hear the article read aloud." },
     { el: function () { return stage("Before you read"); }, tall: true, t: "Before you read",
       d: "Start here: a warm-up and eight key words." },
-    { el: function () { return $(".ls-sec-read"); }, tall: true, t: "Read and save words",
-      d: "Select any word and press Highlight to keep it. Try it now." },
+    { el: function () { return $(".ls-sec-read"); }, tall: true, t: "Read and highlight",
+      d: "Select any word and press Highlight to mark it. Try it now." },
     { el: function () { return stage("After you read"); }, tall: true, t: "After you read",
       d: "Open a task, answer it, then press Check answers." },
     { el: function () { return stage("Speak"); }, tall: true, t: "Speak",
@@ -44,25 +47,15 @@
       d: "Print this lesson. The answers are on the last page." },
     { el: function () { return document.getElementById("timerslot"); }, t: "Timer",
       d: "Time a class activity. It chimes at zero." },
-    /* the last stop is My words: signed in, the menu under the reader's name opens and its My words link is lit */
-    { el: function () {
-        var link = document.querySelector("#acct .acct-menu:not([hidden]) a[href='/words/']");
-        return link || document.getElementById("acct");
-      },
-      before: function () {
-        var b = document.querySelector("#acct .acct-me"), m = document.querySelector("#acct .acct-menu");
-        if (b && m && m.hidden) b.click();
-      },
-      t: "My words",
+    { el: function () { return document.getElementById("acct"); }, t: "Your account",
       d: function () {
-        return signedIn() ? "Every word you save, from every article, is kept in My words. Open it from this menu any time."
-          : "Sign in, and every word you save is kept in My words, ready on any device.";
-      } }
+        return signedIn() ? "Your account is in this menu. Sign out from there too."
+          : "Sign in, free, to keep track of the stories you've read.";
+      } },
+    { el: function () { return document.querySelector(".tourkofi"); }, t: "Support the site",
+      d: "johnplusnews is free. If it helps you, you can buy John a coffee." }
   ];
-  function closeMenu() {
-    var b = document.querySelector("#acct .acct-me"), m = document.querySelector("#acct .acct-menu");
-    if (b && m && !m.hidden) b.click();
-  }
+  function closeMenu() {}
 
   var tour = null, i = 0, list = [];
   function rectOf(els) {

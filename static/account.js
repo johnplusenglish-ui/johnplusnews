@@ -8,6 +8,8 @@
   var ON = !!(cfg.url && cfg.key);
   var root = document.getElementById("acct-root");
   var PAGE = root ? root.getAttribute("data-page") : "";
+  /* My words is switched off for now; keep this in step with WORDS_ON in build.py. */
+  var WORDS_ON = false;
 
   /* Loading, empty and error states -------------------------------------------
      The session check and the first data fetch are two separate round trips, so without
@@ -316,7 +318,7 @@
     var x = el("button", "acct-x"); x.innerHTML = X_ICON; x.type = "button"; x.setAttribute("aria-label", "Close"); x.addEventListener("click", closeDialog);
     box.appendChild(x); box.appendChild(h);
     if (notice) box.appendChild(el("p", "acct-notice", notice));
-    if (mode === "signup") box.appendChild(el("p", "acct-lead", "It's free and takes a minute."));
+    if (mode === "signup") box.appendChild(el("p", "acct-lead", "Free, and it keeps track of the stories you've read."));
     var err = el("p", "acct-err"); err.setAttribute("role", "alert"); err.hidden = true;
 
     var form = el("form"); form.noValidate = false;
@@ -335,7 +337,7 @@
     if (mode === "reset") { pw = field(form, "pw", "New password (at least 8 characters)", "password", "new-password", { minlength: "8" }); first = pw; }
     if (mode === "forgot") form.appendChild(el("p", "acct-small", "We will email you a link to choose a new password."));
     if (mode === "signup") {
-      var agree = el("p", "acct-small", "Your teacher can see the words you save and look up, and the articles you read. Nobody else can. By creating an account you agree to the ");
+      var agree = el("p", "acct-small", (WORDS_ON ? "Your teacher can see the words you save and look up, and the articles you read." : "Your teacher can see the articles you read and the words you highlight.") + " Nobody else can. By creating an account you agree to the ");
       [["Terms", "/terms/"], ["Privacy notice", "/privacy/"]].forEach(function (l, i) {
         var a = el("a", "", l[0]); a.href = l[1]; a.target = "_blank"; a.rel = "noopener";
         if (i) agree.appendChild(document.createTextNode(" and the ")); agree.appendChild(a);
@@ -422,9 +424,7 @@
     if (!box) return;
     clear(box);
     if (!me) { box.hidden = true; return; }
-    var a = el("a", "intro-link", "My words");
-    a.href = "/words/";
-    box.appendChild(a);
+    if (WORDS_ON) { var a = el("a", "intro-link", "My words"); a.href = "/words/"; box.appendChild(a); }
     if (me.role === "teacher") {
       var t = el("a", "intro-link", "Teacher view");
       t.href = "/teacher/";
@@ -464,7 +464,8 @@
       if (href) a.href = href; else { a.type = "button"; a.addEventListener("click", function () { closeMenu(); fn(); }); }
       menu.appendChild(a);
     }
-    item("My words", "/words/");
+    if (WORDS_ON) item("My words", "/words/");
+    item("Your account", "/account/");
     if (me.role === "teacher") item("Teacher view", "/teacher/");
     item("Sign out", null, signOut);
     menu.lastChild.className = "acct-out";
@@ -959,7 +960,8 @@
   function deletePanel() {
     var box = el("section", "acct-danger");
     box.appendChild(el("h2", "", "Your account"));
-    var p = el("p", "", "You can delete your account whenever you like. This permanently removes your sign-in, your saved words, your look-ups, your progress and your preferences. It cannot be undone, so download your words first if you want to keep them.");
+    var p = el("p", "", WORDS_ON ? "You can delete your account whenever you like. This permanently removes your sign-in, your saved words, your look-ups, your progress and your preferences. It cannot be undone, so download your words first if you want to keep them."
+                                 : "You can delete your account whenever you like. This permanently removes your sign-in, your highlights, your progress and your preferences. It cannot be undone.");
     var open = el("button", "wd-btn wd-danger", "Delete my account"); open.type = "button";
     var form = el("div", "acct-confirm"); form.hidden = true;
     var lab = el("label", "", "Type DELETE to confirm"); lab.htmlFor = "acct-del";
@@ -991,6 +993,18 @@
       root.appendChild(el("p", "acct-note", "Your sign-in, saved words, progress and preferences have been removed. You are welcome to read the free articles, or create a new account any time."));
       var back = el("a", "more", "Back to all articles"); back.href = "/"; root.appendChild(back);
     }
+  }
+
+  /* Your account: who is signed in, a way out, and a way to delete the account. */
+  function renderAccount() {
+    if (!me) { signInPrompt("Sign in to see your account."); return; }
+    clear(root); ready();
+    var who = el("section", "acct-me-box");
+    who.appendChild(el("p", "acct-note", "Signed in as " + (me.name ? me.name + " (" + me.email + ")" : me.email) + "."));
+    var out = el("button", "wd-btn", "Sign out"); out.type = "button"; out.addEventListener("click", signOut);
+    who.appendChild(out);
+    root.appendChild(who);
+    root.appendChild(deletePanel());
   }
 
   function renderWords() {
@@ -1564,7 +1578,8 @@
   }
 
   function renderPage() {
-    if (PAGE === "words") renderWords();
+    if (PAGE === "words" && WORDS_ON) renderWords();
+    else if (PAGE === "account" || PAGE === "words") renderAccount();
     else if (PAGE === "teacher") renderTeacher();
   }
 
