@@ -736,6 +736,7 @@ def article_meta(a):
     return '<p class="art-meta">{}</p>'.format("".join(bits))
 
 
+TAB_SHORT = {"core": "Core", "intermediate": "Int", "advanced": "ADV"}
 LEVEL_HELP = {
     "core": "Short sentences and everyday words.",
     "intermediate": "Longer sentences and more detail.",
@@ -750,9 +751,9 @@ def level_tabs(a):
         return ""
     d = default_index(v)
     tabs = "".join(
-        '<button type="button" role="tab" id="tab-{k}" aria-controls="v-{k}" aria-selected="{sel}" tabindex="{ti}" data-level="{k}" data-title="{t}" data-sub="{u}" title="{help}">{label}</button>'
-        .format(k=x["level"].lower(), sel="true" if i == d else "false", ti=0 if i == d else -1, t=esc(x["title"]), u=esc(x["summary"]),
-                label=esc(x["level"]), help=esc(LEVEL_HELP.get(x["level"].lower(), "")))
+        '<button type="button" role="tab" id="tab-{k}" aria-controls="v-{k}" aria-selected="{sel}" tabindex="{ti}" data-level="{k}" data-title="{t}" data-sub="{u}" title="{help}" aria-label="{full}">{label}</button>'
+        .format(full=esc(x["level"]), k=x["level"].lower(), sel="true" if i == d else "false", ti=0 if i == d else -1, t=esc(x["title"]), u=esc(x["summary"]),
+                label=esc(TAB_SHORT.get(x["level"].lower(), x["level"])), help=esc(LEVEL_HELP.get(x["level"].lower(), "")))
         for i, x in enumerate(v))
     return '<div class="vtabs" role="tablist" aria-label="Reading level" data-tabs>{}</div>'.format(tabs)
 
@@ -1136,8 +1137,8 @@ TOUR_BTN = ('<button type="button" class="tourbtn" aria-label="How it works" tit
             + ICONS["help"] + '<span>How it works</span></button>')
 
 # Straight to the article for the chosen level, for readers who want the text first and the tasks after.
-JUMP_LINK = ('<a class="ls-jump" href="#reading">' + _ico('<path class="a" d="M12 3a1.5 1.5 0 0 1 1.5 1.5v10.4l3.4-3.4a1.5 1.5 0 1 1 2.1 2.1l-6 6a1.5 1.5 0 0 1-2.1 0l-6-6a1.5 1.5 0 1 1 2.1-2.1l3.5 3.4V4.5A1.5 1.5 0 0 1 12 3z"/>', 18)
-             + '<span>Jump to reading</span></a>')
+JUMP_LINK = ('<a class="ls-jump" href="#reading" aria-label="Jump to reading">' + _ico('<path class="a" d="M12 3a1.5 1.5 0 0 1 1.5 1.5v10.4l3.4-3.4a1.5 1.5 0 1 1 2.1 2.1l-6 6a1.5 1.5 0 0 1-2.1 0l-6-6a1.5 1.5 0 1 1 2.1-2.1l3.5 3.4V4.5A1.5 1.5 0 0 1 12 3z"/>', 18)
+             + '<span>Read</span></a>')
 
 EARLY_LEVEL_JS = (
     '(function(){var k="";try{k=location.hash.slice(1).toLowerCase()||localStorage.getItem("jpn_level")||""}catch(e){}'
@@ -1968,7 +1969,7 @@ def lesson_pdf_links(a):
         if f.exists():
             # The saved file gets a short, readable name: "France Making Less Wine, Intermediate B2.pdf"
             save = "{}, {} {}.pdf".format(a.get("short_title") or a["slug"], v["level"], CEFR.get(k, "").replace("/", "-"))
-            out.append('<a class="ls-pdf" data-qlevel="{k}"{hid} href="/{n}?v={h}" download="{s}">{icon}<span>Worksheet PDF</span></a>'.format(
+            out.append('<a class="ls-pdf" data-qlevel="{k}"{hid} href="/{n}?v={h}" download="{s}" aria-label="Worksheet PDF">{icon}<span>PDF</span></a>'.format(
                 k=k, hid="" if i == d else " hidden", n=name, h=hashlib.md5(f.read_bytes()).hexdigest()[:6], s=esc(save), icon=ICONS["sheet"]))
     return "".join(out)
 
