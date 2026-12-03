@@ -17,6 +17,9 @@ layout: lesson
 ---
 === Core ===
 
+title: A Spider Hiding Under a Coat of Dirt
+summary: Scientists in Thailand have described a tiny new spider that blends in with the forest floor. Its name comes from a mud creature in Japanese stories.
+
 If you looked down at the forest floor in Thailand, you might find it hard to spot a tiny spider underneath your feet. This one has a coat of dirt. It can blend in with the surface around it, and from a distance it might look like one more bit of earth among the leaves.
 
 Researchers collected specimens in leaf litter in two parts of Thailand, Phuket and Chiang Mai, but the species is confirmed only from Phuket. In late November, they described the spider as a new species in a science journal. The scientists gave it the name Cryptothele dorotabo. The second part of the name is where the ghost comes in.
@@ -36,6 +39,9 @@ The researchers described a new species and formally documented the genus in Tha
 The ghostly namesake is the Dorotabō, a muddy creature with one eye in Japanese folklore. The team's naming choice makes the resemblance part of the story of the discovery. It also leaves a small puzzle for anyone looking carefully at the original material. A good photograph can show a spider very clearly. It is usually much harder to see one where it actually lives.
 
 === Advanced ===
+
+title: A Cryptic Spider and Its Folkloric Name
+summary: A new Thai species covers itself in dirt and almost disappears into leaf litter. Describing it meant looking past the camouflage.
 
 Show a mud-covered spider in a photograph and your eye can pick out its outline. Put the same spider back in a patch of leaf litter and the outline is almost imperceptible. The new Thai species Cryptothele dorotabo is an apt illustration of what makes a cryptic animal hard to notice and an appealing subject for a taxonomic paper once it has been collected.
 

@@ -15,6 +15,9 @@ layout: lesson
 ---
 === Core ===
 
+title: The Christmas Pictures That Made a City Laugh
+summary: People in São Paulo joked that some new decorations looked like children's drawings. The mayor had them taken down, and prosecutors began asking about the money.
+
 A Christmas display is supposed to make a street feel special. In São Paulo, Brazil, some of the new decorations made people laugh. On Paulista Avenue and in other parts of the city, pictures of Santa Claus and stockings had gone up. Some people said they looked like children's drawings on cardboard.
 
 The pictures were easy to share online, and people began to make fun of them. The story spread beyond the people who had seen them in person. The mayor, Ricardo Nunes, ordered the city to take down the decorations that had caused the trouble.
@@ -34,6 +37,9 @@ On 30 November, Agência Brasil reported that prosecutors had opened a civil inq
 A decoration can be an eyesore to one person and a joyful landmark to another. You can compare the promised design with what appeared on the street, though, and you can ask what the public paid. The row in São Paulo is a good test of how quickly those two conversations become mixed together. If the mayor had loved the display, would the spending questions still have got the same attention?
 
 === Advanced ===
+
+title: From Ridicule to a Civil Inquiry
+summary: São Paulo's Christmas ornaments drew jokes online and a removal order from the mayor. Then prosecutors turned their attention to the contracts behind them.
 
 São Paulo's Christmas ornaments became a talking point. On Paulista Avenue, images of Santa and stockings drew ridicule from residents who thought the pieces looked like children's drawings on cardboard. Social media amplified the jokes. The mayor ordered the removal of the decorations. Had the row stopped with the order, it might have gone down as a bad week for the city's design choices.
 

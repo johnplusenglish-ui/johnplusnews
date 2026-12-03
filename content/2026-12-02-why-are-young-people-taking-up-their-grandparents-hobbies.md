@@ -14,6 +14,9 @@ layout: lesson
 ---
 === Core ===
 
+title: Knitting and Mahjong Are Finding Young Fans
+summary: Older hobbies are becoming popular with younger people. Doing them in a group can make it easier to learn and to talk.
+
 What would you expect to see at a café on a Saturday evening? In some places, you might find young people practising knitting together. Others are learning a game called mahjong, which is played with tiles. Axios reported in November that these and other older hobbies were finding new fans.
 
 You can take up a pastime by yourself. Doing it in a group gives you someone to ask when you get stuck. If you drop a stitch while knitting, the person next to you may know how to fix it. Talking can also feel easier when you have something to do with your hands.
@@ -33,6 +36,9 @@ One explanation is nostalgia. A hobby can evoke a time when life seemed slower, 
 It is easy to imagine the first visit to a drop-in group as the hard part. After a few sessions, the person you asked for help may be the person you expect to see next week. What persuaded you to come back could be the people at the table as much as the thing you were making.
 
 === Advanced ===
+
+title: Grandma Core and the Question of Staying Power
+summary: Surveys and sales point to a revival of traditional pastimes. They say less about what makes people come back to them week after week.
 
 The expression grandma core gives knitting, needlepoint and other long-established pastimes a new label. Axios's late-November report used it to characterise a younger audience for those activities and games such as mahjong. There is a larger question behind the label. What makes someone who tries a traditional skill once return regularly to do it with other people?
 

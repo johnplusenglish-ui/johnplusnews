@@ -48,6 +48,7 @@ For shy people, there is a practical lesson hidden inside the research. Instead 
 
 === Advanced ===
 
+title: The Hidden Structure of Good Conversation
 summary: A study of recorded conversations links a pattern called pink noise to enjoyment, though a statistical pattern is not a recipe for friendship.
 
 Some conversations seem to have a life of their own. You start by discussing a film and somehow end up talking about childhood holidays, family traditions or a ridiculous incident on a train. Other exchanges feel painfully mechanical, with each question followed by a short answer and an uncomfortable pause. We usually explain the difference by saying that two people simply click. A study published in November 2026 suggests that enjoyable conversation may also have a recognisable mathematical structure.

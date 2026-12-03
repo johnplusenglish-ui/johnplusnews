@@ -12,6 +12,9 @@ layout: lesson
 ---
 === Core ===
 
+title: A Christmas Song That Could Help Save a Life
+summary: A British heart charity says the beat of Wham!'s Last Christmas can help people remember the right speed for chest compressions in CPR.
+
 You may know the tune to Last Christmas even if you have never played it at home. The 1984 Wham! hit turns up in shops and on playlists each winter. This December, the British Heart Foundation has drawn attention to a surprising detail. The song has a beat that can help people remember a first-aid rhythm.
 
 The charity's campaign is about CPR, a first-aid skill. The foundation advises starting it if someone is unconscious and not breathing normally. One part of CPR involves chest compressions, or repeated presses on the chest. The foundation says Wham!'s song has about 108 beats per minute. That is within the range of 100 to 120 beats per minute it recommends for the rhythm of compressions.
@@ -31,6 +34,9 @@ The choice works partly because of timing. A festive track is already playing in
 The useful distinction is between awareness and training. A familiar tune can help people remember one part of a response. The British Heart Foundation provides guidance and training for learning the skill itself. An awareness campaign succeeds if people remember the idea when the Christmas playlist has been put away and know where to go to learn more.
 
 === Advanced ===
+
+title: A Familiar Tempo as a Life-Saving Mnemonic
+summary: At about 108 beats per minute, Wham!'s festive hit falls within the recommended range for chest compressions. The charity is relying on memory, not on the melody.
 
 The British Heart Foundation found a seasonal application for a song many people already know. Played at around 108 beats per minute, Wham!'s Last Christmas falls within the charity's recommended rate of 100 to 120 chest compressions per minute during CPR. The chorus is immediately identifiable to many listeners. For this purpose, the important thing they might retrieve from memory is the tempo.
 

@@ -14,6 +14,9 @@ layout: lesson
 ---
 === Core ===
 
+title: A Tree From Oslo for Trafalgar Square
+summary: Every year since 1947, Oslo has sent London a Christmas tree. This year's spruce is 21 metres tall and has a name, Jolly Cheery.
+
 This year's Christmas tree in Trafalgar Square has a name, Jolly Cheery. It is a Norwegian spruce about 21 metres tall and around 75 years old. It was cut down in Sørkedalen. Oslo, the capital of Norway, is sending it as a gift for the people of London.
 
 Choosing the tree is a job that starts long before the ceremony. This year Oslo's staff found three possible trees. The city then asked people on social media which tree they liked. People could take part by sharing their opinions. The mayor of Oslo made the final choice and helped cut down the tree on 20 November.
@@ -33,6 +36,9 @@ The first tree was sent in 1947. When Norway was invaded in 1940, King Haakon VI
 Why does a gift like this last? A tree gives both cities a date to mark and a practical job to share. A new group of children can take part each year, and the story can be handed down when they ask why the tree is there. Westminster plans to keep the spruce in Trafalgar Square until 5 January and recycle it afterwards. The tree changes. The reason for sending it stays familiar.
 
 === Advanced ===
+
+title: The Civic Gesture Behind Trafalgar Square's Tree
+summary: London's Christmas tree is the end of a process that starts near Oslo and goes back to the Second World War. Choosing it involves both experts and the public.
 
 Each December a Norwegian spruce stands in Trafalgar Square. To a passer-by, it can look like one more Christmas decoration. The London display is the culmination of a civic gesture that starts near Oslo and reaches back to the Second World War. One city chooses a tree. The other gives it a place in its annual calendar.
 

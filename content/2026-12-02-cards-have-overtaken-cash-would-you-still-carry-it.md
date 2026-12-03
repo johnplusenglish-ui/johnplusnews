@@ -16,6 +16,9 @@ layout: lesson
 ---
 === Core ===
 
+title: Are Cards More Popular Than Cash Now?
+summary: For the first time, people in the euro area paid by card a little more often than with cash. Most still want to keep the choice of paying with notes and coins.
+
 Imagine you are at the till with a coffee to pay for. You could take out coins, tap a card or reach for your phone. The European Central Bank published a survey on 25 November about how people in the euro area make those choices.
 
 For the first time in its comparable records, physical cards were more common than cash for in-person payments. Cards accounted for 45% of payments and cash for 44%. Mobile payments made up 9%. Those figures show the number of payments made using each method. A card payment could be for something cheap or something expensive.
@@ -35,6 +38,9 @@ Preferences look different depending on how the survey asks the question. When r
 The bank notes that cash remains important for small payments and for money exchanged directly between people. A shop deciding what to accept might therefore want to know more than which method came first overall. It should also ask what happens to customers when their usual way of paying is unavailable.
 
 === Advanced ===
+
+title: Cards Edge Ahead, but Cash Keeps Its Defenders
+summary: One percentage point separates cards from cash at euro-area tills. The headline figure counts transactions, not value, and it says little about what people want to keep.
 
 On 25 November, the European Central Bank reported a milestone small enough to fit inside one percentage point. At the physical point of sale, cards accounted for 45% of euro-area payments and cash for 44%. Cards had edged ahead for the first time since the bank began collecting comparable figures in 2016. Mobile payments, recorded separately from physical cards, represented 9%.
 

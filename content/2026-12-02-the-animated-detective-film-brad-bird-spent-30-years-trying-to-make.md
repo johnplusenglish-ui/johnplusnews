@@ -18,6 +18,9 @@ layout: lesson
 ---
 === Core ===
 
+title: A Film Idea That Took More Than 30 Years
+summary: Brad Bird first imagined Ray Gunn in the 1990s. Now his animated detective story is coming to cinemas and Netflix.
+
 Brad Bird had an idea for a film in the 1990s. It was about a detective in a futuristic city. There would be aliens, a singer in trouble and a mystery to solve. There was another important part of the idea. It would be an animated film. Bird spent more than 30 years trying to get it made.
 
 In the meantime, he became known as the director of The Iron Giant, The Incredibles and Ratatouille. Ray Gunn, as he called the detective film, was an idea he would pitch over the years. A lot of things changed in animation during that time. The idea of an animated detective in a strange future stayed.
@@ -37,6 +40,9 @@ The finished film follows a private detective in the retrofuturistic city of Met
 It is scheduled to open in select cinemas on 4 December and arrive on Netflix on 18 December. What happens after those dates will be a different test. How many people who think of animation as a type of film for a particular audience will watch it because it is a detective story?
 
 === Advanced ===
+
+title: The Pitch That Outlasted a Revolution in Animation
+summary: Ray Gunn began as an idea before computer animation was an obvious choice for a feature film. Decades later, the medium has changed and the pitch has survived.
 
 Brad Bird's Ray Gunn began as a pitch in the 1990s and spent decades awaiting a route to the screen. Bird made The Iron Giant, The Incredibles and Ratatouille along the way. He repeatedly revisited an animated noir about a private detective in a city where alien visitors and a famous singer belong in the same mystery.
 

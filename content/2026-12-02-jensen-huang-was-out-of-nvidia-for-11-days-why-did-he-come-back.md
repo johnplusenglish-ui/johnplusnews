@@ -21,6 +21,9 @@ layout: lesson
 ---
 === Core ===
 
+title: Why Did Jensen Huang Get His Job Back?
+summary: The co-founder of Nvidia resigned in November and returned 11 days later. Then US lawmakers spent most of a day asking him questions.
+
 For 11 days in November, Jensen Huang was no longer in charge of the company he helped start. Then he got his job back. The next week, he spent most of a day answering questions from US lawmakers. How did a company decision turn into a story about two countries?
 
 Huang is a co-founder of Nvidia, which makes powerful computer chips. A chip is a small part inside a computer. Nvidia's most powerful chips help computers run artificial intelligence, including tools that can answer questions or create images.
@@ -44,6 +47,9 @@ The return brought fresh scrutiny. In a closed-door interview that lasted nearly
 Nvidia had a person ready to run the business in the short term. Finding a permanent replacement would have been a separate decision. That is where succession matters. If a board does bring back a founder, it still has to decide who could take over next time and how much of the company's influence depends on the person at the top.
 
 === Advanced ===
+
+title: Eleven Days Out, Then Back at the Helm
+summary: Nvidia's board reinstated Jensen Huang in a unanimous vote. The vacancy closed quickly; the questions that made it matter remained open.
 
 Nvidia's board accepted Jensen Huang's resignation on 12 November. Eleven days later, it put him back at the helm in a unanimous vote. By 1 December, lawmakers were questioning him behind closed doors. The speed of his return is remarkable. The company filled its leadership vacancy far more quickly than anyone could settle the questions that had made the vacancy matter.
 

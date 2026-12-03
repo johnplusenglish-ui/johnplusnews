@@ -48,6 +48,7 @@ Perhaps the most useful lesson is that behaviour can set an example in both dire
 
 === Advanced ===
 
+title: When Disobedience Escalates
 summary: Researchers combined simulations with an experiment to show how small acts of disobedience can escalate, though the real world is more complicated than the lab.
 
 You have been waiting patiently in a queue when somebody strolls straight to the front. Nobody challenges them, and moments later another person follows suit. Before long, those who have respected the system appear to be losing out. Would you stick to your principles, or begin to think that playing by the rules has become a mug's game? A recent psychological study suggests that the answer may depend partly on the behaviour we observe around us.

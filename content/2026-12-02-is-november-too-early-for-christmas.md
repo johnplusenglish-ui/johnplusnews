@@ -13,6 +13,9 @@ layout: lesson
 ---
 === Core ===
 
+title: When Do You Put Up Your Christmas Tree?
+summary: One British seller sold about 32% more Christmas trees in the first week of sales this year. Some people love an early start, but others would rather wait.
+
 Imagine coming home with a Christmas tree while the calendar still says November. For some people, that is the perfect way to start the festive season. Others would rather wait until December. A report in Britain suggests the people in the first group have been busy.
 
 The Royal Horticultural Society, or RHS, sells Christmas trees at its plant centres. In the first week of sales, it sold about 32% more trees than in the same week a year earlier. The Guardian also reported early interest in festive music and food such as mince pies. The tree figures come from the RHS shops.
@@ -34,6 +37,9 @@ There is a practical reason to hold off. The RHS's chief horticulturist estimate
 Some families work around people coming home for Christmas. Others pick a date that fits around work. A tradition can feel fixed until that date changes and nobody objects.
 
 === Advanced ===
+
+title: Does an Early Tree Mean an Earlier Christmas?
+summary: Tree sales at one retailer rose sharply in November. Sales figures are an imperfect guide to when households actually start celebrating.
 
 Every November, someone says Christmas has started earlier than ever. This year, The Guardian found some figures to give that complaint firmer empirical footing. Christmas tree purchases at Royal Horticultural Society plant centres rose 31.6% year on year in the first week of sales, after a rise the previous year. The report also pointed to an early appetite for festive food and music.
 
