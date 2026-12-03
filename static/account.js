@@ -1148,7 +1148,7 @@
 
       var tabs = el("div", "t-tabs"); tabs.setAttribute("role", "tablist");
       var panes = {}, btns = {};
-      [["members", "Members"], ["words", "Words"], ["looks", "Look-ups"], ["reading", "Articles read"], ["articles", "Words by article"]].forEach(function (t) {
+      [["members", "Members"], ["words", "Words"], ["looks", "Look-ups"], ["reading", "Articles read"], ["articles", "Words by article"], ["everyone", "All readers"]].forEach(function (t) {
         var b = el("button", "t-tab", t[1]); b.type = "button"; b.setAttribute("role", "tab");
         b.addEventListener("click", function () { pick(t[0]); });
         tabs.appendChild(b); btns[t[0]] = b; panes[t[0]] = el("div", "t-pane");
@@ -1168,7 +1168,8 @@
         }))));
       });
       tools.appendChild(dm); tools.appendChild(dl);
-      root.appendChild(tabs); root.appendChild(tools); root.appendChild(panes.members); root.appendChild(panes.words); root.appendChild(panes.looks); root.appendChild(panes.reading); root.appendChild(panes.articles);
+      root.appendChild(tabs); root.appendChild(tools); root.appendChild(panes.members); root.appendChild(panes.words); root.appendChild(panes.looks); root.appendChild(panes.reading); root.appendChild(panes.articles); root.appendChild(panes.everyone);
+      renderEveryone(panes.everyone);
 
       var showWordsFor = null;   // set by the Words table below; the Words figure on each member opens it
 
@@ -1573,6 +1574,90 @@
       });
       pick("members");
     }).catch(function (er) { showError(nice(er), renderTeacher); });
+  }
+
+  /* All readers: the anonymous counts from track.js (news_events), signed in or not. Nothing here says who anyone is. */
+  function renderEveryone(pane) {
+    pane.appendChild(el("p", "acct-note", "Loading the reading counts..."));
+    var since = new Date(Date.now() - 90 * 864e5).toISOString();
+    getAll("/rest/v1/news_events?select=kind,slug,level,task,score,total,device,created_at&created_at=gte." + enc(since) + "&order=created_at.desc")
+      .then(draw, function () {
+        clear(pane);
+        pane.appendChild(el("p", "acct-note", "Reading counts are not being recorded yet. Run supabase/add_events.sql in Supabase to switch them on."));
+      });
+    function draw(rows) {
+      clear(pane);
+      pane.appendChild(el("p", "acct-small", "Everyone who reads the site, signed in or not. These counts are anonymous: no names, no emails, no cookies. A task counts once per visit, on the first try, and only if the answers were not shown first."));
+      var bar = el("div", "t-filter"), sel = el("select"); sel.setAttribute("aria-label", "Period");
+      [["7", "Last 7 days"], ["30", "Last 30 days"], ["90", "Last 90 days"]].forEach(function (o) { var x = el("option", "", o[1]); x.value = o[0]; sel.appendChild(x); });
+      sel.value = "30"; bar.appendChild(sel); pane.appendChild(bar);
+      var body = el("div"); pane.appendChild(body);
+      sel.addEventListener("change", show); show();
+      function heading(s) { var h = el("h3", "", s); h.style.cssText = "margin:26px 0 10px;font-size:1rem"; return h; }
+      function pct(a, b) { return b ? Math.round(100 * a / b) + "%" : "-"; }
+      function table(head, list) {
+        var wrap = el("div", "t-scroll"), tbl = el("table", "t-table"), th = el("thead"), tb = el("tbody"), tr = el("tr");
+        head.forEach(function (h) { tr.appendChild(el("th", "", h)); }); th.appendChild(tr);
+        list.forEach(function (r) { var row = el("tr"); r.forEach(function (c, i) { var td = el("td"); if (!i) td.style.minWidth = "200px"; if (c && c.nodeType) td.appendChild(c); else td.textContent = c == null ? "" : String(c); row.appendChild(td); }); tb.appendChild(row); });
+        tbl.appendChild(th); tbl.appendChild(tb); wrap.appendChild(tbl); return wrap;
+      }
+      function show() {
+        clear(body);
+        var from = new Date(Date.now() - (+sel.value) * 864e5).toISOString();
+        var ev = rows.filter(function (r) { return r.created_at >= from; });
+        if (!ev.length) { body.appendChild(el("p", "acct-note", "Nothing recorded in this period yet.")); return; }
+        var of = function (k) { return ev.filter(function (r) { return r.kind === k; }); };
+        var opens = of("open"), fins = of("finish"), checks = of("check"), pdfs = of("pdf");
+        var sc = 0, tot = 0; checks.forEach(function (r) { sc += r.score || 0; tot += r.total || 0; });
+        var phones = opens.filter(function (r) { return r.device === "phone"; }).length;
+        var stats = el("div", "t-stats");
+        [[opens.length, "story opens"], [fins.length, "read to the end"], [checks.length, "tasks checked"], [pct(sc, tot), "right on the first try"],
+         [pdfs.length, pdfs.length === 1 ? "PDF downloaded" : "PDFs downloaded"], [pct(phones, opens.length), "on phones"]].forEach(function (s) {
+          var b = el("div", "t-stat"); b.appendChild(el("strong", "", String(s[0]))); b.appendChild(el("span", "", s[1])); stats.appendChild(b);
+        });
+        body.appendChild(stats);
+
+        /* stories, most opened first */
+        var by = {};
+        ev.forEach(function (r) {
+          var s = by[r.slug] || (by[r.slug] = { slug: r.slug, open: 0, fin: 0, lv: { core: 0, intermediate: 0, advanced: 0 }, sc: 0, tot: 0, chk: 0, pdf: 0 });
+          if (r.kind === "open") { s.open++; if (s.lv[r.level] != null) s.lv[r.level]++; }
+          else if (r.kind === "finish") s.fin++;
+          else if (r.kind === "check") { s.chk++; s.sc += r.score || 0; s.tot += r.total || 0; }
+          else if (r.kind === "pdf") s.pdf++;
+        });
+        body.appendChild(heading("Stories"));
+        body.appendChild(table(["Story", "Opens", "Core", "Intermediate", "Advanced", "Finished", "Tasks checked", "First try", "PDFs"],
+          Object.keys(by).map(function (k) { return by[k]; }).sort(function (a, b) { return b.open - a.open || b.chk - a.chk; }).map(function (s) {
+            var a = el("a", "", titleOf(s.slug)); a.href = "/articles/" + s.slug + "/";
+            return [a, s.open, s.lv.core, s.lv.intermediate, s.lv.advanced, s.fin, s.chk, pct(s.sc, s.tot), s.pdf];
+          })));
+
+        /* tasks: which kinds of exercise people find hardest, per level */
+        if (checks.length) {
+          var tk = {};
+          checks.forEach(function (r) {
+            var t = tk[r.task] || (tk[r.task] = { task: r.task, n: 0, lv: {} });
+            var l = t.lv[r.level] || (t.lv[r.level] = { sc: 0, tot: 0 });
+            t.n++; l.sc += r.score || 0; l.tot += r.total || 0;
+          });
+          function cell(t, k) { var l = t.lv[k]; return l ? pct(l.sc, l.tot) : "-"; }
+          body.appendChild(heading("Tasks, right on the first try"));
+          body.appendChild(table(["Task", "Times checked", "Core", "Intermediate", "Advanced"],
+            Object.keys(tk).map(function (k) { return tk[k]; }).sort(function (a, b) { return b.n - a.n; }).map(function (t) {
+              return [t.task, t.n, cell(t, "core"), cell(t, "intermediate"), cell(t, "advanced")];
+            })));
+        }
+
+        /* opens per day */
+        var days = {};
+        opens.forEach(function (r) { var d = r.created_at.slice(0, 10); days[d] = (days[d] || 0) + 1; });
+        body.appendChild(heading("Story opens by day"));
+        body.appendChild(table(["Day", "Opens"], Object.keys(days).sort().reverse().map(function (d) {
+          return [new Date(d + "T12:00:00Z").toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short" }), days[d]];
+        })));
+      }
+    }
   }
 
   function renderPage() {

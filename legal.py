@@ -50,6 +50,10 @@ def privacy(site):
 </ul>
 <p>Without an account, your highlights and preferences stay in your own browser and are not sent to us.</p>
 
+<h2>Anonymous counts</h2>
+<p>To see which stories and exercises are useful, the site counts what happens on each article page, for every reader, with or without an account: a story opened and at which level, a story read to the end, the score on an exercise the first time you check it, and a worksheet downloaded. Each count records only the article, the level, the exercise and score, whether the screen is a phone or a computer, and the time. It holds no name, email, account or internet address, and nothing that links one count to another or to you.</p>
+<p>We also use GoatCounter to count visits to each page. It does not use cookies or store your internet address, and it shows us totals only: how many visits, which pages, which site sent the visitor, the country, and the type of browser and device.</p>
+
 <h2>Why we use it</h2>
 <p>To run your account and give you the features you asked for: saving words, remembering your place, and sending sign-in and password emails. We do not use your information for advertising and we do not sell it.</p>
 
@@ -57,19 +61,20 @@ def privacy(site):
 <p>Your teacher, who runs this site, can see your name, email, the date you joined, when you were last active, your saved words, the words you have looked up, and which articles you have opened or finished. This is the point of the student view. Nobody else can see it. The sign-up form tells you this before you create an account.</p>
 
 <h2>Cookies and similar storage</h2>
-<p>We do not use advertising or tracking cookies, and we do not use analytics. The site stores a small amount of information in your browser that it needs to work: your sign-in, your highlights and your preferences. This is strictly necessary for the features you use, so we do not show a cookie banner. You can clear it at any time in your browser settings, or by signing out.</p>
+<p>We do not use advertising or tracking cookies. The anonymous counts above use no cookies and store nothing on your device. The site stores a small amount of information in your browser that it needs to work: your sign-in, your highlights and your preferences. This is strictly necessary for the features you use, so we do not show a cookie banner. You can clear it at any time in your browser settings, or by signing out.</p>
 
 <h2>Services we use</h2>
 <ul>
 <li>GitHub Pages hosts the website. Like any host, it receives your internet address when you load a page.</li>
-<li>Supabase provides the database and sign-in for accounts.</li>
+<li>Supabase provides the database and sign-in for accounts, and stores the anonymous counts.</li>
+<li>GoatCounter counts page visits, without cookies.</li>
 <li>Resend delivers the emails we send you.</li>
 <li>johnplusdictionary.com, another site run by the same person, supplies the definitions. When you open a definition, the word or phrase is sent to it, together with your internet address, as with any website. Nothing else about you is sent.</li>
 </ul>
 <p>The fonts are hosted on this site, so your device does not contact Google. Some of these providers are based outside Ireland. We choose providers that publish their own data protection terms.</p>
 
 <h2>How long we keep it</h2>
-<p>For as long as you have an account. If you delete your account, your account information, saved words, look-ups and progress are deleted from our live database. Copies may remain in provider backups for a short time.</p>
+<p>Anonymous counts are kept for as long as they are useful; they cannot be linked to you, so they cannot be deleted for one person. Account information is kept for as long as you have an account. If you delete your account, your account information, saved words, look-ups and progress are deleted from our live database. Copies may remain in provider backups for a short time.</p>
 
 <h2>Your rights</h2>
 <p>You can ask to see your information, correct it, take a copy, or have it deleted. You can delete your account yourself on the Your account page. For anything else, <a href="/contact/">contact us</a>. If you are unhappy with how we handle your information, you can complain to the Data Protection Commission at <a href="https://www.dataprotection.ie" rel="noopener noreferrer">dataprotection.ie</a>.</p>

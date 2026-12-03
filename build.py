@@ -592,7 +592,8 @@ def page(path, main, title=None, desc=None, current=None, image=None, kind="webs
         for href, label in NAV if href != "/teens/" or TEENS_ON
     )
     head_extra = ((GUEST_JS if accounts_on() else "") + head_extra + account_scripts()
-                  + motion_scripts(article is not None))
+                  + (versioned("track.js") if article is not None and accounts_on() else "")
+                  + goatcounter_script() + motion_scripts(article is not None))
     img_url = (image if image.startswith("http") else SITE["url"] + asset(image)) if image else ""
     og_image = ('<meta property="og:image" content="{u}">\n'
                 '<meta property="og:image:width" content="1400">\n'
@@ -1350,6 +1351,18 @@ def versioned(name):
     if not f.exists():
         return ""
     return '<script src="/{}?v={}" defer></script>\n'.format(name, hashlib.md5(f.read_bytes()).hexdigest()[:8])
+
+
+# Visitor counts: the site code from goatcounter.com (the "abc" in abc.goatcounter.com). Empty means no counter.
+# GoatCounter sets no cookies and stores no personal data, so the site needs no cookie banner.
+GOATCOUNTER = "johnplusnews"
+
+
+def goatcounter_script():
+    if not GOATCOUNTER:
+        return ""
+    return ('<script data-goatcounter="https://{}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>\n'
+            .format(GOATCOUNTER))
 
 
 def accounts_on():
