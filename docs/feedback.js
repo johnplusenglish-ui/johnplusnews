@@ -3,7 +3,9 @@
    (supabase/add_feedback.sql). Nothing about the reader is sent. The device remembers only that this story
    was rated (localStorage jpn_fb_<slug>), so the box shows "Thanks" next time instead of asking again.
    It only sends from johnplusnews.com, so local builds send nothing; window.JPN_FEEDBACK_LAST shows the row
-   it would have sent. The styles live here so the box needs no change to style.css. */
+   it would have sent. The styles live here so the box needs no change to style.css.
+   The public part is only the average: once a story has MIN ratings, a line under the headline shows the
+   stars and the count, read through the news_rating function (supabase/add_rating_average.sql). Notes stay private. */
 (function () {
   var box = document.querySelector("[data-feedback]");
   var m = location.pathname.match(/^\/articles\/([^/]+)/);
@@ -11,7 +13,7 @@
   var slug = m[1], cfg = window.JPN_CONFIG || {};
   var live = /(^|\.)johnplusnews\.com$/.test(location.hostname) && cfg.url && cfg.key;
   var device = Math.min(screen.width, screen.height) < 600 ? "phone" : "computer";
-  var KEY = "jpn_fb_" + slug;
+  var KEY = "jpn_fb_" + slug, MIN = 3;
 
   var css = document.createElement("style");
   css.textContent =
@@ -36,11 +38,35 @@
     ".fb-send:disabled{background:#b8c3d9;cursor:default}" +
     ".fb-thanks{margin:8px 0 0;font-size:1rem;color:var(--text,#23262d)}" +
     "@media (prefers-reduced-motion:reduce){.fb-stars label{transition:none}.fb-stars label:hover{transform:none}}" +
-    "@media print{.fb{display:none!important}}";
+    ".fb-avg{display:flex;align-items:center;gap:8px;margin:10px 0 0;font-family:var(--sf,inherit);font-size:.95rem;font-weight:600;color:var(--muted,#5f6672)}" +
+    ".fb-avg .s{display:inline-flex;gap:1px}.fb-avg svg{width:18px;height:18px;fill:#d9dce3}.fb-avg svg.on{fill:#f59e0b}" +
+    ".fb-avg b{color:var(--ink,#111318);font-weight:700}" +
+    "@media print{.fb,.fb-avg{display:none!important}}";
   document.head.appendChild(css);
 
   var STAR = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.9 6 6.6.8-4.9 4.5 1.3 6.5L12 17.2l-5.9 3.2 1.3-6.5L2.5 9.4l6.6-.8z"/></svg>';
   var WORDS = ["", "Not for me", "It was OK", "Good", "Really good", "Loved it"];
+
+  /* the public average under the headline */
+  function showAverage() {
+    if (!cfg.url || !cfg.key) return;
+    fetch(cfg.url + "/rest/v1/rpc/news_rating", {
+      method: "POST", headers: { apikey: cfg.key, "Content-Type": "application/json" },
+      body: JSON.stringify({ p_slug: slug })
+    }).then(function (r) { return r.ok ? r.json() : []; }).then(function (rows) {
+      var r = rows && rows[0], old = document.querySelector(".fb-avg");
+      if (!r || r.n < MIN) return;
+      var avg = Number(r.avg_stars), full = Math.round(avg), html = "";
+      for (var i = 1; i <= 5; i++) html += '<svg viewBox="0 0 24 24" class="' + (i <= full ? "on" : "") + '"><path d="M12 2.6l2.9 6 6.6.8-4.9 4.5 1.3 6.5L12 17.2l-5.9 3.2 1.3-6.5L2.5 9.4l6.6-.8z"/></svg>';
+      var line = document.createElement("p");
+      line.className = "fb-avg";
+      line.innerHTML = '<span class="s" aria-hidden="true">' + html + '</span><span><b>' + avg.toFixed(1) +
+        '</b> out of 5 from ' + r.n + (r.n == 1 ? ' reader' : ' readers') + '</span>';
+      var dek = document.querySelector(".article-head .dek");
+      if (old) old.replaceWith(line); else if (dek) dek.after(line);
+    }).catch(function () {});
+  }
+  showAverage();
 
   function level() {
     var t = document.querySelector('[data-tabs] [role=tab][aria-selected="true"]');
@@ -94,7 +120,7 @@
     var row = { slug: slug, level: level(), stars: picked, note: note.value.trim().slice(0, 1000), device: device };
     window.JPN_FEEDBACK_LAST = row;
     send.disabled = true; send.textContent = "Sending...";
-    function ok() { try { localStorage.setItem(KEY, String(picked)); } catch (e) {} thanks(picked); }
+    function ok() { try { localStorage.setItem(KEY, String(picked)); } catch (e) {} thanks(picked); if (live) setTimeout(showAverage, 800); }
     if (!live) return ok();
     fetch(cfg.url + "/rest/v1/news_feedback", {
       method: "POST",

@@ -52,7 +52,7 @@ def privacy(site):
 
 <h2>Anonymous counts</h2>
 <p>To see which stories and exercises are useful, the site counts what happens on each article page, for every reader, with or without an account: a story opened and at which level, a story read to the end, the score on an exercise the first time you check it, and a worksheet downloaded. Each count records only the article, the level, the exercise and score, whether the screen is a phone or a computer, and the time. It holds no name, email, account or internet address, and nothing that links one count to another or to you.</p>
-<p>Under each article you can rate it from 1 to 5 stars and leave a note for John. We store the stars, the note, the article, the level, whether the screen is a phone or a computer, and the time. Like the counts, it holds no name, email, account or internet address. Only John can read the notes. Please don't put your name or other personal details in a note.</p>
+<p>Under each article you can rate it from 1 to 5 stars and leave a note for John. We store the stars, the note, the article, the level, whether the screen is a phone or a computer, and the time. Like the counts, it holds no name, email, account or internet address. Only John can read the notes. Once an article has a few ratings, the average number of stars and how many people rated it are shown on the article. Please don't put your name or other personal details in a note.</p>
 <p>We also use GoatCounter to count visits to each page. It does not use cookies or store your internet address, and it shows us totals only: how many visits, which pages, which site sent the visitor, the country, and the type of browser and device.</p>
 
 <h2>Why we use it</h2>
