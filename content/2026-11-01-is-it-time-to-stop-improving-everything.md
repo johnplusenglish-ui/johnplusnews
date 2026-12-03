@@ -2,9 +2,9 @@ title: Is It Time to Stop Improving Everything?
 short-title: Stop Improving Everything
 date: 2026-11-01
 date-label: November 2026
-summary: “Maxxing” is Dictionary.com's word of the year. One columnist has had enough of it and wants 2027 to be the year we do less.
+summary: "Maxxing" is Dictionary.com's word of the year. One columnist has had enough of it and wants 2027 to be the year we do less.
 tags: Language, Lifestyle, Society
-source: The Guardian, ‘Maxxing’ is Dictionary.com's word of the year | https://www.theguardian.com/science/2026/oct/26/maxxing-word-of-the-year-dictionary
+source: The Guardian, 'Maxxing' is Dictionary.com's word of the year | https://www.theguardian.com/science/2026/oct/26/maxxing-word-of-the-year-dictionary
 source-date: 26 October 2026
 source-2: Dictionary.com, 2026 word of the year | https://www.dictionary.com/articles/word-of-the-year-2026
 source-2-date: 25 October 2026
@@ -17,21 +17,21 @@ layout: lesson
 === Core ===
 
 title: The Word of the Year Is About Doing More
-summary: Dictionary.com has chosen “maxxing”. It means pushing something as far as it will go, and it is now attached to almost everything.
+summary: Dictionary.com has chosen "maxxing". It means pushing something as far as it will go, and it is now attached to almost everything.
 
-Every year, dictionaries choose a word of the year. For 2026, Dictionary.com has chosen “maxxing”. It is not really a word on its own. It is an ending that you add to other words, and it means pushing something as far as it will go.
+Every year, dictionaries choose a word of the year. For 2026, Dictionary.com has chosen "maxxing". It is not really a word on its own. It is an ending that you add to other words, and it means pushing something as far as it will go.
 
 People talk about sleepmaxxing, which means doing everything possible to sleep well. They talk about proteinmaxxing their breakfast, booksmaxxing their reading, or cozymaxxing on a Friday night. There is even nonnamaxxing, which means living a little more like an Italian grandmother. Steve Johnson, who works on the dictionary, said the team chose it because it connects to so many different parts of life.
 
-The idea is older than it looks. Players of the game Dungeons and Dragons have talked about “min-maxing” their characters for years, and the term appeared in mathematics as far back as the 1940s. What has changed is the volume. By August 2026, Dictionary.com found the word being used 19 times as often online as its average month in 2025.
+The idea is older than it looks. Players of the game Dungeons and Dragons have talked about "min-maxing" their characters for years, and the term appeared in mathematics as far back as the 1940s. What has changed is the volume. By August 2026, Dictionary.com found the word being used 19 times as often online as its average month in 2025.
 
-Why did this particular ending spread so fast? Daria Bahtina, a linguist in the United States, says the pattern is easy to copy but easy to understand. You can invent a word nobody has heard before, and people will still know what you mean straight away.
+Why did this particular ending spread so fast? Daria Bahtina, a linguist in the United States, says the pattern is easy to copy and easy to understand. You can invent a word nobody has heard before, and people will still know what you mean straight away.
 
 Not everybody is pleased. Jennifer Donnelly, a researcher in Ireland, has warned that the word suggests you can finish improving yourself. Health, sleep, friendships and habits are not tasks you complete. If you treat them as a score, she argues, you may spend your life watching and criticising yourself.
 
 Not all of the advice is good advice either. A confident video is not a health plan, and more is not automatically better for every body.
 
-Then there is the tiredness. Writing in the Guardian, the columnist Polly Hudson says we have now reached maximum maxxing. Her joke solution is a new word: “minning”. Instead of pushing something to the limit, you do it less, or not at all. She admits the whole thing is a game with language.
+Then there is the tiredness. Writing in the Guardian, the columnist Polly Hudson says we have now reached maximum maxxing. Her joke solution is a new word: "minning". Instead of pushing something to the limit, you do it less, or not at all. She admits the whole thing is a game with language.
 
 It is only a joke column, not a movement. But the joke works because the feeling behind it is real. Somewhere in the last few years, ordinary things became projects. Breakfast became a strategy. Sleep became a score.
 
@@ -39,13 +39,13 @@ Perhaps the useful question is not how to optimise your evening. It is whether e
 
 === Intermediate ===
 
-summary: “Maxxing” is Dictionary.com's word of the year. One columnist has had enough of it and wants 2027 to be the year we do less.
+summary: "Maxxing" is Dictionary.com's word of the year. One columnist has had enough of it and wants 2027 to be the year we do less.
 
-Dictionary.com has announced its word of the year for 2026, and the choice says something about how we are living. It is “maxxing”: not a word so much as an ending, attached to anything that can be pushed to its limit. People sleepmaxxing, proteinmaxxing their breakfast, cozymaxxing on a Friday night.
+Dictionary.com has announced its word of the year for 2026, and the choice says something about how we are living. It is "maxxing": not a word so much as an ending, attached to anything that can be pushed to its limit. People sleepmaxxing, proteinmaxxing their breakfast, cozymaxxing on a Friday night.
 
 Steve Johnson, director of lexicography at the Dictionary Media Group, said his team weighs search trends, social media and the news, then asks which word tells the year's story. Maxxing stood out, he said, because it reaches into so many different parts of life. The numbers support the choice: by August 2026 the term was appearing in digital media 19 times as often as its monthly average in 2025.
 
-Its history is longer than the trend. Players of Dungeons and Dragons have been “min-maxing” character statistics for decades, and the term turns up in game theory as early as the 1940s. More recently, the suffix spread through online forums where people discussed improving their appearance, and from there into ordinary speech. Daria Bahtina, a linguist at UCLA, explains its success simply: the pattern is infinitely customisable but instantly recognisable, so using it signals that you are part of the moment.
+Its history is longer than the trend. Players of Dungeons and Dragons have been "min-maxing" character statistics for decades, and the term turns up in game theory as early as the 1940s. More recently, the suffix spread through online forums where people discussed improving their appearance, and from there into ordinary speech. Daria Bahtina, a linguist at UCLA, explains its success simply: the pattern is infinitely customisable but instantly recognisable, so using it signals that you are part of the moment.
 
 There is an argument that it has costs. Jennifer Donnelly, a researcher at RCSI University of Medicine and Health Sciences, has written that if a part of life can be improved, it can probably be maxxed, and that this is the problem. The language implies an endpoint. Health, wellbeing, relationships and habits are not projects you finish, and treating them as such can encourage constant self-surveillance and self-criticism in pursuit of an ideal version of yourself.
 
@@ -60,7 +60,7 @@ Minning is one writer's joke, not a trend anybody has measured. Still, jokes lan
 === Advanced ===
 
 title: A Joke Word That Is Making a Serious Point
-summary: Dictionary.com has named “maxxing” its word of the year. The backlash arrived within a week, which may be the most revealing part.
+summary: Dictionary.com has named "maxxing" its word of the year. The backlash arrived within a week, which may be the most revealing part.
 
 Words of the year are usually chosen to describe a mood rather than a fact, and Dictionary.com's selection for 2026 captures that mood neatly. The winner is "maxxing", a suffix rather than a word, attachable to almost any noun and meaning the pursuit of that thing to its furthest possible extent. Sleepmaxxing, proteinmaxxing and cozymaxxing bring the grammar of self-improvement to breakfast.
 

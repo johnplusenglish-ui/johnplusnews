@@ -4,7 +4,7 @@ date: 2026-10-30
 date-label: October 2026
 summary: An old Scottish and Irish dance is filling pubs with people in their twenties. Ticket sales are up, and nobody has to arrive with friends.
 tags: Culture, Music, Society, Young people
-source: The Guardian, ‘Ceilidh renaissance’ lures gen Z offline in search of real-life joy | https://www.theguardian.com/music/2026/oct/30/ceilidh-renaissance-traditional-experience-young-people-community-london
+source: The Guardian, 'Ceilidh renaissance' lures gen Z offline in search of real-life joy | https://www.theguardian.com/music/2026/oct/30/ceilidh-renaissance-traditional-experience-young-people-community-london
 image: images/why-young-people-are-turning-up-to-ceilidhs-b66f71.jpg
 image-alt: Six adults of different ages hold hands in a ring and dance round, laughing, on the wooden floor of a pub back room with drinkers behind.
 layout: lesson
@@ -14,13 +14,13 @@ layout: lesson
 title: A Dance Where Nobody Is Watching You
 summary: At a pub in south London, young and old are learning the same dances together. You do not need a partner, or any skill at all.
 
-A ceilidh is a traditional dance from Scotland and Ireland. The word comes from Gaelic and means something like a visit or a gathering, and it is said “KAY-lee”. A band plays, someone explains the steps, and everybody dances in lines and circles. You do not need a partner. You do not need to be good.
+A ceilidh is a traditional dance from Scotland and Ireland. The word comes from Gaelic and means something like a visit or a gathering, and it is said "KAY-lee". A band plays, someone explains the steps, and everybody dances in lines and circles. You do not need a partner. You do not need to be good.
 
 Last Friday, a ceilidh filled the Ivy House pub in Nunhead, in south-east London. The pub is better known for rock and indie music, but that night the dancefloor belonged to a folk band and a crowd of all ages. Many of the dancers were young, and many of them had never been to a ceilidh before.
 
-The numbers suggest this is not only happening in one pub. According to the ticket platform Eventbrite, ticket sales for ceilidh events in the UK grew by 16% from 2024 to 2025. Across the world, they grew by 15%. A spokesperson for the platform said young people are looking for events that are “communal and a lot less polished”.
+The numbers suggest this is not only happening in one pub. According to the ticket platform Eventbrite, ticket sales for ceilidh events in the UK grew by 16% from 2024 to 2025. Across the world, they grew by 15%. A spokesperson for the platform said young people are looking for events that are "communal and a lot less polished".
 
-The dancers gave simple reasons. “We spend a lot of time looking at screens,” said Matt, who liked the chance to spend an evening offline. George, 35, was at his first proper ceilidh. “I just like how silly it can be,” he said. “It just makes you feel alive.” His partner Louise, 32, liked that nobody was judging how well anyone danced. Jamie, 19, has been to many and says they are becoming popular with his friends.
+The dancers gave simple reasons. "We spend a lot of time looking at screens," said Matt, who liked the chance to spend an evening offline. George, 35, was at his first proper ceilidh. "I just like how silly it can be," he said. "It just makes you feel alive." His partner Louise, 32, liked that nobody was judging how well anyone danced. Jamie, 19, has been to many and says they are becoming popular with his friends.
 
 Part of the appeal seems to be that you cannot look cool while doing it. You get hot, you get the steps wrong and you laugh at the same moments as everyone else. Ed McCabe, who founded the London Ceilidh Club, said the scene has boomed since Covid. In his words, people simply want to be in a room together.
 
@@ -30,15 +30,15 @@ It is not perfect for everyone. The music is loud, the room is crowded and some 
 
 summary: An old Scottish and Irish dance is filling pubs with people in their twenties. Ticket sales are up, and nobody has to arrive with friends.
 
-The Ivy House in Nunhead, south-east London, is a pub with a loud musical history. Ian Dury and Elvis Costello played there in the 1970s, and contemporary indie bands still pull in crowds. Last Friday, though, the thing filling the dancefloor was not a gig. It was a ceilidh: a traditional Scottish and Irish dance, pronounced “KAY-lee”, from a Gaelic word meaning a visit or a gathering.
+The Ivy House in Nunhead, south-east London, is a pub with a loud musical history. Ian Dury and Elvis Costello played there in the 1970s, and contemporary indie bands still pull in crowds. Last Friday, though, the thing filling the dancefloor was not a gig. It was a ceilidh: a traditional Scottish and Irish dance, pronounced "KAY-lee", from a Gaelic word meaning a visit or a gathering.
 
-Reporters and organisers have started calling it a ceilidh renaissance, and there are figures behind the phrase. The ticketing platform Eventbrite says sales for ceilidh events in the UK rose 16% between 2024 and 2025, with 15% growth worldwide. Page Dudley, a spokesperson for the platform, said young people were seeking events that felt “communal and a lot less polished”. A touring show, Ceilidh the Musical, opened at Shoreditch town hall in east London last week.
+Reporters and organisers have started calling it a ceilidh renaissance, and there are figures behind the phrase. The ticketing platform Eventbrite says sales for ceilidh events in the UK rose 16% between 2024 and 2025, with 15% growth worldwide. Page Dudley, a spokesperson for the platform, said young people were seeking events that felt "communal and a lot less polished". A touring show, Ceilidh the Musical, opened at Shoreditch town hall in east London last week.
 
-What draws people is easier to hear from the dancers than from the statistics. “We spend a lot of time looking at screens,” said Matt, who treated the evening as a refreshing way to be offline. George, 35, at his first proper ceilidh, said he liked how silly it could be: “It just makes you feel alive.” His partner Louise, 32, valued the absence of judgment. “When you strip away the ego, everyone just becomes their childlike selves,” she said. Jamie, 19, has been to plenty, and says the surprise is how often he now meets schoolfriends at them.
+What draws people is easier to hear from the dancers than from the statistics. "We spend a lot of time looking at screens," said Matt, who treated the evening as a refreshing way to be offline. George, 35, at his first proper ceilidh, said he liked how silly it could be: "It just makes you feel alive." His partner Louise, 32, valued the absence of judgment. "When you strip away the ego, everyone just becomes their childlike selves," she said. Jamie, 19, has been to plenty, and says the surprise is how often he now meets schoolfriends at them.
 
 The format does a lot of the work. A caller explains each dance, the steps are simple enough to copy and complicated enough to go wrong, and partners change constantly, so nobody is left standing at the side. Ed McCabe, founder of the London Ceilidh Club, says the scene has boomed since Covid, and that ceilidhs have low barriers to entry. His point is partly about dignity: you cannot look cool while doing it, which removes a great deal of pressure.
 
-The musicians make a related point about who feels welcome. Richard Jones, who plays accordion in the South East London Folk Orchestra, notes that the dances are not organised around men and women. His bandmate Neil McLean put it more plainly: “We don't really do men and women, we do ones and twos.” Jones adds that people know they can come without a group, and that the room becomes its own community very quickly.
+The musicians make a related point about who feels welcome. Richard Jones, who plays accordion in the South East London Folk Orchestra, notes that the dances are not organised around men and women. His bandmate Neil McLean put it more plainly: "We don't really do men and women, we do ones and twos." Jones adds that people know they can come without a group, and that the room becomes its own community very quickly.
 
 That may explain why an anti-loneliness charity was involved. Link Age Southwark raised money from ticket sales at the Ivy House, and Anna Spree, who works there, said the ceilidh revival had allowed the charity to reach new people. An evening out that happens to introduce you to thirty strangers is an unusual kind of fundraiser.
 

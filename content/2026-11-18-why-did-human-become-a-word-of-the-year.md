@@ -24,7 +24,7 @@ Dictionaries choose words that reflect our world. Sometimes they pick exciting n
 
 Cambridge announced the choice on 18 November 2026. The dictionary said the word had become especially important because of the rapid growth of artificial intelligence. Computers can now write stories, answer questions, create pictures and hold conversations. As these tools become more powerful, people are asking what makes humans different from machines. A familiar word has taken on new importance.
 
-Human can mean a person, but it can also describe the feelings and qualities we connect with people. Someone might say that a mistake was a human error or that a song feels deeply human. We use the word when talking about creativity, emotions and relationships. We also use it to make a difference between something made by a person and something produced by a computer.
+Human can mean a person, but it can also describe the feelings and qualities we connect with people. Someone might say that a mistake was a human error or that a song feels deeply human. We use the word when talking about creativity, emotions and relationships. We also use it to show the difference between something made by a person and something produced by a computer.
 
 Think about schoolwork. If a computer writes an essay and a student changes two sentences, is that human writing? What if an AI tool creates a picture and a person chooses the best version? These questions are becoming more common in classrooms and creative industries. Technology can help people work faster, but it also makes it harder to decide who made something and what kind of effort went into it.
 

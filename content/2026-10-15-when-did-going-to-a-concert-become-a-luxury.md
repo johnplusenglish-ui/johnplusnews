@@ -48,7 +48,7 @@ Nobody expects a major concert to be free, but there is a difference between pay
 title: When Did Live Music Become a Luxury?
 summary: Tickets to see the biggest artists now cost hundreds of pounds. Why have prices climbed so far, and who is being priced out?
 
-In an age of almost limitless recorded music, seeing an artist in person is increasingly beyond the means of for many fans. You join the online queue and wait for tickets to appear. Then the clock starts: is one evening worth this much of your monthly income? Stadium tours still sell out quickly, but their success conceals a growing unease about who can participate in live music.
+In an age of almost limitless recorded music, seeing an artist in person is increasingly beyond the means of many fans. You join the online queue and wait for tickets to appear. Then the clock starts: is one evening worth this much of your monthly income? Stadium tours still sell out quickly, but their success conceals a growing unease about who can participate in live music.
 
 The economics are undeniably complicated. Ambitious concerts employ large production teams and involve transport, insurance, security, equipment and venue costs that have climbed in recent years. Artists also work in an industry reshaped by streaming, where global exposure rarely brings the revenue that record sales once did. Ticket income therefore matters more, although the balance between artist earnings and touring costs varies considerably. Those costs end up, one way or another, in the price the person in the queue pays.
 

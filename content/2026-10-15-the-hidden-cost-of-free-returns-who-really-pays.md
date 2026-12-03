@@ -22,7 +22,7 @@ When a parcel arrives back at a warehouse, workers may need to open it, inspect 
 
 To cut costs, some shops have introduced return fees or shorter deadlines. But customers dislike paying to send things back, especially when they cannot try clothes on before ordering them. Retailers must make a difficult choice: save money on returns or risk losing shoppers to another website. They also worry that extra charges might stop people shopping online altogether.
 
-Customers also have legal rights. In the UK, people buying most goods online usually have 14 days after delivery to cancel their order, followed by another 14 days to send the goods back. Rules differ in other countries. They may have to pay return postage if the seller explained this clearly beforehand. A 2026 investigation by consumer organisation Which? found that several major retailers had not followed all the refund rules.
+Customers also have legal rights. In the UK, people buying most goods online usually have 14 days after delivery to cancel their order, followed by another 14 days to send the goods back. Rules differ in other countries. UK customers may have to pay return postage if the seller explained this clearly beforehand. A 2026 investigation by consumer organisation Which? found that several major retailers had not followed all the refund rules.
 
 Better size guides, accurate photos and helpful reviews could prevent some unnecessary returns. Shoppers can help by checking sizes carefully instead of ordering several versions automatically. Free returns are convenient, but they are not truly free. The question is who should cover the cost without making online shopping unfair or too expensive.
 

@@ -16,19 +16,19 @@ summary: Nine professional cooks were asked what their own children eat at home.
 
 If you have ever cooked something carefully and watched a child refuse it, here is some good news. It happens to professional chefs too.
 
-The Guardian asked nine cooks and food writers what they feed their own families. Almost all of them described a child who would not eat something. “I'm fairly certain every child is a picky eater,” said the TV chef Tom Kerridge, whose son Acey is ten. He does not believe the parents who say their children happily eat beetroot and feta salad.
+The Guardian asked nine cooks and food writers what they feed their own families. Almost all of them described a child who would not eat something. "I'm fairly certain every child is a picky eater," said the TV chef Tom Kerridge, whose son Acey is ten. He does not believe the parents who say their children happily eat beetroot and feta salad.
 
 Several of them said the same thing about timing. Kerridge tries to put food in front of his son before he realises he is hungry. If he waits, Acey asks for whatever comes in the brightest packet. If he puts a chopped apple on the table, it gets eaten.
 
-Another common idea was letting the child help. Kerridge gets his son to build his own pizza or thread peppers on to kebabs. “If he's involved, he's more likely to eat it,” he said. Marie Mitchell, who has a five-year-old, puts it a different way. She and her partner decide what goes on the table, but once it is there, it is up to her daughter.
+Another common idea was letting the child help. Kerridge gets his son to build his own pizza or thread peppers on to kebabs. "If he's involved, he's more likely to eat it," he said. Marie Mitchell, who has a five-year-old, puts it a different way. She and her partner decide what goes on the table, but once it is there, it is up to her daughter.
 
-Two of the cooks said they do not hide vegetables in food. Helen Goh grates courgette into pasta sauce, but she always tells her sons it is in there. “I don't want food to become a trick,” she said. Mitchell agreed: if the child never knows she is eating something, she will never learn that she likes it.
+Two of the cooks said they do not hide vegetables in food. Helen Goh grates courgette into pasta sauce, but she always tells her sons it is in there. "I don't want food to become a trick," she said. Mitchell agreed: if the child never knows she is eating something, she will never learn that she likes it.
 
 The pastry chef Ravneet Gill has a different rule, about sugar. She does not call it a treat. Her son knows he is allowed it, she says, so he does not long for it.
 
 Jackson Boxer has four children, and he had to learn not to take refusals personally. Saying no to food, he realised, is one of the few kinds of power a child has. Rosie Birkett says the same thing in a gentler way: for most children, being fussy is only a phase.
 
-Perhaps the most useful comment came from Meera Sodha, who was called a fussy eater herself as a child. Her advice is not to label children. “If you keep calling them fussy, they start believing that's who they are.” She used to ask her daughter to try one cherry tomato a year. Recently, she ate three.
+Perhaps the most useful comment came from Meera Sodha, who was called a fussy eater herself as a child. Her advice is not to label children. "If you keep calling them fussy, they start believing that's who they are." She used to ask her daughter to try one cherry tomato a year. Recently, she ate three.
 
 === Intermediate ===
 
@@ -36,11 +36,11 @@ summary: Nine professional cooks were asked how they feed their own families. Al
 
 There is a particular kind of defeat in cooking something properly and watching a four-year-old push it away. It is reassuring, then, that it happens to people who cook for a living. The Guardian's Mina Holland asked nine chefs and food writers what their own children eat at home, and the honesty of the answers is the most striking thing about them.
 
-Tom Kerridge, who runs five restaurants, begins by dismissing the competition. “I'm fairly certain every child is a picky eater,” he says, and he does not believe parents who claim their children happily eat beetroot and feta salads. His ten-year-old son, Acey, trains hard and burns energy constantly, so Kerridge's strategy is to get food in front of him before hunger turns into a request for whatever comes in the brightest wrapper.
+Tom Kerridge, who runs five restaurants, begins by dismissing the competition. "I'm fairly certain every child is a picky eater," he says, and he does not believe parents who claim their children happily eat beetroot and feta salads. His ten-year-old son, Acey, trains hard and burns energy constantly, so Kerridge's strategy is to get food in front of him before hunger turns into a request for whatever comes in the brightest wrapper.
 
 A theme runs through several of the accounts: involvement. Kerridge gets Acey to thread peppers on to kebabs or build his own pizza, on the principle that a child who helped make something is more likely to eat it. Marie Mitchell, author of the Caribbean cookbook Kin, describes a version of the same idea as giving her five-year-old agency. The adults decide what goes on the table; what she does with it is her own business.
 
-Two of them push back firmly on a popular tactic. Helen Goh cooks onions, carrots and celery into a base and grates courgette until it melts away, but she tells her sons exactly what is in it. “I don't want food to become a trick,” she says. Mitchell takes the same line, with a practical argument attached: if a child does not know she is eating something, she will never discover that she likes it.
+Two of them push back firmly on a popular tactic. Helen Goh cooks onions, carrots and celery into a base and grates courgette until it melts away, but she tells her sons exactly what is in it. "I don't want food to become a trick," she says. Mitchell takes the same line, with a practical argument attached: if a child does not know she is eating something, she will never discover that she likes it.
 
 The accounts also differ, which is worth noticing. Ravneet Gill deliberately refuses to frame sugar as a treat, believing that is where things went wrong for her as a child. Anna Jones admits she cannot bring herself to send a child to bed hungry, so she does make alternatives, while Mitchell and Rosie Birkett mostly do not. Jackson Boxer, who has four children, offers the most consoling observation of all: refusing food, he realised, is one of the few forms of power children have, which is why it should not be taken personally.
 

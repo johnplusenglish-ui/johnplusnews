@@ -60,7 +60,7 @@ summary: Researchers at the University of Bristol tested whether the smell of st
 
 You can't give a dog a questionnaire. When scientists want to know how an animal is feeling, they have to work it out from what the animal does, and behaviour is easy to over-read. A slow walk towards a bowl could mean fear, caution, tiredness or simple boredom.
 
-A team at the University of Bristol, led by Nicola Rooney, designed one. Their study, published in Scientific Reports in July 2024, involved 18 dog and owner pairs. The dogs ranged from eight months to ten years old, and eight were registered teaching dogs at the university.
+A team at the University of Bristol, led by Nicola Rooney, designed a careful test. Their study, published in Scientific Reports in July 2024, involved 18 dog and owner pairs. The dogs ranged from eight months to ten years old, and eight were registered teaching dogs at the university.
 
 The method rests on a simple question: what does the dog expect to find? Each dog first learned that a bowl in one place held a treat and a bowl in another was empty, and once it could tell the two apart it approached the treat location faster. The researchers then placed bowls in ambiguous locations between the two trained spots. How quickly a dog approached an ambiguous bowl was treated as a clue to what it expected.
 

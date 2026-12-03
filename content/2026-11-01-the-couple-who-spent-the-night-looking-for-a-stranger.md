@@ -100,5 +100,5 @@ A single recollection, published nearly four decades after the event, is no reli
 === Advanced talk about it ===
 
 - The couple chose the most laborious option available. What explains that?
-- Is “pay it forward” a genuine moral principle or a comfortable one?
+- Is "pay it forward" a genuine moral principle or a comfortable one?
 - One anecdote is not evidence. So what, if anything, does a story like this prove?

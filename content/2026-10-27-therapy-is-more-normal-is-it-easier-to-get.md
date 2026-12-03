@@ -51,7 +51,7 @@ Meanwhile the vocabulary has escaped the consulting room. Psychologists writing 
 
 Access is not the only thing that matters either. Useful support depends on a qualified practitioner, a reasonable fit between two people, confidentiality, and expectations realistic enough to survive a bad week. The word therapy covers many different methods, and none of them works for everyone.
 
-So the honest summary is that one thing has clearly improved and another has not kept pace. Fewer people are ashamed. Fewer people, proportionally, are still waiting. Those are different achievements, and only one of them has been reached.
+So the honest summary is that one thing has clearly improved and another has not kept pace. Fewer people are ashamed. Proportionally, though, just as many people are still waiting. Those are different achievements, and only one of them has been reached.
 
 === Advanced ===
 

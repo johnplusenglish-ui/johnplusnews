@@ -26,7 +26,7 @@ Labubu began as a character in three picture books in 2015. They were drawn by t
 
 AP says famous people were seen with them, and fans clipped them to bags, belts and backpacks. A Pop Mart manager called the toy a "collectible and style symbol". AP also said that many buyers were adults, and that adults often bought the toys for themselves.
 
-A surprise can be fun. It can also be disappointing. You might get a toy you didn't want, or the same one twice. When the toys were hard to find, there were long lines in some shops. In the UK, the company stopped some sales for a time.
+A surprise can be fun. It can also be disappointing. You might get a toy you didn't want, or the same one twice. When the toys were hard to find, there were long queues in some shops. In the UK, the company stopped some sales for a time.
 
 This is a story from 2025 about one toy. It isn't a report about what teenagers buy today, and it doesn't tell us about your country. Some people love collecting, and others would rather spend their money elsewhere.
 
@@ -43,7 +43,7 @@ The sealed kind is called a blind box. In June 2025, the Associated Press publis
 
 That is when the toys became hard to miss. AP reports that celebrities were photographed with them, that the singer Lisa of Blackpink posted about them to more than 100 million followers, and that fans attached them to handbags, backpacks and belts. AP said most products cost between $20 and $300 in 2025, and limited editions cost more. Emily Brough, from Pop Mart, described the toy as a "collectible and style symbol".
 
-AP also noted that many buyers were adults, who often bought the toys for themselves. Because the toys were hard to find, there were long lines, and in late May 2025 Pop Mart temporarily suspended its in-store and blind-box machine sales in the UK. Resellers charged high markups, and one shopper said the prices were "really bad".
+AP also noted that many buyers were adults, who often bought the toys for themselves. Because the toys were hard to find, there were long queues, and in late May 2025 Pop Mart temporarily suspended its in-store and blind-box machine sales in the UK. Resellers charged high markups, and one shopper said the prices were "really bad".
 
 It helps to separate three things. The toy is the object. The surprise is the experience of not knowing. The value is what the toy is worth to you. A duplicate disappoints because the surprise failed, but it might still be worth something to a friend, in a swap or as a gift. Some people enjoy the surprise most of all, and others would rather pay for exactly what they want.
 
@@ -62,7 +62,7 @@ In June 2025, the Associated Press published a story about the best-known exampl
 
 AP's account of the buyers is more interesting than the celebrity details. Many of them were adults, often buying for themselves, and a Pop Mart executive, Emily Brough, called the toy a "collectible and style symbol" that appeals through its "quirky aesthetic". In other words, it is not only a toy. It is play, fashion and identity in one small object, which helps to explain why people carry it rather than keep it on a shelf.
 
-The story also shows what happens when demand is higher than supply. There were long lines and, according to AP, at least one fight at a shopping centre in the UK. In late May 2025, Pop Mart temporarily suspended its in-store and blind-box machine sales there. Resellers charged high markups, and one shopper said that at a certain point you can't buy them at all.
+The story also shows what happens when demand is higher than supply. There were long queues and, according to AP, at least one fight at a shopping centre in the UK. In late May 2025, Pop Mart temporarily suspended its in-store and blind-box machine sales there. Resellers charged high markups, and one shopper said that at a certain point you can't buy them at all.
 
 The surprise can be fun, but it also means a buyer may get a duplicate or a design they did not want. A seller can benefit when collectors buy again to complete a set. That does not tell us how every customer feels about the deal. The format can be fun and profitable at the same time.
 

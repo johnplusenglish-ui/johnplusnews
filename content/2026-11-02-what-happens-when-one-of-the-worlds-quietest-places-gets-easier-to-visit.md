@@ -59,7 +59,7 @@ The tension that most concerns observers is local. People in Spanish, Portuguese
 
 It matters, too, who is telling the story. The Associated Press reporter travelled on a trip organised by Visit Greenland, which the agency disclosed, and Visit Greenland, wholly owned by the government, commissioned the tourism accounts from a consultancy. Neither fact undermines the numbers, but both remind us that the loudest voices on tourism often have an axe to grind.
 
-The evidence calls for restraint. Better access can be beneficial to a degree, bringing the prospect of jobs, income and a wider economic base, but it can also hasten the very changes that make a remote place worth visiting. With early consultation of local people and the benefits are shared beyond a handful of operators, Greenland may avoid the worst problems seen elsewhere. If not, a land that sells silence could find it has traded its greatest asset for a short-lived boom. Nobody can say yet how it will turn out.
+The evidence calls for restraint. Better access can be beneficial to a degree, bringing the prospect of jobs, income and a wider economic base, but it can also hasten the very changes that make a remote place worth visiting. With early consultation of local people, and if the benefits are shared beyond a handful of operators, Greenland may avoid the worst problems seen elsewhere. If not, a land that sells silence could find it has traded its greatest asset for a short-lived boom. Nobody can say yet how it will turn out.
 
 === Core before you read ===
 

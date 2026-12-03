@@ -25,7 +25,7 @@ STATIC = ROOT / "static"
 OUT = ROOT / "docs"
 
 SITE = {
-    "owner": "CorkEnglishTeacher",                        # the trading name
+    "owner": "",                                          # a trading name, if you want one shown on the legal pages
     "legal_name": "",                                     # your full legal name, for example "John Murphy". Shown in the privacy notice, terms and contact page
     "address": "",                                        # a business address people can write to
     "email": "",                                          # for example "hello@example.com"

@@ -48,7 +48,7 @@ The debate may reveal more about our attitudes towards hobbies than about gaming
 === Advanced ===
 
 title: When a Game Launch Becomes a Cultural Event
-summary: After a thirteen-year wait, Grand Theft Auto VI sent fans to launch parties and leave requests rising. The numbers raise a broader question about which pastimes society takes seriously.
+summary: After a thirteen-year wait, Grand Theft Auto VI sent fans to launch parties and pushed leave requests up. The numbers raise a broader question about which pastimes society takes seriously.
 
 Would you take annual leave specifically to play a video game? For some people, the idea sounds like a welcome respite after a demanding week. For others, it suggests a hobby getting altogether out of hand. The arrival of Grand Theft Auto VI in November 2026 put that question at the centre of an international conversation. After thirteen years without a new main instalment, fans organised overnight sessions, reshuffled commitments and immersed themselves in a fictional world they had been anticipating for more than a decade.
 

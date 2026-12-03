@@ -26,7 +26,7 @@ The race did not go as planned for anyone. Early on, a crash stopped the race fo
 
 Later in the race, there was a Virtual Safety Car period. This means that all drivers must drive slowly. Antonelli took the chance to go into the pits and change to fresh tyres. His teammate, George Russell, stayed out on his old tyres. Near the end, Russell had problems with his tyres, and Antonelli caught him.
 
-The two Mercedes drivers fought for the lead. With four laps to go, Antonelli passed Russell. First, he almost touched his teammate and went onto the gravel. But he recovered and passed him a little later. Antonelli said that it felt like a dream, and that the moment in the gravel was frightening.
+The two Mercedes drivers fought for the lead. With four laps to go, Antonelli tried to pass Russell. First, he almost touched his teammate and went onto the gravel. But he recovered and passed him a little later. Antonelli said that it felt like a dream, and that the moment in the gravel was frightening.
 
 Many people were happy for another reason. Antonelli is Italian, and this was the Italian Grand Prix. He is the first Italian driver to win it for 60 years.
 

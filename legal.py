@@ -1,13 +1,12 @@
 """The privacy notice, terms and contact pages. Plain English drafts: have a solicitor read them before you take any money.
 Edit the details in SITE (build.py): owner, owner_full, email."""
 
-UPDATED = "19 October 2026"
+UPDATED = "3 December 2026"
 
 
 def who(site):
-    if site.get("legal_name"):
-        return "{}, trading as {}".format(site["legal_name"], site["owner"])
-    return "John, trading as {}".format(site["owner"])
+    name = site.get("legal_name") or "John"
+    return "{}, trading as {}".format(name, site["owner"]) if site.get("owner") else name
 
 
 def contact_lines(site):
@@ -20,9 +19,8 @@ def contact_lines(site):
 
 
 def details(site):
-    items = ["<li>Trading name: {}</li>".format(site["owner"])]
-    if site.get("legal_name"):
-        items.append("<li>Operated by: {}</li>".format(site["legal_name"]))
+    items = ["<li>Trading name: {}</li>".format(site["owner"])] if site.get("owner") else []
+    items.append("<li>Run by: {}</li>".format(site.get("legal_name") or "John"))
     items.append("<li>Based in: {}Ireland</li>".format((site["address"] + ", ") if site.get("address") else ""))
     if site.get("email"):
         items.append('<li>Email: <a href="mailto:{0}">{0}</a></li>'.format(site["email"]))
@@ -41,7 +39,7 @@ def privacy(site):
 <p>johnplusnews is run by {who} in Ireland. We are the controller of the personal information described here. You can reach us on the <a href="/contact/">contact page</a>.</p>
 
 <h2>What we collect</h2>
-<p>You can read the free articles without an account. To read the others you need a free account. If you create one, we collect:</p>
+<p>Every article is free to read without an account. An account is optional. If you create one, we collect:</p>
 <ul>
 <li>your name and email address;</li>
 <li>your password, which is handled by our sign-in provider and stored in scrambled form, so we cannot read it;</li>
@@ -74,7 +72,7 @@ def privacy(site):
 <p>For as long as you have an account. If you delete your account, your account information, saved words, look-ups and progress are deleted from our live database. Copies may remain in provider backups for a short time.</p>
 
 <h2>Your rights</h2>
-<p>You can ask to see your information, correct it, take a copy, or have it deleted. You can download your saved words from the My words page, and delete your account there too. For anything else, <a href="/contact/">contact us</a>. If you are unhappy with how we handle your information, you can complain to the Data Protection Commission at <a href="https://www.dataprotection.ie" rel="noopener noreferrer">dataprotection.ie</a>.</p>
+<p>You can ask to see your information, correct it, take a copy, or have it deleted. You can delete your account yourself on the Your account page. For anything else, <a href="/contact/">contact us</a>. If you are unhappy with how we handle your information, you can complain to the Data Protection Commission at <a href="https://www.dataprotection.ie" rel="noopener noreferrer">dataprotection.ie</a>.</p>
 
 <h2>Children</h2>
 <p>johnplusnews is written for adult learners. If you are under 16, please ask a parent or guardian before creating an account.</p>
@@ -97,7 +95,7 @@ def terms(site):
 <h2>Accounts</h2>
 <ul>
 <li>You need an email address. Give accurate details and keep your password private.</li>
-<li>You can delete your account at any time from the My words page.</li>
+<li>You can delete your account at any time from the Your account page.</li>
 <li>Please do not misuse the site: no attempts to break it, overload it, or collect other people's information.</li>
 <li>We may close an account that is misused.</li>
 </ul>

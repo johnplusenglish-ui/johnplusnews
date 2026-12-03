@@ -16,9 +16,9 @@ summary: Some restaurants in Sardinia are asking families to put their screens a
 
 You are at a restaurant with your family. The food has not arrived yet, and everyone is looking at a phone. Nobody is arguing, but nobody is talking either. Does that sound peaceful, or a little sad? A group of restaurants in Sardinia, an Italian island, wants families to try something different.
 
-Fifteen restaurants have agreed to take part in a one-month trial called “At the table without screens”. Families eating at those restaurants will be asked to put their devices away. The idea is to give parents and children more time to talk during their meal. The restaurants chose to join the scheme, so it is not a rule for every restaurant on the island.
+Fifteen restaurants have agreed to take part in a one-month trial called "At the table without screens". Families eating at those restaurants will be asked to put their devices away. The idea is to give parents and children more time to talk during their meal. The restaurants chose to join the scheme, so it is not a rule for every restaurant on the island.
 
-After families hand in their devices, staff will offer them a “reunion kit”. It contains games and drawings designed to help children and parents spend time together. The games have time limits, so they fit around a restaurant meal. Families can also use the time to share stories about their day.
+After families hand in their devices, staff will offer them a "reunion kit". It contains games and drawings designed to help children and parents spend time together. The games have time limits, so they fit around a restaurant meal. Families can also use the time to share stories about their day.
 
 The kit also holds a short leaflet for parents. It explains the risks of too much time online and gives advice about social media at home.
 
@@ -34,15 +34,15 @@ summary: Fifteen Sardinian restaurants are trying a new approach to family meals
 
 Look around a restaurant while people are waiting for their food and you may notice a familiar scene: a family sitting together, each person absorbed in a separate screen. It can be a moment of welcome peace, particularly for tired parents. But a group of restaurants in Sardinia is asking whether those quiet minutes could be used differently.
 
-Fifteen establishments on the Italian island have volunteered for a one-month pilot called “At the table without screens”. During the trial, parents and children dining at participating restaurants will be asked to put their devices away. The aim is not simply to remove phones, but to make room for the kind of conversation that can disappear when everybody is scrolling.
+Fifteen establishments on the Italian island have volunteered for a one-month pilot called "At the table without screens". During the trial, parents and children dining at participating restaurants will be asked to put their devices away. The aim is not simply to remove phones, but to make room for the kind of conversation that can disappear when everybody is scrolling.
 
-Families will be offered a “reunion kit” containing games and drawings. Designed with the Italian federation of paediatricians, the activities are intended to help children and parents interact, perhaps by sharing stories about their day. The kit also includes a leaflet about the risks of too much screen time and tips for managing social media at home.
+Families will be offered a "reunion kit" containing games and drawings. Designed with the Italian federation of paediatricians, the activities are intended to help children and parents interact, perhaps by sharing stories about their day. The kit also includes a leaflet about the risks of too much screen time and tips for managing social media at home.
 
 The initiative is being led by Anna Cau, Sardinia's children's ombudsman and a former juvenile magistrate, with support from a local catering and tourism association. Cau argues that the burden should not fall entirely on parents, and that public settings ought to support them. The association's island president, Emanuele Frongia, said the fifteen restaurants had readily agreed to take part. He has noticed lively chatter giving way to stretches of silence as diners look at their devices, and said children are often handed one to keep them quiet.
 
 Cau, who worked on the scheme with the Sardinian wing of the catering association Fipe-Confcommercio, describes it as a small step in a wider campaign to reduce excessive screen use among children. The games, she said, are deliberately given time limits so that they fit the length of a lunch or dinner.
 
-It is easy to understand the appeal of the idea. A meal out can bring people together without anyone having to cook or wash up. Removing the usual distractions might make it easier to notice what someone else has to say. A game could also help families who find that the question “How was your day?” gets the same answer every evening.
+It is easy to understand the appeal of the idea. A meal out can bring people together without anyone having to cook or wash up. Removing the usual distractions might make it easier to notice what someone else has to say. A game could also help families who find that the question "How was your day?" gets the same answer every evening.
 
 Yet phones are not used only to escape conversation. They can help parents manage long waits, keep in touch with someone at home or deal with an unexpected problem. Some diners may feel that putting a screen away should be a personal choice rather than part of the restaurant's rules. Others may welcome having that decision made for them.
 
@@ -59,7 +59,7 @@ The one-month pilot, called "At the table without screens", asks parents and chi
 
 Anna Cau, the island's children's ombudsman and a former juvenile magistrate, is spearheading the initiative with support from a local hospitality association. Her argument is that this should not be treated as a task for parents alone: the broader environment can help create the conditions for children to interact with others. Emanuele Frongia, who represents the association in Sardinia, says restaurants increasingly see animated chatter replaced by diners absorbed in their devices.
 
-It is an appealing idea, partly because it addresses a problem many people recognise without requiring an elaborate solution. A shared meal can be one of the few times a family stops moving in different directions. A game might ease the awkwardness of beginning a conversation, especially if asking about school or work tends to elicit a one-word answer. The restaurant provides both both a chance to talk and a reason to do so.
+It is an appealing idea, partly because it addresses a problem many people recognise without requiring an elaborate solution. A shared meal can be one of the few times a family stops moving in different directions. A game might ease the awkwardness of beginning a conversation, especially if asking about school or work tends to elicit a one-word answer. The restaurant provides both a chance to talk and a reason to do so.
 
 It is also part of something larger. Cau frames the pilot as one step in a campaign against excessive screen use among children, and Frongia says the plan is to extend it to other restaurants, on a voluntary basis if the month goes well.
 

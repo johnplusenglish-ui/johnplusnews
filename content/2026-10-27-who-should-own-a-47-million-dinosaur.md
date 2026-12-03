@@ -16,7 +16,7 @@ summary: A rare skeleton called Jodi was sold at auction in New York. Scientists
 
 In 2019, a woman called Jodi Pierson was looking at the ground on her own land in Montana, in the United States, when she found some bones. They turned out to belong to a dinosaur that died about 67 million years ago.
 
-Last week, that skeleton was sold at an auction house in New York. It is named “Jodi”, after the person who found it. Six people competed for it, by phone and online, for twelve minutes. The final price was $47.3 million. The auction house had expected somewhere between $6 million and $9 million.
+Last week, that skeleton was sold at an auction house in New York. It is named "Jodi", after the person who found it. Six people competed for it, by phone and online, for twelve minutes. The final price was $47.3 million. The auction house had expected somewhere between $6 million and $9 million.
 
 Jodi is a Nanotyrannus, a meat-eating dinosaur related to Tyrannosaurus rex but much smaller. The skeleton is about six metres long and has roughly 191 pieces of fossil bone. For a long time some scientists thought animals like this were young T. rex. The auction house says Nanotyrannus is now accepted as a separate kind of dinosaur, with more than 150 differences in its bones. Only three good Nanotyrannus skeletons are known to science.
 
@@ -36,7 +36,7 @@ summary: A rare skeleton sold in New York for far more than anyone expected. Pal
 
 The bidding lasted twelve minutes. Six buyers competed by telephone and online, and when it ended, a dinosaur skeleton had sold for $47.3 million, making it what Sotheby's called the second most valuable dinosaur ever sold at auction. The auction house's own estimate had been $6 million to $9 million.
 
-The skeleton is called “Jodi”, after Jodi Pierson, who found the remains in 2019 on privately owned land in the Hell Creek Formation in Garfield County, Montana. According to Sotheby's it measures around 19.6 feet from nose to tail, stands about 9.6 feet on its mount and comprises roughly 191 fossil bone elements. The size and the development of the bones indicate an adult animal.
+The skeleton is called "Jodi", after Jodi Pierson, who found the remains in 2019 on privately owned land in the Hell Creek Formation in Garfield County, Montana. According to Sotheby's it measures around 19.6 feet from nose to tail, stands about 9.6 feet on its mount and comprises roughly 191 fossil bone elements. The size and the development of the bones indicate an adult animal.
 
 Jodi is a Nanotyrannus, described by the auction house as a fast, highly specialised carnivore that lived alongside Tyrannosaurus rex at the end of the Cretaceous, about 67 million years ago. Its identity has a complicated history. Some researchers long argued that such specimens were adolescent T. rex rather than a separate animal. Sotheby's states that the genus was confirmed last autumn and that more than 150 differences in bone structure distinguish it from its larger relative. Jodi is one of only three substantial Nanotyrannus skeletons known to science, and the first to reach the market since that confirmation.
 

@@ -40,7 +40,7 @@ France expects to produce around 35 million hectolitres of wine this year, accor
 
 A series of summer heatwaves is the main explanation, slightly offset by later rain. A second factor is less dramatic but worth noting. The area planted with vines fell by about 1.9% over the year, so part of the decline is a matter of land rather than weather.
 
-The national figure hides something more interesting. “It's a level of heterogeneity I've never experienced before,” said Jérôme Despey, who chairs the wine advisory board at the public agency FranceAgriMer and grows vines in the southern Hérault department. The regional estimates bear him out.
+The national figure hides something more interesting. "It's a level of heterogeneity I've never experienced before," said Jérôme Despey, who chairs the wine advisory board at the public agency FranceAgriMer and grows vines in the southern Hérault department. The regional estimates bear him out.
 
 Champagne had the worst of it. Extreme heat accelerated the build-up of sugar in the grapes, and therefore of natural alcohol, which forced growers to pick exceptionally early. The harvest there wrapped up in September for the first time, with production down by about half on both last year and the five-year average. Burgundy and Beaujolais are projected to come in roughly 30% below their five-year average.
 
@@ -50,7 +50,7 @@ An early harvest is not simply an inconvenience of the calendar. Picking dates a
 
 Despey's explanation for the southern result is adaptation rather than luck. Earlier heat pushed growers there to change their methods, including leaving more foliage on the vine so that the leaves shade the fruit. Rainfall in May helped as well.
 
-Quality is a separate question from quantity, and here the news is better. The ministry and the industry both stressed the harvest's “excellent health”, free of the fungi and moisture-related diseases that a wet year brings. Claude Mandois, a Champagne producer who picked three-quarters of an average volume, described his own harvest as exceptional in appearance and in taste.
+Quality is a separate question from quantity, and here the news is better. The ministry and the industry both stressed the harvest's "excellent health", free of the fungi and moisture-related diseases that a wet year brings. Claude Mandois, a Champagne producer who picked three-quarters of an average volume, described his own harvest as exceptional in appearance and in taste.
 
 Two cautions are worth keeping. These are forecasts rather than final results. And a single hot summer is weather. What the regional differences describe is an industry that has already started planning for a pattern.
 

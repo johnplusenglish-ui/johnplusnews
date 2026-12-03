@@ -62,7 +62,7 @@ Campaigners advocate better habitat protection, ecological corridors and forms o
 
 The argument also exposes a subtle linguistic trap. Terms such as "pest", "invasion" and "wildlife problem" quietly suggest that nature has begun to intrude upon a settled human order. Often the building came after the animals. Roads and homes broke up their habitat, leaving them to find food and space in a landscape people had changed. Language of that sort does a good deal of work before the argument has formally begun, and whoever controls the vocabulary is halfway to controlling the policy that follows.
 
-Nordelta's capybaras may look amusing in photographs, but they pose an uncomfortable question for cities everywhere. When property development manufactures a desirable address by converting natural land, how much responsibility should be borne by the people who benefit from it, and how much to the creatures that simply stayed where they were? The answer will matter wherever suburbs continue to expand into land that was never empty in the first place.
+Nordelta's capybaras may look amusing in photographs, but they pose an uncomfortable question for cities everywhere. When property development manufactures a desirable address by converting natural land, how much responsibility should be borne by the people who benefit from it, and how much is owed to the creatures that simply stayed where they were? The answer will matter wherever suburbs continue to expand into land that was never empty in the first place.
 
 === Core before you read ===
 
