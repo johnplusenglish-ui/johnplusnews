@@ -65,7 +65,7 @@
         {
           "s": "Oslo has sent a tree every year since 1947.",
           "a": "T",
-          "why": "Paragraph 3 gives the year."
+          "why": "Paragraph 4 gives the year."
         },
         {
           "s": "The tree travelled to London by ship.",
@@ -80,12 +80,12 @@
         {
           "s": "The tree was cut down on 20 November.",
           "a": "T",
-          "why": "Paragraph 2 gives the date."
+          "why": "Paragraph 3 gives the date."
         },
         {
           "s": "The lights are due to go on in January.",
           "a": "F",
-          "why": "Paragraph 4 says 3 December."
+          "why": "Paragraph 5 says 3 December."
         }
       ],
       "pre": [
@@ -238,7 +238,7 @@
         {
           "s": "Westminster plans to keep the tree permanently.",
           "a": "F",
-          "why": "Paragraph 4 gives a removal and recycling plan."
+          "why": "Paragraph 5 gives a removal and recycling plan."
         }
       ],
       "pre": [

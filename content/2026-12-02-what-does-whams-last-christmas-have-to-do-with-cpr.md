@@ -19,7 +19,11 @@ You may know the tune to Last Christmas even if you have never played it at home
 
 The charity's campaign is about CPR, a first-aid skill. The foundation advises starting it if someone is unconscious and not breathing normally. One part of CPR involves chest compressions, or repeated presses on the chest. The foundation says Wham!'s song has about 108 beats per minute. That is within the range of 100 to 120 beats per minute it recommends for the rhythm of compressions.
 
-The point is that a familiar song can be a reminder. You can usually imagine its beat without playing it. The foundation included other Christmas music, such as a song by Slade. The songs are a way of making one part of first-aid training easier to remember. The charity also has guidance and training on CPR.
+The point is that a familiar song can be a reminder. You can usually imagine its beat without playing it. The foundation included other Christmas music, such as a song by Slade. Merry Xmas Everybody has about 115 beats per minute. The list also has songs by Shakin' Stevens, Bobby Helms and Nat King Cole. The songs are a way of making one part of first-aid training easier to remember.
+
+The numbers show why this matters. In the UK, more than 40,000 people have a cardiac arrest outside hospital each year, and fewer than one in ten of them survive. The foundation says that starting CPR quickly and using a defibrillator can more than double a person's chance of surviving.
+
+The charity also has guidance and training on CPR. Its free tool, RevivR, takes about 15 minutes. You only need a phone or tablet and a cushion to practise on. One of the people behind the tool says that the next time Last Christmas comes on, you should not just sing along but remember its beat.
 
 A tune may stay in your head for longer than a number. The next time you hear a song that everyone seems to know, ask a friend what else it might help people remember.
 
@@ -27,9 +31,13 @@ A tune may stay in your head for longer than a number. The next time you hear a 
 
 Last Christmas has been on festive playlists for decades. This December, the British Heart Foundation drew attention to a feature that most listeners probably never count. The track moves at about 108 beats per minute. That tempo puts it within the range recommended for chest compressions in CPR.
 
-CPR stands for cardiopulmonary resuscitation. The charity advises starting it if someone is unconscious and not breathing normally. It says chest compressions should have a rhythm of 100 to 120 a minute. A song with that beat can act as a memory cue. Someone who already knows the tune can recall the pace without having to recall the figure first.
+CPR stands for cardiopulmonary resuscitation. The charity advises starting it if someone is unconscious and not breathing normally. It says chest compressions should have a rhythm of 100 to 120 a minute. It adds that you should call 999 and ask someone to fetch a defibrillator, and that the call handler can guide you through the steps. A song with that beat can act as a memory cue. Someone who already knows the tune can recall the pace without having to recall the figure first.
 
-The choice works partly because of timing. A festive track is already playing in shops and homes, so the campaign can give a familiar sound a new association. The foundation's selections also include tracks by Slade and Shakin' Stevens. Those names may appeal to different groups of listeners, although each song is there for its rhythm.
+The choice works partly because of timing. A festive track is already playing in shops and homes, so the campaign can give a familiar sound a new association. The foundation's selections also include tracks by Slade and Shakin' Stevens, as well as Bobby Helms and Nat King Cole. Slade's Merry Xmas Everybody runs at about 115 beats per minute, while Shakin' Stevens is slower, at about 102. Those names may appeal to different groups of listeners, although each song is there for its rhythm.
+
+The statistics explain the urgency. More than 40,000 cardiac arrests happen outside hospital in the UK every year, and fewer than one in ten of the people affected survive. Around eight in ten take place at home, which means the person who needs to act is often a relative or a friend. According to the foundation, starting CPR quickly and using a defibrillator can more than double the chance of survival.
+
+That is where the foundation's free digital tool, RevivR, comes in. It takes around 15 minutes and teaches people to recognise a cardiac arrest, perform CPR and use a defibrillator. All you need is a phone or tablet and a cushion to practise on. The programme manager, Lizzie Moscardini, describes learning CPR as a short commitment that can give people the confidence to act when someone they love needs them. Her message for the season is simple: when Last Christmas comes on, do not just sing along.
 
 The useful distinction is between awareness and training. A familiar tune can help people remember one part of a response. The British Heart Foundation provides guidance and training for learning the skill itself. An awareness campaign succeeds if people remember the idea when the Christmas playlist has been put away and know where to go to learn more.
 
@@ -42,7 +50,11 @@ The British Heart Foundation found a seasonal application for a song many people
 
 That makes the song a mnemonic for one specific piece of information, the compression rate. A rhythm is easier to recall if it is anchored in something familiar. The decision to use Christmas music also gives the message seasonal salience. People may repeatedly encounter the same track outside anything they would recognise as an official first-aid campaign.
 
-There are limits to that advantage. The degree of familiarity varies by age and place of upbringing. Recognition of the record is no guarantee that a listener will grasp what the charity wants them to learn. The foundation offers several tracks, including songs by other artists, and signposts training and more complete guidance.
+The stakes are considerable. According to the foundation, more than 40,000 out-of-hospital cardiac arrests occur in the UK each year, and fewer than one in ten of those affected survive. Roughly eight in ten happen at home, so the first person to respond is frequently a family member rather than a professional. The charity's advice is that starting CPR promptly and using a defibrillator can more than double the chance of survival. The sequence it describes begins with a call to 999, since the handler can talk a caller through the steps and point them towards the nearest defibrillator on the national network.
+
+There are limits to that advantage. The degree of familiarity varies by age and place of upbringing. Recognition of the record is no guarantee that a listener will grasp what the charity wants them to learn. The foundation offers several tracks, including songs by other artists, and signposts training and more complete guidance. Slade's Merry Xmas Everybody sits at about 115 beats per minute and Shakin' Stevens at about 102, while Bobby Helms and Nat King Cole both come in at about 120, at the top of the range. In other words, the list is not a single anthem but a menu of tempos that all fall inside the same window.
+
+The learning itself is meant to happen elsewhere. RevivR, the foundation's free digital tool, takes about 15 minutes and requires only a phone or tablet and a cushion to practise on. It covers recognising a cardiac arrest, performing CPR and using a defibrillator. Its programme manager frames the commitment as modest and the payoff as potentially enormous, urging people to treat the next airing of Last Christmas as a prompt to think about the beat rather than simply to sing along.
 
 The campaign shows how outreach can initiate a conversation with the wider public. Its first job is to make the subject easy to talk about. Its second is to give people somewhere to go next. Counting how many people recognise the song would tell you very little about how many followed the link to learn CPR. Those are two separate outcomes.
 

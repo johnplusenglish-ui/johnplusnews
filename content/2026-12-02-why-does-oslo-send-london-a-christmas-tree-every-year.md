@@ -14,39 +14,41 @@ layout: lesson
 ---
 === Core ===
 
-title: A Tree From Oslo for Trafalgar Square
-summary: Every year since 1947, Oslo has sent London a Christmas tree. This year's spruce is 21 metres tall and has a name, Jolly Cheery.
-
 This year's Christmas tree in Trafalgar Square has a name, Jolly Cheery. It is a Norwegian spruce about 21 metres tall and around 75 years old. It was cut down in Sørkedalen. Oslo, the capital of Norway, is sending it as a gift for the people of London.
 
-Choosing the tree is a job that starts long before the ceremony. This year Oslo's staff found three possible trees. The city then asked people on social media which tree they liked. People could take part by sharing their opinions. The mayor of Oslo made the final choice and helped cut down the tree on 20 November.
+Choosing the tree is a job that starts long before the ceremony. This year Oslo's staff found three possible trees, and experts checked that each one was suitable. The city then asked people on social media which tree they liked. People could take part by sharing their opinions on Instagram and Facebook. The mayor of Oslo, Anne Lindboe, made the final choice. She read what people said before she decided.
 
-Oslo has sent London a tree every year since 1947. During the Second World War, Britain gave Norway support after Norway was invaded. Norway's king and government spent some of the war in Britain. The tree is a way of saying thank you for the help Norway received.
+The tree was cut down on 20 November. The mayor of Oslo helped to cut it, and so did the Lord Mayor of Westminster, Karen Scarborough. Together they made the first cut. Children from three schools sang Norwegian Christmas carols for the audience. After that, the tree began its journey to London. The mayor says the message of the gift is always the same: Norway has not forgotten.
 
-The lights are due to go on in Trafalgar Square on 3 December. The ceremony includes singing, and visitors can join in with the carols. The tree is due to stay until 5 January, when the city plans to take it away and recycle it. Next Christmas, the two cities can tell the story again with a different tree.
+Oslo has sent London a tree every year since 1947. Norway was invaded in 1940, and Britain gave Norway support during the Second World War. Norway's king and government spent some of the war in Britain. The tree is a way of saying thank you for the help Norway received.
+
+The lights are due to go on in Trafalgar Square on 3 December. The ceremony starts at 6 pm, and the two mayors switch on the lights together. The ceremony includes singing, and visitors can join in with the carols. Children from Westminster read a poem.
+
+The tree is due to stay until 5 January, which is the twelfth night of Christmas. Then the city plans to take it away and recycle it. Next Christmas, the two cities can tell the story again with a different tree.
 
 === Intermediate ===
 
-Before Jolly Cheery could become a London Christmas tree, it had to win over people in Oslo. City staff shortlisted three spruces and posted them online. Members of the public offered feedback, which the mayor considered before making the final decision. The winner was about 75 years old and 21 metres tall.
+Before Jolly Cheery could become a London Christmas tree, it had to win over people in Oslo. After professional assessments, City staff shortlisted three spruces and posted them on the city's Instagram and Facebook pages. Members of the public offered feedback, which the mayor, Anne Lindboe, considered before making the final decision. The winner was about 75 years old and 21 metres tall. In this way, both experts and ordinary residents had a part in the choice.
 
-The mayors of both cities helped make the first cut on 20 November. Local schoolchildren sang at the felling ceremony in Norway. On 3 December, the tree is due to be lit in Trafalgar Square, with music and a poetry reading by Westminster schoolchildren. A tree chosen in one city becomes part of a public tradition in another.
+The mayors of both cities, Anne Lindboe and Karen Scarborough, helped make the first cut on 20 November. Local schoolchildren sang at the felling ceremony in Sørkedalen. Mayor Lindboe described the event as the start of the holiday season and a symbol of the long friendship between the two cities. Once the ceremony was over, the tree began its journey to Trafalgar Square.
 
-The first tree was sent in 1947. When Norway was invaded in 1940, King Haakon VII sought refuge in Britain. The Norwegian government-in-exile was based in London and Norwegian-language broadcasts were made from the city. Oslo began sending the tree after the war to express gratitude for British support.
+The first tree was sent in 1947. When Norway was invaded in 1940, King Haakon VII sought refuge in Britain. The Norwegian government-in-exile was based in London and Norwegian-language broadcasts were made from the city. London was seen as a symbol of freedom, and the broadcasts helped keep hope alive at home. Oslo began sending the tree after the war to express gratitude for British support. The mayor says the message that comes with it each year is that Norway has not forgotten.
 
-Why does a gift like this last? A tree gives both cities a date to mark and a practical job to share. A new group of children can take part each year, and the story can be handed down when they ask why the tree is there. Westminster plans to keep the spruce in Trafalgar Square until 5 January and recycle it afterwards. The tree changes. The reason for sending it stays familiar.
+On 3 December, the tree is due to be lit in Trafalgar Square, with music and a poetry reading by Westminster schoolchildren. The switch-on begins at 6 pm, and the Lord Mayor of Westminster and the Mayor of Oslo press the switch together. Performers include the London Scottish Pipes and Drums and a Norwegian group called Sølvguttene, or The Silver Boys. Everyone who attends is invited to sing carols. A tree chosen in one city becomes part of a public tradition in another. For most visitors, the evening is a pleasant mix of lights and songs, yet each part of it has a story behind it.
+
+Why does a gift like this last? A tree gives both cities a date to mark and a practical job to share. A new group of children can take part each year, and the story can be handed down when they ask why the tree is there. Westminster plans to keep the spruce in Trafalgar Square until 5 January and recycle it afterwards. This is the 79th year of the gift. A tree can be replaced every year, but a ceremony can be repeated, and that is how a city keeps a shared memory alive. The tree changes. The reason for sending it stays familiar.
 
 === Advanced ===
 
-title: The Civic Gesture Behind Trafalgar Square's Tree
-summary: London's Christmas tree is the end of a process that starts near Oslo and goes back to the Second World War. Choosing it involves both experts and the public.
+Each December a Norwegian spruce stands in Trafalgar Square. To a passer-by, it can look like one more Christmas decoration, and few of those who pose for photographs beneath its lights will think about the decisions and the history that stand behind it. The London display is the culmination of a civic gesture that starts near Oslo and reaches back to the Second World War. One city chooses a tree. The other gives it a place in its annual calendar.
 
-Each December a Norwegian spruce stands in Trafalgar Square. To a passer-by, it can look like one more Christmas decoration. The London display is the culmination of a civic gesture that starts near Oslo and reaches back to the Second World War. One city chooses a tree. The other gives it a place in its annual calendar.
+This year the City of Oslo drew up a shortlist of three trees. Residents could respond through Instagram and Facebook, and the mayor, Anne Lindboe, took their feedback into account before choosing Jolly Cheery. At 21 metres and roughly 75 years old, the spruce still needed specialists to assess its suitability, and the city's urban environment agency had already identified the candidates on professional grounds. The process gave due weight to both professional judgement and public opinion. It is a modest form of consultation, in which many voices are heard but an elected official keeps the final say.
 
-This year the City of Oslo drew up a shortlist of three trees. Residents could respond through Instagram and Facebook, and the mayor took their feedback into account before choosing Jolly Cheery. At 21 metres and roughly 75 years old, the spruce still needed specialists to assess its suitability. The process gave due weight to both professional judgement and public opinion.
+The felling on 20 November turned the choice into a shared occasion. Mayor Lindboe and her Westminster counterpart, Karen Scarborough, made the first cut together, while pupils from three schools performed Norwegian carols for the audience. Lindboe presented the moment as the opening of the holiday season and as a symbol of a long friendship between the two cities. Once the ceremony was over, the tree began its journey to London.
 
-The gift goes back to 1947. After Norway was invaded in 1940, its king and government took refuge in Britain, and London became the base for its government in exile. Wartime broadcasts in Norwegian helped maintain contact with people at home and sustain hope of freedom. Oslo's annual gift became a token of gratitude for that support.
+The gift goes back to 1947. After Norway was invaded in 1940, its king and government took refuge in Britain, and London became the base for its government in exile. Wartime broadcasts in Norwegian helped maintain contact with people at home and sustain hope of freedom, and London itself came to stand for liberty. Oslo's annual gift became a token of gratitude for that support. Lindboe has said that the message travelling with the tree is that Norway has not forgotten, and she hopes it also reminds people of the importance of supporting one another in difficult times. This year marks the 79th occasion, so the practice has outlasted most of the people who first took part in it, and it now relies on records and retelling rather than on memory.
 
-The switch-on is scheduled for 3 December. Westminster's programme includes music, a school poetry reading and public singing. The tree is due to be recycled after 5 January. The short life of each display is integral to the commemorative gesture. Its continuity depends on someone undertaking the task afresh the next year, choosing another tree and passing on the reason for the journey.
+The switch-on is scheduled for 3 December, beginning at 6 pm. Westminster's programme includes music from the London Scottish Pipes and Drums and the Norwegian group Sølvguttene, a school poetry reading and public singing, and the two mayors light the tree together. The tree is due to be recycled after 5 January, the twelfth night of Christmas. The short life of each display is integral to the commemorative gesture. Its continuity depends on someone undertaking the task afresh the next year, choosing another tree and passing on the reason for the journey.
 
 Many stories are handed down through objects designed to stand the test of time. Here, the object is replaced within weeks. What endures is the habit of doing something recognisable together and explaining to the next group why it matters.
 

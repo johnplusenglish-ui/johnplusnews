@@ -84,7 +84,7 @@
         {
           "s": "The decorations cost more than last year's.",
           "a": "N",
-          "why": "Not stated. The text gives no prices."
+          "why": "Not stated. The text gives one estimate of the cost but does not compare it with last year."
         },
         {
           "s": "The mayor ordered the city to take the decorations down.",
@@ -236,7 +236,7 @@
         {
           "s": "These were the most expensive decorations the city has ever bought.",
           "a": "N",
-          "why": "Not stated. The text gives no prices."
+          "why": "Not stated. The text gives one estimate of the cost but does not compare it with other decorations."
         },
         {
           "s": "The prosecutors' inquiry was about whether the decorations looked attractive.",
