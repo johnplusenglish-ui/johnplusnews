@@ -592,7 +592,7 @@ def page(path, main, title=None, desc=None, current=None, image=None, kind="webs
         for href, label in NAV if href != "/teens/" or TEENS_ON
     )
     head_extra = ((GUEST_JS if accounts_on() else "") + head_extra + account_scripts()
-                  + (versioned("track.js") if article is not None and accounts_on() else "")
+                  + (versioned("track.js") + versioned("feedback.js") if article is not None and accounts_on() else "")
                   + goatcounter_script() + motion_scripts(article is not None))
     img_url = (image if image.startswith("http") else SITE["url"] + asset(image)) if image else ""
     og_image = ('<meta property="og:image" content="{u}">\n'
@@ -2049,6 +2049,7 @@ def article_page(a, newer, older, pool=()):
 {before}
 </header>
 {versions}
+<section class="fb" data-feedback aria-labelledby="fb-title" hidden></section>
 <footer class="article-info">
 {source}
 {topics}
@@ -2081,6 +2082,7 @@ def article_page(a, newer, older, pool=()):
 <p class="ls-how ls-readhow">The paragraphs are numbered. Look out for the key words from task 2.</p>
 {versions}
 </section></div>
+<section class="fb" data-feedback aria-labelledby="fb-title" hidden></section>
 {after}
 {words}
 {support}
