@@ -5,7 +5,7 @@
       "gap": {
         "items": [
           {
-            "s": "The school's new outdoor area aims to improve students' physical and mental ____.",
+            "s": "The school's new outdoor area aims to improve students' physical and mental ____ by giving them somewhere to relax.",
             "a": "wellbeing"
           },
           {
@@ -17,7 +17,7 @@
             "a": "concentration"
           },
           {
-            "s": "Writing by hand every day can improve your ____.",
+            "s": "Writing by hand every day can improve your ____, so other people can read your notes more easily.",
             "a": "handwriting"
           },
           {
@@ -173,11 +173,11 @@
             "a": "taskforce"
           },
           {
-            "s": "The extra revision sessions produced no ____ improvement in the group's test scores.",
+            "s": "The change was so small that it made no ____ difference to the group's test scores.",
             "a": "appreciable"
           },
           {
-            "s": "The teacher provided ____ exercises addressing the specific mistakes students had made.",
+            "s": "The teacher gave Maria ____ exercises aimed at the one grammar point she kept getting wrong.",
             "a": "targeted"
           },
           {
@@ -186,7 +186,7 @@
           }
         ],
         "extra": [
-          "portable",
+          "ancient",
           "curriculum"
         ]
       },
@@ -325,7 +325,7 @@
             "a": "reliance"
           },
           {
-            "s": "The company issued an official ____ following the conclusion of the conference.",
+            "s": "The company issued an official ____ to the press summarising what had been agreed at the conference.",
             "a": "communique"
           },
           {

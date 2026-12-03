@@ -17,11 +17,11 @@
             "a": "translation"
           },
           {
-            "s": "The band's new single reached number one in the music ____.",
+            "s": "The band's new single reached number one in the music ____ last week.",
             "a": "chart"
           },
           {
-            "s": "The words 'night' and 'light' make a perfect ____.",
+            "s": "The words 'night' and 'light' make a perfect ____, so they often end lines.",
             "a": "rhyme"
           }
         ],
@@ -161,7 +161,7 @@
             "a": "melody"
           },
           {
-            "s": "The singer forgot the ____ halfway through the second verse.",
+            "s": "The singer forgot the ____ and had to read the words from a sheet of paper.",
             "a": "lyrics"
           },
           {
@@ -173,7 +173,7 @@
             "a": "streaming"
           },
           {
-            "s": "Hearing the song brought back a vivid childhood ____.",
+            "s": "Hearing the song brought back a vivid childhood ____ of long summer holidays.",
             "a": "memory"
           }
         ],
@@ -403,7 +403,7 @@
         },
         {
           "t": "nationality",
-          "d": "the status of belonging to a particular nation"
+          "d": "the country that your passport says you belong to"
         },
         {
           "t": "repetition",

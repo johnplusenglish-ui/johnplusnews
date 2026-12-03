@@ -21,13 +21,13 @@
             "a": "relief"
           },
           {
-            "s": "The school keeps a first aid kit nearby for medical ____.",
+            "s": "The school keeps a first aid kit nearby for medical ____ such as falls or cuts.",
             "a": "emergencies"
           }
         ],
         "extra": [
           "journeys",
-          "devices"
+          "visitors"
         ]
       },
       "match": [],
@@ -165,7 +165,7 @@
             "a": "temptation"
           },
           {
-            "s": "The rule applies to everyone, although medical needs may justify certain ____.",
+            "s": "The rule applies to everyone, although medical needs may justify certain ____ to the rule.",
             "a": "exceptions"
           },
           {
@@ -179,7 +179,7 @@
         ],
         "extra": [
           "comparisons",
-          "policies"
+          "complaints"
         ]
       },
       "match": [],
@@ -325,7 +325,7 @@
             "a": "temptation"
           },
           {
-            "s": "Background conversations and flashing screens are common classroom ____.",
+            "s": "Constant buzzing phones are one of the most common ____ that pull students' attention away from the lesson.",
             "a": "distractions"
           }
         ],

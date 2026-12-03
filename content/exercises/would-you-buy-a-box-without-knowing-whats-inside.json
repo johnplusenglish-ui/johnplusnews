@@ -13,7 +13,7 @@
             "a": "artist"
           },
           {
-            "s": "Finding a birthday card inside my schoolbag was a lovely ____.",
+            "s": "Finding a birthday card inside my schoolbag was a lovely ____ on a dull morning.",
             "a": "surprise"
           },
           {
@@ -21,7 +21,7 @@
             "a": "manager"
           },
           {
-            "s": "The artist created a new ____ for the school logo.",
+            "s": "The architect's ____ for the new library includes a large glass roof.",
             "a": "design"
           },
           {
@@ -329,7 +329,7 @@
             "a": "obstacle"
           },
           {
-            "s": "The unexpected opportunity to meet the illustrator was an added ____.",
+            "s": "The unexpected opportunity to meet the illustrator was an added ____ for everyone on the course.",
             "a": "bonus"
           },
           {
@@ -337,13 +337,13 @@
             "a": "duplicate"
           },
           {
-            "s": "The school's supply of art materials was insufficient to meet the growing ____.",
+            "s": "The school's supply of art materials was insufficient to meet the growing ____ from pupils.",
             "a": "demand"
           }
         ],
         "extra": [
           "conventional",
-          "identity"
+          "budget"
         ]
       },
       "match": [],

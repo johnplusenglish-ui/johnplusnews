@@ -5,7 +5,7 @@
       "gap": {
         "items": [
           {
-            "s": "The old streets, the music and the candles gave the night a magical ____.",
+            "s": "The old streets, the music and the candles gave the night a magical ____ that nobody forgot.",
             "a": "atmosphere"
           },
           {
@@ -347,7 +347,7 @@
       "gap": {
         "items": [
           {
-            "s": "Oil is traded on world markets like any other ____.",
+            "s": "Oil is traded on world markets like any other ____ with a daily price.",
             "a": "commodity"
           },
           {

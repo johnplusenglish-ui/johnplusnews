@@ -17,7 +17,7 @@
             "a": "board"
           },
           {
-            "s": "Let's discuss your results in ____.",
+            "s": "Let's discuss your results in ____ after the meeting finishes.",
             "a": "private"
           },
           {
@@ -323,7 +323,7 @@
             "a": "scrutiny"
           },
           {
-            "s": "Before drafting the policy, the manager asked every department for ____.",
+            "s": "Before drafting the policy, the manager asked every department for ____ on the main risks.",
             "a": "input"
           },
           {

@@ -21,11 +21,11 @@
             "a": "career"
           },
           {
-            "s": "Treating someone unfairly because of their background is a form of ____.",
+            "s": "Treating someone unfairly because of their background is a form of ____ and it is against the law.",
             "a": "discrimination"
           },
           {
-            "s": "Language is an important part of a community's cultural ____.",
+            "s": "Language is an important part of a community's cultural ____, which is why people protect it.",
             "a": "identity"
           }
         ],
@@ -115,7 +115,7 @@
         },
         {
           "t": "public services",
-          "d": "services provided for people in a community"
+          "d": "things like buses and libraries that a town provides for everyone"
         },
         {
           "t": "replace",
@@ -161,11 +161,11 @@
       "gap": {
         "items": [
           {
-            "s": "Traditional dances and stories form part of a country's cultural ____.",
+            "s": "Traditional dances and stories form part of a country's cultural ____ that is passed down to children.",
             "a": "heritage"
           },
           {
-            "s": "The unfair social ____ attached to certain accents can discourage people from speaking.",
+            "s": "Speaking in a regional accent no longer carries the same social ____ it once did, when people felt embarrassed to use it.",
             "a": "stigma"
           },
           {
@@ -173,7 +173,7 @@
             "a": "viral"
           },
           {
-            "s": "Judging people negatively before getting to know them is an example of ____.",
+            "s": "Judging people negatively before getting to know them is an example of ____ against people who seem different.",
             "a": "prejudice"
           },
           {
@@ -337,13 +337,13 @@
             "a": "stereotypes"
           },
           {
-            "s": "Passing stories between generations helps maintain cultural ____.",
+            "s": "Passing stories between generations helps maintain cultural ____ over many years.",
             "a": "continuity"
           }
         ],
         "extra": [
           "overlooked",
-          "ceremonies"
+          "hardships"
         ]
       },
       "match": [],

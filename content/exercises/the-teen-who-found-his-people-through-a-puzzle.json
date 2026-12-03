@@ -9,15 +9,15 @@
             "a": "puzzle"
           },
           {
-            "s": "Learning to play the piano is a useful ____ that takes time to develop.",
+            "s": "Being able to speak two languages is a useful ____ when you travel abroad.",
             "a": "skill"
           },
           {
-            "s": "Speaking regularly in class helped her build her ____.",
+            "s": "Before the final, she felt full of ____ and walked onto the stage without any fear.",
             "a": "confidence"
           },
           {
-            "s": "The reading club meets every Saturday at the local ____.",
+            "s": "The reading club meets every Saturday at the local ____ near the market.",
             "a": "library"
           },
           {
@@ -139,7 +139,7 @@
             "a": "in"
           },
           {
-            "s": "The other players congratulated him ____ his victory.",
+            "s": "The final of the puzzle championship was held ____ Saturday afternoon.",
             "a": "on"
           },
           {
@@ -263,7 +263,7 @@
         },
         {
           "t": "worldwide",
-          "d": "in many places across the entire world"
+          "d": "in every country, not just one place"
         },
         {
           "t": "stands out",
@@ -333,7 +333,7 @@
             "a": "kindness"
           },
           {
-            "s": "A room full of ____ can quickly become a friendly group when everyone shares an interest.",
+            "s": "A room full of ____ can quickly become a friendly group, even though nobody had met before.",
             "a": "strangers"
           }
         ],

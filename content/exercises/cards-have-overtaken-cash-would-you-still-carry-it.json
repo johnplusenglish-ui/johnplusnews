@@ -9,7 +9,7 @@
             "a": "terminal"
           },
           {
-            "s": "I left my wallet at home and used my phone to make the ____.",
+            "s": "I left my wallet at home and used my phone to make the ____ at the shop.",
             "a": "payment"
           },
           {
@@ -21,7 +21,7 @@
             "a": "option"
           },
           {
-            "s": "The shop accepts both cards and ____.",
+            "s": "The shop accepts both cards and ____, so you can pay either way.",
             "a": "cash"
           }
         ],
@@ -158,7 +158,7 @@
       "gap": {
         "items": [
           {
-            "s": "When you pay by card, the bank sends you a text after each ____.",
+            "s": "When you pay by card, the bank sends you a text after each ____ to confirm the amount.",
             "a": "transaction"
           },
           {

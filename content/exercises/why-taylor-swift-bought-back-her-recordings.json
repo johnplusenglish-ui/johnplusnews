@@ -5,11 +5,11 @@
       "gap": {
         "items": [
           {
-            "s": "The band's latest ____ contains twelve new songs.",
+            "s": "Their third ____ came out in October and has ten new songs on it.",
             "a": "album"
           },
           {
-            "s": "The audience stood up and clapped after the dancers' excellent ____.",
+            "s": "The audience stood up and clapped after the dancers' excellent ____ on the final night.",
             "a": "performance"
           },
           {
@@ -17,7 +17,7 @@
             "a": "recording"
           },
           {
-            "s": "The musicians visited fifteen cities during their summer ____.",
+            "s": "The musicians visited fifteen cities during their summer ____ and played in a different hall each night.",
             "a": "tour"
           },
           {
@@ -143,7 +143,7 @@
             "a": "in"
           },
           {
-            "s": "Our group agreed ____ the name of the song.",
+            "s": "The success of the concert depends ____ our practice.",
             "a": "on"
           },
           {
@@ -181,7 +181,7 @@
             "a": "label"
           },
           {
-            "s": "The film's official ____ has been postponed until next spring.",
+            "s": "The band issued a press ____ announcing the date of their next tour.",
             "a": "release"
           }
         ],
@@ -317,11 +317,11 @@
       "gap": {
         "items": [
           {
-            "s": "The school recently ____ a collection of rare musical instruments from another institution.",
+            "s": "The school recently ____ ownership of a rare collection of instruments after another institution sold it.",
             "a": "acquired"
           },
           {
-            "s": "The names of the competition judges were not ____ until the event had finished.",
+            "s": "One judge had not ____ that he was related to a competitor, and the organisers were furious.",
             "a": "disclosed"
           },
           {
@@ -333,7 +333,7 @@
             "a": "captured"
           },
           {
-            "s": "The organisers ____ the unexpected cancellation calmly and professionally.",
+            "s": "When the sound system failed, the organisers ____ the problem calmly and professionally, and the show went on.",
             "a": "handled"
           },
           {

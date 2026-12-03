@@ -13,7 +13,7 @@
             "a": "reason"
           },
           {
-            "s": "The coach organised an easy training session for complete ____.",
+            "s": "The coach organised an easy training session for complete ____, so nobody felt left behind.",
             "a": "beginners"
           },
           {
@@ -25,7 +25,7 @@
             "a": "behaviour"
           },
           {
-            "s": "Repeated unwanted messages can be a form of ____.",
+            "s": "Sending repeated unwanted messages to someone who has asked you to stop can be a form of ____ and may break the law.",
             "a": "harassment"
           }
         ],
@@ -135,7 +135,7 @@
             "a": "for"
           },
           {
-            "s": "We congratulated our teammates ____ their victory.",
+            "s": "Our chance of winning depends ____ how well we work together.",
             "a": "on"
           },
           {
@@ -165,7 +165,7 @@
             "a": "lobby"
           },
           {
-            "s": "Getting exercise is one of the advantages of this outdoor ____.",
+            "s": "Getting exercise is one of the advantages of this outdoor ____, which people can do all year round.",
             "a": "activity"
           },
           {
@@ -181,7 +181,7 @@
             "a": "tips"
           },
           {
-            "s": "Working backstage at the school play was an unforgettable ____.",
+            "s": "The shop assistant had plenty of ____ of dealing with difficult customers.",
             "a": "experience"
           }
         ],
@@ -317,7 +317,7 @@
       "gap": {
         "items": [
           {
-            "s": "Although their experiences were similar, their opinions differed ____.",
+            "s": "Although their experiences were similar, their opinions differed ____ when the subject came up.",
             "a": "sharply"
           },
           {
@@ -333,7 +333,7 @@
             "a": "interrupted"
           },
           {
-            "s": "The school's computer system ____ every attempt to log in.",
+            "s": "The school's computer system ____ the exact time each student logs in.",
             "a": "records"
           },
           {

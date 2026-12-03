@@ -165,7 +165,7 @@
             "a": "resource"
           },
           {
-            "s": "When the missing school bag was finally found, everyone felt a sense of ____.",
+            "s": "When the missing school bag was finally found, everyone felt a sense of ____ and the search ended.",
             "a": "relief"
           },
           {
@@ -247,7 +247,7 @@
         },
         {
           "t": "companion",
-          "d": "something produced to accompany another related thing"
+          "d": "something made to go together with a main product"
         },
         {
           "t": "glossary",
@@ -309,7 +309,7 @@
       "gap": {
         "items": [
           {
-            "s": "Her unexpected silence caused considerable ____ among the other members of the group.",
+            "s": "The members were left in complete ____ as to which of the two messages she was replying to.",
             "a": "confusion"
           },
           {
@@ -317,15 +317,15 @@
             "a": "distinction"
           },
           {
-            "s": "Before announcing the school trip, we need written ____ that the coach is available.",
+            "s": "Please keep the ____ email, which proves that your place on the school trip has been booked.",
             "a": "confirmation"
           },
           {
-            "s": "The ambiguous wording of the instructions prompted several students to request ____.",
+            "s": "The ambiguous wording of the instructions prompted several students to request ____ on what the second step meant.",
             "a": "clarification"
           },
           {
-            "s": "The class representative struggled to conceal her ____ at being interrupted repeatedly.",
+            "s": "The class representative could not conceal her ____ with the classmates who kept interrupting her.",
             "a": "irritation"
           }
         ],

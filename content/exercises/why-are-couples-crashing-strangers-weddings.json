@@ -136,7 +136,7 @@
         },
         {
           "t": "lighting",
-          "d": "the lamps and light in a room"
+          "d": "the lamps and brightness that make a room look a certain way"
         }
       ],
       "focus": {
@@ -359,7 +359,7 @@
             "a": "unannounced"
           },
           {
-            "s": "Photographs of guests should never be shared online without their ____.",
+            "s": "Photographs of guests should never be shared online without their ____, even if the pictures look lovely.",
             "a": "consent"
           },
           {

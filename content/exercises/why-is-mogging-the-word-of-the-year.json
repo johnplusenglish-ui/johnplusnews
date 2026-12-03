@@ -13,11 +13,11 @@
             "a": "upstaged"
           },
           {
-            "s": "In the photograph, the dog got all the ____.",
+            "s": "In the photograph, the dog got all the ____ from the people around it.",
             "a": "attention"
           },
           {
-            "s": "People are more than a face or a ____.",
+            "s": "People are more than a face or a ____ that someone gives them.",
             "a": "score"
           },
           {
@@ -174,7 +174,7 @@
       "gap": {
         "items": [
           {
-            "s": "Younger speakers tend to use the word playfully and ____.",
+            "s": "Younger speakers tend to use the word playfully and ____ rather than as a serious insult.",
             "a": "ironically"
           },
           {
@@ -305,7 +305,7 @@
         },
         {
           "t": "shortening",
-          "d": "a shorter form of a word"
+          "d": "a smaller version of a longer word"
         },
         {
           "t": "celebrating",

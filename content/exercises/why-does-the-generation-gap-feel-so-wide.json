@@ -5,7 +5,7 @@
       "gap": {
         "items": [
           {
-            "s": "A friend who often pays for everyone's coffee is very ____.",
+            "s": "A friend who often pays for everyone's coffee is very ____ and likes to treat others.",
             "a": "generous"
           },
           {
@@ -17,7 +17,7 @@
             "a": "annoy"
           },
           {
-            "s": "Treating someone worse because of their age is age ____.",
+            "s": "Treating someone worse because of their age is age ____, which is against the law in many places.",
             "a": "discrimination"
           },
           {
@@ -363,11 +363,11 @@
             "a": "penalises"
           },
           {
-            "s": "____ the effect of diet from that of exercise requires a carefully controlled study.",
-            "a": "Isolating"
+            "s": "Scientists find that ____ the effect of diet from that of exercise requires a carefully controlled study.",
+            "a": "isolating"
           },
           {
-            "s": "Siblings raised in the same house often differ sharply in ____.",
+            "s": "Siblings raised in the same house often differ sharply in ____ from a very young age.",
             "a": "temperament"
           }
         ],

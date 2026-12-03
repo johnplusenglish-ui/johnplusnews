@@ -5,11 +5,11 @@
       "gap": {
         "items": [
           {
-            "s": "A weather ____ travels around the Earth and sends information back to scientists.",
+            "s": "A weather ____ orbits the Earth and sends information back to scientists.",
             "a": "satellite"
           },
           {
-            "s": "This instrument measures the ____ of the air pushing against a surface.",
+            "s": "This instrument measures the ____ that the air puts on a surface.",
             "a": "pressure"
           },
           {
@@ -17,7 +17,7 @@
             "a": "mentor"
           },
           {
-            "s": "The drone took off from a raised wooden ____.",
+            "s": "The drone took off from a raised wooden ____ in the middle of the field.",
             "a": "platform"
           },
           {
@@ -149,7 +149,7 @@
         ],
         "extra": [
           "into",
-          "about"
+          "beneath"
         ]
       }
     },
@@ -169,7 +169,7 @@
             "a": "measurement"
           },
           {
-            "s": "The layer of gases surrounding the Earth is called the ____.",
+            "s": "The layer of gases surrounding the Earth is called the ____, and it contains the air we breathe.",
             "a": "atmosphere"
           },
           {
@@ -317,7 +317,7 @@
             "a": "deployment"
           },
           {
-            "s": "Before committing to the ambitious proposal, the team assessed its technical ____.",
+            "s": "Before committing to the ambitious proposal, the team assessed its technical ____ and decided that it could really be built.",
             "a": "feasibility"
           },
           {

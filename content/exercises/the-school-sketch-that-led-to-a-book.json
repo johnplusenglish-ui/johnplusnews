@@ -13,7 +13,7 @@
             "a": "author"
           },
           {
-            "s": "Regular practice gave her the ____ to perform in front of the class.",
+            "s": "She spoke with great ____ because she had practised so many times.",
             "a": "confidence"
           },
           {
@@ -321,7 +321,7 @@
             "a": "unreal"
           },
           {
-            "s": "The workshop is designed to be accessible to participants in a wide range of personal ____.",
+            "s": "The workshop is designed to be accessible to participants in a wide range of personal ____ and still feel welcome.",
             "a": "circumstances"
           },
           {
@@ -329,17 +329,17 @@
             "a": "exchange"
           },
           {
-            "s": "The teacher offered constructive ____ rather than simply commenting on the final result.",
+            "s": "The teacher gave the hesitant student every ____ to submit her sketch to the competition.",
             "a": "encouragement"
           },
           {
-            "s": "The review was full of generous ____ for the young performers.",
+            "s": "The critics heaped glowing ____ on the young performers' flawless debut.",
             "a": "praise"
           }
         ],
         "extra": [
-          "assumptions",
-          "restrictions"
+          "audiences",
+          "genres"
         ]
       },
       "match": [],
@@ -451,11 +451,11 @@
             "a": "in"
           },
           {
-            "s": "Artistic ability is independent ____ a person's willingness to speak publicly.",
+            "s": "Artistic ability is a separate matter, regardless ____ a person's willingness to speak publicly.",
             "a": "of"
           },
           {
-            "s": "The classroom should be free ____ unnecessary distractions.",
+            "s": "The classroom should be shielded ____ unnecessary distractions.",
             "a": "from"
           }
         ],

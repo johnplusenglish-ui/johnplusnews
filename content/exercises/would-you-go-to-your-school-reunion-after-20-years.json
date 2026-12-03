@@ -13,7 +13,7 @@
             "a": "guilt"
           },
           {
-            "s": "He wore a bright pink hat to the party, which was a little ____.",
+            "s": "He wore a bright pink hat to the party, which was a little ____ when everyone looked at him.",
             "a": "embarrassing"
           },
           {
@@ -112,7 +112,7 @@
         },
         {
           "t": "classmates",
-          "d": "people who are in the same class at school"
+          "d": "people who studied in the same room as you at school"
         },
         {
           "t": "reconnected",

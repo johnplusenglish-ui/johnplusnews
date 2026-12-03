@@ -5,7 +5,7 @@
       "gap": {
         "items": [
           {
-            "s": "The detective looked for a ____ that would help her solve the mystery.",
+            "s": "The detective found a small ____ under the carpet that helped her solve the mystery.",
             "a": "clue"
           },
           {
@@ -31,7 +31,7 @@
         ],
         "extra": [
           "reviews",
-          "rehearsal"
+          "popcorn"
         ]
       },
       "match": [],
@@ -139,7 +139,7 @@
             "a": "in"
           },
           {
-            "s": "The two friends talked ____ their favourite characters.",
+            "s": "The two friends were curious ____ what had happened to their favourite character.",
             "a": "about"
           },
           {
@@ -165,7 +165,7 @@
             "a": "petition"
           },
           {
-            "s": "The documentary includes original ____ recorded during the expedition.",
+            "s": "The documentary uses exciting ____ filmed from a helicopter.",
             "a": "footage"
           },
           {
@@ -325,7 +325,7 @@
             "a": "correction"
           },
           {
-            "s": "The report's misleading ____ made a tentative suggestion sound like an established fact.",
+            "s": "The misleading ____ of the report's headline made a tentative suggestion sound like an established fact.",
             "a": "wording"
           },
           {
@@ -333,11 +333,11 @@
             "a": "petition"
           },
           {
-            "s": "The documentary contains previously unreleased ____ of the original expedition.",
+            "s": "The documentary contains previously unreleased ____ filmed during the original expedition.",
             "a": "footage"
           },
           {
-            "s": "The investigator refused to draw conclusions without sufficient ____.",
+            "s": "The investigator refused to draw conclusions without sufficient ____ to support them.",
             "a": "evidence"
           }
         ],

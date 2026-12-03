@@ -5,11 +5,11 @@
       "gap": {
         "items": [
           {
-            "s": "The school football team's ____ shows a lion above three stars.",
+            "s": "The school football team's ____ is sewn onto the left side of every shirt and shows a lion above three stars.",
             "a": "badge"
           },
           {
-            "s": "This jacket is made from a light, waterproof ____.",
+            "s": "This jacket is made from a light, waterproof ____ that dries quickly.",
             "a": "material"
           },
           {
@@ -21,7 +21,7 @@
             "a": "sponsors"
           },
           {
-            "s": "The new library has become a meeting place for the whole ____.",
+            "s": "The new library has become a meeting place for the whole ____, from children to grandparents.",
             "a": "community"
           }
         ],
@@ -157,11 +157,11 @@
       "gap": {
         "items": [
           {
-            "s": "The museum helps preserve the cultural ____ of the region.",
+            "s": "The old castle is part of a World ____ Site protected by law.",
             "a": "heritage"
           },
           {
-            "s": "Experts examined the signature to check its ____.",
+            "s": "Experts examined the signature to check its ____ and decide whether it was real.",
             "a": "authenticity"
           },
           {
@@ -177,7 +177,7 @@
             "a": "campaign"
           },
           {
-            "s": "The language we speak can form an important part of our ____.",
+            "s": "The language we speak can form an important part of our ____ as individuals and as a group.",
             "a": "identity"
           }
         ],
@@ -295,7 +295,7 @@
             "a": "for"
           },
           {
-            "s": "There is no evidence ____ cheating in the competition.",
+            "s": "No player was found guilty ____ cheating in the competition.",
             "a": "of"
           },
           {
@@ -313,7 +313,7 @@
       "gap": {
         "items": [
           {
-            "s": "The science project relies on ____ evidence gathered by watching animals in their natural environment.",
+            "s": "The study is purely ____, because the researchers only watched the animals and never intervened in their natural environment.",
             "a": "observational"
           },
           {
@@ -334,7 +334,7 @@
           }
         ],
         "extra": [
-          "ceremonial",
+          "spontaneous",
           "synthetic"
         ]
       },

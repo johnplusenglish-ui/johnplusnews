@@ -21,7 +21,7 @@
             "a": "festive"
           },
           {
-            "s": "Soup tastes best when the herbs are ____.",
+            "s": "Soup tastes best when the herbs are ____ rather than dried.",
             "a": "fresh"
           }
         ],
@@ -421,7 +421,7 @@
         },
         {
           "t": "conscious deliberation",
-          "d": "deliberate thought before making a choice or judgement"
+          "d": "careful thought before making a choice or judgement"
         },
         {
           "t": "festive observance",

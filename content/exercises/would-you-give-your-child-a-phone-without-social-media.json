@@ -9,7 +9,7 @@
             "a": "announced"
           },
           {
-            "s": "Children can only message contacts that their parents have ____.",
+            "s": "Children can only message contacts that their parents have ____ before the child can add them.",
             "a": "approved"
           },
           {
@@ -21,7 +21,7 @@
             "a": "recognise"
           },
           {
-            "s": "Some parents like the idea, but others worry about too much ____.",
+            "s": "Some parents like the idea, but others worry about too much ____ and not enough trust.",
             "a": "tracking"
           }
         ],
@@ -190,7 +190,7 @@
             "a": "restrictions"
           },
           {
-            "s": "Under eights are not allowed to swim without adult ____.",
+            "s": "Under eights are not allowed to swim without adult ____ at all times for safety reasons.",
             "a": "supervision"
           },
           {

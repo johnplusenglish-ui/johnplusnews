@@ -13,7 +13,7 @@
             "a": "samples"
           },
           {
-            "s": "Learning a new musical instrument takes time and ____.",
+            "s": "Learning a new musical instrument takes time and ____ before you can play a whole song.",
             "a": "patience"
           },
           {
@@ -21,7 +21,7 @@
             "a": "stopwatch"
           },
           {
-            "s": "The discovery is an interesting idea, but it isn't ____ that the theory is correct.",
+            "s": "The idea is interesting, but it isn't ____ that the theory is correct.",
             "a": "proof"
           },
           {
@@ -143,7 +143,7 @@
             "a": "in"
           },
           {
-            "s": "The owner was surprised ____ how quickly the dog learned.",
+            "s": "The dog was trained ____ a professional.",
             "a": "by"
           },
           {
@@ -161,7 +161,7 @@
       "gap": {
         "items": [
           {
-            "s": "Meeting my friend unexpectedly in another city was a complete ____.",
+            "s": "Meeting my friend unexpectedly in another city was a complete ____, because neither of us had planned to travel.",
             "a": "coincidence"
           },
           {
@@ -267,7 +267,7 @@
         },
         {
           "t": "soundscapes",
-          "d": "combinations of sounds creating a particular atmosphere"
+          "d": "mixtures of noises that create a certain mood"
         },
         {
           "t": "meanwhile",
@@ -309,7 +309,7 @@
         ],
         "extra": [
           "beneath",
-          "among"
+          "above"
         ]
       }
     },
@@ -329,11 +329,11 @@
             "a": "clue"
           },
           {
-            "s": "The two paintings are open to more than one ____.",
+            "s": "The two paintings are open to more than one ____, because the artist never explained them.",
             "a": "interpretation"
           },
           {
-            "s": "Her prediction that every attempt would fail was an example of excessive ____.",
+            "s": "Her prediction that every attempt would fail was an example of excessive ____ and made everyone gloomy.",
             "a": "pessimism"
           },
           {

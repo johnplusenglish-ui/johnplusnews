@@ -13,11 +13,11 @@
             "a": "tightly"
           },
           {
-            "s": "Crossing a busy road without looking is very ____.",
+            "s": "Crossing a busy road without looking is very ____, so always check both ways first.",
             "a": "dangerous"
           },
           {
-            "s": "After a long walk, she sat down and felt calm and ____.",
+            "s": "After a long walk, she sat down and felt calm and ____ for the rest of the evening.",
             "a": "relaxed"
           },
           {
@@ -174,7 +174,7 @@
       "gap": {
         "items": [
           {
-            "s": "Seeing the northern lights for the first time was truly ____.",
+            "s": "Seeing the northern lights for the first time was truly ____ and I still talk about it.",
             "a": "unforgettable"
           },
           {

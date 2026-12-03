@@ -182,7 +182,7 @@
             "a": "misleading"
           },
           {
-            "s": "After a month of daily walks, her energy levels improved ____.",
+            "s": "After a month of daily walks, her energy levels improved ____ and she slept better at night.",
             "a": "considerably"
           },
           {
@@ -297,7 +297,7 @@
         },
         {
           "t": "comparable",
-          "d": "similar enough to be compared fairly"
+          "d": "similar enough for a fair side-by-side look"
         },
         {
           "t": "conventional",

@@ -17,7 +17,7 @@
             "a": "profiles"
           },
           {
-            "s": "Eating late and sleeping badly are unhealthy ____.",
+            "s": "Eating late and sleeping badly are unhealthy ____ that many people find hard to change.",
             "a": "habits"
           },
           {
@@ -309,7 +309,7 @@
         },
         {
           "t": "childcare",
-          "d": "looking after children while their parents work"
+          "d": "looking after young kids while their parents are at work"
         }
       ],
       "focus": {
@@ -355,11 +355,11 @@
             "a": "reluctant"
           },
           {
-            "s": "Faced with forty-seven pages of conflicting advice, the new recruits felt thoroughly ____.",
+            "s": "Faced with forty-seven pages of conflicting advice, the new recruits felt thoroughly ____ and did not know where to start.",
             "a": "overwhelmed"
           },
           {
-            "s": "After weeks of evasive answers, the minister's candid admission was ____.",
+            "s": "After weeks of evasive answers, the minister's candid admission was ____ to many reporters.",
             "a": "refreshing"
           },
           {

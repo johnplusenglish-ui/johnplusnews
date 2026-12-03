@@ -5,11 +5,11 @@
       "gap": {
         "items": [
           {
-            "s": "The rules of the game look simple, but they are really quite ____.",
+            "s": "The rules of the game look simple, but they are really quite ____ when you try to explain them.",
             "a": "complicated"
           },
           {
-            "s": "After the long walk, the skin on her heel was red and ____.",
+            "s": "After the long walk, the skin on her heel was red and ____, so she put a plaster on it.",
             "a": "irritated"
           },
           {
@@ -174,7 +174,7 @@
       "gap": {
         "items": [
           {
-            "s": "Some muscles resist being stretched even when they are fully ____.",
+            "s": "Some muscles resist being stretched even when they are fully ____ and not being used.",
             "a": "relaxed"
           },
           {

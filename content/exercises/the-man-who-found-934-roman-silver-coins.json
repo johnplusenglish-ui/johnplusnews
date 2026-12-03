@@ -9,7 +9,7 @@
             "a": "recovered"
           },
           {
-            "s": "Metal detecting is only allowed in places where it is ____.",
+            "s": "Metal detecting is only allowed in places where it is ____ by law.",
             "a": "permitted"
           },
           {
@@ -132,7 +132,7 @@
         },
         {
           "t": "electronic",
-          "d": "working with electricity, like a phone or a computer"
+          "d": "working with tiny parts that use power, like a phone"
         },
         {
           "t": "record",

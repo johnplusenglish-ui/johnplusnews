@@ -9,7 +9,7 @@
             "a": "workshop"
           },
           {
-            "s": "I covered the hole in my jacket with a colourful ____.",
+            "s": "I covered the hole in my jacket with a colourful ____ that I sewed on by hand.",
             "a": "patch"
           },
           {
@@ -21,7 +21,7 @@
             "a": "thread"
           },
           {
-            "s": "Learning to cook and sew gives you useful everyday ____.",
+            "s": "Learning to cook and sew gives you useful everyday ____ that you will need as an adult.",
             "a": "skills"
           },
           {
@@ -131,7 +131,7 @@
         "note": "Use fixed preposition combinations to describe materials, choices and abilities.",
         "items": [
           {
-            "s": "This bag is made ____ cotton.",
+            "s": "My sister is very proud ____ her new jacket.",
             "a": "of"
           },
           {
@@ -343,7 +343,7 @@
         ],
         "extra": [
           "noticeable",
-          "damaged"
+          "ornate"
         ]
       },
       "match": [],

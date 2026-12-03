@@ -9,7 +9,7 @@
             "a": "title"
           },
           {
-            "s": "The previous winners returned to compete against this year's ____.",
+            "s": "The previous winners returned to compete against this year's ____ in the final round.",
             "a": "champions"
           },
           {
@@ -135,7 +135,7 @@
             "a": "for"
           },
           {
-            "s": "Our coach was pleased ____ our performance.",
+            "s": "Our coach was satisfied ____ our performance.",
             "a": "with"
           },
           {
@@ -178,8 +178,8 @@
           }
         ],
         "extra": [
-          "opportunities",
-          "consequences"
+          "trophies",
+          "rivals"
         ]
       },
       "match": [],
@@ -271,7 +271,7 @@
         },
         {
           "t": "countless",
-          "d": "so numerous that they are difficult to count"
+          "d": "so many that it is hard to give a number"
         }
       ],
       "focus": {
@@ -309,11 +309,11 @@
       "gap": {
         "items": [
           {
-            "s": "Despite the hostile crowd, the goalkeeper maintained her ____ and saved the penalty.",
+            "s": "Despite the hostile crowd, the goalkeeper never lost her ____ and saved the penalty.",
             "a": "composure"
           },
           {
-            "s": "Learning a demanding skill takes considerable ____ when progress is frustratingly slow.",
+            "s": "Learning a demanding skill takes considerable ____, because you must keep trying when progress is frustratingly slow.",
             "a": "perseverance"
           },
           {

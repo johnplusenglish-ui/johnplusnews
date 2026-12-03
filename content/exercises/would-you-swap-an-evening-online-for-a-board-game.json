@@ -26,7 +26,7 @@
           }
         ],
         "extra": [
-          "strangers",
+          "exhibits",
           "experiences"
         ]
       },
@@ -99,7 +99,7 @@
         },
         {
           "t": "trading card games",
-          "d": "games played using special cards that people collect"
+          "d": "hobbies where people collect special cards and swap or play with them"
         },
         {
           "t": "in person",
@@ -178,7 +178,7 @@
           }
         ],
         "extra": [
-          "opinions",
+          "trophy",
           "results"
         ]
       },
@@ -295,7 +295,7 @@
             "a": "in"
           },
           {
-            "s": "The tournament is divided ____ three separate stages.",
+            "s": "The group turned the old classroom ____ a games room.",
             "a": "into"
           }
         ],
@@ -317,7 +317,7 @@
             "a": "anonymity"
           },
           {
-            "s": "Rare first editions are particularly sought after by book ____.",
+            "s": "Rare first editions are particularly sought after by book ____ around the world.",
             "a": "collectors"
           },
           {
@@ -435,7 +435,7 @@
             "a": "of"
           },
           {
-            "s": "The results are susceptible ____ several different interpretations.",
+            "s": "The results are open ____ several different interpretations.",
             "a": "to"
           },
           {

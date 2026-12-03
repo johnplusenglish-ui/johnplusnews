@@ -9,7 +9,7 @@
             "a": "teammate"
           },
           {
-            "s": "The mechanic checked the car's ____ before starting the motor.",
+            "s": "The mechanic found that the car's ____ was overheating.",
             "a": "engine"
           },
           {
@@ -177,7 +177,7 @@
             "a": "odds"
           },
           {
-            "s": "We had to leave the building through the emergency ____.",
+            "s": "We had to leave the building through the emergency ____ because the main door was blocked.",
             "a": "exit"
           },
           {
@@ -325,7 +325,7 @@
             "a": "comeback"
           },
           {
-            "s": "The team revised its ____ when its strongest player became unavailable.",
+            "s": "The team revised its overall ____ for the season when its strongest player became unavailable.",
             "a": "strategy"
           },
           {
@@ -337,7 +337,7 @@
             "a": "penalty"
           },
           {
-            "s": "The success of the coordinated move depended on impeccable ____ rather than individual speed.",
+            "s": "The success of the coordinated move depended on impeccable ____, with every pass arriving at exactly the right moment.",
             "a": "timing"
           }
         ],

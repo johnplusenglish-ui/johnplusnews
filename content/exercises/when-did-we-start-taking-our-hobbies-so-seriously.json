@@ -9,11 +9,11 @@
             "a": "benefits"
           },
           {
-            "s": "She loved painting so much that it later became her full-time ____.",
+            "s": "She loved painting so much that it later became her full-time ____ in a small studio.",
             "a": "career"
           },
           {
-            "s": "After three months of lessons, Tom can play faster, and he is happy with his ____.",
+            "s": "After three months of lessons, Tom can play faster, and he is happy with his ____ so far.",
             "a": "progress"
           },
           {
@@ -297,7 +297,7 @@
         },
         {
           "t": "measurable",
-          "d": "able to be counted or measured"
+          "d": "possible to count or judge with numbers"
         },
         {
           "t": "genuinely",

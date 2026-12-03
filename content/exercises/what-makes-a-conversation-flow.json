@@ -147,7 +147,7 @@
             "a": "of"
           },
           {
-            "s": "I agree ____ your suggestion completely.",
+            "s": "I agree ____ you completely.",
             "a": "with"
           }
         ],
@@ -181,7 +181,7 @@
             "a": "contribute"
           },
           {
-            "s": "The book explains scientific ideas without using complicated specialist ____.",
+            "s": "The book explains scientific ideas without using complicated specialist ____ that would confuse readers.",
             "a": "terminology"
           }
         ],
@@ -309,7 +309,7 @@
         ],
         "extra": [
           "under",
-          "during"
+          "beneath"
         ]
       }
     },
@@ -337,13 +337,13 @@
             "a": "overwhelming"
           },
           {
-            "s": "The project requires advanced ____ methods to process millions of pieces of data.",
+            "s": "The project requires advanced ____ modelling to analyse millions of data points.",
             "a": "computational"
           }
         ],
         "extra": [
-          "ritualistic",
-          "accidental"
+          "nutritional",
+          "nomadic"
         ]
       },
       "match": [],

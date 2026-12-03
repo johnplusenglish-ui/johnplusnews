@@ -5,7 +5,7 @@
       "gap": {
         "items": [
           {
-            "s": "The little picture representing my player in the game is called an ____.",
+            "s": "The little picture representing my player in the game is called an ____ and I can change it.",
             "a": "avatar"
           },
           {
@@ -178,7 +178,7 @@
           }
         ],
         "extra": [
-          "inventory",
+          "audience",
           "face"
         ]
       },
@@ -309,7 +309,7 @@
       "gap": {
         "items": [
           {
-            "s": "Keeping the same central character throughout the series provides a sense of ____.",
+            "s": "Keeping the same central character throughout the series provides a sense of ____ from one episode to the next.",
             "a": "continuity"
           },
           {
@@ -325,7 +325,7 @@
             "a": "cynic"
           },
           {
-            "s": "For many artists, clothing is a powerful medium of ____.",
+            "s": "For many artists, clothing is a powerful medium of ____ in everyday life.",
             "a": "self-expression"
           }
         ],

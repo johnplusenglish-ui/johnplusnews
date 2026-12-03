@@ -707,12 +707,10 @@
   }
   var LV_OLD = { b1: "Core", b2: "Intermediate", "c1-c2": "Advanced" };  // levels saved while the CEFR names were live
   var LV_CEFR = { core: "B1", intermediate: "B2", advanced: "C1/C2" };
-  /* The level chip in My words carries the CEFR level too. Teens stories use the same three names
-     at their own levels, so they keep the plain name. */
+  /* The level chip in My words carries the CEFR level too, for Teens stories as well. */
   function lvChip(r) {
     var name = lvName(r.level), cefr = LV_CEFR[name.toLowerCase()];
-    var teens = titles && titles[r.slug] && titles[r.slug].teens;
-    return name && cefr && !teens ? name + " " + cefr : name;
+    return name && cefr ? name + " " + cefr : name;
   }
   function lvName(v) { if (!v || v === "single") return ""; var k = String(v).toLowerCase(); return LV_OLD[k] || k.charAt(0).toUpperCase() + k.slice(1); }
   function titleOf(slug) {

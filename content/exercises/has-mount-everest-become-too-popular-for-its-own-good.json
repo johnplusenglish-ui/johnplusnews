@@ -5,8 +5,8 @@
       "gap": {
         "items": [
           {
-            "s": "____ are official papers that give you permission to climb.",
-            "a": "Permits"
+            "s": "Climbers must buy ____ before they can start; these official papers give them permission to climb.",
+            "a": "permits"
           },
           {
             "s": "If a climber is hurt, ____ can pay for the cost of a rescue.",
@@ -178,7 +178,7 @@
             "a": "substantial"
           },
           {
-            "s": "Many climbers suffer headaches and dizziness because of the extreme ____.",
+            "s": "Many climbers suffer headaches and dizziness because of the extreme ____ near the summit.",
             "a": "altitude"
           },
           {
@@ -186,7 +186,7 @@
             "a": "applicants"
           },
           {
-            "s": "Closing the route would cost thousands of mountain families their ____.",
+            "s": "Closing the route would cost thousands of mountain families their ____ and their homes.",
             "a": "livelihoods"
           },
           {

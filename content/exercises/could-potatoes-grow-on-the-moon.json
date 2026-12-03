@@ -25,7 +25,7 @@
             "a": "greenhouse"
           },
           {
-            "s": "Special equipment protects space travellers from dangerous levels of ____.",
+            "s": "Special equipment protects space travellers from dangerous levels of ____ while they are outside the ship.",
             "a": "radiation"
           }
         ],
@@ -177,7 +177,7 @@
             "a": "comparable"
           },
           {
-            "s": "Potatoes are examples of underground storage structures called ____.",
+            "s": "Potatoes are examples of underground storage structures called ____, which store food for the plant.",
             "a": "tubers"
           },
           {
@@ -329,7 +329,7 @@
             "a": "stunted"
           },
           {
-            "s": "The introduction of more effective growing methods significantly increased agricultural ____.",
+            "s": "The introduction of more effective growing methods significantly increased agricultural ____ across many regions.",
             "a": "yields"
           },
           {

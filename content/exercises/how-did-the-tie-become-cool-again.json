@@ -5,7 +5,7 @@
       "gap": {
         "items": [
           {
-            "s": "All pupils at our school wear the same blue and grey ____.",
+            "s": "All pupils at our school wear the same blue and grey ____ every day.",
             "a": "uniform"
           },
           {
@@ -13,7 +13,7 @@
             "a": "sales"
           },
           {
-            "s": "People who manage workers and tell them what to do are their ____.",
+            "s": "People who manage workers and tell them what to do are their ____ at work.",
             "a": "bosses"
           },
           {
@@ -161,7 +161,7 @@
             "a": "retailer"
           },
           {
-            "s": "Several rare animal species are in danger of ____.",
+            "s": "Several rare animal species are in danger of ____ unless people protect their homes.",
             "a": "extinction"
           },
           {
@@ -177,7 +177,7 @@
             "a": "column"
           },
           {
-            "s": "The designer experimented with different geometric ____ on the fabric.",
+            "s": "The designer printed several different geometric ____ onto the fabric.",
             "a": "patterns"
           }
         ],

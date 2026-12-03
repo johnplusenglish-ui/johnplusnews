@@ -182,7 +182,7 @@
             "a": "domestic"
           },
           {
-            "s": "The job looked difficult, but the instructions were so clear that it was ____.",
+            "s": "The job looked difficult, but the instructions were so clear that it was ____ in the end.",
             "a": "straightforward"
           },
           {
@@ -363,8 +363,8 @@
             "a": "manufactures"
           },
           {
-            "s": "____ the objections without reading them only angers those who made them.",
-            "a": "Dismissing"
+            "s": "Simply ____ the objections without reading them only angers those who made them.",
+            "a": "dismissing"
           },
           {
             "s": "Decades of erosion have ____ the coastline beyond recognition.",
@@ -466,7 +466,7 @@
         },
         {
           "t": "comprehensively rebuilt",
-          "d": "rebuilt thoroughly and across the whole area"
+          "d": "completely built again, in every part of the area"
         },
         {
           "t": "aberrant",

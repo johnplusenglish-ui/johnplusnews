@@ -5,7 +5,7 @@
       "gap": {
         "items": [
           {
-            "s": "The ____ laughed loudly when the actor told a funny joke.",
+            "s": "Every seat was taken, so the ____ for the opening night was the biggest of the year.",
             "a": "audience"
           },
           {
@@ -13,7 +13,7 @@
             "a": "scene"
           },
           {
-            "s": "The restaurant ____ spoke to the customers about the problem.",
+            "s": "The restaurant ____ is responsible for hiring the waiters and organising their weekly timetable.",
             "a": "manager"
           },
           {
@@ -135,11 +135,11 @@
             "a": "to"
           },
           {
-            "s": "The audience laughed ____ the actor's joke.",
+            "s": "The audience stared ____ the screen in amazement.",
             "a": "at"
           },
           {
-            "s": "Everyone agreed ____ the new cinema rules.",
+            "s": "The cinema's popularity depends ____ good films and low prices.",
             "a": "on"
           },
           {
@@ -147,7 +147,7 @@
             "a": "for"
           },
           {
-            "s": "The students were excited ____ the school film festival.",
+            "s": "The students talked ____ the school film festival all week.",
             "a": "about"
           }
         ],
@@ -161,7 +161,7 @@
       "gap": {
         "items": [
           {
-            "s": "Everyone was running in different directions, and the hall was in complete ____.",
+            "s": "Everyone was running in different directions, and the hall was in complete ____ for several minutes.",
             "a": "chaos"
           },
           {
@@ -181,12 +181,12 @@
             "a": "duty"
           },
           {
-            "s": "The head teacher praised the respectful ____ of the audience throughout the performance.",
+            "s": "The head teacher praised the ____ of the pupils, who stayed polite and calm all day.",
             "a": "behaviour"
           }
         ],
         "extra": [
-          "trailers",
+          "costumes",
           "subtitles"
         ]
       },
@@ -251,7 +251,7 @@
       "pre": [
         {
           "t": "cinema-goer",
-          "d": "a person who visits cinemas to watch films"
+          "d": "a person who often goes to watch films on a big screen"
         },
         {
           "t": "communal",

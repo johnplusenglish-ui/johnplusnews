@@ -31,7 +31,7 @@
         ],
         "extra": [
           "chapters",
-          "illustrations"
+          "librarians"
         ]
       },
       "match": [],
@@ -147,7 +147,7 @@
             "a": "for"
           },
           {
-            "s": "Our teacher is proud ____ our reading club.",
+            "s": "Our teacher is fond ____ our reading club.",
             "a": "of"
           }
         ],
@@ -161,7 +161,7 @@
       "gap": {
         "items": [
           {
-            "s": "The cinema was filled with a sense of ____ before the premiere began.",
+            "s": "The audience waited with growing ____ for the premiere to begin.",
             "a": "anticipation"
           },
           {
@@ -186,7 +186,7 @@
           }
         ],
         "extra": [
-          "publisher",
+          "bestseller",
           "edition"
         ]
       },
@@ -317,7 +317,7 @@
       "gap": {
         "items": [
           {
-            "s": "The weeks leading up to the concert were filled with growing ____.",
+            "s": "The weeks leading up to the concert were filled with growing ____ among the fans.",
             "a": "anticipation"
           },
           {
@@ -337,7 +337,7 @@
             "a": "reference"
           },
           {
-            "s": "The organisers imposed a restriction on sharing plot details to prevent a ____.",
+            "s": "The organisers imposed a restriction on sharing plot details to prevent a ____ from reaching people who had not yet read it.",
             "a": "spoiler"
           }
         ],
@@ -415,7 +415,7 @@
         },
         {
           "t": "publication",
-          "d": "the process of making written work publicly available"
+          "d": "the moment when a book is put on sale to readers"
         },
         {
           "t": "fandom",
@@ -455,7 +455,7 @@
             "a": "to"
           },
           {
-            "s": "The committee remained oblivious ____ the growing frustration among participants.",
+            "s": "The committee was unaware ____ the growing frustration among participants.",
             "a": "of"
           },
           {

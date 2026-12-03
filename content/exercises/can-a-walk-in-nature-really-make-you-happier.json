@@ -21,7 +21,7 @@
             "a": "welcoming"
           },
           {
-            "s": "Swimming is cheap, but some sports need special ____.",
+            "s": "Swimming is cheap, but some sports need special ____ that can cost a lot of money.",
             "a": "equipment"
           }
         ],
@@ -174,7 +174,7 @@
       "gap": {
         "items": [
           {
-            "s": "A good experiment must give similar results each time it is repeated, so scientists always test its ____.",
+            "s": "A good experiment must give similar results each time it is repeated, so scientists always test its ____ before they trust the findings.",
             "a": "reliability"
           },
           {

@@ -5,7 +5,7 @@
       "gap": {
         "items": [
           {
-            "s": "Eating a special meal together every December is a family ____.",
+            "s": "Eating a special meal together every December is a family ____ that we all enjoy.",
             "a": "tradition"
           },
           {
@@ -169,7 +169,7 @@
             "a": "decline"
           },
           {
-            "s": "The school has a clear evacuation procedure in case of an ____.",
+            "s": "The school has a clear evacuation procedure in case of an ____ such as a fire.",
             "a": "emergency"
           },
           {
@@ -177,7 +177,7 @@
             "a": "elements"
           },
           {
-            "s": "Hotels, tour operators and holiday resorts all belong to the tourism ____.",
+            "s": "Hotels, tour operators and holiday resorts all belong to the tourism ____, which employs many people.",
             "a": "industry"
           },
           {
@@ -411,7 +411,7 @@
         },
         {
           "t": "ticketed",
-          "d": "requiring a valid ticket in order to enter"
+          "d": "needing a pass or entry card to get in"
         },
         {
           "t": "year on year",

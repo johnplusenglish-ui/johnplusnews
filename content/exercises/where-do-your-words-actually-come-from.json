@@ -136,7 +136,7 @@
         },
         {
           "t": "underneath",
-          "d": "under the top part, not easy to see"
+          "d": "below the surface, so you cannot easily see it"
         }
       ],
       "focus": {
@@ -186,7 +186,7 @@
             "a": "awkward"
           },
           {
-            "s": "He meant it as a joke, but she took the remark as an ____.",
+            "s": "He meant it as a joke, but she took the remark as an ____ and left the room.",
             "a": "insult"
           },
           {

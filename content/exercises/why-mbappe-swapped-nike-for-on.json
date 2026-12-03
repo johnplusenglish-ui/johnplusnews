@@ -135,7 +135,7 @@
             "a": "in"
           },
           {
-            "s": "Everyone laughed ____ the mascot's funny dance.",
+            "s": "Everyone stared ____ the mascot as it started its funny dance.",
             "a": "at"
           },
           {
@@ -165,7 +165,7 @@
             "a": "partnership"
           },
           {
-            "s": "Having a regular training schedule gives young athletes a sense of ____.",
+            "s": "Having a regular training schedule gives young athletes a sense of ____ in their daily lives.",
             "a": "stability"
           },
           {
@@ -187,7 +187,7 @@
         ],
         "extra": [
           "permission",
-          "promotion"
+          "campaign"
         ]
       },
       "match": [],
@@ -325,7 +325,7 @@
             "a": "disclosed"
           },
           {
-            "s": "The design incorporates a ____ method of reducing unnecessary waste.",
+            "s": "The design incorporates a ____ method of reducing waste, tested successfully for over thirty years.",
             "a": "proven"
           },
           {

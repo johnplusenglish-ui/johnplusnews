@@ -135,7 +135,7 @@
             "a": "for"
           },
           {
-            "s": "The necklace belongs ____ the museum's collection.",
+            "s": "The necklace belongs ____ a woman who lived in Pompeii.",
             "a": "to"
           },
           {
@@ -169,7 +169,7 @@
             "a": "inscriptions"
           },
           {
-            "s": "The museum keeps its oldest letters in a locked ____.",
+            "s": "The museum keeps its oldest letters in a locked ____ in the basement.",
             "a": "cupboard"
           },
           {
@@ -181,7 +181,7 @@
             "a": "routines"
           },
           {
-            "s": "The documentary describes the singer's life without revealing details about her personal ____.",
+            "s": "The documentary describes the singer's life without revealing details about her personal ____ and where she keeps them.",
             "a": "possessions"
           }
         ],
@@ -291,7 +291,7 @@
             "a": "to"
           },
           {
-            "s": "The researchers are sceptical ____ the claim that it belonged to a ruler.",
+            "s": "The researchers are curious ____ how it was used.",
             "a": "about"
           },
           {
@@ -342,8 +342,8 @@
           }
         ],
         "extra": [
-          "undermine",
-          "ornamental"
+          "tolerate",
+          "reluctant"
         ]
       },
       "match": [],

@@ -182,7 +182,7 @@
             "a": "expectations"
           },
           {
-            "s": "The concert had looked amazing in the advert, but the real thing was rather ____.",
+            "s": "The concert had looked amazing in the advert, but the real thing was rather ____ and we went home early.",
             "a": "underwhelming"
           },
           {
@@ -194,8 +194,8 @@
             "a": "overseas"
           },
           {
-            "s": "____ for the new phone was so high that shops sold out in an hour.",
-            "a": "Demand"
+            "s": "The ____ for the new phone was so high that shops sold out in an hour.",
+            "a": "demand"
           }
         ],
         "extra": [

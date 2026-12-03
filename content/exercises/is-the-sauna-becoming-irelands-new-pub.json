@@ -5,7 +5,7 @@
       "gap": {
         "items": [
           {
-            "s": "In January the water is so cold that it is almost ____.",
+            "s": "In January the water is so cold that it is almost ____, so only brave people go in.",
             "a": "freezing"
           },
           {
@@ -132,7 +132,7 @@
         },
         {
           "t": "friendship",
-          "d": "a close, friendly link between two people"
+          "d": "a close, warm bond between two people"
         },
         {
           "t": "noise",
@@ -359,7 +359,7 @@
             "a": "replicate"
           },
           {
-            "s": "A guest who keeps probing into someone's private life can seem ____.",
+            "s": "A guest who keeps probing into someone's private life can seem ____ to the other people at the table.",
             "a": "intrusive"
           },
           {

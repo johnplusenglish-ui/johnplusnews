@@ -13,19 +13,19 @@
             "a": "toppings"
           },
           {
-            "s": "Beans and wholemeal bread contain plenty of dietary ____.",
+            "s": "Beans and wholemeal bread contain plenty of dietary ____ that is good for you.",
             "a": "fibre"
           },
           {
-            "s": "The process of breaking down food inside the body is called ____.",
+            "s": "The process of breaking down food inside the body is called ____ and it starts in the mouth.",
             "a": "digestion"
           },
           {
-            "s": "The family recipe has been passed down through four ____.",
+            "s": "The family recipe has been passed down through four ____ and is still made today.",
             "a": "generations"
           },
           {
-            "s": "Eating a variety of healthy foods is part of a balanced ____.",
+            "s": "Eating a variety of healthy foods is part of a balanced ____ for adults and children.",
             "a": "diet"
           }
         ],
@@ -143,7 +143,7 @@
             "a": "in"
           },
           {
-            "s": "Remember to cut the banana ____ small pieces.",
+            "s": "The cook turned the leftover banana ____ a sweet topping for the porridge.",
             "a": "into"
           },
           {
@@ -161,7 +161,7 @@
       "gap": {
         "items": [
           {
-            "s": "The recipe lists flour, butter and sugar as its three main ____.",
+            "s": "The recipe lists flour, butter and sugar as its three main ____ and nothing else.",
             "a": "ingredients"
           },
           {
@@ -173,7 +173,7 @@
             "a": "reputation"
           },
           {
-            "s": "Drinking water regularly helps you maintain an adequate daily fluid ____.",
+            "s": "Drinking water regularly helps you maintain an adequate daily fluid ____ even in hot weather.",
             "a": "intake"
           },
           {
@@ -329,7 +329,7 @@
             "a": "comprehensive"
           },
           {
-            "s": "The café charges extra for its ____ range of luxury handmade desserts.",
+            "s": "The café charges extra for its ____ ingredients, which come from small specialist farms.",
             "a": "premium"
           },
           {
@@ -342,7 +342,7 @@
           }
         ],
         "extra": [
-          "frozen",
+          "scalding",
           "crunchy"
         ]
       },

@@ -13,7 +13,7 @@
             "a": "allergies"
           },
           {
-            "s": "A phone call is quick, but a visit gives you time for a proper ____.",
+            "s": "A phone call is quick, but a visit gives you time for a proper ____ over a cup of tea.",
             "a": "conversation"
           },
           {
@@ -194,7 +194,7 @@
             "a": "particularly"
           },
           {
-            "s": "People often choose the sofa over the pub for the sake of ____.",
+            "s": "People often choose the sofa over the pub for the sake of ____ and a quiet evening.",
             "a": "convenience"
           }
         ],
@@ -347,7 +347,7 @@
       "gap": {
         "items": [
           {
-            "s": "Hosting is easiest on the rare weekend when everyone's availability ____.",
+            "s": "Hosting is easiest on the rare weekend when everyone's availability ____, so a date is easy to find.",
             "a": "aligns"
           },
           {

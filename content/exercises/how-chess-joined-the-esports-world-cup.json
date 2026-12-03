@@ -21,7 +21,7 @@
             "a": "atmosphere"
           },
           {
-            "s": "With only ten seconds left to score, the players were under enormous ____.",
+            "s": "With only ten seconds left to score, the players were under enormous ____ from the crowd.",
             "a": "pressure"
           }
         ],
@@ -139,7 +139,7 @@
             "a": "by"
           },
           {
-            "s": "The winner was pleased ____ her performance.",
+            "s": "The winner was happy ____ her performance.",
             "a": "with"
           },
           {
@@ -313,7 +313,7 @@
             "a": "reputation"
           },
           {
-            "s": "The runner secured a place in the championship by winning the regional ____.",
+            "s": "The runner secured a place in the championship by winning the regional ____ last spring.",
             "a": "qualifier"
           },
           {
@@ -325,13 +325,13 @@
             "a": "spectator"
           },
           {
-            "s": "Before committing to a move, an experienced chess player evaluates several different ____.",
+            "s": "Before committing to a move, an experienced chess player evaluates several different ____ on the board.",
             "a": "possibilities"
           }
         ],
         "extra": [
-          "bracket",
-          "display"
+          "stalemate",
+          "referee"
         ]
       },
       "match": [],

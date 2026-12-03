@@ -25,12 +25,12 @@
             "a": "neutral"
           },
           {
-            "s": "Reading for twenty minutes before bed is a relaxing daily ____.",
+            "s": "Reading for twenty minutes before bed is a relaxing daily ____ that is easy to keep up.",
             "a": "habit"
           }
         ],
         "extra": [
-          "account",
+          "ticket",
           "popular"
         ]
       },
@@ -181,13 +181,13 @@
             "a": "uplifting"
           },
           {
-            "s": "The school's computer system allows teachers to block particular search ____.",
+            "s": "The school's computer system allows teachers to block particular search ____ on student laptops.",
             "a": "keywords"
           }
         ],
         "extra": [
           "residencies",
-          "popularised"
+          "speculated"
         ]
       },
       "match": [],

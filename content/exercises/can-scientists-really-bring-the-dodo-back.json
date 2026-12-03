@@ -355,11 +355,11 @@
             "a": "approximation"
           },
           {
-            "s": "I disagree with the conclusion, but I admit the argument has some ____.",
+            "s": "I disagree with the conclusion, but I admit the argument has some ____ and deserves a fair hearing.",
             "a": "merit"
           },
           {
-            "s": "Once the cost was explained, the initial enthusiasm began to ____.",
+            "s": "Once the cost was explained, the initial enthusiasm began to ____ and nobody mentioned the plan again.",
             "a": "dissolve"
           },
           {
@@ -482,7 +482,7 @@
         },
         {
           "t": "more exacting question",
-          "d": "a question that requires considerably more to answer"
+          "d": "a problem that demands a much higher standard of answer"
         }
       ],
       "focus": {

@@ -21,7 +21,7 @@
             "a": "personal"
           },
           {
-            "s": "The first medicine did not help, so the doctor tried a different ____.",
+            "s": "The first medicine did not help, so the doctor tried a different ____ the next week.",
             "a": "treatment"
           }
         ],
@@ -194,7 +194,7 @@
             "a": "disruption"
           },
           {
-            "s": "After three night shifts in a row, he felt completely ____.",
+            "s": "After three night shifts in a row, he felt completely ____ and went straight to bed.",
             "a": "exhausted"
           }
         ],
@@ -297,7 +297,7 @@
         },
         {
           "t": "medication",
-          "d": "medicine that a doctor gives you"
+          "d": "drugs that a doctor tells you to take"
         },
         {
           "t": "diagnosis",
@@ -466,7 +466,7 @@
         },
         {
           "t": "prolonged sleep",
-          "d": "sleeping for a longer period than is usual"
+          "d": "resting for longer than is usual"
         },
         {
           "t": "their own account",

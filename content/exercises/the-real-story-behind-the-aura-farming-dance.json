@@ -9,7 +9,7 @@
             "a": "crew"
           },
           {
-            "s": "Making special cakes every spring is an old family ____.",
+            "s": "Making special cakes every spring is an old family ____ that my grandmother started.",
             "a": "tradition"
           },
           {
@@ -127,7 +127,7 @@
         "note": "Learn adjectives together with the prepositions that normally follow them.",
         "items": [
           {
-            "s": "His family is proud ____ his achievement.",
+            "s": "His family is proud ____ him.",
             "a": "of"
           },
           {
@@ -177,12 +177,12 @@
             "a": "symbol"
           },
           {
-            "s": "There was no smile or frown, just a completely blank facial ____.",
+            "s": "There was no smile or frown, just a completely blank facial ____ that gave nothing away.",
             "a": "expression"
           }
         ],
         "extra": [
-          "rhythm",
+          "ceremony",
           "permission"
         ]
       },
@@ -313,7 +313,7 @@
       "gap": {
         "items": [
           {
-            "s": "The jazz musician's unexpected change of melody was a brilliant piece of ____.",
+            "s": "The jazz musician's unexpected change of melody was a brilliant piece of ____ that delighted the audience.",
             "a": "improvisation"
           },
           {
@@ -329,7 +329,7 @@
             "a": "debut"
           },
           {
-            "s": "His expression remained completely blank, giving nothing away beneath the ____.",
+            "s": "His expression remained completely blank, so nobody could see what was happening beneath the ____ of his face.",
             "a": "surface"
           }
         ],

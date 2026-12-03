@@ -13,7 +13,7 @@
             "a": "costume"
           },
           {
-            "s": "The magician pulled a strange ____ out of a box.",
+            "s": "A strange little ____ with six legs and big eyes crawled across the floor.",
             "a": "creature"
           },
           {
@@ -177,7 +177,7 @@
             "a": "conflict"
           },
           {
-            "s": "The director praised the young actor's convincing ____ on stage.",
+            "s": "The director praised the young actor's convincing ____ as the villain, especially his timing and voice.",
             "a": "performance"
           },
           {
@@ -291,8 +291,8 @@
             "a": "on"
           },
           {
-            "s": "The designer insisted ____ a larger hat for the character.",
-            "a": "upon"
+            "s": "The designer was inspired ____ real animals when drawing the creature.",
+            "a": "by"
           },
           {
             "s": "The team succeeded ____ creating a believable fantasy creature.",
@@ -342,8 +342,8 @@
           }
         ],
         "extra": [
-          "technical",
-          "loyal"
+          "ambitious",
+          "tedious"
         ]
       },
       "match": [],

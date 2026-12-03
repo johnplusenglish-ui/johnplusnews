@@ -9,7 +9,7 @@
             "a": "beat"
           },
           {
-            "s": "I recognised the ____ immediately, even though nobody was singing.",
+            "s": "The song has a simple ____ that is easy to hum.",
             "a": "melody"
           },
           {
@@ -17,7 +17,7 @@
             "a": "versions"
           },
           {
-            "s": "The band's new song reached number one on the music ____.",
+            "s": "The band's new song reached number one on the music ____ last week.",
             "a": "chart"
           },
           {
@@ -177,7 +177,7 @@
             "a": "vocals"
           },
           {
-            "s": "The company wanted to attract more listeners and increase its online ____.",
+            "s": "The company wanted to attract more listeners and increase its online ____ over the next year.",
             "a": "streams"
           },
           {
@@ -259,7 +259,7 @@
         },
         {
           "t": "producer",
-          "d": "someone who manages the creation of a production"
+          "d": "someone who guides how a record or show is made"
         },
         {
           "t": "superhuman",
@@ -287,7 +287,7 @@
         "note": "Learn the complete expressions used to describe artistic inspiration and musical contributions.",
         "items": [
           {
-            "s": "The musician drew ____ her childhood memories when composing the piece.",
+            "s": "The musician relied ____ her childhood memories when composing the piece.",
             "a": "on"
           },
           {
@@ -342,7 +342,7 @@
           }
         ],
         "extra": [
-          "artificial",
+          "monotonous",
           "totals"
         ]
       },

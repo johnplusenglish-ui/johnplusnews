@@ -17,7 +17,7 @@
             "a": "pressure"
           },
           {
-            "s": "We cannot spend much, so we must stay within our ____.",
+            "s": "We cannot spend much, so we must stay within our ____ for the whole holiday.",
             "a": "budget"
           },
           {
@@ -466,7 +466,7 @@
         },
         {
           "t": "methodology",
-          "d": "the set of methods used to conduct research"
+          "d": "the system of steps a study follows to get its results"
         },
         {
           "t": "register",

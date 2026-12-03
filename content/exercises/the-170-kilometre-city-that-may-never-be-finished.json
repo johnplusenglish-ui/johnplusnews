@@ -9,7 +9,7 @@
             "a": "attract"
           },
           {
-            "s": "Most families can buy these homes because the prices are ____.",
+            "s": "Most families can buy these homes because the prices are ____ for people on normal salaries.",
             "a": "affordable"
           },
           {
@@ -178,7 +178,7 @@
             "a": "obstacles"
           },
           {
-            "s": "After the flood, the charity gave families food, water and other basic ____.",
+            "s": "After the flood, the charity gave families food, water and other basic ____ of daily life.",
             "a": "necessities"
           },
           {
@@ -347,7 +347,7 @@
       "gap": {
         "items": [
           {
-            "s": "The minister's explanation was so full of gaps that few economists found it ____.",
+            "s": "The minister's explanation was so full of gaps that few economists found it ____ at all.",
             "a": "credible"
           },
           {
@@ -367,8 +367,8 @@
             "a": "conventional"
           },
           {
-            "s": "____ of the plan argue that its benefits will outweigh the cost, while their opponents disagree.",
-            "a": "Advocates"
+            "s": "Many ____ of the plan argue that its benefits will outweigh the cost, while their opponents disagree.",
+            "a": "advocates"
           }
         ],
         "extra": [

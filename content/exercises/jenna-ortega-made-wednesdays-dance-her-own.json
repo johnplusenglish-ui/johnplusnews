@@ -5,7 +5,7 @@
       "gap": {
         "items": [
           {
-            "s": "The actors learnt their lines from the ____.",
+            "s": "The actors learnt their lines from the ____ before the first rehearsal.",
             "a": "script"
           },
           {
@@ -31,7 +31,7 @@
         ],
         "extra": [
           "scene",
-          "movement"
+          "costume"
         ]
       },
       "match": [],
@@ -135,11 +135,11 @@
             "a": "in"
           },
           {
-            "s": "The students are proud ____ their performance.",
+            "s": "The students are fond ____ their drama teacher.",
             "a": "of"
           },
           {
-            "s": "She's nervous ____ performing on stage.",
+            "s": "She often worries ____ forgetting her steps on stage.",
             "a": "about"
           },
           {
@@ -161,7 +161,7 @@
       "gap": {
         "items": [
           {
-            "s": "The painting was a ____ to the artist's former teacher.",
+            "s": "The performance was a moving ____ to the teacher who had trained the dancers.",
             "a": "tribute"
           },
           {
@@ -186,7 +186,7 @@
           }
         ],
         "extra": [
-          "production",
+          "venue",
           "opinion"
         ]
       },
@@ -329,7 +329,7 @@
             "a": "unpredictability"
           },
           {
-            "s": "The actor delivered an entirely ____ response when his colleague forgot her lines.",
+            "s": "When his colleague forgot her lines, the actor delivered an entirely ____ response, making up words on the spot.",
             "a": "improvised"
           },
           {
@@ -337,13 +337,13 @@
             "a": "polished"
           },
           {
-            "s": "The closing scene offers an affectionate ____ of a misunderstood teenager.",
+            "s": "The painter's final canvas is an affectionate ____ of a misunderstood teenager.",
             "a": "portrait"
           }
         ],
         "extra": [
-          "stiff",
-          "tribute"
+          "fragile",
+          "monument"
         ]
       },
       "match": [],
@@ -407,7 +407,7 @@
       "pre": [
         {
           "t": "memorable",
-          "d": "particularly likely to remain in someone's memory"
+          "d": "special enough to stay in people's minds for a long time"
         },
         {
           "t": "choreographed",

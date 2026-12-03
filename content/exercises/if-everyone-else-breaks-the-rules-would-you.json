@@ -17,7 +17,7 @@
             "a": "reward"
           },
           {
-            "s": "When one domino falls and knocks over the next, it starts a chain ____.",
+            "s": "When one domino falls and knocks over the next, it starts a chain ____ across the whole table.",
             "a": "reaction"
           },
           {
@@ -135,7 +135,7 @@
             "a": "of"
           },
           {
-            "s": "The teacher asked everyone to agree ____ a set of classroom rules.",
+            "s": "We could not agree ____ which game to play.",
             "a": "on"
           },
           {
@@ -169,11 +169,11 @@
             "a": "simulations"
           },
           {
-            "s": "The refusal to obey instructions is a form of ____.",
+            "s": "Children who show persistent ____ at home often refuse every request their parents make.",
             "a": "disobedience"
           },
           {
-            "s": "Having less time to prepare put our team at a considerable ____.",
+            "s": "Having less time to prepare put our team at a considerable ____ during the competition.",
             "a": "disadvantage"
           },
           {
@@ -186,7 +186,7 @@
           }
         ],
         "extra": [
-          "equipment",
+          "curriculum",
           "permission"
         ]
       },
@@ -447,7 +447,7 @@
             "a": "of"
           },
           {
-            "s": "The organisers took steps to safeguard the competition ____ deliberate manipulation.",
+            "s": "The new regulations militate ____ any attempt at deliberate manipulation.",
             "a": "against"
           },
           {
@@ -459,7 +459,7 @@
             "a": "to"
           },
           {
-            "s": "The players were absolved ____ responsibility for the technical error.",
+            "s": "The injured players were exempt ____ the final training session.",
             "a": "from"
           }
         ],

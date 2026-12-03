@@ -5,7 +5,7 @@
       "gap": {
         "items": [
           {
-            "s": "Our teacher gave us a small ____ without telling us the answer.",
+            "s": "Could you give me a ____? I'm stuck, but I don't want the full answer yet.",
             "a": "hint"
           },
           {
@@ -21,7 +21,7 @@
             "a": "paragraph"
           },
           {
-            "s": "The teacher gave each group a different ____ to complete before lunch.",
+            "s": "Each group had a different ____ to complete: a poster, a short talk or a quiz.",
             "a": "task"
           },
           {
@@ -143,7 +143,7 @@
             "a": "of"
           },
           {
-            "s": "This website is useful ____ practising English.",
+            "s": "This website is really useful ____ students who want to practise English.",
             "a": "for"
           },
           {
@@ -165,7 +165,7 @@
             "a": "attempt"
           },
           {
-            "s": "Reading for twenty minutes before bed is part of my daily ____.",
+            "s": "Reading for twenty minutes before bed is part of my daily ____ and I never skip it.",
             "a": "routine"
           },
           {
@@ -181,7 +181,7 @@
             "a": "ownership"
           },
           {
-            "s": "The volunteers developed a better ____ of how the equipment worked.",
+            "s": "The volunteers gained a much better ____ of how the equipment worked.",
             "a": "understanding"
           }
         ],
@@ -309,7 +309,7 @@
         ],
         "extra": [
           "beneath",
-          "among"
+          "across"
         ]
       }
     },
@@ -459,7 +459,7 @@
             "a": "by"
           },
           {
-            "s": "A convincing argument should be grounded ____ reliable evidence.",
+            "s": "A convincing argument should be firmly rooted ____ reliable evidence.",
             "a": "in"
           }
         ],

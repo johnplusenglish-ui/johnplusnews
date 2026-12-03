@@ -13,7 +13,7 @@
             "a": "exhibition"
           },
           {
-            "s": "Most students in my class are the same age, so we belong to the same ____.",
+            "s": "Most students in my class are the same age, so we belong to the same ____ and grew up with similar music.",
             "a": "generation"
           },
           {
@@ -21,7 +21,7 @@
             "a": "pressure"
           },
           {
-            "s": "It is rude to look at your phone when a friend needs your full ____.",
+            "s": "It is rude to look at your phone when a friend needs your full ____, so put it away.",
             "a": "attention"
           }
         ],
@@ -174,15 +174,15 @@
       "gap": {
         "items": [
           {
-            "s": "Free delivery makes the offer very ____.",
+            "s": "Free delivery makes the offer very ____, so many people decide to buy it.",
             "a": "tempting"
           },
           {
-            "s": "After a twelve-hour shift, the long journey home was ____.",
+            "s": "After a twelve-hour shift, the long journey home was ____ and I fell asleep at once.",
             "a": "exhausting"
           },
           {
-            "s": "Learning to play an instrument takes a great deal of ____.",
+            "s": "Learning to play an instrument takes a great deal of ____ and regular practice.",
             "a": "patience"
           },
           {

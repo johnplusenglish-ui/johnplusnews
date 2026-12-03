@@ -5,7 +5,7 @@
       "gap": {
         "items": [
           {
-            "s": "Checking messages during a quiet moment can make relaxing more ____.",
+            "s": "Checking messages during a quiet moment can make relaxing more ____ for people who already feel busy.",
             "a": "complicated"
           },
           {
@@ -178,7 +178,7 @@
             "a": "praise"
           },
           {
-            "s": "How much rest a person needs depends on their personal ____.",
+            "s": "How much rest a person needs depends on their personal ____, such as their job, health and family.",
             "a": "circumstances"
           },
           {

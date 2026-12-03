@@ -5,7 +5,7 @@
       "gap": {
         "items": [
           {
-            "s": "Words like 'mate' and 'cool' are examples of informal ____.",
+            "s": "Words like 'mate' and 'cool' are examples of informal ____ in everyday speech.",
             "a": "slang"
           },
           {
@@ -13,7 +13,7 @@
             "a": "creativity"
           },
           {
-            "s": "Happiness, sadness and anger are all human ____.",
+            "s": "Happiness, sadness and anger are all human ____ that everyone feels.",
             "a": "emotions"
           },
           {
@@ -21,11 +21,11 @@
             "a": "essay"
           },
           {
-            "s": "Learning to play an instrument requires time, patience and ____.",
+            "s": "Learning an instrument takes patience and a great deal of ____, because you have to try hard every single day.",
             "a": "effort"
           },
           {
-            "s": "Good comedians often use ____ to make difficult subjects easier to discuss.",
+            "s": "Good comedians often use ____ to make their audience laugh about difficult subjects.",
             "a": "humour"
           }
         ],
@@ -329,15 +329,15 @@
             "a": "outweigh"
           },
           {
-            "s": "Presenting every technological development as either good or bad is a ____ approach.",
+            "s": "Presenting every technological development as either good or bad is a ____ approach that ignores all nuance.",
             "a": "simplistic"
           },
           {
-            "s": "Giving students control over their own learning can strengthen their sense of ____.",
+            "s": "Giving students control over their own learning can strengthen their sense of ____ and their confidence.",
             "a": "agency"
           },
           {
-            "s": "The exhibition raises deliberately ____ questions that challenge conventional ideas about art.",
+            "s": "The exhibition raises deliberately ____ questions that are designed to shock and anger visitors.",
             "a": "provocative"
           }
         ],

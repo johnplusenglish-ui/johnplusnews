@@ -21,12 +21,12 @@
             "a": "attention"
           },
           {
-            "s": "Learning a new musical instrument takes time and ____.",
+            "s": "Learning a new musical instrument takes time and ____, so do not give up.",
             "a": "patience"
           }
         ],
         "extra": [
-          "goalkeeper",
+          "referee",
           "coach"
         ]
       },
@@ -331,7 +331,7 @@
         ],
         "extra": [
           "glamorous",
-          "physical"
+          "chronic"
         ]
       },
       "match": [],

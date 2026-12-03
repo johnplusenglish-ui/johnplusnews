@@ -128,7 +128,7 @@
         },
         {
           "t": "standing water",
-          "d": "water that stays in one place and does not move"
+          "d": "a pool that stays still and does not flow away"
         },
         {
           "t": "scale",
@@ -174,33 +174,33 @@
       "gap": {
         "items": [
           {
-            "s": "Releasing mosquitoes sounds like ____ a health department should do.",
-            "a": "the last thing"
-          },
-          {
-            "s": "The aim is to ____ a population in which Wolbachia is common.",
-            "a": "build up"
-          },
-          {
-            "s": "Hand washing can ____ the spread of some infections.",
+            "s": "Washing your hands regularly can ____ the spread of some infections.",
             "a": "interrupt"
           },
           {
-            "s": "Insecticide campaigns can be ____ quickly.",
-            "a": "rolled out"
+            "s": "The first test results were ____, so the team decided to carry on.",
+            "a": "encouraging"
           },
           {
-            "s": "A population in which Wolbachia has ____ needs less re-treatment.",
-            "a": "taken hold"
+            "s": "Exercise ____ a healthy diet; it does not replace it.",
+            "a": "complements"
           },
           {
-            "s": "The method is slow, so nobody is presenting it as ____.",
-            "a": "a quick fix"
+            "s": "Many people share the ____ that a bigger team always works faster.",
+            "a": "assumption"
+          },
+          {
+            "s": "Volunteers ____ the leaflets to every house on the street.",
+            "a": "distributed"
+          },
+          {
+            "s": "The school has ____ a strong reputation for science over many years.",
+            "a": "established"
           }
         ],
         "extra": [
-          "wear off",
-          "come up with"
+          "reduces",
+          "expands"
         ]
       },
       "match": [
@@ -289,7 +289,7 @@
         },
         {
           "t": "insecticide",
-          "d": "a chemical that kills insects"
+          "d": "a poison sprayed to kill bugs"
         },
         {
           "t": "generations",

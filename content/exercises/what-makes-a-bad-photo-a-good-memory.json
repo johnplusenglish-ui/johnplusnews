@@ -9,7 +9,7 @@
             "a": "battery"
           },
           {
-            "s": "Be careful not to touch the camera's ____ with your fingers.",
+            "s": "Be careful not to leave fingerprints on the camera's ____, because they make the pictures blurry.",
             "a": "lens"
           },
           {
@@ -25,13 +25,13 @@
             "a": "habit"
           },
           {
-            "s": "The unexpected visit from our former teacher was a lovely ____.",
+            "s": "The unexpected visit from our former teacher was a lovely ____ for all of us.",
             "a": "surprise"
           }
         ],
         "extra": [
           "tripod",
-          "speakers"
+          "microphone"
         ]
       },
       "match": [],
@@ -103,7 +103,7 @@
         },
         {
           "t": "reporter",
-          "d": "someone whose job is to report news"
+          "d": "a person who finds out news and tells the public"
         },
         {
           "t": "wired",
@@ -131,7 +131,7 @@
         "note": "Learn the prepositions that commonly follow words about pictures, feelings and preferences.",
         "items": [
           {
-            "s": "Everyone smiled ____ the camera.",
+            "s": "He laughed ____ my photo and I felt embarrassed.",
             "a": "at"
           },
           {
@@ -165,11 +165,11 @@
             "a": "perception"
           },
           {
-            "s": "The number of choices left the group suffering from decision ____.",
+            "s": "The number of choices left the group suffering from decision ____ and nobody could choose.",
             "a": "paralysis"
           },
           {
-            "s": "Adjust the camera's ____ before taking photographs in the dark.",
+            "s": "Before taking photographs in the dark, choose the right ____ on your camera, such as the flash and the exposure time.",
             "a": "settings"
           },
           {
@@ -329,7 +329,7 @@
             "a": "perception"
           },
           {
-            "s": "The conclusion was based on a single personal ____ rather than extensive research.",
+            "s": "The conclusion was based on a single ____ made during one afternoon in the field, rather than extensive research.",
             "a": "observation"
           },
           {

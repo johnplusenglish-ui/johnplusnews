@@ -136,7 +136,7 @@
         },
         {
           "t": "childhood",
-          "d": "the time when you are a child"
+          "d": "the early years of your life, before you grow up"
         }
       ],
       "focus": {
@@ -367,7 +367,7 @@
             "a": "formidable"
           },
           {
-            "s": "Running a marathon in desert heat demands extraordinary ____.",
+            "s": "Running a marathon in desert heat demands extraordinary ____ from every runner.",
             "a": "stamina"
           }
         ],

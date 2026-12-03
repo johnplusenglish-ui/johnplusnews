@@ -13,7 +13,7 @@
             "a": "depression"
           },
           {
-            "s": "A survey can show links between things, but it cannot show ____.",
+            "s": "A survey can show links between things, but it cannot show ____ with any certainty.",
             "a": "causes"
           },
           {
@@ -21,7 +21,7 @@
             "a": "surprise"
           },
           {
-            "s": "To many people, a relationship with a chatbot sounds ____.",
+            "s": "To many people, a relationship with a chatbot sounds ____, but it can feel natural once you try it.",
             "a": "strange"
           }
         ],
@@ -363,7 +363,7 @@
             "a": "self-reports"
           },
           {
-            "s": "Whether the findings hold in other societies is still ____.",
+            "s": "Whether the findings hold in other societies is still ____, so more research is needed.",
             "a": "untested"
           },
           {

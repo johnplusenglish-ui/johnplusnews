@@ -13,7 +13,7 @@
             "a": "championship"
           },
           {
-            "s": "You need ____ before you can be sure that something is true.",
+            "s": "There is not enough ____ that the story is true, so we cannot trust it.",
             "a": "proof"
           },
           {
@@ -153,7 +153,7 @@
         ],
         "extra": [
           "beneath",
-          "during"
+          "across"
         ]
       }
     },
@@ -161,7 +161,7 @@
       "gap": {
         "items": [
           {
-            "s": "Without enough information, the team had to accept a degree of ____.",
+            "s": "Without enough information, the team had to accept a degree of ____ about the result.",
             "a": "uncertainty"
           },
           {
@@ -173,7 +173,7 @@
             "a": "regions"
           },
           {
-            "s": "The exhibition includes examples of ancient writing in different ____.",
+            "s": "The exhibition includes examples of ancient writing in three different ____, including Greek letters and Chinese characters.",
             "a": "scripts"
           },
           {
@@ -337,7 +337,7 @@
             "a": "pressure"
           },
           {
-            "s": "The form asks applicants to provide their date of birth and ____.",
+            "s": "The form asks applicants to provide their date of birth and ____, so the office knows which country they are from.",
             "a": "nationality"
           }
         ],

@@ -5,7 +5,7 @@
       "gap": {
         "items": [
           {
-            "s": "Everything in this shop comes in plastic ____.",
+            "s": "Everything in this shop comes in plastic ____ that we throw away after one use.",
             "a": "packaging"
           },
           {
@@ -13,7 +13,7 @@
             "a": "authorities"
           },
           {
-            "s": "Using too much plastic is bad for the ____.",
+            "s": "Using too much plastic is bad for the ____, including the sea and the air.",
             "a": "environment"
           },
           {
@@ -190,8 +190,8 @@
             "a": "fragments"
           },
           {
-            "s": "____ argue that free meals do not tackle the causes of poverty.",
-            "a": "Critics"
+            "s": "Some ____ argue that free meals do not tackle the causes of poverty.",
+            "a": "critics"
           },
           {
             "s": "The city set a recycling ____ of fifty per cent.",

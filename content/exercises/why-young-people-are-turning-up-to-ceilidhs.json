@@ -21,7 +21,7 @@
             "a": "judging"
           },
           {
-            "s": "Her mother told her never to go home with a ____.",
+            "s": "Her mother told her never to go home with a ____ who offered her a lift.",
             "a": "stranger"
           }
         ],
@@ -182,7 +182,7 @@
             "a": "seeking"
           },
           {
-            "s": "After a week of emails, a walk by the river felt ____.",
+            "s": "After a week of emails, a walk by the river felt ____, like a real change from my screen.",
             "a": "refreshing"
           },
           {
@@ -347,7 +347,7 @@
       "gap": {
         "items": [
           {
-            "s": "Given the scale of the losses, an investigation is fully ____.",
+            "s": "Given the scale of the losses, an investigation is fully ____ and should begin soon.",
             "a": "warranted"
           },
           {
