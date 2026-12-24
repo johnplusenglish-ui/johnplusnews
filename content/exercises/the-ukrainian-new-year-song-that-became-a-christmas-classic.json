@@ -5,29 +5,29 @@
       "gap": {
         "items": [
           {
-            "s": "The first ____ of the play sold out in an hour.",
-            "a": "performance"
+            "s": "The school ____ sings at the end of every term.",
+            "a": "choir"
           },
           {
-            "s": "I recognised the ____ as soon as the piano started.",
+            "s": "I forgot the words, but I still remembered the ____ of the song.",
             "a": "tune"
           },
           {
-            "s": "The film tells the ____ of a young musician.",
-            "a": "story"
-          },
-          {
-            "s": "Every seat was taken, and the ____ clapped for five minutes.",
+            "s": "At the end of the show, the ____ clapped for five minutes.",
             "a": "audience"
           },
           {
-            "s": "The storm ____ several houses near the river.",
-            "a": "damaged"
+            "s": "We drove through three small ____ in the mountains.",
+            "a": "villages"
+          },
+          {
+            "s": "Food and music are an important part of a country's ____ and history.",
+            "a": "culture"
           }
         ],
         "extra": [
           "ticket",
-          "painting"
+          "government"
         ]
       },
       "match": [],
@@ -35,91 +35,91 @@
         "kind": "verb",
         "items": [
           {
-            "s": "The choir ____ the piece in Kyiv in 1916.",
-            "cue": "perform",
-            "a": "performed"
+            "s": "The song ____ from Ukraine, not America.",
+            "cue": "come",
+            "a": "comes"
           },
           {
-            "s": "The composer ____ an old folk song to create his own piece.",
-            "cue": "use",
-            "a": "used"
+            "s": "Leontovych ____ the piece several times.",
+            "cue": "change",
+            "a": "changed"
           },
           {
-            "s": "Our local theatre usually ____ a ballet at Christmas.",
-            "cue": "present",
-            "a": "presents"
+            "s": "The government ____ the choir to Europe in 1919.",
+            "cue": "send",
+            "a": "sent"
           },
           {
-            "s": "Millions of people ____ this song every December.",
-            "cue": "hear",
-            "a": "hear"
+            "s": "People in Ukraine still ____ Shchedryk at New Year.",
+            "cue": "sing",
+            "a": "sing"
           },
           {
-            "s": "At the moment, the dancers ____ together on stage.",
-            "cue": "practise",
-            "a": "are practising"
+            "s": "Listen! They ____ my favourite carol on the radio.",
+            "cue": "play",
+            "a": "are playing"
           }
         ]
       },
       "tfn": [
         {
-          "s": "Shchedryk was originally connected with New Year.",
+          "s": "Shchedryk was a New Year song.",
           "a": "T",
-          "why": "Paragraph 2 explains the original occasion."
+          "why": "Paragraph 2 says it is a New Year song about a swallow."
         },
         {
-          "s": "Leontovych attended the concert at Carnegie Hall in 1922.",
+          "s": "People first heard the piece in New York.",
           "a": "F",
-          "why": "Paragraph 3 says he was killed in 1921."
+          "why": "Paragraph 3 says a student choir sang it for the first time in Kyiv."
         },
         {
-          "s": "The English words were written in 1936.",
-          "a": "T",
-          "why": "Paragraph 3 gives the year."
-        },
-        {
-          "s": "The injured dancer had the main part in the ballet.",
+          "s": "Leontovych had two children.",
           "a": "N",
-          "why": "Not stated. Paragraph 5 says only that a member of the ballet group was badly injured."
+          "why": "Not stated. The text does not talk about his family."
         },
         {
-          "s": "The opera building was damaged in November.",
+          "s": "Leontovych travelled to New York with the choir.",
           "a": "F",
-          "why": "Paragraph 5 gives the date of the attack, 2 December."
+          "why": "Paragraph 4 says he was killed in 1921, before the concert."
+        },
+        {
+          "s": "Wilhousky's English words are about bells.",
+          "a": "T",
+          "why": "Paragraph 5 says he wrote about bells and left out the bird."
         }
       ],
       "pre": [
         {
+          "t": "adverts",
+          "d": "short films or pictures that try to sell you something"
+        },
+        {
+          "t": "swallow",
+          "d": "a small bird with long wings that flies south for the winter"
+        },
+        {
           "t": "composer",
-          "d": "a person who writes pieces of music"
+          "d": "a person who writes music"
         },
         {
           "t": "collected",
           "d": "found many things and brought them together"
         },
         {
-          "t": "choir",
-          "d": "a group of people who sing together"
+          "t": "separate",
+          "d": "different and not part of something else"
         },
         {
-          "t": "arrangement",
-          "d": "a particular version of an existing musical piece"
+          "t": "performed",
+          "d": "sang or played for other people"
         },
         {
-          "t": "originally",
-          "d": "at the beginning or before later changes"
+          "t": "agent",
+          "d": "a person who works secretly for a government"
         },
         {
-          "t": "associate",
-          "d": "connect one thing with another in your mind"
-        },
-        {
-          "t": "injured",
-          "d": "physically hurt in an accident or attack"
-        },
-        {
-          "t": "rehearsing",
-          "d": "practising for a performance before an audience arrives"
+          "t": "conductor",
+          "d": "a person who leads a choir or an orchestra"
         }
       ],
       "focus": {
@@ -152,35 +152,35 @@
           "to"
         ]
       },
-      "writing": "Write 70 to 90 words about a song, story or dance that is important in your country. Explain when people usually hear or see it."
+      "writing": "Write 70 to 90 words about a song that is important in your country. Explain when people sing it or listen to it."
     },
     "intermediate": {
       "gap": {
         "items": [
           {
-            "s": "Tickets for the evening ____ sold out within an hour.",
-            "a": "performance"
+            "s": "I know the ____ well, but I can never remember the words.",
+            "a": "melody"
           },
           {
-            "s": "The band worked with an ____ to adapt the song for a full orchestra.",
-            "a": "arranger"
+            "s": "The band is on ____ in South America until June.",
+            "a": "tour"
           },
           {
-            "s": "The air ____ damaged several homes on the edge of the city.",
-            "a": "strike"
+            "s": "She wrote both the music and the ____ for the show.",
+            "a": "lyrics"
           },
           {
-            "s": "The musicians only had two days to ____ before the concert.",
-            "a": "rehearse"
+            "s": "The copy is so good that few people can tell it from the ____ painting.",
+            "a": "original"
           },
           {
-            "s": "The guide explained the historical ____ of the painting.",
-            "a": "background"
+            "s": "This ____ was made in a tiny studio in 1965.",
+            "a": "recording"
           }
         ],
         "extra": [
-          "instrument",
-          "subscription"
+          "audience",
+          "rehearsal"
         ]
       },
       "match": [],
@@ -188,9 +188,9 @@
         "kind": "verb",
         "items": [
           {
-            "s": "By the time the song reached New York, its composer ____ at the age of 43.",
-            "cue": "die",
-            "a": "had died"
+            "s": "By 1922, Ukraine ____ its independence.",
+            "cue": "lose",
+            "a": "had lost"
           },
           {
             "s": "The English words ____ in 1936.",
@@ -198,81 +198,81 @@
             "a": "were written"
           },
           {
-            "s": "The organisers hope ____ the production abroad.",
-            "cue": "take",
-            "a": "to take"
+            "s": "A professor encouraged him ____ a piece around one phrase.",
+            "cue": "build",
+            "a": "to build"
           },
           {
-            "s": "The performers returned after ____ their work for several days.",
-            "cue": "suspend",
-            "a": "suspending"
+            "s": "Leontovych kept ____ the piece until he was happy with it.",
+            "cue": "rewrite",
+            "a": "rewriting"
           },
           {
-            "s": "If the show came to our town, I ____ tickets for the whole family.",
-            "cue": "buy",
-            "a": "would buy"
+            "s": "If Wilhousky hadn't heard the recording, he might never ____ his version.",
+            "cue": "write",
+            "a": "have written"
           }
         ]
       },
       "tfn": [
         {
-          "s": "The original song expressed wishes for a good year ahead.",
-          "a": "T",
-          "why": "Paragraph 2 explains what the song is about."
-        },
-        {
-          "s": "Leontovych was still alive when the work reached Carnegie Hall.",
+          "s": "The original Ukrainian song mentions bells.",
           "a": "F",
-          "why": "Paragraph 3 says he had been murdered the previous year."
+          "why": "Paragraph 1 says there was not a single bell in it."
         },
         {
-          "s": "The production contains both real events and invented details.",
+          "s": "The song may be older than Christianity in Ukraine.",
           "a": "T",
-          "why": "Paragraph 4 says it combines historical events with fictional elements."
+          "why": "Paragraph 2 says its roots are thought to be older than Christianity there."
         },
         {
-          "s": "Theatres in other countries have already agreed to show the ballet.",
+          "s": "The choir's tour had a political purpose.",
+          "a": "T",
+          "why": "Paragraph 4 says the government wanted to show that Ukraine had a culture of its own."
+        },
+        {
+          "s": "Wilhousky visited Ukraine before he wrote his version.",
           "a": "N",
-          "why": "Not stated. Paragraph 5 mentions only a hope of reaching audiences abroad."
+          "why": "Not stated. Paragraph 5 says he heard a recording and asked for the music."
         },
         {
-          "s": "The dancers never returned to the theatre after the strike.",
+          "s": "Leontovych was in New York for the concert in 1922.",
           "a": "F",
-          "why": "Paragraph 5 says the performers returned to rehearse on 22 December."
+          "why": "Paragraph 4 says he had been shot in January 1921."
         }
       ],
       "pre": [
         {
-          "t": "origins",
-          "d": "the circumstances in which something first began"
+          "t": "bountiful",
+          "d": "giving or having plenty of good things"
         },
         {
-          "t": "prosperous",
-          "d": "marked by success or material wellbeing"
+          "t": "household",
+          "d": "all the people who live together in one home"
         },
         {
-          "t": "abundance",
-          "d": "having more than enough of something"
+          "t": "odd",
+          "d": "strange or unusual"
         },
         {
-          "t": "association",
-          "d": "a mental connection between two separate things"
+          "t": "roots",
+          "d": "where something or someone first came from"
         },
         {
-          "t": "fictional elements",
-          "d": "imagined parts used within a story"
+          "t": "phrase",
+          "d": "a short group of notes or words"
         },
         {
-          "t": "choreography",
-          "d": "the planned movements used in a dance"
+          "t": "encouraged",
+          "d": "gave someone the support to do something"
         },
         {
-          "t": "undertaking",
-          "d": "a difficult or important task someone attempts"
+          "t": "independent",
+          "d": "not controlled by another country"
         },
         {
-          "t": "revisiting",
-          "d": "returning to a subject for further thought"
+          "t": "featured",
+          "d": "was included as a part of something"
         }
       ],
       "focus": {
@@ -284,11 +284,11 @@
             "a": "with"
           },
           {
-            "s": "The ballet is based ____ the composer's life.",
+            "s": "The carol is based ____ a much older folk song.",
             "a": "on"
           },
           {
-            "s": "The dancers spent months preparing ____ the premiere.",
+            "s": "The singers spent weeks preparing ____ the concert.",
             "a": "for"
           },
           {
@@ -305,35 +305,35 @@
           "under"
         ]
       },
-      "writing": "Write a 110 to 140 word preview of the ballet for international visitors. Explain the history behind the song and why the production matters today."
+      "writing": "Write a 110 to 140 word radio introduction to Carol of the Bells. Explain where the song comes from and how it changed."
     },
     "advanced": {
       "gap": {
         "items": [
           {
-            "s": "The museum hired an expert to establish the ____ of the sculpture.",
-            "a": "provenance"
+            "s": "It took decades for her research to receive the ____ it deserved.",
+            "a": "recognition"
           },
           {
-            "s": "Her novels ____ the barriers of age and class.",
-            "a": "transcend"
+            "s": "He is ____ about naming the people whose ideas he uses.",
+            "a": "scrupulous"
           },
           {
-            "s": "The committee faced an ethical ____ with no easy answer.",
-            "a": "dilemma"
+            "s": "The two dialects are related but quite ____ from each other.",
+            "a": "distinct"
           },
           {
-            "s": "It was hard to ____ any difference between the two recordings.",
-            "a": "discern"
+            "s": "The stage ____ stays remarkably close to the novel.",
+            "a": "adaptation"
           },
           {
-            "s": "Letters found in the attic helped to ____ a neglected chapter of the town's past.",
-            "a": "illuminate"
+            "s": "An American of Irish ____, she spends every summer in Cork.",
+            "a": "descent"
           }
         ],
         "extra": [
-          "concession",
-          "disparity"
+          "reluctant",
+          "incentive"
         ]
       },
       "match": [],
@@ -341,9 +341,9 @@
         "kind": "word",
         "items": [
           {
-            "s": "The stage ____ of the novel reached a far wider audience.",
-            "cue": "ADAPT",
-            "a": "adaptation"
+            "s": "The tune achieved a kind of ____ that its composer never did.",
+            "cue": "IMMORTAL",
+            "a": "immortality"
           },
           {
             "s": "Each conductor offers a fresh ____ of the same score.",
@@ -369,63 +369,63 @@
       },
       "tfn": [
         {
-          "s": "The ballet presents a strictly factual account of the composer's life.",
-          "a": "F",
-          "why": "The text says the production \"fuses biographical material with imagined characters\"."
-        },
-        {
-          "s": "The writer suggests that a popular adaptation can hide where a work came from.",
+          "s": "The writer believes the repeated notes are what make the piece so effective.",
           "a": "T",
-          "why": "The text says the provenance of familiar music can be \"obscured by the success of its later adaptations\"."
+          "why": "The text says it \"owes its power to a kind of musical stubbornness\"."
         },
         {
-          "s": "Donors abroad have paid for repairs to the opera building.",
+          "s": "The choir's tour secured Ukraine's future as an independent state.",
+          "a": "F",
+          "why": "The text says that by October 1922 \"the state that had sent it no longer existed\"."
+        },
+        {
+          "s": "The score published in 1936 failed to name the original composer.",
+          "a": "F",
+          "why": "The text says \"The published score credited Leontovych\"."
+        },
+        {
+          "s": "Wilhousky earned a great deal of money from his version.",
           "a": "N",
-          "why": "The text describes the damage but says nothing about who will pay for repairs."
+          "why": "The text says nothing about what he was paid."
         },
         {
-          "s": "The writer sees real value in adapting works for new audiences.",
+          "s": "The writer thinks it would be too simple to call the English version theft.",
           "a": "T",
-          "why": "The text says there is \"real value in an adaptation\" that reaches people who would never otherwise encounter the work."
-        },
-        {
-          "s": "The writer believes the ballet can mean little to audiences outside Ukraine.",
-          "a": "F",
-          "why": "The text says that for people elsewhere it \"can illuminate something they previously took for granted\"."
+          "why": "The text says that calling it a story of theft \"would be too neat\"."
         }
       ],
       "pre": [
         {
-          "t": "inseparable",
-          "d": "so closely related that separation is difficult"
+          "t": "relentlessly",
+          "d": "without ever stopping or becoming weaker"
         },
         {
-          "t": "festive staple",
-          "d": "something regularly associated with a particular celebration"
+          "t": "recede",
+          "d": "move back or become less strong"
         },
         {
-          "t": "a life of its own",
-          "d": "an existence that develops independently of its source"
+          "t": "conceived",
+          "d": "first imagined or planned"
         },
         {
-          "t": "obscured",
-          "d": "made less clear or more difficult to recognise"
+          "t": "foretell",
+          "d": "say what will happen in the future"
         },
         {
-          "t": "fuses",
-          "d": "combines separate elements into a single whole"
+          "t": "incongruous",
+          "d": "strange because it does not suit its surroundings"
         },
         {
-          "t": "poignancy",
-          "d": "the quality of bringing about deep emotional feeling"
+          "t": "exacting",
+          "d": "demanding very high standards"
         },
         {
-          "t": "took for granted",
-          "d": "accepted something as normal without thinking about its importance"
+          "t": "dispatched",
+          "d": "sent somewhere for a particular purpose"
         },
         {
-          "t": "mutually exclusive",
-          "d": "unable to exist or be true together"
+          "t": "dispensed with",
+          "d": "got rid of something as unnecessary"
         }
       ],
       "focus": {
@@ -458,7 +458,7 @@
           "of"
         ]
       },
-      "writing": "Write a 160 to 190 word analysis for an arts magazine. Explore how the ballet can bring historical context to familiar music while reaching an international audience."
+      "writing": "Write 160 to 190 words for an arts magazine on whether a song can still belong to one country once the whole world sings it. Use this story as your example."
     }
   },
   "speak": {
