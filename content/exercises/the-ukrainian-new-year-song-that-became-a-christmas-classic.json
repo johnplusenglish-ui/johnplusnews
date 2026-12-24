@@ -1,0 +1,485 @@
+{
+  "slug": "the-ukrainian-new-year-song-that-became-a-christmas-classic",
+  "levels": {
+    "core": {
+      "gap": {
+        "items": [
+          {
+            "s": "The first ____ of the play sold out in an hour.",
+            "a": "performance"
+          },
+          {
+            "s": "I recognised the ____ as soon as the piano started.",
+            "a": "tune"
+          },
+          {
+            "s": "The film tells the ____ of a young musician.",
+            "a": "story"
+          },
+          {
+            "s": "Every seat was taken, and the ____ clapped for five minutes.",
+            "a": "audience"
+          },
+          {
+            "s": "The storm ____ several houses near the river.",
+            "a": "damaged"
+          }
+        ],
+        "extra": [
+          "ticket",
+          "painting"
+        ]
+      },
+      "match": [],
+      "grammar": {
+        "kind": "verb",
+        "items": [
+          {
+            "s": "The choir ____ the piece in Kyiv in 1916.",
+            "cue": "perform",
+            "a": "performed"
+          },
+          {
+            "s": "The composer ____ an old folk song to create his own piece.",
+            "cue": "use",
+            "a": "used"
+          },
+          {
+            "s": "Our local theatre usually ____ a ballet at Christmas.",
+            "cue": "present",
+            "a": "presents"
+          },
+          {
+            "s": "Millions of people ____ this song every December.",
+            "cue": "hear",
+            "a": "hear"
+          },
+          {
+            "s": "At the moment, the dancers ____ together on stage.",
+            "cue": "practise",
+            "a": "are practising"
+          }
+        ]
+      },
+      "tfn": [
+        {
+          "s": "Shchedryk was originally connected with New Year.",
+          "a": "T",
+          "why": "Paragraph 2 explains the original occasion."
+        },
+        {
+          "s": "Leontovych attended the concert at Carnegie Hall in 1922.",
+          "a": "F",
+          "why": "Paragraph 3 says he was killed in 1921."
+        },
+        {
+          "s": "The English words were written in 1936.",
+          "a": "T",
+          "why": "Paragraph 3 gives the year."
+        },
+        {
+          "s": "The injured dancer had the main part in the ballet.",
+          "a": "N",
+          "why": "Not stated. Paragraph 5 says only that a member of the ballet group was badly injured."
+        },
+        {
+          "s": "The opera building was damaged in November.",
+          "a": "F",
+          "why": "Paragraph 5 gives the date of the attack, 2 December."
+        }
+      ],
+      "pre": [
+        {
+          "t": "composer",
+          "d": "a person who writes pieces of music"
+        },
+        {
+          "t": "collected",
+          "d": "found many things and brought them together"
+        },
+        {
+          "t": "choir",
+          "d": "a group of people who sing together"
+        },
+        {
+          "t": "arrangement",
+          "d": "a particular version of an existing musical piece"
+        },
+        {
+          "t": "originally",
+          "d": "at the beginning or before later changes"
+        },
+        {
+          "t": "associate",
+          "d": "connect one thing with another in your mind"
+        },
+        {
+          "t": "injured",
+          "d": "physically hurt in an accident or attack"
+        },
+        {
+          "t": "rehearsing",
+          "d": "practising for a performance before an audience arrives"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Use in with cities, at with a building where something happens, and by to say who or what did something.",
+        "items": [
+          {
+            "s": "The first performance took place ____ Kyiv.",
+            "a": "in"
+          },
+          {
+            "s": "He wrote the music ____ a choir to sing.",
+            "a": "for"
+          },
+          {
+            "s": "People associate the melody ____ Christmas.",
+            "a": "with"
+          },
+          {
+            "s": "The song was arranged ____ a Ukrainian composer.",
+            "a": "by"
+          },
+          {
+            "s": "The dancers arrived ____ the theatre two hours early.",
+            "a": "at"
+          }
+        ],
+        "extra": [
+          "on",
+          "to"
+        ]
+      },
+      "writing": "Write 70 to 90 words about a song, story or dance that is important in your country. Explain when people usually hear or see it."
+    },
+    "intermediate": {
+      "gap": {
+        "items": [
+          {
+            "s": "Tickets for the evening ____ sold out within an hour.",
+            "a": "performance"
+          },
+          {
+            "s": "The band worked with an ____ to adapt the song for a full orchestra.",
+            "a": "arranger"
+          },
+          {
+            "s": "The air ____ damaged several homes on the edge of the city.",
+            "a": "strike"
+          },
+          {
+            "s": "The musicians only had two days to ____ before the concert.",
+            "a": "rehearse"
+          },
+          {
+            "s": "The guide explained the historical ____ of the painting.",
+            "a": "background"
+          }
+        ],
+        "extra": [
+          "instrument",
+          "subscription"
+        ]
+      },
+      "match": [],
+      "grammar": {
+        "kind": "verb",
+        "items": [
+          {
+            "s": "By the time the song reached New York, its composer ____ at the age of 43.",
+            "cue": "die",
+            "a": "had died"
+          },
+          {
+            "s": "The English words ____ in 1936.",
+            "cue": "write",
+            "a": "were written"
+          },
+          {
+            "s": "The organisers hope ____ the production abroad.",
+            "cue": "take",
+            "a": "to take"
+          },
+          {
+            "s": "The performers returned after ____ their work for several days.",
+            "cue": "suspend",
+            "a": "suspending"
+          },
+          {
+            "s": "If the show came to our town, I ____ tickets for the whole family.",
+            "cue": "buy",
+            "a": "would buy"
+          }
+        ]
+      },
+      "tfn": [
+        {
+          "s": "The original song expressed wishes for a good year ahead.",
+          "a": "T",
+          "why": "Paragraph 2 explains what the song is about."
+        },
+        {
+          "s": "Leontovych was still alive when the work reached Carnegie Hall.",
+          "a": "F",
+          "why": "Paragraph 3 says he had been murdered the previous year."
+        },
+        {
+          "s": "The production contains both real events and invented details.",
+          "a": "T",
+          "why": "Paragraph 4 says it combines historical events with fictional elements."
+        },
+        {
+          "s": "Theatres in other countries have already agreed to show the ballet.",
+          "a": "N",
+          "why": "Not stated. Paragraph 5 mentions only a hope of reaching audiences abroad."
+        },
+        {
+          "s": "The dancers never returned to the theatre after the strike.",
+          "a": "F",
+          "why": "Paragraph 5 says the performers returned to rehearse on 22 December."
+        }
+      ],
+      "pre": [
+        {
+          "t": "origins",
+          "d": "the circumstances in which something first began"
+        },
+        {
+          "t": "prosperous",
+          "d": "marked by success or material wellbeing"
+        },
+        {
+          "t": "abundance",
+          "d": "having more than enough of something"
+        },
+        {
+          "t": "association",
+          "d": "a mental connection between two separate things"
+        },
+        {
+          "t": "fictional elements",
+          "d": "imagined parts used within a story"
+        },
+        {
+          "t": "choreography",
+          "d": "the planned movements used in a dance"
+        },
+        {
+          "t": "undertaking",
+          "d": "a difficult or important task someone attempts"
+        },
+        {
+          "t": "revisiting",
+          "d": "returning to a subject for further thought"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Learn these with their prepositions: associated with, based on, prepare for, introduce something to.",
+        "items": [
+          {
+            "s": "The song became associated ____ Christmas.",
+            "a": "with"
+          },
+          {
+            "s": "The ballet is based ____ the composer's life.",
+            "a": "on"
+          },
+          {
+            "s": "The dancers spent months preparing ____ the premiere.",
+            "a": "for"
+          },
+          {
+            "s": "The choir introduced the piece ____ an American audience.",
+            "a": "to"
+          },
+          {
+            "s": "Two windows were broken ____ the storm.",
+            "a": "in"
+          }
+        ],
+        "extra": [
+          "from",
+          "under"
+        ]
+      },
+      "writing": "Write a 110 to 140 word preview of the ballet for international visitors. Explain the history behind the song and why the production matters today."
+    },
+    "advanced": {
+      "gap": {
+        "items": [
+          {
+            "s": "The museum hired an expert to establish the ____ of the sculpture.",
+            "a": "provenance"
+          },
+          {
+            "s": "Her novels ____ the barriers of age and class.",
+            "a": "transcend"
+          },
+          {
+            "s": "The committee faced an ethical ____ with no easy answer.",
+            "a": "dilemma"
+          },
+          {
+            "s": "It was hard to ____ any difference between the two recordings.",
+            "a": "discern"
+          },
+          {
+            "s": "Letters found in the attic helped to ____ a neglected chapter of the town's past.",
+            "a": "illuminate"
+          }
+        ],
+        "extra": [
+          "concession",
+          "disparity"
+        ]
+      },
+      "match": [],
+      "grammar": {
+        "kind": "word",
+        "items": [
+          {
+            "s": "The stage ____ of the novel reached a far wider audience.",
+            "cue": "ADAPT",
+            "a": "adaptation"
+          },
+          {
+            "s": "Each conductor offers a fresh ____ of the same score.",
+            "cue": "INTERPRET",
+            "a": "interpretation"
+          },
+          {
+            "s": "The archive is an ____ record of village life.",
+            "cue": "REPLACE",
+            "a": "irreplaceable"
+          },
+          {
+            "s": "Slowed down and played on a guitar, the tune was almost ____ to the audience.",
+            "cue": "RECOGNISE",
+            "a": "unrecognisable"
+          },
+          {
+            "s": "Without programme notes, the work remains ____ to many newcomers.",
+            "cue": "ACCESS",
+            "a": "inaccessible"
+          }
+        ]
+      },
+      "tfn": [
+        {
+          "s": "The ballet presents a strictly factual account of the composer's life.",
+          "a": "F",
+          "why": "The text says the production \"fuses biographical material with imagined characters\"."
+        },
+        {
+          "s": "The writer suggests that a popular adaptation can hide where a work came from.",
+          "a": "T",
+          "why": "The text says the provenance of familiar music can be \"obscured by the success of its later adaptations\"."
+        },
+        {
+          "s": "Donors abroad have paid for repairs to the opera building.",
+          "a": "N",
+          "why": "The text describes the damage but says nothing about who will pay for repairs."
+        },
+        {
+          "s": "The writer sees real value in adapting works for new audiences.",
+          "a": "T",
+          "why": "The text says there is \"real value in an adaptation\" that reaches people who would never otherwise encounter the work."
+        },
+        {
+          "s": "The writer believes the ballet can mean little to audiences outside Ukraine.",
+          "a": "F",
+          "why": "The text says that for people elsewhere it \"can illuminate something they previously took for granted\"."
+        }
+      ],
+      "pre": [
+        {
+          "t": "inseparable",
+          "d": "so closely related that separation is difficult"
+        },
+        {
+          "t": "festive staple",
+          "d": "something regularly associated with a particular celebration"
+        },
+        {
+          "t": "a life of its own",
+          "d": "an existence that develops independently of its source"
+        },
+        {
+          "t": "obscured",
+          "d": "made less clear or more difficult to recognise"
+        },
+        {
+          "t": "fuses",
+          "d": "combines separate elements into a single whole"
+        },
+        {
+          "t": "poignancy",
+          "d": "the quality of bringing about deep emotional feeling"
+        },
+        {
+          "t": "took for granted",
+          "d": "accepted something as normal without thinking about its importance"
+        },
+        {
+          "t": "mutually exclusive",
+          "d": "unable to exist or be true together"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "These are fixed phrases, so learn the whole chunk: steeped in, indebted to, far removed from, resonate with, shed light on.",
+        "items": [
+          {
+            "s": "The whole region is steeped ____ folklore.",
+            "a": "in"
+          },
+          {
+            "s": "Later composers were deeply indebted ____ his work.",
+            "a": "to"
+          },
+          {
+            "s": "The film version is far removed ____ the original legend.",
+            "a": "from"
+          },
+          {
+            "s": "The final scene resonated ____ audiences of every age.",
+            "a": "with"
+          },
+          {
+            "s": "Newly found letters shed light ____ his early years.",
+            "a": "on"
+          }
+        ],
+        "extra": [
+          "against",
+          "of"
+        ]
+      },
+      "writing": "Write a 160 to 190 word analysis for an arts magazine. Explore how the ballet can bring historical context to familiar music while reaching an international audience."
+    }
+  },
+  "speak": {
+    "title": "Role-play: plan an international culture evening",
+    "setup": "Work in pairs. Read your card, then have the conversation. Swap roles and do it again.",
+    "a": {
+      "role": "the organiser at a cultural centre",
+      "text": "You want to introduce an international audience to a traditional song, dance or story from your country. Suggest one and explain the history behind it. Decide how much background people need."
+    },
+    "b": {
+      "role": "an international visitor",
+      "text": "You know very little about this tradition. Ask what it means to people today. Then suggest a way to help visitors who don't speak the language enjoy the evening."
+    },
+    "phrases": [
+      "I'd love to introduce people to this tradition.",
+      "There's an interesting story behind it.",
+      "What does it mean to people today?",
+      "We could explain where it comes from first.",
+      "I think people would like some background.",
+      "Let's keep the explanation short and clear."
+    ],
+    "after": "Afterwards, tell the class: which tradition did you choose, and how will you introduce it?"
+  }
+}

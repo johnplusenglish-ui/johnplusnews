@@ -1,0 +1,485 @@
+{
+  "slug": "the-spanish-town-that-won-christmas",
+  "levels": {
+    "core": {
+      "gap": {
+        "items": [
+          {
+            "s": "My ____ and I take turns to bring cake to work.",
+            "a": "colleagues"
+          },
+          {
+            "s": "The first ____ in the competition is a new bike.",
+            "a": "prize"
+          },
+          {
+            "s": "I want to ____ my car loan before I buy anything else.",
+            "a": "pay off"
+          },
+          {
+            "s": "If we leave now, we have a good ____ of catching the train.",
+            "a": "chance"
+          },
+          {
+            "s": "The new course opened up exciting ____ for young people.",
+            "a": "possibilities"
+          }
+        ],
+        "extra": [
+          "ceremony",
+          "ticket"
+        ]
+      },
+      "match": [],
+      "grammar": {
+        "kind": "verb",
+        "items": [
+          {
+            "s": "The celebrations ____ on 22 December 2026.",
+            "cue": "take place",
+            "a": "took place"
+          },
+          {
+            "s": "Many people ____ the draw on television every year.",
+            "cue": "follow",
+            "a": "follow"
+          },
+          {
+            "s": "Barrio's son ____ the number 11 when he plays sport.",
+            "cue": "wear",
+            "a": "wears"
+          },
+          {
+            "s": "Last year my colleagues ____ to buy a ticket together.",
+            "cue": "agree",
+            "a": "agreed"
+          },
+          {
+            "s": "The winners ____ what to do with the money at the moment.",
+            "cue": "discuss",
+            "a": "are discussing"
+          }
+        ]
+      },
+      "tfn": [
+        {
+          "s": "The winning number was mainly sold in Aranda de Duero.",
+          "a": "T",
+          "why": "Paragraph 2 says where it was sold."
+        },
+        {
+          "s": "The local union bought 145 tickets.",
+          "a": "F",
+          "why": "Paragraph 3 says 1,450 tickets."
+        },
+        {
+          "s": "Part of the number came from Barrio's son.",
+          "a": "T",
+          "why": "Paragraph 4 says his son wears number 11."
+        },
+        {
+          "s": "Barrio's son plays football.",
+          "a": "N",
+          "why": "Not stated. Paragraph 4 says he plays sport, but not which one."
+        },
+        {
+          "s": "Everyone who bought a lottery ticket won the main prize.",
+          "a": "F",
+          "why": "Paragraph 6 says many people did not win it."
+        }
+      ],
+      "pre": [
+        {
+          "t": "lottery",
+          "d": "a game where people buy tickets and a few of them win money"
+        },
+        {
+          "t": "celebrations",
+          "d": "activities that mark a happy or special event"
+        },
+        {
+          "t": "draw",
+          "d": "the event where the winning numbers are chosen"
+        },
+        {
+          "t": "trade union",
+          "d": "an organisation representing the interests of workers"
+        },
+        {
+          "t": "combined",
+          "d": "joined two things into a single thing"
+        },
+        {
+          "t": "birth year",
+          "d": "the year in which someone was born"
+        },
+        {
+          "t": "uncertainty",
+          "d": "a feeling of being unsure about something"
+        },
+        {
+          "t": "individuals",
+          "d": "people considered separately from a group"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Use on with dates, in with places like towns and regions, and at with one exact point.",
+        "items": [
+          {
+            "s": "The draw took place ____ 22 December.",
+            "a": "on"
+          },
+          {
+            "s": "Aranda de Duero is ____ northern Spain.",
+            "a": "in"
+          },
+          {
+            "s": "Most of the tickets went ____ workers and their families.",
+            "a": "to"
+          },
+          {
+            "s": "She asked for advice ____ her brother, who works in a bank.",
+            "a": "from"
+          },
+          {
+            "s": "We had to wait two hours ____ the result.",
+            "a": "for"
+          }
+        ],
+        "extra": [
+          "at",
+          "by"
+        ]
+      },
+      "writing": "Write 70 to 90 words about what you would do with an unexpected gift of money. Explain which decision you would make first."
+    },
+    "intermediate": {
+      "gap": {
+        "items": [
+          {
+            "s": "Having no debt gave her the financial ____ she had always wanted.",
+            "a": "security"
+          },
+          {
+            "s": "The neighbours plan to ____ the opening of their new sports centre.",
+            "a": "celebrate"
+          },
+          {
+            "s": "His promotion came with extra ____, such as training new staff.",
+            "a": "responsibilities"
+          },
+          {
+            "s": "Almost half of the ____ at the factory voted for the change.",
+            "a": "workforce"
+          },
+          {
+            "s": "All the ____ in the study chose to remain anonymous.",
+            "a": "participants"
+          }
+        ],
+        "extra": [
+          "budget",
+          "withdrawal"
+        ]
+      },
+      "match": [],
+      "grammar": {
+        "kind": "verb",
+        "items": [
+          {
+            "s": "By the time the result was announced, the union ____ the tickets.",
+            "cue": "distribute",
+            "a": "had distributed"
+          },
+          {
+            "s": "The winning number ____ mainly in one Spanish town.",
+            "cue": "sell",
+            "a": "was sold"
+          },
+          {
+            "s": "A winner might consider ____ a family member.",
+            "cue": "help",
+            "a": "helping"
+          },
+          {
+            "s": "If she received an unexpected gift of money, she ____ carefully about her options.",
+            "cue": "think",
+            "a": "would think"
+          },
+          {
+            "s": "They decided ____ the news to themselves until they had spoken to their families.",
+            "cue": "keep",
+            "a": "to keep"
+          }
+        ]
+      },
+      "tfn": [
+        {
+          "s": "The town got so much attention because most of the winning tickets were sold there.",
+          "a": "T",
+          "why": "Paragraphs 1 and 2 explain the connection."
+        },
+        {
+          "s": "The €580 million was the prize fund for the whole national lottery.",
+          "a": "F",
+          "why": "Paragraph 2 gives almost €2.9 billion for the whole draw; the €580 million in paragraph 3 is for the union's tickets."
+        },
+        {
+          "s": "The writer thinks the story behind the number improved its chance of winning.",
+          "a": "F",
+          "why": "Paragraph 4 says nobody could have predicted the outcome from that story."
+        },
+        {
+          "s": "One of the winners has already bought a new house.",
+          "a": "N",
+          "why": "Not stated. Paragraph 5 talks about what people may do, not about a real purchase."
+        },
+        {
+          "s": "Some relatives of union members had winning tickets.",
+          "a": "T",
+          "why": "Paragraph 3 includes families among the people who received tickets."
+        }
+      ],
+      "pre": [
+        {
+          "t": "distributed",
+          "d": "shared among several different people or places"
+        },
+        {
+          "t": "prize fund",
+          "d": "the total money available for all the prizes"
+        },
+        {
+          "t": "represented",
+          "d": "amounted to a particular value or total"
+        },
+        {
+          "t": "significant",
+          "d": "important because it has a particular personal meaning"
+        },
+        {
+          "t": "outcome",
+          "d": "the final result of an event"
+        },
+        {
+          "t": "abrupt",
+          "d": "sudden and possibly unexpected"
+        },
+        {
+          "t": "financial circumstances",
+          "d": "someone's situation in relation to money"
+        },
+        {
+          "t": "collective",
+          "d": "involving people acting or experiencing something together"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Learn these with their prepositions: draw attention to, associate something with, depend on, plan for.",
+        "items": [
+          {
+            "s": "News reports drew attention ____ the town.",
+            "a": "to"
+          },
+          {
+            "s": "There was great excitement ____ the union's members.",
+            "a": "among"
+          },
+          {
+            "s": "Many people associate the number seven ____ good luck.",
+            "a": "with"
+          },
+          {
+            "s": "What people do next will depend ____ their circumstances.",
+            "a": "on"
+          },
+          {
+            "s": "It is never too early to plan ____ the future.",
+            "a": "for"
+          }
+        ],
+        "extra": [
+          "against",
+          "by"
+        ]
+      },
+      "writing": "Write a 110 to 140 word email to a friend about the town that won the lottery. Explain why the prize was shared and mention one problem that sudden money can bring."
+    },
+    "advanced": {
+      "gap": {
+        "items": [
+          {
+            "s": "The scheme's main ____ were households with limited incomes.",
+            "a": "beneficiaries"
+          },
+          {
+            "s": "For many employees, a sense of ____ matters as much as salary.",
+            "a": "belonging"
+          },
+          {
+            "s": "Luckily, she had the ____ to save some money before prices rose.",
+            "a": "foresight"
+          },
+          {
+            "s": "The panel took a month to ____ the competing bids.",
+            "a": "evaluate"
+          },
+          {
+            "s": "His ____ went well beyond running the family shop.",
+            "a": "ambitions"
+          }
+        ],
+        "extra": [
+          "destitution",
+          "liability"
+        ]
+      },
+      "match": [],
+      "grammar": {
+        "kind": "word",
+        "items": [
+          {
+            "s": "The news was met with ____ until the numbers were checked twice.",
+            "cue": "BELIEVE",
+            "a": "disbelief"
+          },
+          {
+            "s": "The uneven ____ of the prizes attracted interest from across Spain.",
+            "cue": "DISTRIBUTE",
+            "a": "distribution"
+          },
+          {
+            "s": "Years of financial ____ had taught the family to be careful.",
+            "cue": "SECURE",
+            "a": "insecurity"
+          },
+          {
+            "s": "The shared win created an unexpected sense of ____ among colleagues.",
+            "cue": "SOLID",
+            "a": "solidarity"
+          },
+          {
+            "s": "It is tempting to assume that an ____ outcome was foreseeable.",
+            "cue": "EXCEPT",
+            "a": "exceptional"
+          }
+        ]
+      },
+      "tfn": [
+        {
+          "s": "The €580 million figure shows what each winner will keep.",
+          "a": "F",
+          "why": "The text says the sum describes the prizes \"rather than the amount each individual will eventually retain\"."
+        },
+        {
+          "s": "The number already meant something to Barrio before the draw.",
+          "a": "T",
+          "why": "The text says it was \"a choice that had meaning to him already\"."
+        },
+        {
+          "s": "The writer suggests that a surprising result can seem predictable once it has happened.",
+          "a": "T",
+          "why": "The text says that with hindsight the choice \"can look almost inevitable\"."
+        },
+        {
+          "s": "Several of the winning workers have already handed in their notice.",
+          "a": "N",
+          "why": "The text says some people might consider a change in employment, but reports no actual resignations."
+        },
+        {
+          "s": "According to the writer, the number's personal meaning made it more likely to be drawn.",
+          "a": "F",
+          "why": "The text says the combination \"had no bearing on the mechanics of the draw\"."
+        }
+      ],
+      "pre": [
+        {
+          "t": "concentration of wealth",
+          "d": "a large amount of money held in one place or by few people"
+        },
+        {
+          "t": "provenance",
+          "d": "where something originally came from"
+        },
+        {
+          "t": "communal celebration",
+          "d": "a festive occasion shared by a community"
+        },
+        {
+          "t": "profound upheaval",
+          "d": "a major change that causes considerable disruption"
+        },
+        {
+          "t": "disparate obligations",
+          "d": "responsibilities that differ greatly from one another"
+        },
+        {
+          "t": "conspicuous",
+          "d": "particularly easy for other people to notice"
+        },
+        {
+          "t": "gravitates towards",
+          "d": "is naturally drawn to a particular thing"
+        },
+        {
+          "t": "with hindsight",
+          "d": "using understanding gained after an event occurred"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "These are fixed phrases, so learn the whole chunk: have no bearing on, attribute something to, a disparity between, wary of, synonymous with.",
+        "items": [
+          {
+            "s": "Her age has no bearing ____ the decision.",
+            "a": "on"
+          },
+          {
+            "s": "They attributed the win ____ sheer luck.",
+            "a": "to"
+          },
+          {
+            "s": "There was a marked disparity ____ the two offers.",
+            "a": "between"
+          },
+          {
+            "s": "Financial advisers are often wary ____ making firm predictions.",
+            "a": "of"
+          },
+          {
+            "s": "For many families, the date has become synonymous ____ good fortune.",
+            "a": "with"
+          }
+        ],
+        "extra": [
+          "against",
+          "for"
+        ]
+      },
+      "writing": "Write a 160 to 190 word analysis of what the shared prize means for the town. Address both its communal effect and the longer-term decisions facing individuals."
+    }
+  },
+  "speak": {
+    "title": "Role-play: what would sudden wealth change?",
+    "setup": "Work in pairs. Read your card, then have the conversation. Swap roles and do it again.",
+    "a": {
+      "role": "a worker who has won a large prize",
+      "text": "You have just won €400,000. You want to help your family, but you're also thinking about your own future. Explain your priorities and ask your friend for advice."
+    },
+    "b": {
+      "role": "a trusted friend",
+      "text": "Listen to your friend. Suggest which decisions can wait and which are important now. Talk about what to do when other people ask for money, then agree on a plan for the first week."
+    },
+    "phrases": [
+      "I'd like some time to think.",
+      "My family comes first.",
+      "What would you do if you were me?",
+      "You don't have to decide everything today.",
+      "It might be worth getting some advice.",
+      "Let's make a plan for the first week."
+    ],
+    "after": "Afterwards, tell the class: which decision came first, and why?"
+  }
+}

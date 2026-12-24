@@ -1,0 +1,485 @@
+{
+  "slug": "would-you-give-up-fireworks-on-new-years-eve",
+  "levels": {
+    "core": {
+      "gap": {
+        "items": [
+          {
+            "s": "The shop window had a beautiful ____ of old toys.",
+            "a": "display"
+          },
+          {
+            "s": "You need ____ from your neighbours to use the garden.",
+            "a": "permission"
+          },
+          {
+            "s": "He needed medical ____ for a burn on his hand.",
+            "a": "treatment"
+          },
+          {
+            "s": "After a week of rain, the sun was a ____ change.",
+            "a": "welcome"
+          },
+          {
+            "s": "We made new ____ when the concert was cancelled.",
+            "a": "plans"
+          }
+        ],
+        "extra": [
+          "party",
+          "transport"
+        ]
+      },
+      "match": [],
+      "grammar": {
+        "kind": "verb",
+        "items": [
+          {
+            "s": "The new law ____ into effect in August 2026.",
+            "cue": "come",
+            "a": "came"
+          },
+          {
+            "s": "Last New Year, more than a thousand people ____ medical help.",
+            "cue": "need",
+            "a": "needed"
+          },
+          {
+            "s": "My neighbour's dog always ____ under the bed when it hears a loud noise.",
+            "cue": "hide",
+            "a": "hides"
+          },
+          {
+            "s": "The city ____ six free shows on 31 December.",
+            "cue": "hold",
+            "a": "will hold|is holding"
+          },
+          {
+            "s": "At the moment, people ____ for the celebrations.",
+            "cue": "prepare",
+            "a": "are preparing"
+          }
+        ]
+      },
+      "tfn": [
+        {
+          "s": "This is the first New Year's Eve under the national ban.",
+          "a": "T",
+          "why": "Paragraph 1 explains this."
+        },
+        {
+          "s": "Nobody under 16 was hurt by fireworks last New Year.",
+          "a": "F",
+          "why": "Paragraph 3 says almost four in ten of the people were under 16."
+        },
+        {
+          "s": "The shows in Amsterdam are free.",
+          "a": "T",
+          "why": "Paragraph 4 says there are six free public shows."
+        },
+        {
+          "s": "More than 10,000 people will go to Museumplein at midnight.",
+          "a": "N",
+          "why": "Not stated. Paragraph 4 describes the event but gives no number of visitors."
+        },
+        {
+          "s": "Professional firework displays are no longer allowed.",
+          "a": "F",
+          "why": "Paragraph 2 says professional displays can continue."
+        }
+      ],
+      "pre": [
+        {
+          "t": "bangs",
+          "d": "short sudden noises that are very loud"
+        },
+        {
+          "t": "ban",
+          "d": "a rule that officially stops a particular activity"
+        },
+        {
+          "t": "novelty",
+          "d": "small and made just for fun"
+        },
+        {
+          "t": "permitted",
+          "d": "allowed according to official rules"
+        },
+        {
+          "t": "bystanders",
+          "d": "people nearby who are not directly involved"
+        },
+        {
+          "t": "countdown clocks",
+          "d": "devices that show the time remaining before something starts"
+        },
+        {
+          "t": "upsetting",
+          "d": "making someone feel unhappy or worried"
+        },
+        {
+          "t": "priority",
+          "d": "the most important thing to deal with first"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Use on with dates, in with months and at with clock times and midnight.",
+        "items": [
+          {
+            "s": "The shows take place ____ 31 December.",
+            "a": "on"
+          },
+          {
+            "s": "The law came into effect ____ August.",
+            "a": "in"
+          },
+          {
+            "s": "The main display starts ____ midnight.",
+            "a": "at"
+          },
+          {
+            "s": "There is a special show ____ children earlier in the evening.",
+            "a": "for"
+          },
+          {
+            "s": "The noise was made ____ a very large firework.",
+            "a": "by"
+          }
+        ],
+        "extra": [
+          "with",
+          "to"
+        ]
+      },
+      "writing": "Write 70 to 90 words about the ideal New Year's Eve in your town. Describe the celebration you would organise."
+    },
+    "intermediate": {
+      "gap": {
+        "items": [
+          {
+            "s": "There are several cheaper ____ to travelling by car.",
+            "a": "alternatives"
+          },
+          {
+            "s": "She wore the dress for one special ____ and never again.",
+            "a": "occasion"
+          },
+          {
+            "s": "There are ____ on how many people can enter the hall.",
+            "a": "restrictions"
+          },
+          {
+            "s": "A ramp has made the building ____ to wheelchair users.",
+            "a": "accessible"
+          },
+          {
+            "s": "Officers dealt with three separate ____ at the station last night.",
+            "a": "incidents"
+          }
+        ],
+        "extra": [
+          "injuries",
+          "residents"
+        ]
+      },
+      "match": [],
+      "grammar": {
+        "kind": "verb",
+        "items": [
+          {
+            "s": "By the end of August, the law ____ into force.",
+            "cue": "come",
+            "a": "had come"
+          },
+          {
+            "s": "The new rules were introduced ____ the number of injuries.",
+            "cue": "reduce",
+            "a": "to reduce"
+          },
+          {
+            "s": "The free displays ____ on 31 December.",
+            "cue": "hold",
+            "a": "will be held|are being held"
+          },
+          {
+            "s": "You might consider ____ close to home this year.",
+            "cue": "celebrate",
+            "a": "celebrating"
+          },
+          {
+            "s": "If fewer people were injured, officials ____ the ban as a success.",
+            "cue": "regard",
+            "a": "would regard"
+          }
+        ]
+      },
+      "tfn": [
+        {
+          "s": "Professional displays can still take place under the new rules.",
+          "a": "T",
+          "why": "Paragraph 2 explains what remains allowed."
+        },
+        {
+          "s": "Fewer than a quarter of the people injured were under 16.",
+          "a": "F",
+          "why": "Paragraph 3 says 39% were under 16."
+        },
+        {
+          "s": "Amsterdam has planned an event specifically for children.",
+          "a": "T",
+          "why": "Paragraph 4 describes an earlier event for children."
+        },
+        {
+          "s": "Amsterdam is spending more on New Year's Eve than it did last year.",
+          "a": "N",
+          "why": "Not stated. Paragraph 4 describes the programme but not what it costs."
+        },
+        {
+          "s": "The police say enforcing the ban will come before protecting people.",
+          "a": "F",
+          "why": "Paragraph 6 says public order and protecting people will take precedence."
+        }
+      ],
+      "pre": [
+        {
+          "t": "consumer fireworks",
+          "d": "fireworks sold for use by members of the public"
+        },
+        {
+          "t": "permissible",
+          "d": "allowed under a particular set of rules"
+        },
+        {
+          "t": "exemption",
+          "d": "official permission to avoid a specific rule"
+        },
+        {
+          "t": "legislation",
+          "d": "laws enacted by a government or parliament"
+        },
+        {
+          "t": "spontaneity",
+          "d": "the quality of happening without advance planning"
+        },
+        {
+          "t": "predictable",
+          "d": "possible to know or expect in advance"
+        },
+        {
+          "t": "take precedence",
+          "d": "be considered more important than other concerns"
+        },
+        {
+          "t": "enforce",
+          "d": "make sure people obey a rule or law"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Learn these with their prepositions: come into force, apply for, associate something with, an alternative to.",
+        "items": [
+          {
+            "s": "The ban came ____ force in August.",
+            "a": "into"
+          },
+          {
+            "s": "Local groups can apply ____ an exemption.",
+            "a": "for"
+          },
+          {
+            "s": "Many people associate New Year ____ fireworks.",
+            "a": "with"
+          },
+          {
+            "s": "Light shows are a quieter alternative ____ fireworks.",
+            "a": "to"
+          },
+          {
+            "s": "There are free events in six places ____ the city.",
+            "a": "across"
+          }
+        ],
+        "extra": [
+          "against",
+          "from"
+        ]
+      },
+      "writing": "Write 110 to 140 words recommending how a town should celebrate New Year's Eve. Explain how your plan would deal with the concerns of two different residents."
+    },
+    "advanced": {
+      "gap": {
+        "items": [
+          {
+            "s": "The council imposed temporary ____ on access to the building.",
+            "a": "restrictions"
+          },
+          {
+            "s": "Without proper ____, parking rules are simply ignored.",
+            "a": "enforcement"
+          },
+          {
+            "s": "There is no ____ for experience in this job.",
+            "a": "substitute"
+          },
+          {
+            "s": "The clinic lacks the ____ to open a second ward.",
+            "a": "resources"
+          },
+          {
+            "s": "The decision caused lasting ____ among staff who had not been consulted.",
+            "a": "resentment"
+          }
+        ],
+        "extra": [
+          "legitimacy",
+          "subsidy"
+        ]
+      },
+      "match": [],
+      "grammar": {
+        "kind": "word",
+        "items": [
+          {
+            "s": "Public ____ to the scheme proved stronger than expected.",
+            "cue": "RESIST",
+            "a": "resistance"
+          },
+          {
+            "s": "A thorough ____ of the results will require reliable data.",
+            "cue": "ASSESS",
+            "a": "assessment"
+          },
+          {
+            "s": "Critics dismissed the proposal as expensive and ____ in practice.",
+            "cue": "WORK",
+            "a": "unworkable"
+          },
+          {
+            "s": "The council granted ____ in a few clearly defined cases.",
+            "cue": "EXEMPT",
+            "a": "exemptions"
+          },
+          {
+            "s": "The sheer ____ of the noise is what frightens many animals.",
+            "cue": "PREDICT",
+            "a": "unpredictability"
+          }
+        ]
+      },
+      "tfn": [
+        {
+          "s": "Some neighbourhood groups can still be allowed to organise fireworks.",
+          "a": "T",
+          "why": "The text says municipalities can \"grant exceptions to eligible associations or neighbourhood groups\"."
+        },
+        {
+          "s": "The writer suggests that only people who use fireworks are put at risk by them.",
+          "a": "F",
+          "why": "The text says risks \"can spill over into the lives of people who have little control over the celebrations\"."
+        },
+        {
+          "s": "The writer thinks easy access will affect whether the public displays succeed.",
+          "a": "T",
+          "why": "The text says success \"hinges on whether residents can get there easily\"."
+        },
+        {
+          "s": "Amsterdam will have more police officers on duty than last year.",
+          "a": "N",
+          "why": "The text discusses police priorities but gives no staffing figures."
+        },
+        {
+          "s": "The writer believes one night will be enough to judge the new law.",
+          "a": "F",
+          "why": "The text says firm conclusions \"may require several years of comparable data\"."
+        }
+      ],
+      "pre": [
+        {
+          "t": "recurrent",
+          "d": "happening repeatedly over a period of time"
+        },
+        {
+          "t": "obscure",
+          "d": "make something difficult to see or understand"
+        },
+        {
+          "t": "rationale",
+          "d": "the reasoning behind a decision or action"
+        },
+        {
+          "t": "spill over",
+          "d": "spread into an area beyond the original activity"
+        },
+        {
+          "t": "entails considering",
+          "d": "makes it necessary to think about something"
+        },
+        {
+          "t": "hinges on",
+          "d": "depends heavily upon a particular factor"
+        },
+        {
+          "t": "paramount",
+          "d": "more important than all the other considerations"
+        },
+        {
+          "t": "public goodwill",
+          "d": "friendly support from ordinary people"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "These are fixed phrases, so learn the whole chunk: exempt from, well beyond, rest on, subject to, in keeping with.",
+        "items": [
+          {
+            "s": "Very small businesses are exempt ____ the new tax.",
+            "a": "from"
+          },
+          {
+            "s": "The effects were felt well ____ the street where it happened.",
+            "a": "beyond"
+          },
+          {
+            "s": "The success of the plan rests ____ public cooperation.",
+            "a": "on"
+          },
+          {
+            "s": "All bookings are subject ____ availability.",
+            "a": "to"
+          },
+          {
+            "s": "The quiet ceremony was in keeping ____ local tradition.",
+            "a": "with"
+          }
+        ],
+        "extra": [
+          "about",
+          "in"
+        ]
+      },
+      "writing": "Write a 160 to 190 word analysis for a local newspaper. Discuss the rationale for the ban, how Amsterdam is responding and what evidence would show that it has worked."
+    }
+  },
+  "speak": {
+    "title": "Role-play: plan New Year's Eve for the whole town",
+    "setup": "Work in pairs. Read your card, then have the conversation. Swap roles and do it again.",
+    "a": {
+      "role": "a resident who loves fireworks",
+      "text": "You want the night to stay lively and special. Explain what you'd miss about celebrating in your own street. Suggest one part of the tradition you'd keep."
+    },
+    "b": {
+      "role": "the organiser from the town council",
+      "text": "You want a celebration that people of all ages can enjoy safely. Suggest a public event and explain how everyone could get there. Then agree on a plan with the resident."
+    },
+    "phrases": [
+      "I'd miss the atmosphere at midnight.",
+      "We still need something to look forward to.",
+      "Some neighbours might prefer a quieter evening.",
+      "Could we hold events in different places?",
+      "Let's make sure everyone can take part.",
+      "That sounds like a fair compromise."
+    ],
+    "after": "Afterwards, tell the class: what's your plan, and who might not like it?"
+  }
+}
