@@ -1,7 +1,7 @@
 """The privacy notice, terms and contact pages. Plain English drafts: have a solicitor read them before you take any money.
 Edit the details in SITE (build.py): owner, owner_full, email."""
 
-UPDATED = "3 December 2026"
+UPDATED = "27 December 2026"
 
 
 def who(site):
@@ -62,7 +62,7 @@ def privacy(site):
 <p>Your teacher, who runs this site, can see your name, email, the date you joined, when you were last active, your saved words, the words you have looked up, and which articles you have opened or finished. This is the point of the student view. Nobody else can see it. The sign-up form tells you this before you create an account.</p>
 
 <h2>Cookies and similar storage</h2>
-<p>We do not use advertising or tracking cookies. The anonymous counts above use no cookies and store nothing on your device. When you rate an article, your browser remembers that you rated it, so you are not asked again. The site stores a small amount of information in your browser that it needs to work: your sign-in, your highlights and your preferences. This is strictly necessary for the features you use, so we do not show a cookie banner. You can clear it at any time in your browser settings, or by signing out.</p>
+<p>We do not use advertising or tracking cookies. The anonymous counts above use no cookies and store nothing on your device. When you rate an article, your browser remembers that you rated it, so you are not asked again. The site stores a small amount of information in your browser that it needs to work: your sign-in, your highlights, the stories you save and your preferences. This is strictly necessary for the features you use, so we do not show a cookie banner. You can clear it at any time in your browser settings, or by signing out.</p>
 
 <h2>Services we use</h2>
 <ul>

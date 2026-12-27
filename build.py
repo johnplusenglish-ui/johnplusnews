@@ -40,7 +40,7 @@ SITE = {
     ],
 }
 
-NAV = [("/", "Articles"), ("/teens/", "Teens"), ("/about/", "About")]
+NAV = [("/", "Articles"), ("/teens/", "Teens"), ("/about/", "About"), ("/saved/", "Saved")]
 # My words, the word list under each article and the dictionary look-ups are switched off (John, 2026-12-02:
 # the site is free with a donation option, and look-ups of new words cost money). Highlighting stays, and
 # signed-in readers' highlights and progress still reach the Teacher view. True brings it all back.
@@ -595,7 +595,7 @@ def page(path, main, title=None, desc=None, current=None, image=None, kind="webs
     )
     head_extra = ((GUEST_JS if accounts_on() else "") + head_extra + account_scripts()
                   + (versioned("track.js") + versioned("feedback.js") if article is not None and accounts_on() else "")
-                  + goatcounter_script() + motion_scripts(article is not None))
+                  + goatcounter_script() + versioned("save.js") + motion_scripts(article is not None))
     img_url = (image if image.startswith("http") else SITE["url"] + asset(image)) if image else ""
     og_image = ('<meta property="og:image" content="{u}">\n'
                 '<meta property="og:image:width" content="1400">\n'
@@ -747,6 +747,17 @@ LEVEL_HELP = {
     "intermediate": "Longer sentences and more detail.",
     "advanced": "Natural language, richer detail and room for discussion.",
 }
+
+
+READ_WPM = 120   # an unhurried learner's reading speed, in words a minute
+
+
+def read_times(a):
+    """How long the text takes at each level. Not on the cards: nearly every story there would say the same."""
+    d = default_index(a["versions"])
+    return "".join('<span class="rt" data-qlevel="{}"{}>{} min read</span>'.format(
+        v["level"].lower(), "" if i == d else " hidden",
+        max(1, round(len(re.sub(r"<[^>]+>", " ", v["html"]).split()) / READ_WPM))) for i, v in enumerate(a["versions"]))
 
 
 def level_tabs(a):
@@ -951,6 +962,45 @@ def gate_note_html(arts):
             '<a class="more" href="/free/">Read the free articles</a></div>').format(esc(lead))
 
 
+TOPIC_ROWS = 8   # how many topics the home page opens up, biggest first
+FIRST_PAGE = 18  # the newest stories, already on the first page above
+
+
+def topic_rows(arts, topics):
+    """Below the newest stories: the biggest topics, each with a picture and three stories nobody has just seen.
+    The three are spread across that topic's whole archive, so older stories come back into view."""
+    used, out = {a["slug"] for a in arts[:FIRST_PAGE]}, []
+    for t in topics[:TOPIC_ROWS]:
+        pool = [a for a in t["arts"] if a["slug"] not in used]
+        main = [a for a in pool if a["tags"][0]["slug"] == t["slug"]]
+        pool = main if len(main) >= 3 else pool
+        pick = [pool[len(pool) * k // 3] for k in range(3)] if len(pool) >= 3 else []
+        if not pick or not pick[0]["image"]:
+            continue
+        used.update(a["slug"] for a in pick)
+        lead = pick[0]
+        out.append('<section class="tr"><h3 class="tr-h"><a href="/tags/{s}/">{l}</a></h3>'
+                   '<a class="tr-lead" href="{u}"><img src="{i}"{ss} sizes="(max-width: 599px) 112px, (max-width: 900px) 46vw, 270px" alt="" width="1000" height="666" '
+                   'loading="lazy" decoding="async"><span>{t}</span></a><ul>{more}</ul></section>'.format(
+                       s=t["slug"], l=esc(t["label"]), u=url_of(lead), i=esc(asset(lead.get("thumb") or lead["image"])),
+                       ss=srcset(lead.get("thumb") or lead["image"], 1000), t=esc(lead["title"]),
+                       more="".join('<li><a href="{}">{}</a></li>'.format(url_of(a), esc(a["title"])) for a in pick[1:])))
+    if not out:
+        return ""
+    return ('<section class="wrap by-topic" data-browse-hide aria-labelledby="by-topic-h"><h2 class="sec-h" id="by-topic-h">By topic</h2>'
+            '<div class="tr-grid">{}</div></section>').format("".join(out))
+
+
+def saved_page():
+    main = ('<section class="banner"><div class="wrap"><h1 class="intro">Saved</h1></div></section>\n<div class="wrap saved">'
+            '<p class="saved-note" id="saved-note" hidden>Kept in this browser, on this device.</p>'
+            '<ul class="gallery found" id="saved"></ul>'
+            '<div class="empty" id="saved-none" hidden><p class="empty-h">No saved stories yet</p>'
+            '<p class="empty-p">Press the bookmark on any story to keep it here.</p><a class="more" href="/">See the latest stories</a></div></div>')
+    return page("/saved/", main, title="Saved", current="/saved/", wide=True, desc="The stories you have saved on this device.",
+                head_extra='<meta name="robots" content="noindex">\n')
+
+
 def gallery_page(arts, topics=(), topic=None, teens=0):
     """The home page (topic is None) or the page for one topic."""
     if arts:
@@ -967,7 +1017,7 @@ def gallery_page(arts, topics=(), topic=None, teens=0):
         # the picture is three real pages of one of the site's own worksheets (tools note in the README)
         banner = ('<div class="wrap"><p class="home-line"><b>Real news, rewritten for English learners.</b> '
                   'Every story comes at three levels, with a lesson and a worksheet.</p></div>\n')
-        sheets = ('<aside class="wrap sheets"><div class="sheets-in"><p>A printable worksheet comes with every story.</p>'
+        sheets = topic_rows(arts, topics) + ('<aside class="wrap sheets"><div class="sheets-in"><p>A printable worksheet comes with every story.</p>'
                   '<img src="/worksheets-fan.webp" width="900" height="684" loading="lazy" decoding="async" '
                   'alt="Three pages of a johnplusnews worksheet: key words, the article and the exercises."></div></aside>')
     main = ('{banner}<div class="wrap">{browse}{body}{pager}</div>\n{sheets}<script>{js}</script>').format(
@@ -1995,6 +2045,13 @@ def lesson_pdf_links(a):
     return "".join(out)
 
 
+def save_btn(a):
+    """The bookmark in a story's toolbar; static/save.js does the saving."""
+    return ('<button type="button" class="ls-save" data-save="{}" aria-pressed="false" title="Save for later">'
+            '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M6 3.5h12v17l-6-4.6-6 4.6z" '
+            'stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg><span>Save</span></button>').format(esc(a["slug"]))
+
+
 def lesson_script():
     """The lesson page's two scripts: lesson.js checks answers, tour.js is the How it works tour."""
     out = ""
@@ -2074,11 +2131,11 @@ def article_page(a, newer, older, pool=()):
 <header class="article-head ls-head">
 {back}
 <script>{studyjs}</script>
-<p class="ls-kicker">{kicker}<span>{date}</span></p>
+<p class="ls-kicker">{kicker}<span>{date}</span>{times}</p>
 <h1>{title}</h1>
 <p class="dek">{summary}</p>
 {img}
-<div class="ls-bar">{tabs}<span class="ls-tools">{jump}{pdf}{timer}{tour}</span></div>
+<div class="ls-bar">{tabs}<span class="ls-tools">{jump}{pdf}{save}{timer}{tour}</span></div>
 <script>{early}</script>
 {listen}
 {before}
@@ -2106,7 +2163,7 @@ def article_page(a, newer, older, pool=()):
                                                     '<a class="kofi-btn" href="{}" target="_blank" rel="noopener">{}<span>Buy John a coffee</span></a></p>'.format(KOFI, CUP_ICON)),
                      tour=TOUR_BTN, jump=JUMP_LINK,
                      pdf=lesson_pdf_links(a), timer="" if a["teens"] else '<div class="timerpick" id="timerslot"></div>', studyjs=STUDY_JS, early=EARLY_LEVEL_JS,
-                     date=esc(shown_date(a)), title=esc(first["title"]), summary=esc(first["summary"]),
+                     times=read_times(a), save=save_btn(a), date=esc(shown_date(a)), title=esc(first["title"]), summary=esc(first["summary"]),
                      img=re.sub(r"<figcaption.*?</figcaption>", "", img), listen=listen_html(a), before=lesson_before(a),
                      versions=versions_html(a), source=source, topics="" if a["teens"] else topics_html(a), after=lesson_after(a),
                      words=('<section class="study-tools ls-words ls-sec"><h2 class="ls-stage">Your words</h2><div class="qs-group">{}</div></section>'.format(highlights_rows(a)) if WORDS_ON else ""), pager=pager)
@@ -2232,6 +2289,7 @@ def build(content_dir=CONTENT, out_dir=OUT, static_dir=STATIC):
         write("free/index.html", gallery_page([a for a in arts if a["slug"] in FREE_SLUGS], topics, FREE_TOPIC))
     for t in topics:
         write("tags/{}/index.html".format(t["slug"]), gallery_page(t["arts"], topics, t))
+    write("saved/index.html", saved_page())
     write("about/index.html", about_page())
     write("privacy/index.html", legal_page("/privacy/", "Privacy notice", legal.privacy(SITE), "How johnplusnews handles your information."))
     write("terms/index.html", legal_page("/terms/", "Terms of use", legal.terms(SITE), "The terms for using johnplusnews."))
@@ -2242,7 +2300,9 @@ def build(content_dir=CONTENT, out_dir=OUT, static_dir=STATIC):
         write("words/index.html", account_page("/words/", "Your account", "account", "Your sign-in and your account."))
     write("account/index.html", account_page("/account/", "Your account", "account", "Your sign-in and your account."))
     write("teacher/index.html", account_page("/teacher/", "Teacher view", "teacher", "The words your students have saved, and what they have read."))
-    write("articles.json", json.dumps({a["slug"]: dict({"title": a["title"]}, **({"teens": True} if a["teens"] else {})) for a in arts}, ensure_ascii=False))
+    write("articles.json", json.dumps({a["slug"]: dict({"title": a["title"], "topic": a["category"] if a["teens"] else (a["tags"][0]["label"] if a["tags"] else ""),
+                                                             "date": "" if a["teens"] else shown_date(a, short=True),
+                                                             "img": asset(a.get("thumb") or a["image"]) if a["image"] else ""}, **({"teens": True} if a["teens"] else {})) for a in arts}, ensure_ascii=False))
     write("sitemap.xml", sitemap_xml(arts, topics, content_dir))
     write("robots.txt", robots_txt())
     write("404.html", not_found_page(arts))

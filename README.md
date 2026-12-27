@@ -244,3 +244,6 @@ The site is hosted on GitHub Pages from the `docs/` folder of the `main` branch,
 `editorial.css` holds the magazine look and is added after `style.css` by `build.py`. It is screen only, so printed pages are unchanged.
 Headlines use Newsreader Display (`static/fonts/newsreader-display.woff2`), cut from Newsreader at its large size.
 The gallery is a repeating run: 18 stories on a computer, 12 on a tablet, 10 on a phone, matching `per()` in `BROWSE_JS`.
+
+Saved stories: `static/save.js` keeps a list in the reader's browser (localStorage `jpn_saved`), and `/saved/` draws it from `articles.json`.
+Reading time is worked out per level in `read_times()`. The home page's By topic section is `topic_rows()`.
