@@ -42,7 +42,7 @@
     ".fb-avg .s{display:inline-flex;gap:1px}.fb-avg svg{width:18px;height:18px;fill:#d9dce3}.fb-avg svg.on{fill:#f59e0b}" +
     ".fb-avg b{color:var(--ink,#111318);font-weight:700}" +
     "@media print{.fb,.fb-avg{display:none!important}}";
-  document.head.appendChild(css);
+  document.head.insertBefore(css, document.head.querySelector('link[rel="stylesheet"]'));
 
   var STAR = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.9 6 6.6.8-4.9 4.5 1.3 6.5L12 17.2l-5.9 3.2 1.3-6.5L2.5 9.4l6.6-.8z"/></svg>';
   var WORDS = ["", "Not for me", "It was OK", "Good", "Really good", "Loved it"];
@@ -112,6 +112,7 @@
   form.addEventListener("change", function (e) {
     if (e.target.name !== "fb-stars") return;
     picked = +e.target.value; paint(picked); word.textContent = WORDS[picked]; send.disabled = false;
+    box.classList.add("fb-picked");      // the note opens once there is a rating to send it with
   });
   note.addEventListener("input", function () { count.textContent = note.value.length + " / 1000"; });
   form.addEventListener("submit", function (e) {

@@ -238,3 +238,9 @@ The site name, tagline and the two social links on the About page are at the top
 The site is hosted on GitHub Pages from the `docs/` folder of the `main` branch, at johnplusnews.com. After building, commit and push, and the new article is live within a minute or two.
 
 `static/CNAME` holds the domain name and `static/.nojekyll` tells GitHub not to process the files. The build copies both into `docs/`. Do not delete them.
+
+## The look (December 2026)
+
+`editorial.css` holds the magazine look and is added after `style.css` by `build.py`. It is screen only, so printed pages are unchanged.
+Headlines use Newsreader Display (`static/fonts/newsreader-display.woff2`), cut from Newsreader at its large size.
+The gallery is a repeating run: 18 stories on a computer, 12 on a tablet, 10 on a phone, matching `per()` in `BROWSE_JS`.

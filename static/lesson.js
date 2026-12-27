@@ -161,6 +161,26 @@
     if (touch) pick(boxes[0]);
   });
 
+  /* Vocabulary and Language focus: a word chosen for a gap is crossed out in the word box */
+  function spend(body) {
+    var bank = body && body.querySelector(".ls-bank"); if (!bank) return;
+    var have = [].map.call(body.querySelectorAll("select.ls-g"), function (f) { return norm(f.value); });
+    each(bank.children, function (w) { w.classList.toggle("ls-spent", have.indexOf(norm(w.textContent)) > -1); });
+  }
+  root.addEventListener("change", function (e) {
+    if (!e.target.matches("select.ls-g")) return;
+    e.target.classList.remove("ls-ok", "ls-no"); e.target.removeAttribute("aria-invalid");   // a new choice is unchecked
+    var m = e.target.nextElementSibling; if (m && m.classList.contains("ls-mark")) m.parentNode.removeChild(m);
+    spend(e.target.closest(".ls-body"));
+  });
+  /* Verb forms: Enter moves to the next gap, and checks the task after the last one */
+  root.addEventListener("keydown", function (e) {
+    if (e.key !== "Enter" || !e.target.matches("input.ls-g")) return;
+    e.preventDefault();
+    var body = e.target.closest(".ls-body"), all = [].slice.call(body.querySelectorAll("input.ls-g")), n = all[all.indexOf(e.target) + 1];
+    if (n) n.focus(); else check(body);
+  });
+
   root.addEventListener("click", function (e) {
     var all = e.target.closest("[data-ls-all]");
     if (all) {
@@ -183,5 +203,6 @@
     if (e.target.closest("[data-ls-check]")) check(body);
     else if (e.target.closest("[data-ls-show]")) showAnswers(body);
     else if (e.target.closest("[data-ls-reset]")) reset(body);
+    spend(body);
   });
 })();

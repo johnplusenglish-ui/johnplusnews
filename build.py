@@ -572,7 +572,9 @@ def url_of(a):
 
 # ------------------------------------------------------------------- templates
 
-CSS = (ROOT / "style.css").read_text(encoding="utf-8")
+# editorial.css is the December 2026 redesign. It follows style.css in the same file, and it is screen only,
+# so the printed pages keep the look they had.
+CSS = (ROOT / "style.css").read_text(encoding="utf-8") + "\n" + (ROOT / "editorial.css").read_text(encoding="utf-8")
 CSS_NAME = "styles.{}.css".format(hashlib.md5(CSS.encode("utf-8")).hexdigest()[:8])   # the digest in the name lets it cache forever
 
 
@@ -645,6 +647,7 @@ def page(path, main, title=None, desc=None, current=None, image=None, kind="webs
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="preload" href="/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/newsreader-display.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/{css}">
 {head_extra}
 </head>
@@ -652,7 +655,7 @@ def page(path, main, title=None, desc=None, current=None, image=None, kind="webs
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="/"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" focusable="false"><path d="M5 20h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v14.5A1.5 1.5 0 0 1 4.5 21 2.5 2.5 0 0 1 2 18.5V11a2 2 0 0 1 2-2h2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M10 7.5h8M10 11.5h8M10 15.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="wm">john<span>plus</span>news</span></a>
+    <a class="brand" href="/"><span class="wm">john<span>plus</span>news</span></a>
     <nav class="site-nav" aria-label="Main">{nav}</nav>{kofibtn}{acct}
   </div>
 </header>
@@ -669,7 +672,7 @@ def page(path, main, title=None, desc=None, current=None, image=None, kind="webs
            kofibtn="" if current == "/teens/" else '<a class="kofi-btn tourkofi" href="{}" target="_blank" rel="noopener" aria-label="Support johnplusnews on Ko-fi">{}<span>Support</span></a>'.format(KOFI, CUP_ICON),
            og_image=og_image, css=CSS_NAME, nav=nav, main=main, tagline=SITE["tagline"],
            acct=ACCT_SLOT if accounts_on() else "", prefetch=PREFETCH_JS,
-           body_class=' class="wide"' if wide else "", head_extra=head_extra)
+           body_class=' class="wide{}"'.format(" home" if path == "/" else "") if wide else "", head_extra=head_extra)
 
 
 # The header's account corner is written into the page so the space is already there
@@ -719,8 +722,8 @@ def default_index(versions):
 
 
 def card_meta(a):
-    """On a card: the topics (if any) and the date. The levels are inside the article, so they are not repeated here."""
-    topics = ", ".join(t["label"] for t in a["tags"])
+    """On a card: the main topic (if any) and the date. The levels are inside the article, so they are not repeated here."""
+    topics = a["tags"][0]["label"] if a["tags"] else ""
     first = '<span class="lvl">{}</span>'.format(esc(topics)) if topics else ""
     return '<p class="meta">{}<span class="c-date">{}</span></p>'.format(first, shown_date(a, short=True))
 
@@ -738,7 +741,7 @@ def article_meta(a):
     return '<p class="art-meta">{}</p>'.format("".join(bits))
 
 
-TAB_SHORT = {"core": "Core", "intermediate": "Int", "advanced": "ADV"}
+TAB_SHORT = {"core": "Core", "intermediate": "Intermediate", "advanced": "Advanced"}
 LEVEL_HELP = {
     "core": "Short sentences and everyday words.",
     "intermediate": "Longer sentences and more detail.",
@@ -830,6 +833,7 @@ BROWSE_JS = (
     'var ok=okq&&okc;x.hidden=!ok;if(ok)hits.push(x)});'
     'var filtering=t.length>0||cat!=="all";'
     'secs.forEach(function(s){s.hidden=filtering});'
+    'var gal=document.querySelector(".gallery");if(gal)gal.classList.toggle("found",filtering);'
     # only the archive is paged; a search shows everything it found
     'var inGrid=hits.filter(function(x){return grid.indexOf(x)>-1});'
     'var n=per(),last=Math.max(1,Math.ceil(inGrid.length/n));'
@@ -882,12 +886,11 @@ def browse_html(topics=(), current=None, chips=None, total=0, heading="Latest st
     search and topics, then the stories themselves."""
     finder = ('<div class="finder"><input type="search" id="q" placeholder="Search stories" aria-label="Search stories" '
               'autocomplete="off" spellcheck="false"></div>')
-    head = ('<div class="latest-head" id="latest"><{t} class="sec-h">{h}</{t}>'
-            '<p class="browse-status"><span id="rescount" role="status" aria-live="polite">{n} {w}</span>'
-            '<button type="button" class="linkbtn" id="clearall" hidden>Clear filters</button></p></div>'
-            ).format(t=tag, h=esc(heading), n=total, w="story" if total == 1 else "stories")
-    return '{}<div class="browse" id="browse">{}{}</div>'.format(
-        head, finder, chips if chips is not None else chips_html(topics, current))
+    status = ('<p class="browse-status"><span id="rescount" role="status" aria-live="polite">{n} {w}</span>'
+              '<button type="button" class="linkbtn" id="clearall" hidden>Clear filters</button></p>'
+              ).format(n=total, w="story" if total == 1 else "stories")
+    return ('<{t} class="sec-h vh" id="latest">{h}</{t}><div class="browse" id="browse">{c}<div class="browse-find">{s}{f}</div></div>'
+            ).format(t=tag, h=esc(heading), c=chips if chips is not None else chips_html(topics, current), s=status, f=finder)
 
 
 def search_text(a):
@@ -896,10 +899,11 @@ def search_text(a):
     return re.sub(r"\s+", " ", " ".join(bits)).lower()
 
 
-def card(a, first=False):
+def card(a, first=False, at=1):
     if a["image"]:
-        thumb = '<img src="{}"{} sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 370px" alt="{}" width="1000" height="666" {} decoding="async">'.format(
-            esc(asset(a.get("thumb") or a["image"])), srcset(a.get("thumb") or a["image"], 1000), esc(a["image_alt"]),
+        wide = "(max-width: 1200px) 60vw, 740px" if at % 18 in (0, 4, 11) else "(max-width: 1100px) 46vw, 350px"
+        thumb = '<img src="{}"{} sizes="(max-width: 700px) 92vw, {}" alt="{}" width="1000" height="666" {} decoding="async">'.format(
+            esc(asset(a.get("thumb") or a["image"])), srcset(a.get("thumb") or a["image"], 1000), wide, esc(a["image_alt"]),
             'fetchpriority="high"' if first else 'loading="lazy"')
     else:
         thumb = '<span class="blank">{}</span>'.format(esc(" \u00b7 ".join(t["label"] for t in a["tags"]) or levels_label(a)))
@@ -951,20 +955,23 @@ def gallery_page(arts, topics=(), topic=None, teens=0):
     """The home page (topic is None) or the page for one topic."""
     if arts:
         body = '{gate}<ul class="gallery"{allfree}>{}</ul>{empty}'.format(
-            "".join(card(a, first=(i == 0)) for i, a in enumerate(arts)), gate=gate_note_html(arts), empty=EMPTY_STATE,
+            "".join(card(a, first=(i == 0), at=i) for i, a in enumerate(arts)), gate=gate_note_html(arts), empty=EMPTY_STATE,
             allfree=" data-all-free" if ALL_FREE else "")
     else:
         body = '<p class="empty">The first article is coming soon.</p>'
+    sheets = ""
     if topic:
         banner = '<section class="banner"><div class="wrap"><h1 class="intro">{}</h1></div></section>\n'.format(esc(topic["label"]))
     else:
         # one line for a first-time visitor saying what the site is (CSS shows it to guests only)
         # the picture is three real pages of one of the site's own worksheets (tools note in the README)
-        banner = ('<div class="wrap"><div class="home-hero"><p class="home-intro"><b>Real news, rewritten for English learners.</b> '
-                  'Every story comes at three levels, with a lesson and a worksheet.</p>'
-                  '<img class="home-fan" src="/worksheets-fan.webp" width="900" height="684" alt="Three pages of a johnplusnews worksheet: key words, the article and the exercises." decoding="async"></div></div>\n')
-    main = ('{banner}<div class="wrap">{browse}{body}{pager}</div>\n<script>{js}</script>').format(
-                banner=banner, body=body, js=BROWSE_JS, pager=PAGER,
+        banner = ('<div class="wrap"><p class="home-line"><b>Real news, rewritten for English learners.</b> '
+                  'Every story comes at three levels, with a lesson and a worksheet.</p></div>\n')
+        sheets = ('<aside class="wrap sheets"><div class="sheets-in"><p>A printable worksheet comes with every story.</p>'
+                  '<img src="/worksheets-fan.webp" width="900" height="684" loading="lazy" decoding="async" '
+                  'alt="Three pages of a johnplusnews worksheet: key words, the article and the exercises."></div></aside>')
+    main = ('{banner}<div class="wrap">{browse}{body}{pager}</div>\n{sheets}<script>{js}</script>').format(
+                banner=banner, sheets=sheets, body=body, js=BROWSE_JS, pager=PAGER,
                 browse=browse_html(topics, topic["slug"] if topic else None, total=len(arts),
                                    heading=("All stories" if topic else "Latest stories"),
                                    tag=("h2" if topic else "h1")))
@@ -1908,7 +1915,7 @@ def lesson_before(a):
                      "These words are in the article. Write the letter of each meaning in its box: type it, or choose a box and then click the meaning.",
                      '<div class="ls-kw"><ol class="ls-kw-w">{}</ol><ul class="ls-kw-m">{}</ul></div>'.format(left, right) + LS_ACTS)
         return warm + kw
-    return '<section class="ls-sec"><h2 class="ls-stage">{ico}Before you read</h2>{}</section>'.format(ls_wrap(a, one), ico=ICONS["before"])
+    return '<section class="ls-sec"><h2 class="ls-stage">Before you read</h2>{}</section>'.format(ls_wrap(a, one))
 
 
 def lesson_after(a):
@@ -1952,9 +1959,9 @@ def lesson_after(a):
                        "Discuss in pairs or small groups. Give reasons for your answers.",
                        '<ol class="ls-qs">{}</ol>'.format("".join("<li>{}</li>".format(inline(q)) for q in qs)), True) if qs else ""
 
-    out = ('<section class="ls-sec"><h2 class="ls-stage">' + ICONS["after"] + 'After you read<button type="button" data-ls-all>Open all</button></h2>'
+    out = ('<section class="ls-sec"><h2 class="ls-stage">After you read<button type="button" data-ls-all>Open all</button></h2>'
            + ls_wrap(a, tasks) + '</section>')
-    speak = '<h2 class="ls-stage">' + ICONS["speak"] + 'Speak</h2>' + ls_wrap(a, talk)
+    speak = '<h2 class="ls-stage">Speak</h2>' + ls_wrap(a, talk)
     sp = a["lesson"].get("speak")
     act = (a["questions"].get("activity") or "").strip()
     if sp and not sp.get("a") and act:
@@ -2010,7 +2017,7 @@ def article_page(a, newer, older, pool=()):
             parts.append(esc(a["image_credit_note"]))
         label = esc(a["image_credit_label"] or "Photograph")
         credit = '<figcaption class="credit">{}</figcaption>'.format(label + (": " + ", ".join(parts) if parts else "")) if (parts or a["image_credit_label"]) else ""
-        img = ('<figure class="hero"><img class="hero-img" src="{}"{} sizes="(max-width: 760px) 92vw, 680px" '
+        img = ('<figure class="hero"><img class="hero-img" src="{}"{} sizes="(max-width: 900px) 92vw, 680px" '
                'alt="{}" width="1400" height="933" fetchpriority="high" decoding="async">{}</figure>').format(
             esc(asset(a["image"])), srcset(a["image"], 1400), esc(a["image_alt"]), credit)
     source = ""
@@ -2066,18 +2073,18 @@ def article_page(a, newer, older, pool=()):
         main = """<article class="wrap ls"{locked}>
 <header class="article-head ls-head">
 {back}
-<div class="ls-bar">{tabs}<span class="ls-tools">{tour}{jump}{pdf}{timer}</span></div>
 <script>{studyjs}</script>
 <p class="ls-kicker">{kicker}<span>{date}</span></p>
 <h1>{title}</h1>
 <p class="dek">{summary}</p>
-<script>{early}</script>
 {img}
+<div class="ls-bar">{tabs}<span class="ls-tools">{jump}{pdf}{timer}{tour}</span></div>
+<script>{early}</script>
 {listen}
 {before}
 </header>
 <div class="ls-paper" id="reading"><section class="ls-sec ls-sec-read">
-<h2 class="ls-stage">{icoread}Read</h2>
+<h2 class="ls-stage">Read</h2>
 <h3 class="ls-readhead"><span class="ls-num">3</span>Read the article</h3>
 <p class="ls-how ls-readhow">The paragraphs are numbered. Look out for the key words from task 2.</p>
 {versions}
@@ -2092,12 +2099,12 @@ def article_page(a, newer, older, pool=()):
 </footer>
 {pager}
 </article>""".format(locked="" if a["slug"] in FREE_SLUGS else ' data-locked="1"', tabs=level_tabs(a),
-                     back=('<a class="back" href="/teens/">' + ICONS["back"] + ' <span class="back-word">Teens</span></a>' if a["teens"] else '<a class="back" href="/">' + ICONS["back"] + ' <span class="back-word">All articles</span></a>'),
-                     kicker="Teens lesson" if a["teens"] else "News lesson",
+                     back=('<a class="back" href="/teens/">' + '<span class="back-arrow" aria-hidden="true">&larr;</span> <span class="back-word">Teens</span></a>' if a["teens"] else '<a class="back" href="/">' + '<span class="back-arrow" aria-hidden="true">&larr;</span> <span class="back-word">All articles</span></a>'),
+                     kicker=esc(a["category"] or "Teens") if a["teens"] else esc(a["tags"][0]["label"] if a["tags"] else "News"),
                      # one quiet line after the lesson; not on Teens stories, whose readers are under 18
                      support="" if a["teens"] else ('<p class="ls-support">Was this lesson useful? '
                                                     '<a class="kofi-btn" href="{}" target="_blank" rel="noopener">{}<span>Buy John a coffee</span></a></p>'.format(KOFI, CUP_ICON)),
-                     tour=TOUR_BTN, jump=JUMP_LINK, icoread=ICONS["read"],
+                     tour=TOUR_BTN, jump=JUMP_LINK,
                      pdf=lesson_pdf_links(a), timer="" if a["teens"] else '<div class="timerpick" id="timerslot"></div>', studyjs=STUDY_JS, early=EARLY_LEVEL_JS,
                      date=esc(shown_date(a)), title=esc(first["title"]), summary=esc(first["summary"]),
                      img=re.sub(r"<figcaption.*?</figcaption>", "", img), listen=listen_html(a), before=lesson_before(a),
