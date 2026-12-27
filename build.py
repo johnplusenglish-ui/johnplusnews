@@ -1016,7 +1016,7 @@ def gallery_page(arts, topics=(), topic=None, teens=0):
         # one line for a first-time visitor saying what the site is (CSS shows it to guests only)
         # the picture is three real pages of one of the site's own worksheets (tools note in the README)
         banner = ('<div class="wrap"><p class="home-line"><b>Real news, rewritten for English learners.</b> '
-                  'Every story comes at three levels, with a lesson and a worksheet.</p></div>\n')
+                  'Every story comes at three levels, with exercises and a worksheet.</p></div>\n')
         sheets = topic_rows(arts, topics) + ('<aside class="wrap sheets"><div class="sheets-in"><p>A printable worksheet comes with every story.</p>'
                   '<img src="/worksheets-fan.webp" width="900" height="684" loading="lazy" decoding="async" '
                   'alt="Three pages of a johnplusnews worksheet: key words, the article and the exercises."></div></aside>')
@@ -2159,7 +2159,7 @@ def article_page(a, newer, older, pool=()):
                      back=('<a class="back" href="/teens/">' + '<span class="back-arrow" aria-hidden="true">&larr;</span> <span class="back-word">Teens</span></a>' if a["teens"] else '<a class="back" href="/">' + '<span class="back-arrow" aria-hidden="true">&larr;</span> <span class="back-word">All articles</span></a>'),
                      kicker=esc(a["category"] or "Teens") if a["teens"] else esc(a["tags"][0]["label"] if a["tags"] else "News"),
                      # one quiet line after the lesson; not on Teens stories, whose readers are under 18
-                     support="" if a["teens"] else ('<p class="ls-support">Was this lesson useful? '
+                     support="" if a["teens"] else ('<p class="ls-support">Was this story useful? '
                                                     '<a class="kofi-btn" href="{}" target="_blank" rel="noopener">{}<span>Buy John a coffee</span></a></p>'.format(KOFI, CUP_ICON)),
                      tour=TOUR_BTN, jump=JUMP_LINK,
                      pdf=lesson_pdf_links(a), timer="" if a["teens"] else '<div class="timerpick" id="timerslot"></div>', studyjs=STUDY_JS, early=EARLY_LEVEL_JS,

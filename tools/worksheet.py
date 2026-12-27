@@ -151,7 +151,7 @@ def sheet(level, teacher, size=""):
     teens = meta.get("audience", "").strip() == "teens"
     # a line for the teacher under the answer key; not on Teens sheets
     keyblock = keyblock.replace("SUPPORT", "" if teens else
-                                '<p class="support">This lesson is free. If it saved you time, you can support johnplusnews at <b>ko-fi.com/johnplusenglish</b></p>')
+                                '<p class="support">This worksheet is free. If it saved you time, you can support johnplusnews at <b>ko-fi.com/johnplusenglish</b></p>')
     foot = "{}{} · {} {}".format("Teens · " if teens else "", meta["title"], level, CEFR[level])
     return TEMPLATE.format(
         css=CSS.replace("FOOT", foot.replace('"', "'")).replace("FONTFACES", FACES), level=level, cefr=CEFR[level], tight=size, date=esc(meta.get("date-label", "")),

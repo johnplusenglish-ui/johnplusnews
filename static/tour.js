@@ -44,7 +44,7 @@
     { el: function () { return $(".ls-words"); }, tall: true, t: "Your words",
       d: "The words you highlight collect here, with their meanings." },
     { el: function () { return [].filter.call(art.querySelectorAll(".ls-pdf"), shown)[0]; }, t: "Worksheet PDF",
-      d: "Print this lesson. The answers are on the last page." },
+      d: "Print this story and its exercises. The answers are on the last page." },
     { el: function () { return document.getElementById("timerslot"); }, t: "Timer",
       d: "Time a class activity. It chimes at zero." },
     { el: function () { return document.getElementById("acct"); }, t: "Your account",
