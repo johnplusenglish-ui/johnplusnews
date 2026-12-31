@@ -5,8 +5,8 @@ date-label: 2025 to 2026
 summary: Snoring, different alarms and different bedtimes can make sharing a bed hard. Some couples choose to sleep apart without ending the relationship.
 tags: Relationships, Health
 source: American Academy of Sleep Medicine | https://aasm.org/new-survey-data-sleep-divorce/
-image: images/would-you-sleep-better-without-your-partner-d29714.jpg
-image-alt: A grey-bearded man sleeps open-mouthed on his back in bed while the woman beside him presses a pillow over one ear and glares at him, lamps lit on both sides.
+image: images/would-you-sleep-better-without-your-partner-f28452.jpg
+image-alt: A man in a striped dressing gown with a mug and a woman in a red cardigan look at each other from the doorways of two separate bedrooms.
 image-credit-label: AI illustration
 layout: lesson
 ---

@@ -4,8 +4,8 @@ date: 2025-06-30
 summary: For many adults, keeping friendships alive takes more planning than it used to. Is modern life making connection harder?
 tags: Relationships, Society
 source: World Health Organization | https://www.who.int/groups/commission-on-social-connection
-image: images/why-is-making-friends-so-difficult-after-30-2cb5a4.jpg
-image-alt: Four adults laugh around a colourful board game on a white table in a shop lined with shelves of games, two holding cards and one reaching for a piece.
+image: images/why-is-making-friends-so-difficult-after-30-7a6c59.jpg
+image-alt: A man with a badminton bag taps a number into the phone of a laughing woman in a yellow coat outside a sports centre on a wet evening.
 image-credit-label: AI illustration
 layout: lesson
 ---

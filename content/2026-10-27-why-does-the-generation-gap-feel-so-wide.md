@@ -5,8 +5,8 @@ date-label: October 2026
 summary: Younger people in the EU use social networks far more than the population as a whole. Researchers warn that a real difference in habits is not the same as a difference in character.
 tags: Society, Relationships
 source: Eurostat, 89% of young people in the EU used social networks in 2025 | https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20260409-1
-image: images/why-does-the-generation-gap-feel-so-wide-8d811d.jpg
-image-alt: A young woman, a middle-aged man and an older woman lean together over a phone at a kitchen table, an open notebook and a bowl of oranges beside them.
+image: images/why-does-the-generation-gap-feel-so-wide-1301b9.jpg
+image-alt: An older woman in a plum cardigan smiles as she talks on a cream push-button telephone, while her grandson sits on a kitchen stool with an orange and watches her.
 image-credit-label: AI illustration
 layout: lesson
 ---

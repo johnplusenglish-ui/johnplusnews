@@ -6,8 +6,8 @@ summary: Christmas tree sales rose sharply at one British retailer this November
 tags: Lifestyle, Society, Business
 source: The Guardian, retail reporting and RHS figures | https://www.theguardian.com/business/2026/nov/29/christmas-earlier-order-trees-party-food-november
 source-date: 29 November 2026
-image: images/is-november-too-early-for-christmas-a9456d.jpg
-image-alt: A woman in a mustard-yellow coat holds a red wire basket and rests a hand on her chin, smiling at a supermarket shelf full of red and gold Christmas baubles.
+image: images/is-november-too-early-for-christmas-7d1848.jpg
+image-alt: A man fills a silver car at a petrol station in autumn, a netted Christmas tree strapped to the roof and orange leaves on the ground.
 image-credit-label: AI illustration
 layout: lesson
 ---

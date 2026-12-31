@@ -6,8 +6,9 @@ summary: Nobody made these workers redundant. AI changed what their work felt li
 tags: Work, Technology, Society
 source: The Guardian, Fearing AI disruption, white-collar workers are quitting their jobs | https://www.theguardian.com/technology/2026/nov/06/ai-disruption-job-quitting
 source-date: 6 November 2026
-image: images/they-still-have-their-jobs-they-are-leaving-anyway-4d94ad.jpg
-image-alt: A smiling man with a marker in his hand stands at a whiteboard covered in flowcharts and arrows in a bright office meeting room.
+image: images/they-still-have-their-jobs-they-are-leaving-anyway-77ef36.jpg
+image-alt: A woman in a navy apron stands behind a coffee shop window with a yellow cloth and a spray bottle, smiling at something across the street.
+image-credit-label: AI illustration
 layout: lesson
 ---
 === Core ===

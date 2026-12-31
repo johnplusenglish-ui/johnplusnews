@@ -4,8 +4,8 @@ date: 2026-03-31
 summary: You know what you should be doing, and yet you do something else. Psychologists say the reason has more to do with emotions than with laziness.
 tags: Lifestyle, Work
 source: Nature Humanities and Social Sciences Communications | https://www.nature.com/articles/s41599-026-07088-0
-image: images/why-do-we-keep-putting-things-off-9b754a.jpg
-image-alt: A young man in an orange hoodie lounges sideways in a desk chair holding a mug, wiping the desk with a cloth beside an open laptop and a stack of dirty plates.
+image: images/why-do-we-keep-putting-things-off-017237.jpg
+image-alt: A woman cleans her laptop keyboard with a cotton bud at almost midnight, with folded tea towels and a tidy cutlery drawer beside her.
 image-credit-label: AI illustration
 layout: lesson
 ---

@@ -4,8 +4,8 @@ date: 2025-07-19
 summary: Mosquitoes spread dangerous diseases. So why has Brazil opened a huge factory to produce even more of them?
 tags: Science, Health
 source: Paraná State Health Department | https://www.saude.pr.gov.br/Noticia/Parana-inaugura-maior-biofabrica-de-mosquitos-do-mundo-de-combate-dengue
-image: images/why-is-brazil-breeding-millions-of-mosquitoes-1af6e9.jpg
-image-alt: A gloved hand holds up a clear tub of mosquitoes sealed with mesh, with more stacked tubs and white rearing trays on a laboratory bench behind.
+image: images/why-is-brazil-breeding-millions-of-mosquitoes-0025cf.jpg
+image-alt: A gloved hand holds up a clear tub of mosquitoes sealed with mesh, while a technician in a hairnet bends over a trolley of labelled tubs behind.
 image-credit-label: AI illustration
 layout: lesson
 ---

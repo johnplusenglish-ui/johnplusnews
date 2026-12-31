@@ -5,8 +5,9 @@ date-label: October 2026
 summary: An old Scottish and Irish dance is filling pubs with people in their twenties. Ticket sales are up, and nobody has to arrive with friends.
 tags: Culture, Music, Society, Young people
 source: The Guardian, 'Ceilidh renaissance' lures gen Z offline in search of real-life joy | https://www.theguardian.com/music/2026/oct/30/ceilidh-renaissance-traditional-experience-young-people-community-london
-image: images/why-young-people-are-turning-up-to-ceilidhs-b66f71.jpg
-image-alt: Six adults of different ages hold hands in a ring and dance round, laughing, on the wooden floor of a pub back room with drinkers behind.
+image: images/why-young-people-are-turning-up-to-ceilidhs-291824.jpg
+image-alt: A young woman in a green blouse and a white-haired man hold hands and dance between two lines of clapping people, with a fiddle player's hand in the foreground.
+image-credit-label: AI illustration
 layout: lesson
 ---
 === Core ===

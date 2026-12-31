@@ -5,8 +5,9 @@ date-label: November 2026
 summary: A backpacker lost a wallet holding a month's money in Darwin in 1989. Two strangers visited four hostels to give it back, then disappeared.
 tags: Society, Travel
 source: The Guardian, The kindness of strangers: In 1989 I lost a wallet with $1,000 in it | https://www.theguardian.com/lifeandstyle/2026/nov/02/kindness-of-strangers-lost-wallet-cash-returned-couple
-image: images/the-couple-who-spent-the-night-looking-for-a-stranger-db441b.jpg
-image-alt: A young man in a red t-shirt hands a small brown purse back to a delighted older woman in a blue cardigan, her husband smiling beside her in a hostel.
+image: images/the-couple-who-spent-the-night-looking-for-a-stranger-1794c2.jpg
+image-alt: An older man's hands take a card out of a worn brown leather wallet on a wooden table, beside old holiday photos, a pair of glasses and a mug of tea.
+image-credit-label: AI illustration
 layout: lesson
 ---
 === Core ===

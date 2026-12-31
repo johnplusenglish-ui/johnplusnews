@@ -9,8 +9,8 @@ source: The Guardian, Grand Theft Auto fans skip work and pull all-nighters to p
 source-date: 19 November 2026
 source-2: Associated Press, 'Grand Theft Auto VI' sets record with $3.79B in first-day retail sales, Rockstar Games reports | https://apnews.com/article/15c69f76548ab5659bc3fe44a69756d8
 source-2-date: 20 November 2026
-image: images/would-you-miss-work-to-play-a-video-game-51343c.jpg
-image-alt: A bearded man in glasses and an orange hoodie leans forward on a sofa with a game controller, grinning, his closed laptop, phone and work lanyard on the coffee table.
+image: images/would-you-miss-work-to-play-a-video-game-97f7d4.jpg
+image-alt: A tired man in a red and white striped dressing gown sits barefoot on the floor against a sofa, holding a game controller, with a mug and half-eaten toast beside him.
 image-credit-label: AI illustration
 layout: lesson
 ---

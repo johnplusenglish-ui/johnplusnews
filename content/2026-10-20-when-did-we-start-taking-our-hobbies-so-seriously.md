@@ -4,8 +4,8 @@ date: 2026-05-30
 summary: Running, reading and baking can all become targets. Has the pressure to improve changed how we enjoy our free time?
 tags: Lifestyle, Society
 source: Forbes | https://www.forbes.com/sites/cherylrobinson/2026/05/30/before-turning-a-hobby-into-a-business-ask-yourself-these-4-questions/
-image: images/when-did-we-start-taking-our-hobbies-so-seriously-7a1875.jpg
-image-alt: A runner in an orange T-shirt checks his sports watch mid-stride on a riverside path, with walkers, a suspension footbridge and a church spire behind.
+image: images/when-did-we-start-taking-our-hobbies-so-seriously-fe7527.jpg
+image-alt: A baker uses tweezers and a clear ruler to place raspberries round the top of a white cake, with a drawn plan of the circle on the table.
 image-credit-label: AI illustration
 layout: lesson
 ---

@@ -6,8 +6,8 @@ tags: Games, Sport
 audience: teens
 category: Games & online life
 order: 24
-image: images/how-chess-joined-the-esports-world-cup-429a83.jpg
-image-alt: A focused chess player in headphones about to move a piece while a commentator with a microphone speaks excitedly behind him.
+image: images/how-chess-joined-the-esports-world-cup-52cc43.jpg
+image-alt: A young player in headphones bites his fingernail and stares at a screen in a dark arena, while a man in the crowd behind him holds his head in his hands.
 image-credit-label: AI illustration
 source: FIDE, Magnus Carlsen wins first ever edition of Chess Esports World Cup | https://www.fide.com/magnus-carlsen-wins-first-ever-edition-of-chess-esports-world-cup/
 source-date: 2 August 2025

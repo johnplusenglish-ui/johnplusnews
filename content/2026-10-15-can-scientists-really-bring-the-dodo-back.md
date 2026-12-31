@@ -4,8 +4,8 @@ date: 2026-10-14
 summary: A US company says it is making progress towards bringing back the dodo. Can scientists really undo an extinction?
 tags: Science, Environment
 source: Reuters | https://www.reuters.com/science/us-company-announces-progress-toward-resurrecting-extinct-dodo-2026-10-14/
-image: images/can-scientists-really-bring-the-dodo-back-172bdb.jpg
-image-alt: The mounted skeleton of a large flightless bird with a heavy hooked beak stands on a dark plinth inside a sunlit museum display case.
+image: images/can-scientists-really-bring-the-dodo-back-1d8b07.jpg
+image-alt: Hands lift a piece of white foam from a museum drawer that holds a large dodo skull with a hooked beak beside a tiny pigeon skull.
 image-credit-label: AI illustration
 layout: lesson
 ---

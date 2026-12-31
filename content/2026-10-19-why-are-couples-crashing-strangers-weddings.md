@@ -4,8 +4,8 @@ date: 2026-07-01
 summary: In South Korea, some couples have been slipping into weddings they were never invited to. They are not looking for cake. They are shopping for a venue.
 tags: Relationships, Lifestyle
 source: Korea JoongAng Daily | https://www.koreajoongangdaily.com/korea/couplesnbspcrash-strangers-weddings-to-catch-free-glimpses-of-venues/12740550
-image: images/why-are-couples-crashing-strangers-weddings-abf85b.jpg
-image-alt: A smartly dressed couple peer round a wall at the back of a chandelier-lit wedding hall, the man holding up a phone and pressing a finger to his lips.
+image: images/why-are-couples-crashing-strangers-weddings-53944c.jpg
+image-alt: Wedding guests watch a ceremony, one woman wiping her eyes, while in the last row a man points and a woman gazes up at the chandeliers as a waiter looks at them.
 image-credit-label: AI illustration
 layout: lesson
 ---

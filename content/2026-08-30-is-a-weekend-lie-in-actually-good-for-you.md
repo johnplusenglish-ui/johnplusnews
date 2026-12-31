@@ -4,8 +4,8 @@ date: 2026-08-30
 summary: New research on 40,000 adults links weekend lie-ins with slightly lower odds of high blood pressure. Should we stop feeling guilty about them?
 tags: Health, Lifestyle
 source: The Guardian | https://www.theguardian.com/lifeandstyle/2026/aug/30/sleeping-in-weekend-may-be-good-for-you-study
-image: images/is-a-weekend-lie-in-actually-good-for-you-63fd76.jpg
-image-alt: A man in a khaki t-shirt stretches both arms above his head and yawns in a large bed, with bright daylight filling the bedroom behind him.
+image: images/is-a-weekend-lie-in-actually-good-for-you-084a35.jpg
+image-alt: A man in dark sports clothes sleeps face down across a sunlit bed with one arm hanging over the edge, watched by a ginger cat.
 image-credit-label: AI illustration
 layout: lesson
 ---

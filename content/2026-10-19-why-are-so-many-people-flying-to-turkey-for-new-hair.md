@@ -4,8 +4,8 @@ date: 2026-03-09
 summary: Istanbul has become a major destination for hair transplants. Why are people travelling abroad to change their appearance, and what should they consider first?
 tags: Health, Lifestyle
 source: The Guardian | https://www.theguardian.com/fashion/2026/mar/09/inside-the-hair-transplant-capital-of-the-world-istanbul
-image: images/why-are-so-many-people-flying-to-turkey-for-new-hair-1439af.jpg
-image-alt: A doctor in a white coat draws a dotted line across a seated man's thinning hairline with a marker pen, holding a round mirror up in front of him.
+image: images/why-are-so-many-people-flying-to-turkey-for-new-hair-08cdf3.jpg
+image-alt: Five men with short hair and black headbands sit in a row at an airport gate, two of them sharing an embarrassed smile, while a little girl stares.
 image-credit-label: AI illustration
 layout: lesson
 ---
