@@ -1,0 +1,490 @@
+{
+  "slug": "what-difference-does-79-cent-an-hour-make",
+  "speak": {
+    "title": "Role-play: talk about pay at a small café",
+    "setup": "Work in pairs. Read your card, then have the conversation. Swap roles and do it again.",
+    "a": {
+      "role": "a café worker",
+      "text": "Ask what the pay increase means for your hours and explain one change you would like to see in your schedule."
+    },
+    "b": {
+      "role": "the café owner",
+      "text": "Explain one cost pressure on the business. Offer a practical change to the rota and agree on how to review it."
+    },
+    "phrases": [
+      "Could we go through my hours?",
+      "The extra pay would help with my bills.",
+      "We're trying to keep costs down.",
+      "Could we keep the same number of shifts?",
+      "Let's see what we can afford.",
+      "Could we review it again next month?"
+    ],
+    "after": "Afterwards, tell the class what you agreed and which part was hardest to settle."
+  },
+  "levels": {
+    "core": {
+      "gap": {
+        "items": [
+          {
+            "s": "Read your ____ to see how much you received this month.",
+            "a": "payslip"
+          },
+          {
+            "s": "I can't ____ a new bike on what I earn.",
+            "a": "afford"
+          },
+          {
+            "s": "The ____ for applications is Friday at noon.",
+            "a": "deadline"
+          },
+          {
+            "s": "The business reduced its ____ by paying for fewer shifts.",
+            "a": "wage bill"
+          },
+          {
+            "s": "Our sales ____ is 100 tickets by Monday.",
+            "a": "target"
+          },
+          {
+            "s": "They raised the hourly ____ of pay from €12 to €13.",
+            "a": "rate"
+          }
+        ],
+        "extra": [
+          "transport",
+          "rent"
+        ]
+      },
+      "match": [],
+      "grammar": {
+        "kind": "verb",
+        "items": [
+          {
+            "s": "Last week I ____ 30 hours at the café.",
+            "cue": "work",
+            "a": "worked"
+          },
+          {
+            "s": "She usually ____ her payslip on Fridays.",
+            "cue": "check",
+            "a": "checks"
+          },
+          {
+            "s": "He is ____ for a job near his home.",
+            "cue": "look",
+            "a": "looking"
+          },
+          {
+            "s": "They didn't ____ for the extra hour.",
+            "cue": "pay",
+            "a": "pay"
+          },
+          {
+            "s": "I'd like ____ more shifts in January.",
+            "cue": "do",
+            "a": "to do"
+          }
+        ]
+      },
+      "tfn": [
+        {
+          "s": "The adult minimum rate increases on 1 January.",
+          "a": "T",
+          "why": "Paragraph 1 gives the date."
+        },
+        {
+          "s": "A 19-year-old receives the full adult rate.",
+          "a": "F",
+          "why": "Paragraph 2 gives a lower rate of €13.45."
+        },
+        {
+          "s": "The newspaper put all the documents online.",
+          "a": "N",
+          "why": "Not stated. Paragraph 3 mentions documents but does not say where they were published."
+        },
+        {
+          "s": "The government dropped a deadline connected to a living wage.",
+          "a": "T",
+          "why": "Paragraph 3 describes that decision."
+        },
+        {
+          "s": "People who already earn more than the new minimum will automatically get a rise.",
+          "a": "F",
+          "why": "Paragraph 2 says their pay may stay the same."
+        }
+      ],
+      "pre": [
+        {
+          "t": "tax",
+          "d": "money people or businesses pay to the government"
+        },
+        {
+          "t": "staffing",
+          "d": "the number of people working somewhere"
+        },
+        {
+          "t": "minimum wage",
+          "d": "the lowest hourly pay the law allows"
+        },
+        {
+          "t": "standard of living",
+          "d": "how comfortable a person's life is"
+        },
+        {
+          "t": "ministers",
+          "d": "politicians who run parts of the government"
+        },
+        {
+          "t": "recommended",
+          "d": "said that something was the best thing to do"
+        },
+        {
+          "t": "employer",
+          "d": "a person or company that pays people to work"
+        },
+        {
+          "t": "reasonable",
+          "d": "fair and sensible"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Ask yourself: is it about how much, where a change starts, a date, or who a rule is for?",
+        "items": [
+          {
+            "s": "Her pay went up ____ 79 cent an hour.",
+            "a": "by"
+          },
+          {
+            "s": "The rate rose ____ €14.15 to €14.94.",
+            "a": "from"
+          },
+          {
+            "s": "The new rule starts ____ 1 January.",
+            "a": "on"
+          },
+          {
+            "s": "The amount shown is ____ tax, so my take-home pay is lower.",
+            "a": "before"
+          },
+          {
+            "s": "The change applies ____ adults aged 20 or over.",
+            "a": "to"
+          }
+        ],
+        "extra": [
+          "during",
+          "with"
+        ]
+      }
+    },
+    "intermediate": {
+      "gap": {
+        "items": [
+          {
+            "s": "The company has a legal ____ to pay its employees on time.",
+            "a": "obligation"
+          },
+          {
+            "s": "Can you ____ the late shift while Sara is away?",
+            "a": "cover"
+          },
+          {
+            "s": "I kept the receipts for my travel ____ and sent them to the office.",
+            "a": "expenses"
+          },
+          {
+            "s": "The report's main ____ was to extend the trial for a year.",
+            "a": "recommendation"
+          },
+          {
+            "s": "The café decided to ____ the rise in rent rather than pass it on to customers.",
+            "a": "absorb"
+          },
+          {
+            "s": "The new ____ requirement was set out in law.",
+            "a": "statutory"
+          }
+        ],
+        "extra": [
+          "wages",
+          "workforce"
+        ]
+      },
+      "match": [],
+      "grammar": {
+        "kind": "verb",
+        "items": [
+          {
+            "s": "If she worked more hours, she ____ more.",
+            "cue": "earn",
+            "a": "would earn"
+          },
+          {
+            "s": "By the time the budget came out, officials ____ the options.",
+            "cue": "review",
+            "a": "had reviewed"
+          },
+          {
+            "s": "He avoided ____ prices during the trial.",
+            "cue": "raise",
+            "a": "raising"
+          },
+          {
+            "s": "The change should ____ in advance.",
+            "cue": "explain",
+            "a": "be explained"
+          },
+          {
+            "s": "The owner let staff ____ their own shifts.",
+            "cue": "choose",
+            "a": "choose"
+          }
+        ]
+      },
+      "tfn": [
+        {
+          "s": "The €31.60 figure assumes the same 40 paid hours.",
+          "a": "T",
+          "why": "Paragraph 1 states the assumption."
+        },
+        {
+          "s": "The 79 cent rise applies automatically to workers paid above the new floor.",
+          "a": "F",
+          "why": "Paragraph 2 says it does not."
+        },
+        {
+          "s": "Every member of the Low Pay Commission voted for the 79 cent increase.",
+          "a": "N",
+          "why": "Not stated. The article mentions a recommendation but gives no vote."
+        },
+        {
+          "s": "Officials considered delaying or phasing in the increase.",
+          "a": "T",
+          "why": "Paragraph 3 lists those options."
+        },
+        {
+          "s": "The figures show how most employers will react.",
+          "a": "F",
+          "why": "Paragraph 5 says they give little indication of that."
+        }
+      ],
+      "pre": [
+        {
+          "t": "phasing in",
+          "d": "introducing something in stages"
+        },
+        {
+          "t": "certainty",
+          "d": "the state of knowing what to expect"
+        },
+        {
+          "t": "freedom of information",
+          "d": "the right to see documents held by the government"
+        },
+        {
+          "t": "resignations",
+          "d": "decisions to leave a job or position"
+        },
+        {
+          "t": "floor",
+          "d": "the lowest level that something can fall to"
+        },
+        {
+          "t": "noticeable",
+          "d": "easy to see or feel"
+        },
+        {
+          "t": "assumes",
+          "d": "accepts that something is true without proof"
+        },
+        {
+          "t": "translate",
+          "d": "turn one thing into another that is easier to use"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Look at the noun or verb before the gap, then at what comes after it.",
+        "items": [
+          {
+            "s": "The law places an obligation ____ employers.",
+            "a": "on"
+          },
+          {
+            "s": "The rate is reported ____ euros.",
+            "a": "in"
+          },
+          {
+            "s": "She compared the new rate ____ the previous one.",
+            "a": "with"
+          },
+          {
+            "s": "How much extra pay will you get ____ working 40 hours?",
+            "a": "for"
+          },
+          {
+            "s": "The increase came ____ the start of January.",
+            "a": "at"
+          }
+        ],
+        "extra": [
+          "over",
+          "towards"
+        ]
+      }
+    },
+    "advanced": {
+      "gap": {
+        "items": [
+          {
+            "s": "The organisers have little ____ if the hire costs rise again.",
+            "a": "room for manoeuvre"
+          },
+          {
+            "s": "The panel ____ the plan after two days of talks.",
+            "a": "endorsed"
+          },
+          {
+            "s": "The previous year's figures provide a ____ for comparison.",
+            "a": "benchmark"
+          },
+          {
+            "s": "The delays have had a ____ impact on household incomes.",
+            "a": "material"
+          },
+          {
+            "s": "The debt agreement involves ____ the first payment for a month.",
+            "a": "deferring"
+          }
+        ],
+        "extra": [
+          "retention",
+          "staffing"
+        ]
+      },
+      "match": [],
+      "grammar": {
+        "kind": "word",
+        "items": [
+          {
+            "s": "The union questioned the ____ of a rule that affected similar workers differently.",
+            "cue": "FAIR",
+            "a": "fairness"
+          },
+          {
+            "s": "Rising costs may be reflected in the ____ of some services.",
+            "cue": "PRICE",
+            "a": "pricing"
+          },
+          {
+            "s": "The owner admitted the rota was ____ and wrote a new one.",
+            "cue": "WORK",
+            "a": "unworkable"
+          },
+          {
+            "s": "The council has some ____ over when to review its fees.",
+            "cue": "DISCREET",
+            "a": "discretion"
+          },
+          {
+            "s": "Both sides asked for greater ____ about the next review.",
+            "cue": "CERTAIN",
+            "a": "certainty"
+          }
+        ]
+      },
+      "tfn": [
+        {
+          "s": "Officials warned of possible resignations if the recommendation was rejected.",
+          "a": "T",
+          "why": "Paragraph 2 explains the warning."
+        },
+        {
+          "s": "The government kept the 2029 deadline when it accepted the pay rise.",
+          "a": "F",
+          "why": "Paragraph 2 says the deadline was removed."
+        },
+        {
+          "s": "Ministers asked for a forecast of business closures before they decided.",
+          "a": "N",
+          "why": "Not stated. The article does not mention a forecast like this."
+        },
+        {
+          "s": "Different firms may respond to higher wages in different ways.",
+          "a": "T",
+          "why": "Paragraph 5 describes several possible responses."
+        },
+        {
+          "s": "A nominal rise always increases what a worker can buy by the same amount.",
+          "a": "F",
+          "why": "Paragraph 4 says rising prices can offset part of it."
+        }
+      ],
+      "pre": [
+        {
+          "t": "statutory",
+          "d": "set by law"
+        },
+        {
+          "t": "latitude",
+          "d": "freedom to use your own judgement"
+        },
+        {
+          "t": "nominal",
+          "d": "stated in money terms before adjusting for price changes"
+        },
+        {
+          "t": "aspiration",
+          "d": "something you hope to achieve"
+        },
+        {
+          "t": "deductions",
+          "d": "amounts taken away from pay"
+        },
+        {
+          "t": "offset",
+          "d": "balanced by something with the opposite effect"
+        },
+        {
+          "t": "explicit",
+          "d": "stated clearly and exactly"
+        },
+        {
+          "t": "rota",
+          "d": "a list showing who works at which times"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "The preposition depends on the noun or verb before the gap. Learn the whole phrase.",
+        "items": [
+          {
+            "s": "Ministers must take account ____ changes in prices.",
+            "a": "of"
+          },
+          {
+            "s": "Some firms pass part of the cost ____ to customers.",
+            "a": "on"
+          },
+          {
+            "s": "Rising transport costs can offset an increase ____ hourly pay.",
+            "a": "in"
+          },
+          {
+            "s": "The proposed deadline drew criticism ____ unions.",
+            "a": "from"
+          },
+          {
+            "s": "The review offers employers little certainty ____ future costs.",
+            "a": "about"
+          }
+        ],
+        "extra": [
+          "across",
+          "under"
+        ]
+      }
+    }
+  }
+}

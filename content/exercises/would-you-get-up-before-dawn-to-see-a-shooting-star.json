@@ -1,0 +1,494 @@
+{
+  "slug": "would-you-get-up-before-dawn-to-see-a-shooting-star",
+  "speak": {
+    "title": "Role-play: plan a meteor watch",
+    "setup": "Work in pairs. Read your card, then have the conversation. Swap roles and do it again.",
+    "a": {
+      "role": "a friend who wants to go",
+      "text": "Pick a place and suggest when to meet. Explain what you would bring and what would make the trip worthwhile."
+    },
+    "b": {
+      "role": "a friend who is unsure",
+      "text": "Ask about the cold, the timing and cloud cover. Offer a backup and agree on when to make the final decision."
+    },
+    "phrases": [
+      "What time would we need to leave?",
+      "Is there somewhere darker nearby?",
+      "It might be worth getting up early.",
+      "What if it's cloudy?",
+      "Let's check again before we go.",
+      "I'd be happy with just one."
+    ],
+    "after": "Afterwards, tell the class where you would go and what would make you cancel."
+  },
+  "levels": {
+    "core": {
+      "gap": {
+        "items": [
+          {
+            "s": "Switch on the lamp so the sign is clearly ____ from the road.",
+            "a": "visible"
+          },
+          {
+            "s": "The weather ____ says rain is likely after six.",
+            "a": "forecast"
+          },
+          {
+            "s": "We left just before ____, while the sky was still black.",
+            "a": "dawn"
+          },
+          {
+            "s": "She has a single grey ____ in her dark hair.",
+            "a": "streak"
+          },
+          {
+            "s": "Follow the muddy ____ the dog left across the floor.",
+            "a": "trail"
+          },
+          {
+            "s": "One tiny ____ of dust was stuck inside the camera.",
+            "a": "particle"
+          }
+        ],
+        "extra": [
+          "crowd",
+          "ticket"
+        ]
+      },
+      "match": [],
+      "grammar": {
+        "kind": "verb",
+        "items": [
+          {
+            "s": "Last night we ____ three bright meteors.",
+            "cue": "see",
+            "a": "saw"
+          },
+          {
+            "s": "The Earth ____ around the Sun.",
+            "cue": "move",
+            "a": "moves"
+          },
+          {
+            "s": "Look up now. A light ____ across the sky.",
+            "cue": "move",
+            "a": "is moving"
+          },
+          {
+            "s": "We didn't ____ a telescope with us.",
+            "cue": "take",
+            "a": "take"
+          },
+          {
+            "s": "I enjoy ____ the sky on clear nights.",
+            "cue": "watch",
+            "a": "watching"
+          }
+        ]
+      },
+      "tfn": [
+        {
+          "s": "The shower is expected to be strongest on the night of 3 to 4 January.",
+          "a": "T",
+          "why": "Paragraph 1 gives that date."
+        },
+        {
+          "s": "A shooting star is the light from a distant star falling towards Earth.",
+          "a": "F",
+          "why": "Paragraph 2 says it is light from material entering the atmosphere."
+        },
+        {
+          "s": "Fireballs can stay visible longer than ordinary shooting stars.",
+          "a": "T",
+          "why": "Paragraph 3 compares them."
+        },
+        {
+          "s": "BBC Weather expects clouds over Dublin on the peak night.",
+          "a": "N",
+          "why": "Not stated. The article gives no forecast for any city."
+        },
+        {
+          "s": "NASA says your eyes adapt to darkness immediately.",
+          "a": "F",
+          "why": "Paragraph 5 gives about half an hour."
+        }
+      ],
+      "pre": [
+        {
+          "t": "atmosphere",
+          "d": "the layer of gas around a planet"
+        },
+        {
+          "t": "peak",
+          "d": "the time when something is strongest"
+        },
+        {
+          "t": "meteor shower",
+          "d": "a time when many shooting stars can be seen"
+        },
+        {
+          "t": "telescope",
+          "d": "an instrument that makes faraway things look closer"
+        },
+        {
+          "t": "disappear",
+          "d": "stop being seen"
+        },
+        {
+          "t": "ordinary",
+          "d": "normal, not special"
+        },
+        {
+          "t": "worthwhile",
+          "d": "good enough to be worth your time or effort"
+        },
+        {
+          "t": "Northern Hemisphere",
+          "d": "the half of the Earth above the equator"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Some prepositions belong to a phrase, so learn the words together. Others tell us about time or place.",
+        "items": [
+          {
+            "s": "It was still dark because we arrived well ____ dawn.",
+            "a": "before"
+          },
+          {
+            "s": "We found a spot away ____ the road.",
+            "a": "from"
+          },
+          {
+            "s": "The shower is expected ____ the night of 3 to 4 January.",
+            "a": "on"
+          },
+          {
+            "s": "Let your eyes get used ____ the dark.",
+            "a": "to"
+          },
+          {
+            "s": "We stared ____ the sky in silence.",
+            "a": "at"
+          }
+        ],
+        "extra": [
+          "under",
+          "with"
+        ]
+      }
+    },
+    "intermediate": {
+      "gap": {
+        "items": [
+          {
+            "s": "The sudden rain reduced ____ on the motorway.",
+            "a": "visibility"
+          },
+          {
+            "s": "A ____ of glass was embedded in the sole of his shoe.",
+            "a": "fragment"
+          },
+          {
+            "s": "We got only a ____ view of the fox before it vanished.",
+            "a": "fleeting"
+          },
+          {
+            "s": "The storm washed plastic ____ onto the beach.",
+            "a": "debris"
+          },
+          {
+            "s": "Conditions were ____ for sailing, with a steady wind and no rain.",
+            "a": "favourable"
+          },
+          {
+            "s": "The orchids were grown under ____ light in a room with no windows.",
+            "a": "artificial"
+          }
+        ],
+        "extra": [
+          "companion",
+          "equipment"
+        ]
+      },
+      "match": [],
+      "grammar": {
+        "kind": "verb",
+        "items": [
+          {
+            "s": "By the time we got outside, the clouds ____ the Moon.",
+            "cue": "cover",
+            "a": "had covered"
+          },
+          {
+            "s": "If the sky were clearer, we ____ more stars.",
+            "cue": "see",
+            "a": "would see"
+          },
+          {
+            "s": "She suggested ____ somewhere away from the city.",
+            "cue": "drive",
+            "a": "driving"
+          },
+          {
+            "s": "On the way home we stopped for a minute ____ at the strange light.",
+            "cue": "look",
+            "a": "to look"
+          },
+          {
+            "s": "The brightest meteors can ____ without equipment.",
+            "cue": "see",
+            "a": "be seen"
+          }
+        ]
+      },
+      "tfn": [
+        {
+          "s": "An older constellation gave the shower its name.",
+          "a": "T",
+          "why": "Paragraph 3 identifies Quadrans Muralis."
+        },
+        {
+          "s": "NASA's hourly figure applies even if viewing conditions are poor.",
+          "a": "F",
+          "why": "Paragraph 4 says it applies in favourable conditions."
+        },
+        {
+          "s": "The peak will last less than two hours.",
+          "a": "N",
+          "why": "Not stated. The article says the peak is short but gives no exact length."
+        },
+        {
+          "s": "A telescope may make it easier to miss a meteor elsewhere in the sky.",
+          "a": "T",
+          "why": "Paragraph 5 explains the restricted view."
+        },
+        {
+          "s": "A meteor's streak can only be seen near its radiant.",
+          "a": "F",
+          "why": "Paragraph 3 describes looking across a wider area."
+        }
+      ],
+      "pre": [
+        {
+          "t": "radiant",
+          "d": "the point from which meteors appear to spread"
+        },
+        {
+          "t": "glance",
+          "d": "look quickly"
+        },
+        {
+          "t": "constellation",
+          "d": "a group of stars that has been given a name"
+        },
+        {
+          "t": "observer",
+          "d": "a person who watches something"
+        },
+        {
+          "t": "continuous",
+          "d": "happening without stopping"
+        },
+        {
+          "t": "adjust",
+          "d": "change slightly to suit new conditions"
+        },
+        {
+          "t": "examine",
+          "d": "look at something carefully"
+        },
+        {
+          "t": "brief",
+          "d": "lasting only a short time"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Many verbs are always followed by the same preposition. Look at the verb before the gap first.",
+        "items": [
+          {
+            "s": "The scene was lit ____ street lamps.",
+            "a": "by"
+          },
+          {
+            "s": "The number of meteors depends ____ the conditions.",
+            "a": "on"
+          },
+          {
+            "s": "Allow half an hour ____ your eyes to adjust.",
+            "a": "for"
+          },
+          {
+            "s": "The fragments spread out ____ a single point.",
+            "a": "from"
+          },
+          {
+            "s": "The tracks are associated ____ the same shower.",
+            "a": "with"
+          }
+        ],
+        "extra": [
+          "between",
+          "over"
+        ]
+      }
+    },
+    "advanced": {
+      "gap": {
+        "items": [
+          {
+            "s": "The two rivers ____ just below the town and flow on as one.",
+            "a": "converge"
+          },
+          {
+            "s": "An unexpected fee can be a ____ to public access.",
+            "a": "hindrance"
+          },
+          {
+            "s": "The proposal made a ____ difference to the library's running costs.",
+            "a": "substantial"
+          },
+          {
+            "s": "Their opinions began to ____, and by summer they agreed on almost nothing.",
+            "a": "diverge"
+          },
+          {
+            "s": "The ____ of the talks was a three-month trial.",
+            "a": "upshot"
+          },
+          {
+            "s": "A tall building ____ the sunlight before it reaches the courtyard.",
+            "a": "intercepts"
+          }
+        ],
+        "extra": [
+          "horizon",
+          "threshold"
+        ]
+      },
+      "match": [],
+      "grammar": {
+        "kind": "word",
+        "items": [
+          {
+            "s": "The old lens causes a slight ____ at the edges of each photo.",
+            "cue": "DISTORT",
+            "a": "distortion"
+          },
+          {
+            "s": "Her ____ about the cloud cover turned out to be right.",
+            "cue": "PREDICT",
+            "a": "prediction"
+          },
+          {
+            "s": "The photograph shows the ____ of parallel lines towards a single point.",
+            "cue": "CONVERGE",
+            "a": "convergence"
+          },
+          {
+            "s": "A town's lighting can have a ____ effect on the number of visible stars.",
+            "cue": "MEASURE",
+            "a": "measurable"
+          },
+          {
+            "s": "Cloud cover can make it practically ____ to see anything.",
+            "cue": "POSSIBLE",
+            "a": "impossible"
+          }
+        ]
+      },
+      "tfn": [
+        {
+          "s": "The stream's width and Earth's path both help explain the brief peak.",
+          "a": "T",
+          "why": "Paragraph 4 gives both reasons."
+        },
+        {
+          "s": "Viewers should keep their eyes fixed on Boötes.",
+          "a": "F",
+          "why": "Paragraph 3 recommends a broad view."
+        },
+        {
+          "s": "NASA expects more meteors in 2027 than in 2026.",
+          "a": "N",
+          "why": "Not stated. The article gives one rate and makes no comparison between years."
+        },
+        {
+          "s": "The author suggests setting a personal definition of a good night.",
+          "a": "T",
+          "why": "Paragraph 6 makes this suggestion."
+        },
+        {
+          "s": "Artificial light makes little difference to the number of meteors people see.",
+          "a": "F",
+          "why": "Paragraph 4 says artificial light can reduce the number."
+        }
+      ],
+      "pre": [
+        {
+          "t": "calibrating",
+          "d": "adjusting carefully to match the circumstances"
+        },
+        {
+          "t": "linger",
+          "d": "stay for longer than expected"
+        },
+        {
+          "t": "namesake",
+          "d": "a person or thing with the same name as another"
+        },
+        {
+          "t": "obstructed",
+          "d": "partly blocked by something"
+        },
+        {
+          "t": "constraints",
+          "d": "things that limit what you can do"
+        },
+        {
+          "t": "magnifies",
+          "d": "makes something look bigger"
+        },
+        {
+          "t": "perspective",
+          "d": "the way things look from a particular position"
+        },
+        {
+          "t": "successive",
+          "d": "following one after another"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "These are fixed phrases. Look at the words on both sides of the gap, then learn the whole chunk.",
+        "items": [
+          {
+            "s": "The result should not be taken ____ face value.",
+            "a": "at"
+          },
+          {
+            "s": "That assumption rests ____ a single observation.",
+            "a": "on"
+          },
+          {
+            "s": "A construction site can give rise ____ complaints about glare.",
+            "a": "to"
+          },
+          {
+            "s": "There is room ____ a little uncertainty in that estimate.",
+            "a": "for"
+          },
+          {
+            "s": "The path diverges ____ the main road after the bridge.",
+            "a": "from"
+          }
+        ],
+        "extra": [
+          "beneath",
+          "within"
+        ]
+      }
+    }
+  }
+}

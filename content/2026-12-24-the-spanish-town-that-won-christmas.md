@@ -8,8 +8,8 @@ source: Reuters, Spain's Christmas lottery, 22 December 2026 | https://www.reute
 source-2: EFE, the story behind the winning number, 22 December 2026 | https://efe.com/espana/2026-12-22/gordo-loteria-aranda-duero-uso-cumpleanos/
 source-3: EFE, the prize distribution in Aranda de Duero, 22 December 2026 | https://efe.com/espana/2026-12-22/sindicato-uso-reparte-millones-gordo-aranda-comarca/
 source-4: El País, report on the top prize, 22 December 2026 | https://elpais.com/loteria-de-navidad/2026-12-22/el-gordo-de-la-loteria-de-navidad.html
-image: images/the-spanish-town-that-won-christmas-32ade3.jpg
-image-alt: Three workmates hug and laugh on a sunny street of stone buildings; one in a blue jacket holds up a small paper ticket while neighbours clap.
+image: images/the-spanish-town-that-won-christmas-5783ee.jpg
+image-alt: Three workmates stand close together on a sunny street in a stone town, looking down at a lottery ticket; one points at it and another covers his mouth.
 image-credit-label: AI illustration
 layout: lesson
 ---

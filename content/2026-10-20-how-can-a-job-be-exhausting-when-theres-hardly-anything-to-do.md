@@ -4,8 +4,8 @@ date: 2026-09-01
 summary: Burnout comes from too much pressure. But boredom and a lack of purpose can also leave workers drained.
 tags: Work, Health
 source: American Psychological Association | https://www.apa.org/monitor/2026/09/workplace-rustout-boredom-employees
-image: images/how-can-a-job-be-exhausting-when-theres-hardly-anything-to-do-e98d82.jpg
-image-alt: A woman in a tan blazer sits at an open-plan office desk nudging coloured paperclips into a neat row, looking down blankly, a wall clock behind her.
+image: images/how-can-a-job-be-exhausting-when-theres-hardly-anything-to-do-422957.jpg
+image-alt: A bored office worker rests her head on her hand and balances a pen on a tower of sticky notes, beside a closed laptop, while colleagues talk behind her.
 image-credit-label: AI illustration
 layout: lesson
 ---

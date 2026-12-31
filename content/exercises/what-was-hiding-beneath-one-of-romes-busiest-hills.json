@@ -1,0 +1,494 @@
+{
+  "slug": "what-was-hiding-beneath-one-of-romes-busiest-hills",
+  "speak": {
+    "title": "Role-play: decide how to open a historic site",
+    "setup": "Work in pairs. Read your card, then have the conversation. Swap roles and do it again.",
+    "a": {
+      "role": "a city museum manager",
+      "text": "Propose guided visits for small groups. Choose one priority for the first month and explain your reasons."
+    },
+    "b": {
+      "role": "a local community representative",
+      "text": "Argue for a change that would help more local people visit. Find a way to make it work with small groups."
+    },
+    "phrases": [
+      "Who might find it hard to visit?",
+      "We could set aside a few places.",
+      "What's the limit for each group?",
+      "I'd give priority to local schools.",
+      "Could we try that for a month?",
+      "Let's see how the first visits go."
+    ],
+    "after": "Afterwards, tell the class who gets priority under your plan and why."
+  },
+  "levels": {
+    "core": {
+      "gap": {
+        "items": [
+          {
+            "s": "We took a quieter ____ home along the river.",
+            "a": "route"
+          },
+          {
+            "s": "Meet me at the museum ____ beside the ticket desk.",
+            "a": "entrance"
+          },
+          {
+            "s": "A ____ of ice had formed on the pond.",
+            "a": "layer"
+          },
+          {
+            "s": "The fireplace was full of grey ____ in the morning.",
+            "a": "ash"
+          },
+          {
+            "s": "The builders moved a heavy ____ of stone into place.",
+            "a": "block"
+          },
+          {
+            "s": "I made a ____ for two people at seven.",
+            "a": "booking"
+          }
+        ],
+        "extra": [
+          "address",
+          "sample"
+        ]
+      },
+      "match": [],
+      "grammar": {
+        "kind": "verb",
+        "items": [
+          {
+            "s": "The tunnels ____ to the public on 26 December 2026.",
+            "cue": "open",
+            "a": "opened"
+          },
+          {
+            "s": "The route ____ through seven rooms.",
+            "cue": "go",
+            "a": "goes"
+          },
+          {
+            "s": "Visitors are ____ at the wall now.",
+            "cue": "look",
+            "a": "looking"
+          },
+          {
+            "s": "They didn't ____ a ticket for Saturday.",
+            "cue": "book",
+            "a": "book"
+          },
+          {
+            "s": "You can ____ a video at the end.",
+            "cue": "watch",
+            "a": "watch"
+          }
+        ]
+      },
+      "tfn": [
+        {
+          "s": "The first visits took place in December.",
+          "a": "T",
+          "why": "Paragraph 1 gives 26 December."
+        },
+        {
+          "s": "Visitors walk through both levels of the complex.",
+          "a": "F",
+          "why": "Paragraph 2 puts the public route on the upper level."
+        },
+        {
+          "s": "Some rings were once used to tie up animals.",
+          "a": "T",
+          "why": "Paragraph 4 explains their use."
+        },
+        {
+          "s": "The tour takes about 45 minutes.",
+          "a": "N",
+          "why": "Not stated. The article does not say how long the tour lasts."
+        },
+        {
+          "s": "People can turn up without a booking for the free January Sunday.",
+          "a": "F",
+          "why": "Paragraph 6 says a booking is still needed."
+        }
+      ],
+      "pre": [
+        {
+          "t": "network",
+          "d": "a group of connected things"
+        },
+        {
+          "t": "level",
+          "d": "a floor at a particular height"
+        },
+        {
+          "t": "tunnels",
+          "d": "long passages under the ground"
+        },
+        {
+          "t": "temple",
+          "d": "a building where people pray to a god or gods"
+        },
+        {
+          "t": "timetable",
+          "d": "a list of the times when things happen"
+        },
+        {
+          "t": "surviving",
+          "d": "still existing after a long time"
+        },
+        {
+          "t": "exhibition",
+          "d": "a public show of art or interesting objects"
+        },
+        {
+          "t": "compare",
+          "d": "look at two things to see how they are different"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Think about the meaning: is it a place, a time, a way of moving or what something is made of?",
+        "items": [
+          {
+            "s": "The rooms are ____ the garden, with soil and plants above them.",
+            "a": "beneath"
+          },
+          {
+            "s": "People visited ____ groups of ten.",
+            "a": "in"
+          },
+          {
+            "s": "Our tour started ____ ten o'clock.",
+            "a": "at"
+          },
+          {
+            "s": "The rock was formed ____ volcanic ash.",
+            "a": "from"
+          },
+          {
+            "s": "We walked ____ the tunnel and came out at the other end.",
+            "a": "through"
+          }
+        ],
+        "extra": [
+          "over",
+          "between"
+        ]
+      }
+    },
+    "intermediate": {
+      "gap": {
+        "items": [
+          {
+            "s": "The jacket is warm but ____ enough to fit in a small bag.",
+            "a": "compact"
+          },
+          {
+            "s": "The print shop sold an ____ of the old market square.",
+            "a": "engraving"
+          },
+          {
+            "s": "A stone ____ supports the walls of the barn.",
+            "a": "foundation"
+          },
+          {
+            "s": "The museum's ____ gathered objects from five local collections.",
+            "a": "curators"
+          },
+          {
+            "s": "Pencil marks on the frame provided ____ of the old doorway's height.",
+            "a": "evidence"
+          },
+          {
+            "s": "Visitors could study the painting ____ without a barrier between them and the canvas.",
+            "a": "at close quarters"
+          }
+        ],
+        "extra": [
+          "exhibition",
+          "workshop"
+        ]
+      },
+      "match": [],
+      "grammar": {
+        "kind": "verb",
+        "items": [
+          {
+            "s": "By the time the tour began, all ten visitors ____ at the entrance.",
+            "cue": "arrive",
+            "a": "had arrived"
+          },
+          {
+            "s": "The passage was widened ____ more daylight in.",
+            "cue": "let",
+            "a": "to let"
+          },
+          {
+            "s": "Nobody is allowed ____ the wall.",
+            "cue": "touch",
+            "a": "to touch"
+          },
+          {
+            "s": "She suggested ____ the original picture next to a copy.",
+            "cue": "display",
+            "a": "displaying"
+          },
+          {
+            "s": "The stones can still ____ from the path.",
+            "cue": "see",
+            "a": "be seen"
+          }
+        ]
+      },
+      "tfn": [
+        {
+          "s": "The public area is smaller than the full complex.",
+          "a": "T",
+          "why": "Paragraph 2 gives both figures."
+        },
+        {
+          "s": "Tuff was only used as a building material.",
+          "a": "F",
+          "why": "Paragraph 3 explains that passages were also cut into it."
+        },
+        {
+          "s": "The guided tour is only given in Italian.",
+          "a": "N",
+          "why": "Not stated. The article does not mention languages."
+        },
+        {
+          "s": "The exhibition includes a reproduction of a 1762 engraving.",
+          "a": "T",
+          "why": "Paragraph 5 describes it."
+        },
+        {
+          "s": "Friday visits in January are reserved for individual tourists.",
+          "a": "F",
+          "why": "Paragraph 6 lists schools and groups with their own guides on Fridays."
+        }
+      ],
+      "pre": [
+        {
+          "t": "monumental",
+          "d": "extremely large and impressive"
+        },
+        {
+          "t": "character",
+          "d": "the qualities that make something distinctive"
+        },
+        {
+          "t": "passages",
+          "d": "long narrow spaces that connect one place to another"
+        },
+        {
+          "t": "scale",
+          "d": "the size of something"
+        },
+        {
+          "t": "reproduction",
+          "d": "a copy of a picture or an object"
+        },
+        {
+          "t": "inherited",
+          "d": "received from people who came before"
+        },
+        {
+          "t": "places of worship",
+          "d": "buildings where people pray"
+        },
+        {
+          "t": "slots",
+          "d": "times set aside for particular people or activities"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "Look at the verb before the gap. Learn each verb and its preposition together.",
+        "items": [
+          {
+            "s": "The group is limited ____ ten visitors.",
+            "a": "to"
+          },
+          {
+            "s": "The route extends ____ two levels.",
+            "a": "over"
+          },
+          {
+            "s": "The replica was printed ____ a photograph of the original.",
+            "a": "from"
+          },
+          {
+            "s": "The ring is hidden ____ a wooden panel.",
+            "a": "behind"
+          },
+          {
+            "s": "People associate the hill ____ city government.",
+            "a": "with"
+          }
+        ],
+        "extra": [
+          "against",
+          "into"
+        ]
+      }
+    },
+    "advanced": {
+      "gap": {
+        "items": [
+          {
+            "s": "The registration desk is in the room ____ to the main hall.",
+            "a": "adjacent"
+          },
+          {
+            "s": "They adjusted the ____ to fit one more stop before lunch.",
+            "a": "itinerary"
+          },
+          {
+            "s": "The campsite's ____ to the beach made it popular with families.",
+            "a": "proximity"
+          },
+          {
+            "s": "Three ____ winter storms damaged the roof.",
+            "a": "successive"
+          },
+          {
+            "s": "Safety checks must ____ over the opening schedule.",
+            "a": "take precedence"
+          },
+          {
+            "s": "People queued early to ____ a seat at the public meeting.",
+            "a": "secure"
+          }
+        ],
+        "extra": [
+          "fittings",
+          "projection"
+        ]
+      },
+      "match": [],
+      "grammar": {
+        "kind": "word",
+        "items": [
+          {
+            "s": "The new signs formed part of a complete ____ of the original visitor route.",
+            "cue": "DESIGN",
+            "a": "redesign"
+          },
+          {
+            "s": "The museum displayed a faithful ____ of the engraving.",
+            "cue": "REPRODUCE",
+            "a": "reproduction"
+          },
+          {
+            "s": "The dig produced new evidence about the ____ of the earliest settlement.",
+            "cue": "INHABIT",
+            "a": "inhabitants"
+          },
+          {
+            "s": "The markings were barely ____ in the dim light.",
+            "cue": "PERCEIVE",
+            "a": "perceptible"
+          },
+          {
+            "s": "Adjustable lamps improve the ____ of the smallest objects.",
+            "cue": "VISIBLE",
+            "a": "visibility"
+          }
+        ]
+      },
+      "tfn": [
+        {
+          "s": "The guided route uses less than half the complex's total area.",
+          "a": "T",
+          "why": "Paragraph 2 gives about 390 out of nearly 2,500 square metres."
+        },
+        {
+          "s": "Tuff mattered on this site only as a building material.",
+          "a": "F",
+          "why": "Paragraph 3 says later passages were also cut into it."
+        },
+        {
+          "s": "Some places on 3 January are kept for people who live in Rome.",
+          "a": "N",
+          "why": "Not stated. The article says a booking is required and gives no quota."
+        },
+        {
+          "s": "A small group can make minor features easier to understand.",
+          "a": "T",
+          "why": "Paragraph 6 says so."
+        },
+        {
+          "s": "Free admission is enough to guarantee easy access.",
+          "a": "F",
+          "why": "Paragraph 6 says even a free visit can be hard to secure."
+        }
+      ],
+      "pre": [
+        {
+          "t": "tether",
+          "d": "tie an animal to keep it in place"
+        },
+        {
+          "t": "timescale",
+          "d": "the period over which something develops"
+        },
+        {
+          "t": "labyrinth",
+          "d": "a confusing network of paths or passages"
+        },
+        {
+          "t": "imposing",
+          "d": "large and impressive to look at"
+        },
+        {
+          "t": "confined",
+          "d": "small and enclosed"
+        },
+        {
+          "t": "intelligible",
+          "d": "possible to understand"
+        },
+        {
+          "t": "scarce",
+          "d": "not available in large enough numbers"
+        },
+        {
+          "t": "justification",
+          "d": "a good reason for doing something"
+        }
+      ],
+      "focus": {
+        "type": "prepositions",
+        "note": "The preposition depends on the word before the gap, whether it is a verb, an adjective or a noun.",
+        "items": [
+          {
+            "s": "The two sites differ ____ scale.",
+            "a": "in"
+          },
+          {
+            "s": "The rooms are adjacent ____ the old courtyard.",
+            "a": "to"
+          },
+          {
+            "s": "Complaints arose ____ the shortage of places.",
+            "a": "from"
+          },
+          {
+            "s": "The curator made a case ____ keeping the objects together.",
+            "a": "for"
+          },
+          {
+            "s": "The curator worked closely ____ local schools on the tour.",
+            "a": "with"
+          }
+        ],
+        "extra": [
+          "across",
+          "throughout"
+        ]
+      }
+    }
+  }
+}

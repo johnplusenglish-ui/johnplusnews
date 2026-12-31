@@ -8,8 +8,8 @@ source: The Guardian, Do we really 'hold tension' in our hips? | https://www.the
 source-date: 11 October 2026
 source-2: Journal of Psychosomatic Research, Is there a relationship between psychological stress or anxiety and chronic nonspecific neck-arm pain in adults? A systematic review and meta-analysis | https://pubmed.ncbi.nlm.nih.gov/27772562/
 source-2-date: 9 September 2016
-image: images/do-your-hips-really-hold-stress-bb233f.jpg
-image-alt: A laughing man in a bright green t-shirt sits cross-legged on a purple yoga mat in a bright living room, leaning forward into a stiff hip stretch.
+image: images/do-your-hips-really-hold-stress-d34b09.jpg
+image-alt: A man in a blue T-shirt kneels in a hip stretch on a mat, holding the arm of a sofa and looking doubtfully at a laptop on the floor, as a black and white cat watches.
 image-credit-label: AI illustration
 layout: lesson
 ---

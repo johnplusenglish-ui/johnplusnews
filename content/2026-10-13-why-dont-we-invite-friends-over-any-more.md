@@ -4,8 +4,8 @@ date: 2026-10-06
 source: Socius | https://journals.sagepub.com/doi/full/10.1177/23780231261478215
 summary: A casual cup of tea has acquired a long list of conditions: a clean home, impressive food and a free evening.
 tags: Relationships, Lifestyle
-image: images/why-dont-we-invite-friends-over-any-more-b64ce6.jpg
-image-alt: Five adults clink wine glasses across a kitchen table loaded with pasta, salad and bread, laughing under a low lamp in a city flat at night.
+image: images/why-dont-we-invite-friends-over-any-more-85786e.jpg
+image-alt: Four friends share a takeaway pizza in a small kitchen; one stands telling a story with a slice in her hand, and washing dries on a rack behind her.
 image-credit-label: AI illustration
 layout: lesson
 ---
