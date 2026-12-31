@@ -85,8 +85,8 @@ def sheet(level, teacher, size=""):
     t3 = ('<section class="task read"><h3><span class="num">3</span>Read the article</h3>'
           '<p class="how">Underline the key words from task 2. The paragraphs are numbered.</p>'
           '<div class="art"><p class="sum">{s}</p><div class="cols">{a}</div>'
-          '<p class="src">Sources: {src}. Picture: {cr}.</p></div></section>').format(
-              s=esc(summary), a=art, src="; ".join(src), cr=esc(meta.get("image-credit-label", "")))
+          '<p class="src">Sources: {src}.{cr}</p></div></section>').format(
+              s=esc(summary), a=art, src="; ".join(src), cr=" Picture: {}.".format(esc(meta["image-credit-label"])) if meta.get("image-credit-label") else "")
 
     # 4 understanding
     rows = "".join('<li><span class="st">{}</span><span class="tfn"><i>T</i><i>F</i><i>NG</i></span></li>'.format(esc(i["s"]))
